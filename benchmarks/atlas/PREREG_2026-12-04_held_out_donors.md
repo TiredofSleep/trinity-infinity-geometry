@@ -60,6 +60,18 @@ donors, so holding out a donor would also hold out a technology.
 - Any difference must be explained before the atlas run, for example highly variable genes changing with the scanpy
   version.
 
+**W0 outcome (2026-12-04, before the atlas run): passed, by a substitute route.**
+- [`w0_reproduce.py`](w0_reproduce.py) stops at once: scanpy 1.12.6 bundles a `pbmc68k_reduced` without the
+  `counts` layer the handoff read. Its log values are not exact rescaled counts (521 of 700 cells are off by up to 0.11).
+- [`w0b_equivalence.py`](w0b_equivalence.py) recovers the counts approximately: expm1 of the raw values, divided by each
+  cell's smallest nonzero value, then rounded.
+  - On that data, the library's frozen recipe and the handoff's own `frozen()` code (copied unchanged from `fresh.py`)
+    gave identical panels, 10 of 10 (5 folds × 8 and 16 genes).
+  - Both match the handoff's saved panels in `fresh_sel.json` exactly, 10 of 10
+    ([`w0b_equivalence.log`](w0b_equivalence.log)).
+- The library's own tests pass, 12 of 12, in the new environment: scanpy 1.12.6, scipy 1.18.1, numpy 2.5.5,
+  SpaPROS 0.1.6.
+
 ## Predictions
 
 From the handoff (the author's claude.ai session, `PREDICTIONS_headtohead.md` and START_HERE), carried to held-out donors:

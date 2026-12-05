@@ -1,0 +1,12 @@
+W0b: pbmc68k_reduced (counts recovered) 679 cells x 760 genes, 8 types; scanpy 1.12.6
+  fold 0, 8 genes: library vs handoff code IDENTICAL; overlap with the handoff's saved panel 1.00
+  fold 0, 16 genes: library vs handoff code IDENTICAL; overlap with the handoff's saved panel 1.00
+  fold 1, 8 genes: library vs handoff code IDENTICAL; overlap with the handoff's saved panel 1.00
+  fold 1, 16 genes: library vs handoff code IDENTICAL; overlap with the handoff's saved panel 1.00
+  fold 2, 8 genes: library vs handoff code IDENTICAL; overlap with the handoff's saved panel 1.00
+  fold 2, 16 genes: library vs handoff code IDENTICAL; overlap with the handoff's saved panel 1.00
+  fold 3, 8 genes: library vs handoff code IDENTICAL; overlap with the handoff's saved panel 1.00
+  fold 3, 16 genes: library vs handoff code IDENTICAL; overlap with the handoff's saved panel 1.00
+  fold 4, 8 genes: library vs handoff code IDENTICAL; overlap with the handoff's saved panel 1.00
+  fold 4, 16 genes: library vs handoff code IDENTICAL; overlap with the handoff's saved panel 1.00
+W0b PASS: 10/10 panels identical between the library and the handoff's code; mean overlap with the handoff's saved panels 1.00 (information only)
