@@ -1,0 +1,2082 @@
+[
+{
+"species": "human",
+"donor": "human1",
+"size": 8,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.7662780041203587
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 8,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.8010120614859952
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 8,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.8977721703898975
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 8,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.8896465371578814
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 8,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.6148057875072093
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 8,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.5878013490809699
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 8,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.553994517626346
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 8,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.6113429175888643
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 8,
+"method": "random",
+"clf": "lr",
+"bacc": 0.22927520750269564
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 8,
+"method": "random",
+"clf": "rf",
+"bacc": 0.24053056245422355
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 12,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.9348494326917873
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 12,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.943869204343138
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 12,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.9205637184060731
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 12,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.9357739662478999
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 12,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.8703156934946579
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 12,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.8530861645952692
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 12,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.5649468985787269
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 12,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.6511257078979703
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 12,
+"method": "random",
+"clf": "lr",
+"bacc": 0.39892163795481334
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 12,
+"method": "random",
+"clf": "rf",
+"bacc": 0.3670262246543274
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 16,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.9476303317535544
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 16,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.9304829609568946
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 16,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.941463189305544
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 16,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.9561995034980818
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 16,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.9130251266520194
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 16,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.8985331153053776
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 16,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.6053811994609563
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 16,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.6763610183964387
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 16,
+"method": "random",
+"clf": "lr",
+"bacc": 0.38902863261028664
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 16,
+"method": "random",
+"clf": "rf",
+"bacc": 0.3810599054300513
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 24,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.9489857350399854
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 24,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.9514353419092757
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 24,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.9619734697459817
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 24,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.9704829609568947
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 24,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.9280018118638669
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 24,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.929848040321974
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 24,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.7311585322756995
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 24,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.7787146512938481
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 24,
+"method": "random",
+"clf": "lr",
+"bacc": 0.48069838338240817
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 24,
+"method": "random",
+"clf": "rf",
+"bacc": 0.4413297956441416
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 8,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.7070052607630599
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 8,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.7231637973484257
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 8,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.5620689494253545
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 8,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.5752587944292425
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 8,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.4495981863664791
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 8,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.5223758256302216
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 8,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.3910593518789775
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 8,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.49560416186196105
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 8,
+"method": "random",
+"clf": "lr",
+"bacc": 0.3137273233478565
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 8,
+"method": "random",
+"clf": "rf",
+"bacc": 0.27755070980606106
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 12,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.7825960317806603
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 12,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.7344259753292651
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 12,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.7275104872438962
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 12,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.726800455641919
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 12,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.7462943149684499
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 12,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.7554868958796922
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 12,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.39054184612891363
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 12,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.3997708285286277
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 12,
+"method": "random",
+"clf": "lr",
+"bacc": 0.30434704059113704
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 12,
+"method": "random",
+"clf": "rf",
+"bacc": 0.27080017640855925
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 16,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.7898563834539445
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 16,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.7601373574430863
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 16,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.8363019141947106
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 16,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.7730628465880877
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 16,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.7917982013259949
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 16,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.7892430433057205
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 16,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.4684724568303695
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 16,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.5266771539105629
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 16,
+"method": "random",
+"clf": "lr",
+"bacc": 0.33827425155672464
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 16,
+"method": "random",
+"clf": "rf",
+"bacc": 0.3030332995760049
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 24,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.8619565748110842
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 24,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.8060819262038773
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 24,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.8399769945501653
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 24,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.7928325739301348
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 24,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.8280476350131842
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 24,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.8128082283570087
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 24,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.610270460773864
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 24,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.6109890006004584
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 24,
+"method": "random",
+"clf": "lr",
+"bacc": 0.4432729052549783
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 24,
+"method": "random",
+"clf": "rf",
+"bacc": 0.3852476736476647
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 8,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.5900278757489914
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 8,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.6061686992778328
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 8,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.4772169073221216
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 8,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.4225294694333958
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 8,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.6340858263773141
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 8,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.6260103325781226
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 8,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.48648479675483125
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 8,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.49155678869867714
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 8,
+"method": "random",
+"clf": "lr",
+"bacc": 0.22365772133982267
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 8,
+"method": "random",
+"clf": "rf",
+"bacc": 0.2408712916087996
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 12,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.791505741854517
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 12,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.7543708074533454
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 12,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.6565850825399607
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 12,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.608111309672291
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 12,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.8125615739759864
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 12,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.766159068650901
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 12,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.581841444685844
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 12,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.5312233489311545
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 12,
+"method": "random",
+"clf": "lr",
+"bacc": 0.2925153728154305
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 12,
+"method": "random",
+"clf": "rf",
+"bacc": 0.2871473903519588
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 16,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.8494651393129713
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 16,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.7752695735518716
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 16,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.8562948194249497
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 16,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.7730074116106661
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 16,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.7800690664834791
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 16,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.7388253651203891
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 16,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.6725169443095274
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 16,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.5631266050049277
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 16,
+"method": "random",
+"clf": "lr",
+"bacc": 0.31885148457673435
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 16,
+"method": "random",
+"clf": "rf",
+"bacc": 0.2955916033605262
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 24,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.8637854326814172
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 24,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.8591118394420099
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 24,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.8543485305867481
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 24,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.8605301643691655
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 24,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.8355775542340004
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 24,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.8013606367439987
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 24,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.7325226295247714
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 24,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.6443436032921948
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 24,
+"method": "random",
+"clf": "lr",
+"bacc": 0.4060932039716517
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 24,
+"method": "random",
+"clf": "rf",
+"bacc": 0.3912879745717703
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 8,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.7115186772810778
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 8,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.7390998162890386
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 8,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.6849234537660747
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 8,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.6216606214769105
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 8,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.5335884874464176
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 8,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.5210798122065727
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 8,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.53790695118313
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 8,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.5337855449306765
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 8,
+"method": "random",
+"clf": "lr",
+"bacc": 0.28001752319939704
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 8,
+"method": "random",
+"clf": "rf",
+"bacc": 0.22434578485405185
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 12,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.8227862829148804
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 12,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.7976913655848132
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 12,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.7397877117779138
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 12,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.7201777442806223
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 12,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.8030720555215349
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 12,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.7851867728107776
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 12,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.6059487807558842
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 12,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.49062351814342026
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 12,
+"method": "random",
+"clf": "lr",
+"bacc": 0.3272897451599227
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 12,
+"method": "random",
+"clf": "rf",
+"bacc": 0.3184407178859108
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 16,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.8199693815064298
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 16,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.804194733619106
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 16,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.8270116350275567
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 16,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.7765024259267983
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 16,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.815372525005103
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 16,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.8003041437027963
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 16,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.6305048125991176
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 16,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.4872605084240112
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 16,
+"method": "random",
+"clf": "lr",
+"bacc": 0.4447289399720509
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 16,
+"method": "random",
+"clf": "rf",
+"bacc": 0.3922932152558607
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 24,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.8273423147581138
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 24,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.8084200857317819
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 24,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.8273423147581138
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 24,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.7850642988364973
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 24,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.8647519902020822
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 24,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.8256031843233312
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 24,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.7676211785764755
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 24,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.6974611773203323
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 24,
+"method": "random",
+"clf": "lr",
+"bacc": 0.4844855936062304
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 24,
+"method": "random",
+"clf": "rf",
+"bacc": 0.4554129100130325
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 8,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.7908093228106973
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 8,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.8145601703499022
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 8,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.6132247912523947
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 8,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.6928001030155181
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 8,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.7941804345169088
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 8,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.7765488195500849
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 8,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.618359111198959
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 8,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.6236557196631123
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 8,
+"method": "random",
+"clf": "lr",
+"bacc": 0.29709647377918075
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 8,
+"method": "random",
+"clf": "rf",
+"bacc": 0.2881701114249379
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 12,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.8117302406128464
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 12,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.8167957126422971
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 12,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.8273626687531767
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 12,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.8707468900490536
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 12,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.8087876170061133
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 12,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.8006996794501386
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 12,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.6401559116939476
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 12,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.6935622937285459
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 12,
+"method": "random",
+"clf": "lr",
+"bacc": 0.33316467163247815
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 12,
+"method": "random",
+"clf": "rf",
+"bacc": 0.29887897538854674
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 16,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.8448897157176305
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 16,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.9113005386953423
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 16,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.8360024745544318
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 16,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.837166258790121
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 16,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.8176147685563886
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 16,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.8243245499265639
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 16,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.6620619743611452
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 16,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.6828844203972535
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 16,
+"method": "random",
+"clf": "lr",
+"bacc": 0.36853394631488173
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 16,
+"method": "random",
+"clf": "rf",
+"bacc": 0.3588657900470589
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 24,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.8439502711343088
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 24,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.9144785047970372
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 24,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.8828820977265137
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 24,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.9011046867468148
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 24,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.8841617655105236
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 24,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.8959718095164368
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 24,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.7717988429334051
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 24,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.756064247036935
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 24,
+"method": "random",
+"clf": "lr",
+"bacc": 0.43501895737560836
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 24,
+"method": "random",
+"clf": "rf",
+"bacc": 0.40908575360649946
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 8,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.8652114607839612
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 8,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.8293814759128842
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 8,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.7799852205613779
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 8,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.727176179095349
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 8,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.7244137576809517
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 8,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.709565098836979
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 8,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.48855482514433674
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 8,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.483729628991297
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 8,
+"method": "random",
+"clf": "lr",
+"bacc": 0.22583519863702434
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 8,
+"method": "random",
+"clf": "rf",
+"bacc": 0.2228649233484404
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 12,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.8989148431715541
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 12,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.8584278521688793
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 12,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.8525294462870647
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 12,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.8537958680677482
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 12,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.8745746881852876
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 12,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.8818061383647698
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 12,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.6257764870615996
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 12,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.6036257183983841
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 12,
+"method": "random",
+"clf": "lr",
+"bacc": 0.34813425573271983
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 12,
+"method": "random",
+"clf": "rf",
+"bacc": 0.3515692222504125
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 16,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.92430958640801
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 16,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.917190673351453
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 16,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.9052768029425124
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 16,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.898011180885602
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 16,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.9113144478728086
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 16,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.9021407922913327
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 16,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.7880860033577617
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 16,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.7486357990918898
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 16,
+"method": "random",
+"clf": "lr",
+"bacc": 0.35541347363949416
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 16,
+"method": "random",
+"clf": "rf",
+"bacc": 0.354773616896758
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 24,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.9289580587001152
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 24,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.9280462642887135
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 24,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.9171032347431431
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 24,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.9418066267332865
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 24,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.9407749203354887
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 24,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.9412657838891011
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 24,
+"method": "high_var",
+"clf": "lr",
+"bacc": 0.880697558506901
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 24,
+"method": "high_var",
+"clf": "rf",
+"bacc": 0.8442017660280927
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 24,
+"method": "random",
+"clf": "lr",
+"bacc": 0.39206103588874397
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 24,
+"method": "random",
+"clf": "rf",
+"bacc": 0.37819457628658
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 16,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.9281324037127202
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 16,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.9257210561949899
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 16,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.7471546661933861
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 16,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.7092962119181632
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 16,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.808916767523637
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 16,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.815536057598743
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 16,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.812596448254746
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 16,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.7957032047356603
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 16,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.8261258199252537
+},
+{
+"species": "mouse",
+"donor": "mouse1",
+"size": 16,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.8458668793559003
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 16,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.8975932115491804
+},
+{
+"species": "mouse",
+"donor": "mouse2",
+"size": 16,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.9281671988199469
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 8,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.6993467871891419
+},
+{
+"species": "human",
+"donor": "human1",
+"size": 8,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.7491624664610448
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 8,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.674773742517645
+},
+{
+"species": "human",
+"donor": "human2",
+"size": 8,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.6206501675673541
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 8,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.7244440807003185
+},
+{
+"species": "human",
+"donor": "human3",
+"size": 8,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.6648435902053712
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 8,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.7615186772810778
+},
+{
+"species": "human",
+"donor": "human4",
+"size": 8,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.7340048989589711
+}
+]
