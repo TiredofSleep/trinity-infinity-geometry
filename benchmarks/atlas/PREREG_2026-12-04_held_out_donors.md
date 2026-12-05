@@ -99,3 +99,92 @@ Rivals (Claude Code):
 - Per-fold spread.
 - ILP status and the certificate ratio.
 - Run time, peak memory and SpaPROS failures.
+
+## Outcome (5 December 2026)
+
+Run 4–5 December. Logs: [`atlas_panels.log`](atlas_panels.log), [`atlas_spapros.log`](atlas_spapros.log),
+[`atlas_score_kidney.log`](atlas_score_kidney.log), [`atlas_score_mouse_lung.log`](atlas_score_mouse_lung.log),
+[`atlas_summary.log`](atlas_summary.log). Every method ran on all 10 folds, with 28 or 29 types per fold. SpaPROS ran 30
+of 30, with no failure or timeout. Folds are numbered 0–4, as in the logs.
+
+**Verdicts, as registered.** LR; frozen minus the other method (for D3, ck-tree minus hybrid); mean ± s.e. over the
+5 held-out-donor folds.
+
+| | kidney, 8 | kidney, 16 | mouse lung, 8 | mouse lung, 16 | Verdict |
+|---|---|---|---|---|---|
+| D1 frozen ≥ markers | +0.221 ± 0.026 | +0.235 ± 0.023 | +0.229 ± 0.063 | +0.237 ± 0.049 | **HELD** |
+| D2 frozen ≥ SpaPROS | +0.151 ± 0.033 | +0.062 ± 0.026 | +0.148 ± 0.074 | +0.088 ± 0.019 | **HELD** |
+| D3 ck-tree beats hybrid | −0.144 ± 0.028 | −0.141 ± 0.042 | −0.167 ± 0.044 | −0.159 ± 0.022 | **KILLED**: ck-tree is dropped |
+
+- **C1 (certificate): HELD.** Every frozen panel is proven ≥ 98.3% of optimal at 8 genes and ≥ 98.8% at 16 (lowest:
+  kidney|1, 8 genes). The 60 s exact ILP never beat greedy at 8 genes, on any fold.
+- **Product kill: not triggered.** C1 held, and SpaPROS beat frozen at no size.
+- **R1 (rival, mine): MISSED.** I predicted that donor shift would shrink the frozen-minus-markers gain at 8 genes below
+  +0.04. It was +0.221 and +0.229, three times the +0.072 on random folds.
+- **R2 (rival, mine): HELD.** At 8 genes, frozen − markers is positive under LR, RF and kNN on both atlases.
+- Wins of frozen per (fold, size, classifier): 87/90 against markers, 67/90 against hybrid, 78/90 against SpaPROS.
+
+**Recorded.**
+- Balanced accuracy on the held-out donors, LR, mean over folds (RF and kNN in the summary log):
+
+  | | frozen | hybrid | SpaPROS | ck-tree | markers | random |
+  |---|---|---|---|---|---|---|
+  | kidney, 8 | 0.467 | 0.449 | 0.316 | 0.305 | 0.246 | 0.073 |
+  | kidney, 16 | 0.660 | 0.616 | 0.599 | 0.475 | 0.425 | 0.095 |
+  | kidney, 32 | 0.765 | 0.714 | 0.721 | 0.739 | 0.633 | 0.165 |
+  | mouse lung, 8 | 0.488 | 0.479 | 0.340 | 0.312 | 0.259 | 0.127 |
+  | mouse lung, 16 | 0.667 | 0.665 | 0.579 | 0.506 | 0.430 | 0.236 |
+  | mouse lung, 32 | 0.771 | 0.753 | 0.767 | 0.739 | 0.682 | 0.356 |
+
+- Share of type pairs that no panel gene separates, at 8 genes: frozen 0.05, hybrid 0.04, ck-tree 0.19 (kidney) and
+  0.16 (mouse lung), markers 0.49 and 0.44.
+- Per-fold spread: one fold goes the other way. mouse_lung|0 holds out a single mouse, a 30-month-old male with 8,014
+  cells, a third of the atlas. On it, frozen was the worst method at 8 genes: 0.229, against 0.374 for SpaPROS.
+- Panel selection took 30–103 minutes per fold, with peak memory 5.7 GB. SpaPROS took 12–20 minutes per run.
+
+**Honest reading.**
+- The markers baseline is weak by construction here. One gene per type, round robin, reaches at most 8 of the 28–29
+  types with 8 genes and 16 with 16. At 32 genes, more genes than types, the gap shrinks to +0.131 and +0.090. That,
+  not robustness to donors, is most of why R1 missed.
+- The bar that matters is SpaPROS, a published method. Frozen beat its default settings by 0.06–0.15 at 8 and 16 genes,
+  on held-out donors, on both atlases, under all three classifiers. At 32 genes the gap closes: +0.044 (kidney),
+  +0.005 (mouse lung).
+- The hybrid (knife-edge pair cover, then markers; also orthojump) is close behind frozen at 8 and 16 genes: +0.018 and
+  +0.044 (kidney), +0.009 and +0.003 (mouse lung).
+- The certificate bounds the cover objective, not accuracy.
+
+**Post hoc** (written after the verdicts; decides nothing).
+- What the panels are made of ([`posthoc_descriptives.py`](posthoc_descriptives.py),
+  [log](posthoc_descriptives.log)). The frozen panels use bright, widely expressed genes. At 8 genes the median frozen
+  gene is detected in 37% of kidney cells (2.7 UMIs per cell, expression rank 168) and in 69% of mouse lung cells (13.5
+  UMIs per cell, rank 70). Typical choices: IGFBP7, B2M, CD74, FCER1G, HLA-DRA; Cst3, Fth1, Cd74, Tmsb4x. Marker genes
+  sit near rank 2,000–2,500 and SpaPROS genes near rank 400–600. Imaging-based spatial methods usually avoid genes this
+  bright (optical crowding).
+- Trivial rankings ([`posthoc_baselines.py`](posthoc_baselines.py), [log](posthoc_baselines.log)): the brightest genes,
+  the most variable genes, and scanpy's dispersion ranking, scored the same way.
+  - Kidney: frozen beats the best of them by +0.152 ± 0.024, +0.177 ± 0.015 and +0.110 ± 0.014 at 8, 16 and 32 genes
+    (LR), on 5 of 5 folds each. The cover recipe adds much more than brightness.
+  - Mouse lung: simply taking the brightest genes comes close. Frozen leads by +0.067 ± 0.039, +0.029 ± 0.039 and
+    +0.039 ± 0.020, on 4 of 5 folds. The brightest genes alone beat SpaPROS at 8 and 16 genes there (0.421 against
+    0.340; 0.638 against 0.579).
+  - So on these data small panels win with bright genes, and in mouse lung most of frozen's margin over SpaPROS is that.
+
+**The standby, and what was done about it.** The PC entered Modern Standby at 01:16 on 5 December (Windows System log,
+Kernel-Power 506) and stayed there until 09:00, freezing both jobs. At 09:05 both were restarted, with the Claude app
+holding the PC awake. The units running at the time, panels for kidney|2 and SpaPROS for kidney|2 at 8 genes, were
+recomputed from scratch, because the 8-gene ILP has a 60 s wall-clock limit. kidney|1 finished at 01:21, after standby
+began; [`standby_check.py`](standby_check.py) recomputed it in a fresh process: identical panels and certificates at 8, 16 and 32 genes ([log](standby_check.log)). Runtimes recorded
+for units finished before 01:16 or started after 09:05 are clean.
+
+**Process change (no protocol change).** Scoring ran as two processes, one per atlas (`atlas_score.py kidney`,
+`atlas_score.py mouse_lung`), within the registered limit of two workers. `atlas_summary.py` reads both files.
+
+**What this does not show.**
+- No comparison with scGeneFit (Dumitrascu et al., *Nat Commun* 2021: LP marker selection with pairwise separation),
+  the closest prior art, or with other panel methods.
+- Two atlases, both 10x 3' v2, chosen from metadata by Claude Code; dissociated cells, not spatial data.
+- SpaPROS at default settings only.
+- No brightness ceiling, which a real imaging panel would need.
+
+**A next test, if wanted (not registered).** The same protocol with a brightness ceiling applied to every method, the
+brightest-genes ranking as a registered baseline, scGeneFit added, and a third atlas chosen before looking.

@@ -1,0 +1,2162 @@
+[
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.22921928259695512
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.3595834374909747
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.2646232675168291
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.25245022466783823
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.2175495506604445
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.1810899838956792
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.2971980827717729
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.2965312983130674
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.3190333069720935
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.3034840103692249
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.3192681482437798
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.3085003655338477
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "random",
+"clf": "lr",
+"bacc": 0.1505797625092005
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "random",
+"clf": "rf",
+"bacc": 0.1257730534699797
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "random",
+"clf": "knn",
+"bacc": 0.11776092353236704
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.3741345350645382
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.2992260861710449
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 8,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.2832538925665501
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.4653292397443334
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.3780130756756577
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.5348877995570096
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.41183375486461143
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.4402873795900891
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.43986458485185675
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.49494598365627457
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.46488269943631344
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.4063899748906612
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.4137907093653563
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.39159449919511746
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.40081950047064724
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "random",
+"clf": "lr",
+"bacc": 0.21228933145101977
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "random",
+"clf": "rf",
+"bacc": 0.19906946274246912
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "random",
+"clf": "knn",
+"bacc": 0.17529930208734915
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.4088404855328334
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.2769160542263356
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 16,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.34464402128464977
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.5763305594984214
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.5205198260491626
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.47946760463447397
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.5072998049425101
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.4052566473956286
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.5181444585451407
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.591806034071218
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.4900279428988424
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.4651751190341964
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.572823885673844
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.48192530577307113
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.5414627061454285
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "random",
+"clf": "lr",
+"bacc": 0.28159903147980536
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "random",
+"clf": "rf",
+"bacc": 0.24565937213454575
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "random",
+"clf": "knn",
+"bacc": 0.27286393778743623
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.6525439413431396
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.6600449141736004
+},
+{
+"data": "mouse_lung",
+"fold": 0,
+"size": 32,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.5972233257350444
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.5508511657473544
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.6053340008339033
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.5680508781509992
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.25873592557126285
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.23392397726455322
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.27027679337213
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.540566247583213
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.5737566888088393
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.5094328311650651
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.3549599767647145
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.3641282608942441
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.3566067489686449
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "random",
+"clf": "lr",
+"bacc": 0.12694526383383611
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "random",
+"clf": "rf",
+"bacc": 0.13558866826113883
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "random",
+"clf": "knn",
+"bacc": 0.1419475250121161
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.3203697598324106
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.35040988302027953
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 8,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.33064070381628385
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.7478075845790852
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.7487055379247003
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.7121782925539026
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.4117387883307089
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.43037212054001045
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.4581389147657634
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.7044897098255319
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.7141312954358721
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.6772327807635248
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.5543376123175764
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.591580664345231
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.5411908229601174
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "random",
+"clf": "lr",
+"bacc": 0.26057667804501655
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "random",
+"clf": "rf",
+"bacc": 0.2658406050807694
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "random",
+"clf": "knn",
+"bacc": 0.26096174067181976
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.6088076068301284
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.636094933750388
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 16,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.5887645403440028
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.8312544196526284
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.8418642812076913
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.8095983284647054
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.7296702667029321
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.7165070119296278
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.7194671938114555
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.7893965663763626
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.7904842196045789
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.7642730940434381
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.8057779034156327
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.8064138376304874
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.7550085903987264
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "random",
+"clf": "lr",
+"bacc": 0.4068867155043612
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "random",
+"clf": "rf",
+"bacc": 0.36892025753688434
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "random",
+"clf": "knn",
+"bacc": 0.35161107917859097
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.7837902655888039
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.7826145125817978
+},
+{
+"data": "mouse_lung",
+"fold": 1,
+"size": 32,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.7692558469349768
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.5502010054705571
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.5829900454119867
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.5387597003734758
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.2605794702400404
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.24425369432689123
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.25163697283355807
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.5072803140371273
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.5260735598960933
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.5148320030055507
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.2828194337216307
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.3259070868059803
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.3087985717949536
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "random",
+"clf": "lr",
+"bacc": 0.11544553939266596
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "random",
+"clf": "rf",
+"bacc": 0.11589145080241878
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "random",
+"clf": "knn",
+"bacc": 0.12602879700622663
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.2993416058831274
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.30634258709229095
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 8,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.29948655104513217
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.6671770786769438
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.6888473441562614
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.6434850539511158
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.4286678048937376
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.42756804429498557
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.4292250765230339
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.6876063851643293
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.6904149288281077
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.6508338851851372
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.514647157608053
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.5499872986829117
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.5033837172818949
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "random",
+"clf": "lr",
+"bacc": 0.22445109094532145
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "random",
+"clf": "rf",
+"bacc": 0.22680603314683395
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "random",
+"clf": "knn",
+"bacc": 0.23110284506511106
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.6027590965235732
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.5870928744300586
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 16,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.5549542442693387
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.7897815287967209
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.7742315939076716
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.7473717237772586
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.6979385394253992
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.6904071770209044
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.6955974668634379
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.7646551014822388
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.7450086267861229
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.7023331966721331
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.7582317504078081
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.7518750806422487
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.7249309293338346
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "random",
+"clf": "lr",
+"bacc": 0.34294612181054684
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "random",
+"clf": "rf",
+"bacc": 0.32730210301922796
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "random",
+"clf": "knn",
+"bacc": 0.31343182426558347
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.7905916689721115
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.7372204101575395
+},
+{
+"data": "mouse_lung",
+"fold": 2,
+"size": 32,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.7186748982584922
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.5402761828505106
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.5691314559502797
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.5433117848653559
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.2596598635869663
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.23962699343765745
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.26575621856219217
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.5349481721061362
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.5728424624839367
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.5326971422118084
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.33497792819783667
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.32145793158482816
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.3428330954076156
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "random",
+"clf": "lr",
+"bacc": 0.1410184565764569
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "random",
+"clf": "rf",
+"bacc": 0.1467354521126854
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "random",
+"clf": "knn",
+"bacc": 0.15357949492543396
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.3591107326689249
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.35484598290694197
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 8,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.34842934272681514
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.7150953868724707
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.7049397142776396
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.686918418223199
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.4582125058066183
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.438262965241526
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.478788016981817
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.7408836708617564
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.7260943863262176
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.6838924448956079
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.5214396364493413
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.5551583586238186
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.5175760285007814
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "random",
+"clf": "lr",
+"bacc": 0.2329709626401646
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "random",
+"clf": "rf",
+"bacc": 0.22368682038605453
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "random",
+"clf": "knn",
+"bacc": 0.2431777034670383
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.5860387840896379
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.5928380714964427
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 16,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.5699212764568072
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.8312712285100196
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.8118462199032609
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.8015044817176668
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.739136821392836
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.72606964393077
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.7420386434059206
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.8386056575124404
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.7875842247847588
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.7759970568748517
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.7855972226424431
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.7707621476659657
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.7477166743665565
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "random",
+"clf": "lr",
+"bacc": 0.39238268867259396
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "random",
+"clf": "rf",
+"bacc": 0.3826959135803746
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "random",
+"clf": "knn",
+"bacc": 0.3498655914778611
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.7969519647001201
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.7749252490361351
+},
+{
+"data": "mouse_lung",
+"fold": 3,
+"size": 32,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.7522863523974502
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.569055889974518
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.5736319994521744
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.5511043916904165
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.26352256598247836
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.2551209108044779
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.26528621396459406
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.5169859181627852
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.5509945714585063
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.512514140843613
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.28504037901827634
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.3046905053436192
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.28699180752326614
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "random",
+"clf": "lr",
+"bacc": 0.10176687022352557
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "random",
+"clf": "rf",
+"bacc": 0.10863868540189976
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "random",
+"clf": "knn",
+"bacc": 0.1067829015206532
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.34540890291006654
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.34027964858953996
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 8,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.3453579974526715
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.7411347192300933
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.7483876195969261
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.6980556892095359
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.4386973283609214
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.43626731368483407
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.4431345029106516
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.6949066395359623
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.6953529383765699
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.6360836602506146
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.5243053685554784
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.5385539189088874
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.49176184953453095
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "random",
+"clf": "lr",
+"bacc": 0.2481058815530785
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "random",
+"clf": "rf",
+"bacc": 0.23782830038146288
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "random",
+"clf": "knn",
+"bacc": 0.23734080945177255
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.6894463724751422
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.6837495280609361
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 16,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.6451127102019872
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.8287735416749799
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.82932852345747
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.8083314072997857
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.7336196110183144
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.7169557859130947
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.7077942667143183
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.7785706093858973
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.7809076714383533
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.7351353264168147
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.7719137669286014
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.7846370564578328
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.7178384027778838
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "random",
+"clf": "lr",
+"bacc": 0.3545459952391693
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "random",
+"clf": "rf",
+"bacc": 0.342254469319707
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "random",
+"clf": "knn",
+"bacc": 0.34025907164989333
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.8087354931767232
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.7761596244370171
+},
+{
+"data": "mouse_lung",
+"fold": 4,
+"size": 32,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.7550139128000074
+}
+]

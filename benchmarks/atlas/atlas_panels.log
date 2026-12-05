@@ -1,0 +1,14 @@
+kidney: 40268 cells, 23204 genes, 29 types, 13 donors; counts from raw.X
+kidney|0: 29 types; train 25203 cells (selection subsample 7332), test 15065 from 1 donors; frozen at 8 genes by greedy, proven >= 99.0%; 3155 s, peak 5.2 GB
+kidney|1: 29 types; train 34311 cells (selection subsample 7385), test 5957 from 2 donors; frozen at 8 genes by greedy, proven >= 98.3%; 2949 s, peak 5.7 GB
+restart 2026-12-05 09:05 after standby 01:16-09:00 (fold kidney|2 recomputed from scratch)
+kidney: 40268 cells, 23204 genes, 29 types, 13 donors; counts from raw.X
+kidney|2: 28 types; train 33087 cells (selection subsample 6025), test 7158 from 3 donors; frozen at 8 genes by greedy, proven >= 98.5%; 1784 s, peak 4.5 GB
+kidney|3: 28 types; train 34136 cells (selection subsample 7230), test 6087 from 3 donors; frozen at 8 genes by greedy, proven >= 98.4%; 2681 s, peak 5.4 GB
+kidney|4: 28 types; train 34313 cells (selection subsample 7373), test 5932 from 4 donors; frozen at 8 genes by greedy, proven >= 99.2%; 6199 s, peak 5.4 GB
+mouse_lung: 24540 cells, 15184 genes, 30 types, 16 donors; counts from raw.X
+mouse_lung|0: 28 types; train 16508 cells (selection subsample 8208), test 8013 from 1 donors; frozen at 8 genes by greedy, proven >= 98.5%; 2095 s, peak 5.6 GB
+mouse_lung|1: 28 types; train 20264 cells (selection subsample 7852), test 4257 from 4 donors; frozen at 8 genes by greedy, proven >= 98.8%; 2194 s, peak 5.6 GB
+mouse_lung|2: 28 types; train 20601 cells (selection subsample 7973), test 3920 from 3 donors; frozen at 8 genes by greedy, proven >= 99.1%; 2554 s, peak 5.6 GB
+mouse_lung|3: 28 types; train 20290 cells (selection subsample 7880), test 4231 from 4 donors; frozen at 8 genes by greedy, proven >= 99.1%; 2717 s, peak 5.6 GB
+mouse_lung|4: 28 types; train 20421 cells (selection subsample 7997), test 4100 from 4 donors; frozen at 8 genes by greedy, proven >= 98.9%; 3134 s, peak 5.6 GB

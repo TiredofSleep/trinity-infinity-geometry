@@ -15,7 +15,11 @@ ATL = ("kidney", "mouse_lung")
 
 
 def main():
-    rows = json.load(open(os.path.join(HERE, "atlas_scores.json")))
+    rows = []                           # per atlas: atlas_scores_<atlas>.json if present, else atlas_scores.json
+    for data in ATL:
+        pa = os.path.join(HERE, f"atlas_scores_{data}.json")
+        src = pa if os.path.exists(pa) else os.path.join(HERE, "atlas_scores.json")
+        rows += [r for r in json.load(open(src)) if r["data"] == data]
     P = json.load(open(os.path.join(HERE, "atlas_panels.json")))
     out = []
     say = out.append
