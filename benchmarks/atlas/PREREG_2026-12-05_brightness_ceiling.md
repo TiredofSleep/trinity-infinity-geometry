@@ -99,6 +99,24 @@ taken, and the reason is recorded.
   step 1 on.
 - The upper limits stay, to keep memory inside what this PC can spare beside games: 35 types, 100,000 cells and 1.5 GB.
 
+**Atlas C, as chosen (5 December, [`atlas3_select.log`](atlas3_select.log)).**
+- The registered rule and amendment 1 passed nothing, for v3 and for v2.
+- At amendment 2, one dataset passed, a 10x 3' v2 one. No 10x 3' v3 dataset passed at any step.
+
+| | Atlas | Source | Cells | Donors | Cell types | Assay | File |
+|---|---|---|---|---|---|---|---|
+| C | Human fetal gut, "Fetal Human Gut (6-11 PCW)" (colon, duodeno-jejunal junction, ileum) | Elmentaite et al., *Dev Cell* 2020, doi 10.1016/j.devcel.2020.11.010 | 62,849 | 9 | 21 | 10x 3' v2 | CELLxGENE f3e9fca9-….h5ad, 898 MB |
+
+What this choice brings:
+- **Still v2.** The hope of reaching 10x 3' v3 failed. All three atlases are 10x 3' v2.
+- **Each donor is one point in development.** The stages run from Carnegie stage 17 to the 11th week. A held-out donor
+  is therefore also a held-out stage, a harder shift than on 4 December.
+- **Its 21 types include coarse developmental labels.** Examples are "progenitor cell", "stem cell", "mesodermal cell"
+  and "epithelial cell".
+- **Nine donors.** `GroupKFold(5)` gives folds of 1–2 test donors.
+- **Fewer types than before.** With 21 types, one marker per type reaches 8 of 21 types at 8 genes and 16 of 21 at 16.
+  Markers are less handicapped than at 28–29 types.
+
 ## Arms
 
 | Arm | Ceiling | Atlases | Purpose |
@@ -212,8 +230,9 @@ Rivals (Claude Code):
 ## Needs the author's yes before anything runs
 
 Downloads:
-- the atlas C H5AD from CELLxGENE (size from the listing, at most 1.5 GB by the rule);
-- `scGeneFit-1.0.2-py3-none-any.whl` from PyPI (13.2 MB).
+- `f3e9fca9-ae11-42fa-a081-8ab3ad796367.h5ad` from datasets.cellxgene.cziscience.com (898 MB), into the data folder
+  outside OneDrive;
+- `scGeneFit-1.0.2-py3-none-any.whl` from PyPI (13.2 MB), into the orthojump environment.
 
 ## What this will not show
 
