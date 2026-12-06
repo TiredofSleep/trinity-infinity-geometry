@@ -12,6 +12,13 @@ The rule (fixed before this script first ran):
   - an H5AD file of at most 1.5 GB
   - no tissue label containing 'kidney', 'renal' or 'lung'; not from the collections of the first two atlases
   - ranking: most donors, then most cell types, then fewest cells; the first is chosen
+
+Amendment (5 December, after the rule above selected nothing: 0 of 2,302 datasets; only per-criterion failure counts
+were seen, no dataset names). Relax in this order, stopping at the first step where a dataset passes, 10x 3' v3
+before 10x 3' v2 within each step; everything else unchanged:
+  1. cell types 15 to 35 (the handoff's own floor, ">= 15-type atlas")
+  2. and at least 8 donors
+  3. and at least 10,000 cells
 """
 import json
 import os
@@ -21,13 +28,17 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 USED = {"9ea768a2-87ab-46b6-a73d-c4e915f25af3": "kidney (Stewart 2019)",          # dataset ids of the first two atlases
         "0fb7916e-7a68-4a4c-a441-3ab3989f29a7": "mouse lung (Tabula Muris Senis)"}
 ASSAYS = ("10x 3' v3", "10x 3' v2")
+STEPS = [("the registered rule", dict(min_types=20, min_donors=10, min_cells=20000)),
+         ("amendment 1: types 15-35", dict(min_types=15, min_donors=10, min_cells=20000)),
+         ("amendment 2: and donors >= 8", dict(min_types=15, min_donors=8, min_cells=20000)),
+         ("amendment 3: and cells >= 10,000", dict(min_types=15, min_donors=8, min_cells=10000))]
 
 
 def labels(x, key):
     return [o.get("label", "") if isinstance(o, dict) else str(o) for o in (x.get(key) or [])]
 
 
-def check(x, assay, used_collections):
+def check(x, assay, used_collections, min_types=20, min_donors=10, min_cells=20000):
     """reasons a dataset fails the rule (empty list = passes)"""
     why = []
     if len(labels(x, "organism")) != 1:
@@ -38,13 +49,13 @@ def check(x, assay, used_collections):
         why.append("suspension")
     if labels(x, "assay") != [assay]:
         why.append("assay")
-    if len(x.get("donor_id") or []) < 10:
+    if len(x.get("donor_id") or []) < min_donors:
         why.append("donors")
     nt = len([t for t in labels(x, "cell_type") if t.lower() != "unknown"])
-    if not 20 <= nt <= 35:
+    if not min_types <= nt <= 35:
         why.append("types")
     n = x.get("cell_count") or 0
-    if not 20000 <= n <= 100000:
+    if not min_cells <= n <= 100000:
         why.append("cells")
     prim = x.get("primary_cell_count")
     if (prim != n) if prim is not None else (x.get("is_primary_data") != [True]):
@@ -69,20 +80,23 @@ def main():
     used_collections = {x.get("collection_id") for x in d if x.get("dataset_id") in USED}
     out = [f"datasets listed: {len(d)}; collections of the first two atlases: {sorted(used_collections)}"]
     chosen = None
-    for assay in ASSAYS:
-        rows = sorted((row(x) for x in d if not check(x, assay, used_collections)),
-                      key=lambda r: (-r[0], -r[1], r[2]))
-        out.append(f"\n== assay {assay}: {len(rows)} datasets pass every criterion (ranked: donors, types, fewest cells)")
-        for i, (don, nt, n, x) in enumerate(rows[:12]):
-            h5 = [a for a in x["assets"] if a.get("filetype") == "H5AD"][0]
-            out.append(f"  {i + 1:2d}. {don} donors, {nt} types, {n} cells, {h5['filesize'] / 1e6:.0f} MB | "
-                       f"{labels(x, 'organism')[0]} | {', '.join(labels(x, 'tissue'))[:60]} | {(x.get('title') or '')[:70]} "
-                       f"| {x.get('dataset_id')}")
-        if rows and chosen is None:
-            chosen = rows[0][3]
+    for step, par in STEPS:
+        for assay in ASSAYS:
+            rows = sorted((row(x) for x in d if not check(x, assay, used_collections, **par)),
+                          key=lambda r: (-r[0], -r[1], r[2]))
+            out.append(f"\n== {step} | assay {assay}: {len(rows)} datasets pass (ranked: donors, types, fewest cells)")
+            for i, (don, nt, n, x) in enumerate(rows[:12]):
+                h5 = [a for a in x["assets"] if a.get("filetype") == "H5AD"][0]
+                out.append(f"  {i + 1:2d}. {don} donors, {nt} types, {n} cells, {h5['filesize'] / 1e6:.0f} MB | "
+                           f"{labels(x, 'organism')[0]} | {', '.join(labels(x, 'tissue'))[:60]} | "
+                           f"{(x.get('title') or '')[:70]} | {x.get('dataset_id')}")
+            if rows:
+                chosen = rows[0][3]
+                break
+        if chosen is not None:
             break
     if chosen is None:
-        out.append("\nNO DATASET PASSES THE RULE")
+        out.append("\nNO DATASET PASSES THE RULE OR ITS AMENDMENTS")
     else:
         x = chosen
         h5 = [a for a in x["assets"] if a.get("filetype") == "H5AD"][0]

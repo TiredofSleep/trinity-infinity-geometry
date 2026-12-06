@@ -86,6 +86,19 @@ After download, a structural check runs: integer counts, `donor_id` and `cell_ty
 ≥ 15 training cells in every fold. It reads no accuracy. If the chosen dataset fails it, the next in the ranking is
 taken, and the reason is recorded.
 
+**Amendment (5 December, after the rule selected nothing).**
+- Run on the listing, the rule passed 0 of 2,302 datasets, for 10x 3' v3 and for 10x 3' v2 alike.
+- A count of failures per criterion showed the fields were read correctly. The window of 20–35 cell types binds hardest.
+  Only counts were seen, no dataset names.
+- So the thresholds are relaxed in this order, written before the second run. The script stops at the first step where
+  a dataset passes, trying 10x 3' v3 before v2 within each step. Nothing else changes.
+  1. cell types 15–35 (the handoff's own floor, "≥ 15-type atlas");
+  2. and at least 8 donors;
+  3. and at least 10,000 cells.
+- The structural check's floor follows the step used: at least 15 types with ≥ 15 training cells in every fold, from
+  step 1 on.
+- The upper limits stay, to keep memory inside what this PC can spare beside games: 35 types, 100,000 cells and 1.5 GB.
+
 ## Arms
 
 | Arm | Ceiling | Atlases | Purpose |
