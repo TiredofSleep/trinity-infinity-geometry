@@ -25,6 +25,11 @@ SIZES = (8, 16, 32)
 DATA_DIR = os.path.join(os.path.expanduser("~"), "orthojump_data")
 ATLASES = {"kidney": "38c99c2a-e9f1-49a7-a83a-95d45c4eccb1.h5ad",
            "mouse_lung": "e67a08e2-96fc-4244-b8a3-fca092b22f77.h5ad"}
+# PREREG_2026-12-05_brightness_ceiling.md. Atlas C is kept out of ATLASES, so the 4 December scripts (which loop over
+# ATLASES) run exactly as they did.
+ATLAS_C = {"fetal_gut": "f3e9fca9-ae11-42fa-a081-8ab3ad796367.h5ad"}
+CEILINGS = {"U": None, "P": 6.0, "S": 4.0}          # none; SpaPROS's q99 <= 6; stress q99 <= 4 (log1p of counts per 10k)
+ARMS = {"fetal_gut": ("U", "P", "S"), "kidney": ("P", "S"), "mouse_lung": ("P", "S")}
 
 
 def low_priority():
@@ -66,7 +71,7 @@ def load_atlas(name):
     """raw counts -> genes in >= 3 cells -> normalize_total(1e4) -> log1p; labels obs.celltype, donors obs.donor"""
     import anndata as ad
     import scanpy as sc
-    a = ad.read_h5ad(os.path.join(DATA_DIR, ATLASES[name]))
+    a = ad.read_h5ad(os.path.join(DATA_DIR, {**ATLASES, **ATLAS_C}[name]))
     if a.raw is not None:
         counts, var = a.raw.X, a.raw.var.copy()
         source = "raw.X"
@@ -80,6 +85,7 @@ def load_atlas(name):
     b.obs["donor"] = b.obs.donor_id.astype(str)
     b.var["symbol"] = var["feature_name"].astype(str) if "feature_name" in var else b.var_names
     sc.pp.filter_genes(b, min_cells=3)
+    b.obs["total_counts"] = np.asarray(b.X.sum(1)).ravel()   # the totals normalize_total divides by (recorded only)
     sc.pp.normalize_total(b, target_sum=1e4)
     sc.pp.log1p(b)
     return b, source
@@ -183,6 +189,24 @@ def separator_stats(panel_idx, sep):
     """weakest-pair separators and the share of pairs with none, for a panel (gene indices) under sep (genes x pairs)"""
     cnt = sep[panel_idx].sum(0)
     return int(cnt.min()), float((cnt == 0).mean())
+
+
+# ---------------------------------------------------------------- brightness ceiling (PREREG_2026-12-05)
+
+def ceiling_pool(X, ceiling):
+    """genes eligible under a ceiling: 0.99 quantile of log1p(counts per 10k) over the selection subsample <= ceiling
+    (every gene if ceiling is None). X: subsample x HVGs. Returns (indices kept, q99 of every gene)."""
+    q = np.quantile(np.asarray(X, dtype=np.float64), 0.99, axis=0)
+    keep = np.arange(X.shape[1]) if ceiling is None else np.flatnonzero(q <= ceiling)
+    return keep, q
+
+
+def panel_brightness(idx, q, X, totals):
+    """median q99 of a panel's genes, and the panel's mean raw counts per cell on the subsample
+    (raw = expm1(log1p value) * total / 10,000, inverting normalize_total)"""
+    idx = list(idx)
+    raw = np.expm1(np.asarray(X[:, idx], dtype=np.float64)) * (np.asarray(totals, dtype=np.float64)[:, None] / 1e4)
+    return float(np.median(q[idx])), float(raw.sum(1).mean())
 
 
 # ---------------------------------------------------------------- scoring

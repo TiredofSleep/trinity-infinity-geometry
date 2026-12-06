@@ -234,6 +234,64 @@ Downloads:
   outside OneDrive;
 - `scGeneFit-1.0.2-py3-none-any.whl` from PyPI (13.2 MB), into the orthojump environment.
 
+**Given 5 December 2026:** "yes, download both".
+
+## Before the run (5 December, after the downloads; no panel made, no accuracy read on any atlas)
+
+**Downloads.**
+- The atlas file is 898,093,319 bytes, the size the server reported. SHA-256:
+  `2cc8b4ecbfd75a4e00ca78373d50d55ce9c038032fa45af576d5ad72d510dd6c`.
+- The scGeneFit wheel's SHA-256, `f5a2d64183caa59a105b3eeb228d524881c57d687afa8871ff207fc54461f723`, equals PyPI's.
+  Its code was read before it was installed (`pip install --no-deps --no-index` from the checked file).
+
+**W2 passes** ([`w2_scgenefit.py`](w2_scgenefit.py), [log](w2_scgenefit.log)).
+- The README's CITE-seq example gives an LP of 500 variables and 45 constraints, as the README prints.
+- Accuracy with the 25 markers is 0.7864 and with all 500 genes 0.8661, both equal to the README to four decimals. So
+  HiGHS picked the same panel as the 2020 solver on this example.
+- Pairwise, recorded: an LP of 500 variables and 1000 constraints, as printed; accuracy 0.7669 against the README's
+  0.7710, from a different random draw.
+
+**The structural check passes** ([`atlas_c_structure.py`](atlas_c_structure.py), [log](atlas_c_structure.log)).
+- The counts in `raw.X` are integers (all 189,758,637 stored values).
+- `donor_id` and `cell_type` are present, and there is no "unknown" label.
+- All 21 types have ≥ 15 training cells in every fold; no type is dropped anywhere.
+
+**Two corrections to "What this choice brings" above.**
+- The stages run from Carnegie stage 17 to the **10th** week after fertilization, not the 11th. The 11th came from the
+  dataset's title, "6-11 PCW".
+- **Four of the nine donors are at Carnegie stage 23.** A held-out donor is a held-out stage only for the other five
+  (stages 17, 18, 19, 22 and the 10th week). Fold 0 tests one stage-23 donor, so it holds out no stage. Folds 1–3 each
+  test one stage-23 donor and one held-out stage. Fold 4 tests stages 17 and 18.
+
+**Read in scGeneFit's code before any run** (nothing changed).
+- With `method='centers'`, the constraints ask that the class centres of *consecutive* labels be separated:
+  consecutive in the iteration order of `set(labels)`, closing a cycle.
+- The `redundancy` draws add more copies of those same consecutive pairs. The code takes the pair (j, j+1), not (i, j).
+  So no other pair of classes is ever constrained, although the README says that with redundancy 1 "all constraints
+  between pairs of centers are considered". With 21 types that is 21 of the 210 pairs.
+- So P3 and S3 test the package's default method as shipped. That is what was registered, and it runs unchanged.
+- The pairwise method constrains cells against their nearest cells in every other class, and is the stronger form. The
+  summary applies the same verdict arithmetic to frozen − scgenefit_pw, marked as recorded, not a prediction.
+- Labels are passed as integer codes, in sorted order of the type names. For strings, the order of `set(labels)`
+  changes with Python's hash seed from run to run, and for small integers it does not. The constrained pairs are
+  therefore alphabetical neighbours, plus the last and first.
+
+**Implementation** (committed with this note, before any run).
+- `atlas_lib.py`:
+  - atlas C sits in its own dict, since the 4 December scripts loop over the old one;
+  - the ceilings, the arms, `ceiling_pool` and `panel_brightness` are added;
+  - `load_atlas` also stores each cell's total count (after the gene filter, before normalization), so raw counts per
+    cell can be recovered for the brightness record. Nothing else changes.
+- [`ceil_panels.py`](ceil_panels.py): frozen, hybrid, markers, random and top_mean, chosen from each arm's pool.
+- [`ceil_outside.py`](ceil_outside.py): SpaPROS through the unchanged 4 December job (3-hour limit), and scGeneFit
+  through [`scgenefit_job.py`](scgenefit_job.py) (1-hour limit).
+- [`ceil_score.py`](ceil_score.py) and [`ceil_summary.py`](ceil_summary.py): scores, verdicts and the recorded tables.
+- A smoke test ran the whole pipeline on a synthetic atlas in a scratch folder (6 types, 6 donors, 2 folds, sizes 8
+  and 16). None of the three atlases was touched.
+  - It found one fault: a summary line assumed a 32-gene panel. That is fixed.
+  - On the same synthetic data, the 4 December scripts and the new uncapped arm gave identical panels: frozen, markers,
+    hybrid, random and SpaPROS, 20 of 20.
+
 ## What this will not show
 
 - **Still dissociated cells, not spatial data.**
