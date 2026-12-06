@@ -160,6 +160,10 @@ of 30, with no failure or timeout. Folds are numbered 0–4, as in the logs.
   UMIs per cell, rank 70). Typical choices: IGFBP7, B2M, CD74, FCER1G, HLA-DRA; Cst3, Fth1, Cd74, Tmsb4x. Marker genes
   sit near rank 2,000–2,500 and SpaPROS genes near rank 400–600. Imaging-based spatial methods usually avoid genes this
   bright (optical crowding).
+  - *Note added 5 December:* that last sentence was too strong. SpaPROS's own brightness limit (0.99 quantile of
+    log1p counts per 10,000 ≤ 6) allows most of these genes. It removes MALAT1, B2M, Cd74, Tmsb4x, Fth1 and a few others:
+    0–3 of the frozen 8-gene panel per fold (W1 in
+    [`PREREG_2026-12-05_brightness_ceiling.md`](PREREG_2026-12-05_brightness_ceiling.md)).
 - Trivial rankings ([`posthoc_baselines.py`](posthoc_baselines.py), [log](posthoc_baselines.log)): the brightest genes,
   the most variable genes, and scanpy's dispersion ranking, scored the same way.
   - Kidney: frozen beats the best of them by +0.152 ± 0.024, +0.177 ± 0.015 and +0.110 ± 0.014 at 8, 16 and 32 genes

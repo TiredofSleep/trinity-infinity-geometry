@@ -1,0 +1,212 @@
+# Registered before any run: a brightness ceiling for every method, scGeneFit, and a third atlas (2026-12-05)
+
+Written 5 December 2026, after the held-out-donor test ([`PREREG_2026-12-04_held_out_donors.md`](PREREG_2026-12-04_held_out_donors.md))
+and its post hoc look. So far:
+- No panel has been chosen under a ceiling.
+- No scGeneFit panel has been made.
+- Nothing from the third atlas has been read, not even its metadata.
+
+One check, W1 below, ran before this was written. It computes no accuracy.
+
+**The author's instruction (5 December 2026):** "register the brightness ceiling test". That test is the 4 December
+outcome's "A next test, if wanted": the same protocol with a brightness ceiling on every method, the brightest-genes
+ranking as a registered baseline, scGeneFit added, and a third atlas chosen before looking.
+
+## Why this test
+
+The frozen cell-cover recipe beat markers and SpaPROS on held-out donors, on both atlases. Three things limit that:
+- **Bright genes.** Its panels lean on bright, widely expressed genes (IGFBP7, B2M, CD74; Cst3, Fth1, Tmsb4x). In mouse
+  lung, simply taking the brightest genes came within +0.03 to +0.07 of it.
+- **Closest prior art missing.** There was no comparison with scGeneFit (Dumitrascu et al., *Nat Commun* 2021).
+- **Atlas choice.** Both atlases were chosen by Claude Code, and both are 10x 3' v2.
+
+Questions:
+- **Q1.** Under a ceiling on gene brightness, applied to every method, does frozen still beat SpaPROS?
+- **Q2.** Does frozen beat simply taking the brightest genes the ceiling allows?
+- **Q3.** Does frozen beat scGeneFit?
+- **Q4.** On a third atlas chosen by a fixed rule, does the 4 December result replicate without a ceiling?
+
+## The ceilings (fixed now)
+
+**Statistic.** For each gene, take its 0.99 quantile over the fold's selection subsample (at most 500 training cells per
+type, seed 20261204, the cells every method sees). Expression is log1p of counts normalized to 10,000 per cell, as
+`atlas_lib.load_atlas` already computes.
+
+**Ceiling P (SpaPROS's own).** Eligible if the 0.99 quantile is ≤ 6.
+- Source: spapros 0.1.6, `selection/selection.py`, `run_selection`. It sets thresholds lower = 2 and upper = 6 for log1p
+  of counts normalized to 10,000. A code comment says they come from "experimental partners". It applies them to
+  `quantile_0.99` through a plateau penalty.
+- Our normalization is exactly the one those thresholds are stated for, so 6 applies with no transfer. We use it as a
+  hard limit.
+- In words: in the brightest 1% of cells, the gene makes up at most expm1(6) ≈ 402 counts per 10,000 (about 4%).
+
+**Ceiling S (a stress test; mine).** Eligible if the 0.99 quantile is ≤ 4.
+- That is the middle of SpaPROS's 2–6 window, at most 54 counts per 10,000 (0.5%) in the brightest 1% of cells.
+- It was chosen **after** W1 showed that ceiling P barely bites in kidney. It has no outside source.
+
+**How a ceiling is applied.**
+- It is a hard filter on the fold's 2,000 training HVGs, applied before every selection method, so all methods choose from
+  the same pool.
+- The pool is not refilled. The lower threshold (2) is not used, because the question is brightness.
+- SpaPROS's soft penalty is not used either. SpaPROS runs at its defaults on the filtered pool.
+- Classifiers, folds and scoring are unchanged.
+
+## Check before registering (done; not a prediction)
+
+**W1** ([`w1_ceiling_bite.py`](w1_ceiling_bite.py), [log](w1_ceiling_bite.log)) applied the ceilings to the 4 December
+folds and to the panels already chosen there. No accuracy was computed.
+
+| | HVGs above 6 (P), per fold | frozen 8-gene genes above 6 | above 5 | HVGs above 4 (S) |
+|---|---|---|---|---|
+| kidney | 0–3 (MALAT1 in 4 folds; FTL, B2M, MT-CO1 once) | 0–2 of 8 | HVGs 12–14; frozen 3–5 of 8 | 61–72 |
+| mouse lung | 8–11 (Cd74, S100a8, S100a9, Mgp, Malat1, Ccl5, Sftpc, Retnlg, Actb, Gsn, Tmsb4x, Fth1) | 1–3 of 8 | HVGs 18–22; frozen 4–5 of 8 | 65–68 |
+
+At 8 genes, SpaPROS panels had 0–4 genes above 6, and the brightest-genes ranking had 0–4.
+
+**Reading.**
+- By SpaPROS's own limit, most of the bright genes the post hoc flagged are allowed.
+- My post hoc line, "imaging-based spatial methods usually avoid genes this bright", was stronger than that limit
+  supports. A note now points here from the 4 December outcome.
+- So ceiling P tests the published limit, and ceiling S tests whether the recipe needs bright genes at all.
+
+## The third atlas: rule (fixed now, before the listing is read)
+
+Taken from the CELLxGENE Discover curation API listing, metadata only, by [`atlas3_select.py`](atlas3_select.py). The
+script is committed with this file, and runs after the commit. A dataset passes if it has:
+- one organism; disease "normal" only; suspension type "cell" only (dissociated cells, like the first two atlases);
+- one assay for every cell, 10x 3' v3. Only if no dataset passes everything else, 10x 3' v2. Holding out a donor must not
+  hold out a technology, and v3 extends past the first two atlases;
+- at least 10 donors, 20–35 cell types ("unknown" not counted), and 20,000–100,000 cells, all primary data;
+- an H5AD file of at most 1.5 GB;
+- no tissue label containing "kidney", "renal" or "lung", and no dataset from the first two atlases' collections.
+
+Ranking: most donors, then most cell types, then fewest cells. The first is chosen.
+
+After download, a structural check runs: integer counts, `donor_id` and `cell_type` present, and at least 20 types with
+≥ 15 training cells in every fold. It reads no accuracy. If the chosen dataset fails it, the next in the ranking is
+taken, and the reason is recorded.
+
+## Arms
+
+| Arm | Ceiling | Atlases | Purpose |
+|---|---|---|---|
+| U | none | the third atlas ("atlas C") | blind replication of 4 December (A1, A2) |
+| P | SpaPROS's (q99 ≤ 6) | kidney, mouse lung, atlas C | Q1–Q3 under the published limit |
+| S | stress (q99 ≤ 4) | kidney, mouse lung, atlas C | Q1–Q3 without bright genes |
+
+Kidney and mouse lung without a ceiling: the 4 December panels and scores stand. scGeneFit and the brightest-genes
+ranking are added there, recorded only.
+
+## Protocol (as 4 December, except where stated)
+
+- **Same as 4 December:**
+  - counts, gene filter and normalization;
+  - `GroupKFold(5)` on donors;
+  - types kept with ≥ 15 training cells;
+  - 2,000 training HVGs;
+  - the shared ≤ 500-per-type selection subsample (seed 20261204);
+  - panel sizes 8 and 16 decide, 32 is recorded;
+  - balanced accuracy on held-out donors, LR deciding, RF and kNN recorded;
+  - mean ± s.e. over 5 folds.
+- **New: the ceiling filter** (arms P and S), applied to the HVG pool.
+- **Methods**, all at equal size, all choosing from the arm's pool:
+  - **frozen:** `orthojump.CellCover(delta=0.7).select(n)`, frozen defaults: greedy, then an exact ILP for n ≤ 8 with a
+    60 s limit, and the LP certificate.
+  - **hybrid, markers, random (5 panels):** as on 4 December.
+  - **spapros:** SpaPROS 0.1.6, default `ProbesetSelector(n=n, celltype_key, n_jobs=2)`, given the subsample restricted
+    to the pool.
+  - **top_mean (registered baseline):** the n pool genes with the highest mean log-normalized expression on the
+    subsample. Under a ceiling, these are the brightest genes the ceiling allows.
+  - **scgenefit:** scGeneFit 1.0.2 (the authors' package, PyPI). The call is
+    `get_markers(X, y, n, method='centers', redundancy=0.25)`, the README's first flat example; other arguments stay at
+    their defaults (epsilon 1). `np.random.seed(20261204)` runs before each call, since the package draws from numpy's
+    global generator. X is the subsample on the pool, log1p of counts normalized to 10,000.
+  - **scgenefit_pw (recorded):** `method='pairwise', sampling_rate=0.1, n_neighbors=3, epsilon=1,
+    max_constraints=1000`, the README's pairwise example.
+  - ck-tree is dropped (D3 killed it on 4 December).
+- **scGeneFit install:** `pip install --no-deps scGeneFit==1.0.2`. Its declared dependency `sklearn` is the retired
+  PyPI alias, and scikit-learn is already installed. Its code is not changed.
+  - It calls `scipy.optimize.linprog` with the default method, which is HiGHS in scipy 1.18.1, not the 2020 default.
+  - Ties in the LP solution can therefore pick different genes than in 2020. This is noted, not corrected.
+
+## Check before the run (not a prediction)
+
+- **W2, scGeneFit works here.** The README's CITE-seq example (`method='centers'`, `redundancy=0.25`, seed 0, 25 markers)
+  must run and report the README's LP size: 500 variables and 45 constraints.
+- Its training-set nearest-centroid accuracy is recorded next to the README's 0.786.
+- If W2 errors, nothing runs until the cause is found and reported.
+
+## Predictions
+
+Verdict rule for arms P and S (three atlases), LR, frozen minus the other method:
+- **HELD:** ≥ 0 at both 8 and 16 genes on all three atlases.
+- **KILLED:** the other method beats frozen by ≥ 0.02 at both sizes on at least two atlases.
+- **MIXED:** anything else, reported atlas by atlas.
+
+**Replication on atlas C, arm U** (one atlas; HELD if ≥ 0 at both sizes; KILLED if the other beats frozen by ≥ 0.02 at
+both sizes; else MIXED):
+- **A1 (= D1).** frozen ≥ markers at 8 and 16 genes.
+- **A2 (= D2).** frozen ≥ SpaPROS at 8 and 16 genes.
+
+**Under ceiling P:**
+- **P1.** frozen ≥ SpaPROS.
+- **P2.** frozen ≥ top_mean, the brightest allowed genes.
+- **P3.** frozen ≥ scGeneFit.
+
+**Under ceiling S:**
+- **S1.** frozen ≥ SpaPROS.
+- **S2.** frozen ≥ top_mean.
+- **S3.** frozen ≥ scGeneFit.
+
+**Certificate and product kill:**
+- **C2 (certificate).** The frozen panel is proven ≥ 95% of optimal at 8 and 16 genes on every fold of every arm.
+  - **Miss:** below 95% anywhere.
+- **Product kill (the handoff's rule, under ceiling P).** SpaPROS beats both orthojump variants (frozen and hybrid) by
+  ≥ 0.02 at 8, 16 and 32 genes on at least two atlases, AND C2 misses.
+
+Rivals (Claude Code):
+- **R3 (brightness carries the margin).** Under ceiling S, frozen − SpaPROS at 8 genes, LR, is below +0.05 on at least
+  two of the three atlases. Without a ceiling it was +0.151 (kidney) and +0.148 (mouse lung).
+  - **Miss:** ≥ +0.05 on two or more atlases.
+- **R4 (the cover adds more than brightness).** Under ceiling S, frozen − top_mean at 8 genes, LR, is larger than without
+  a ceiling on both kidney and mouse lung (post hoc: +0.152 and +0.067).
+  - **Miss:** smaller on either.
+- **R5 (classifiers agree).** Under ceiling P, at 8 genes, frozen − SpaPROS has the same sign under LR, RF and kNN on each
+  atlas.
+  - **Miss:** any classifier flips the sign.
+
+**Recorded, with no prediction.**
+- hybrid, markers, random and scgenefit_pw in every arm.
+- HVGs removed by each ceiling, per fold.
+- Each method's panel brightness: median 0.99 quantile, and raw counts per cell.
+- Weakest-pair separators.
+- Per-fold spread.
+- ILP status and certificate ratio.
+- Run time, peak memory and failures.
+
+## Compute
+
+- As 4 December: background, below-normal priority, at most 2 worker processes with 2 BLAS threads each.
+- A SpaPROS run that fails or passes 3 hours, or a scGeneFit run that fails or passes 1 hour, is recorded as missing. Its
+  comparisons use the folds where it ran.
+- **Size.** 35 fold-arms. Each needs about 45 minutes of panel selection (mostly the frozen LP certificate) and about 45
+  minutes of SpaPROS, run side by side. That makes about 30 hours with scGeneFit and scoring.
+- **Stages.** Atlas C first (the blind part), then kidney and mouse lung. Each stage stays inside the Claude app's
+  12-hour keep-awake hold, and the hold is requested before each launch. The 60 s ILP limit is wall-clock time, so a
+  sleeping PC could change a panel.
+- **Scripts** are committed before any run, as on 4 December.
+
+## Needs the author's yes before anything runs
+
+Downloads:
+- the atlas C H5AD from CELLxGENE (size from the listing, at most 1.5 GB by the rule);
+- `scGeneFit-1.0.2-py3-none-any.whl` from PyPI (13.2 MB).
+
+## What this will not show
+
+- **Still dissociated cells, not spatial data.**
+- **A limit on single genes, not a total brightness budget for the panel.**
+- **SpaPROS and scGeneFit at their documented settings only:**
+  - no tuning of scGeneFit's epsilon, which its README calls the most important parameter;
+  - no SpaPROS soft penalty.
+- **Three atlases.** Two of them have been looked at closely already; only atlas C is blind.
