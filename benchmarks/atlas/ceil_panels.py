@@ -9,6 +9,10 @@ For each atlas named, donor fold and arm (atlas_lib.ARMS; U: no ceiling, P: q99 
 Records the HVGs each ceiling removes. No accuracy is computed here.
 
   python -I ceil_panels.py fetal_gut [kidney mouse_lung]     (resumable; writes ceil_panels.json and ceil_panels.log)
+  python -I ceil_panels.py --out=OTHER.json fetal_gut        (computes only the keys missing from OTHER.json: a recompute
+                                                              check, compared by integrity_check.py)
+Since 5 December (hardware_faults_2026-12-05.log), each entry also records t_fold and t_end, the window in which its
+fold's data and its panels were made, and the file is written atomically.
 """
 import json
 import os
@@ -26,14 +30,14 @@ import numpy as np  # noqa: E402
 
 from orthojump import CellCover, PairCover  # noqa: E402
 
-OUT = os.path.join(HERE, "ceil_panels.json")
+OUT = L.out_path(os.path.join(HERE, "ceil_panels.json"))
 
 
 def main():
     names = sys.argv[1:]
     assert names and all(n in L.ARMS for n in names), f"name atlases from {list(L.ARMS)}"
     done = json.load(open(OUT)) if os.path.exists(OUT) else {}
-    log = open(os.path.join(HERE, "ceil_panels.log"), "a", encoding="utf-8")
+    log = open(os.path.splitext(OUT)[0] + ".log", "a", encoding="utf-8")
 
     def say(s):
         print(s, flush=True)
@@ -48,6 +52,7 @@ def main():
             todo = [arm for arm in L.ARMS[name] if f"{name}|{arm}|{f}" not in done]
             if not todo:
                 continue
+            t_fold = time.time()                     # the fold's data are made from here: the window for the CPU log
             tr, te, types = L.fold_data(a, itr, ite)
             sub = L.subsample(tr)
             X_all = L.dense(tr.X[sub]).astype(np.float32)
@@ -85,8 +90,9 @@ def main():
                                                     for _ in range(5)]
                 entry["sec"] = time.time() - t0
                 entry["peak_gb"] = L.peak_memory_gb()
+                entry["t_fold"], entry["t_end"] = t_fold, time.time()
                 done[key] = entry
-                json.dump(done, open(OUT, "w"))
+                L.save_json(done, OUT)
                 c8, c16 = entry["cert"][8], entry["cert"][16]
                 say(f"{key}: {len(types)} types; pool {len(genes)} of {len(genes_all)} HVGs (ceiling "
                     f"{L.CEILINGS[arm]}; removed {len(removed)}); test {te.n_obs} cells from "

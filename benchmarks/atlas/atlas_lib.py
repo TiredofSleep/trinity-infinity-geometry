@@ -61,6 +61,30 @@ def peak_memory_gb() -> float:
         return 0.0
 
 
+def save_json(obj, path):
+    """write atomically: a crash mid-write must not lose the results already saved (added 5 December, after the CPU
+    faults; see hardware_faults_2026-12-05.log). Retries while another program (OneDrive) holds the file."""
+    import json
+    import time
+    tmp = path + ".tmp"
+    with open(tmp, "w") as fh:
+        json.dump(obj, fh)
+    for _ in range(30):
+        try:
+            os.replace(tmp, path)
+            return
+        except PermissionError:
+            time.sleep(2)
+    os.replace(tmp, path)
+
+
+def out_path(default):
+    """the output file: `--out=PATH` as the first argument (used to recompute chosen keys for a check), else default"""
+    if len(sys.argv) > 1 and sys.argv[1].startswith("--out="):
+        return os.path.abspath(sys.argv.pop(1)[len("--out="):])
+    return default
+
+
 def dense(m):
     return m.toarray() if sps.issparse(m) else np.asarray(m)
 

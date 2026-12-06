@@ -292,6 +292,42 @@ Downloads:
   - On the same synthetic data, the 4 December scripts and the new uncapped arm gave identical panels: frozen, markers,
     hybrid, random and SpaPROS, 20 of 20.
 
+## During the run (5 December; no accuracy read on any atlas)
+
+**Stage 1 stopped at 21:32 because of CPU faults** ([evidence](hardware_faults_2026-12-05.log)).
+- In the first hour (from 20:23), the panel job crashed and three of the first six SpaPROS runs died:
+  - `ceil_panels.py` stopped on an access violation at 21:26, just after fold U|0;
+  - two SpaPROS worker processes were killed (fetal_gut|U|0|16 and |P|0|16);
+  - one SpaPROS run stopped on a cell-type label made of garbage bytes (|P|0|8).
+- Windows logged a corrected hardware error from the same P-core at 20:47:54 and again at 21:26:23: an instruction-TLB
+  machine check. The second came in the minute the panel job died. None had been logged in the previous 60 days.
+- On 2 December this PC had a blue screen whose two addresses differ in one bit. On 3 December it rebooted without
+  warning.
+- None of the failures repeats: the same inputs finished cleanly at the other panel sizes. Memory was not short.
+- Reading: the i9-14900KF faults at full boost, although its BIOS and microcode are current. No method under test
+  caused the failures.
+
+**Decided before anything else ran.**
+- The first hour's output is kept as evidence (`ceil_*_faulty_2026-12-05.*`) and none of it is used. Every key is
+  computed again from scratch, and the two copies are compared where both exist.
+- **Amended rule.** A run that fails is run again, up to 3 attempts in all. It is missing only if all 3 fail.
+  - The registered rule ("a run that fails … is recorded as missing") was meant for a method that fails, and a CPU fault
+    is not one.
+  - A run that passes its time limit is still missing, without a retry.
+  - This is fixed before any accuracy is read.
+- **Integrity checks.**
+  - Each result now records the window in which its fold's data and its panel were made.
+  - [`integrity_check.py`](integrity_check.py) lists every corrected hardware error Windows logs, and every result
+    made in a window containing one. Those results are computed again and must match.
+  - Results files are written atomically, so a crash mid-write cannot lose earlier results. A launcher restarts a
+    crashed script, and each script resumes by key.
+- **Recompute check, chosen now.** At the end, fold 0 of arm P on each of the three atlases is computed a second time
+  into a check file (`--out=`): every panel, and the SpaPROS and scGeneFit runs. It must match the main run key for key.
+- The smoke test on the synthetic atlas passed:
+  - a failed run was retried and matched the reference;
+  - a timed-out run was not retried;
+  - recomputed panels were identical (10 of 10), and so were the outside runs (35 of 35).
+
 ## What this will not show
 
 - **Still dissociated cells, not spatial data.**

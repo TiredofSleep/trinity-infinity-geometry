@@ -1,0 +1,22 @@
+fetal_gut|P|0: pool 1995 genes, subsample 9201 cells
+fetal_gut|S|0: pool 1964 genes, subsample 9201 cells
+fetal_gut|U|0: pool 2000 genes, subsample 9201 cells
+fetal_gut|U|0|8|spapros: ok; 841 s
+fetal_gut|U|0|16|spapros: failed (exit 1): als.loky.process_executor.TerminatedWorkerError: A worker process managed by the executor was unexpectedly terminated. This could be caused by a segmentation fault while calling the function or by an excessive memory usage causing the Operating System to kill the worker.; 422 s
+fetal_gut|U|0|32|spapros: ok; 845 s
+fetal_gut|U|0|8|scgenefit: ok; 3 s; LP [2000, 119]
+fetal_gut|U|0|16|scgenefit: ok; 3 s; LP [2000, 119]
+fetal_gut|U|0|32|scgenefit: ok; 3 s; LP [2000, 119]
+fetal_gut|U|0|8|scgenefit_pw: ok; 5 s; LP [2000, 1000]
+fetal_gut|U|0|16|scgenefit_pw: ok; 5 s; LP [2000, 1000]
+fetal_gut|U|0|32|scgenefit_pw: ok; 5 s; LP [2000, 1000]
+fetal_gut|P|0|8|spapros: failed (exit 1): _job.get_result(self.timeout); 152 s
+fetal_gut|P|0|16|spapros: failed (exit 1): als.loky.process_executor.TerminatedWorkerError: A worker process managed by the executor was unexpectedly terminated. This could be caused by a segmentation fault while calling the function or by an excessive memory usage causing the Operating System to kill the worker.; 43 s
+fetal_gut|P|0|32|spapros: ok; 882 s
+fetal_gut|P|0|8|scgenefit: ok; 3 s; LP [1995, 119]
+fetal_gut|P|0|16|scgenefit: ok; 3 s; LP [1995, 119]
+fetal_gut|P|0|32|scgenefit: ok; 3 s; LP [1995, 119]
+fetal_gut|P|0|8|scgenefit_pw: ok; 6 s; LP [1995, 1000]
+fetal_gut|P|0|16|scgenefit_pw: ok; 6 s; LP [1995, 1000]
+fetal_gut|P|0|32|scgenefit_pw: ok; 6 s; LP [1995, 1000]
+fetal_gut|S|0|8|spapros: ok; 852 s
