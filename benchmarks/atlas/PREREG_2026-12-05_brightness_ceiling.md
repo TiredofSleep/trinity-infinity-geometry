@@ -373,6 +373,9 @@ Downloads:
 - **P3 and S3 stay as registered,** on the registered order. The recommended deviation (the mean as the verdict) is not
   taken: the registered order is deterministic here, and the mean is reported next to it. If the two disagree, the
   report says so first.
+- **The author's choice (6 December, before any score was read):** "Option A (their recommendation): the official
+  scGeneFit score uses the order written down in advance, with the five-order average shown beside it." So P3 and S3
+  are scored on the registered order, and the five-order mean is recorded beside them, as above.
 - **Smoke test on the synthetic atlas** (no real atlas touched):
   - order 0 reproduced the registered panel at 11 of 11 keys (the twelfth registered run was the planted timeout);
   - the five orders gave five different panels at every key, sharing 0–5 of 8 genes with order 0;
