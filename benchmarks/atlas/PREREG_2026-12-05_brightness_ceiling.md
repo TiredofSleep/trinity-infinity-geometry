@@ -384,6 +384,38 @@ Downloads:
 - **Cost.** Each LP has about 2,000 variables and at most a few hundred constraints, and solves in under a second. The
   whole check takes well under an hour.
 
+**Two more processes (7 December, morning; no accuracy read on any atlas).**
+- The author asked whether the run could go faster. It was using about 2 of the PC's 32 threads, because each process
+  spends its time in single-threaded steps (the panel process used 0.99 of a core, SpaPROS 0.96). More BLAS threads
+  would not help, and SpaPROS's settings and the ILP limit stay as registered.
+- Three options were offered: two more processes (recommended), one more, or none. The author left the choice to the
+  drafter: "whatever you need to do".
+- **What changes.** Under Compute, "at most 2 worker processes" becomes at most 4. From 7 December:
+  - a third process makes kidney's panels: `ceil_panels.py --out=ceil_panels_kidney.json kidney`;
+  - a fourth runs mouse lung's SpaPROS and scGeneFit: `ceil_outside.py --out=ceil_outside_lung.json mouse_lung`. It
+    starts once the main outside process has finished loading kidney, so the two loads don't overlap in memory;
+  - the main processes do the rest: panels for fetal gut, then mouse lung; SpaPROS and scGeneFit for fetal gut, then
+    kidney.
+
+  All four run at below-normal priority with 2 BLAS threads each, under the same time budget and hardware-error stop.
+- **What does not change.** Every key is made by the same code, from the same data, with the same seeds, whichever
+  process makes it: the subsample's seed, `default_rng(0)` for the random panels, SpaPROS's default seed 0, and numpy's
+  seed before scGeneFit. The atlases split cleanly, so no key is made twice. Each process writes its own file, and the
+  temporary files were already named by atlas.
+- **The one clock-dependent step** is the 60 s ILP at 8 genes, and each process has a core to itself. In all 27 frozen
+  panels so far (and all 30 of 4 December) greedy was kept: the ILP never beat it. The recompute check at the end covers
+  fold 0, arm P of each atlas.
+- **Stages.** Atlas C no longer runs entirely first: kidney and mouse lung start while it finishes. No accuracy is read
+  until every panel is made, so the blind part is unchanged. The label-order check still runs after the registered runs.
+- **Merging.** Once every process has ended, [`ceil_merge.py`](ceil_merge.py) adds the two files' keys to
+  `ceil_panels.json` and `ceil_outside.json`. If a key is in two files with different records, it stops and writes
+  nothing. It runs before `integrity_check.py` and `ceil_score.py`, and the two files and their logs are kept. Its smoke
+  test on copies passed: a merge, a repeated merge, a conflicting key (nothing written) and a missing file.
+- **Memory.** Before the start, 8.5 GB of 31.7 GB was available, and Windows manages the page file. The main processes'
+  atlases sit idle between folds, so Windows can page them out. A new process peaks near 6 GB while loading (4 December
+  logs).
+- **Expected:** every panel made by about 8 pm on 7 December, instead of about 5 am on 8 December.
+
 ## What this will not show
 
 - **Still dissociated cells, not spatial data.**
