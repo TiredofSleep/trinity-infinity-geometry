@@ -328,6 +328,23 @@ Downloads:
   - a timed-out run was not retried;
   - recomputed panels were identical (10 of 10), and so were the outside runs (35 of 35).
 
+**The processor: the author's choice (6 December): "1, cap at 5.0 and resume".**
+- Windows' maximum processor frequency for the P-cores (`PROCFREQMAX1`) is set to 5000 MHz on the Balanced plan. A busy
+  P-core then measured 4.8 GHz: Windows rounds the limit down.
+- The cap lowers the clock (and with it the voltage) at which the errors appeared. It changes no method.
+- The ILP limit is 60 s of wall-clock time, so the ILP now gets about 15% fewer cycles. On 4 December it never beat
+  greedy.
+- The scripts now also stop cleanly before a new key in two cases:
+  - at a time budget of 10 hours per launch, inside the app's 12-hour keep-awake hold;
+  - with exit 3, when Windows logs a corrected hardware error during the run.
+
+  A launcher restarts a crashed script, up to 5 times. The smoke test passed: the time budget, options in any order,
+  and the hardware-error stop.
+- **Found while deciding.** Windows recorded 7 unclean restarts since its log began on 29 July. Five of them happened
+  in sleep (Modern Standby), including 6 December at 05:29, when nothing of this run was running. So the instability is
+  older than the 30 November power-plan change, and its cause is not proven
+  ([evidence](hardware_faults_2026-12-05.log), addendum).
+
 ## What this will not show
 
 - **Still dissociated cells, not spatial data.**

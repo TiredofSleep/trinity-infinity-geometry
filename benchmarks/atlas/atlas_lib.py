@@ -78,11 +78,56 @@ def save_json(obj, path):
     os.replace(tmp, path)
 
 
-def out_path(default):
-    """the output file: `--out=PATH` as the first argument (used to recompute chosen keys for a check), else default"""
-    if len(sys.argv) > 1 and sys.argv[1].startswith("--out="):
-        return os.path.abspath(sys.argv.pop(1)[len("--out="):])
-    return default
+def pop_options():
+    """remove `--name=value` arguments from sys.argv and return them as a dict.
+    --out=PATH: the output file (used to recompute chosen keys for a check). --hours=H: the time budget of a launch."""
+    opts = {}
+    for a in list(sys.argv[1:]):
+        if a.startswith("--") and "=" in a:
+            k, v = a[2:].split("=", 1)
+            opts[k] = v
+            sys.argv.remove(a)
+    return opts
+
+
+def whea_latest() -> float:
+    """time (epoch seconds) of the newest corrected hardware error in the Windows System log; 0 if none or unreadable"""
+    import re
+    import subprocess
+    from datetime import datetime, timezone
+    q = "*[System[Provider[@Name='Microsoft-Windows-WHEA-Logger']]]"
+    try:
+        r = subprocess.run(["wevtutil", "qe", "System", f"/q:{q}", "/c:1", "/rd:true", "/f:xml"],
+                           capture_output=True, text=True, errors="replace", timeout=60)
+        m = re.search(r"SystemTime=['\"]([^'\"]+)['\"]", r.stdout)
+        if not m:
+            return 0.0
+        return datetime.strptime(m.group(1)[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc).timestamp()
+    except Exception:
+        return 0.0
+
+
+class Guard:
+    """stops a run cleanly between keys (added 6 December; hardware_faults_2026-12-05.log):
+      - at its time budget (--hours=H), with exit 0, so each launch stays inside the app's 12-hour keep-awake hold;
+      - when Windows has logged a corrected hardware error since the run began, with exit 3."""
+
+    def __init__(self, hours, say):
+        import time
+        self.t0, self.say = time.time(), say
+        self.hours = float(hours) if hours else None
+        self.whea0 = whea_latest()
+
+    def check(self):
+        import time
+        if self.hours is not None and time.time() - self.t0 > self.hours * 3600:
+            self.say(f"time budget of {self.hours:.2f} h reached; stopping cleanly")
+            sys.exit(0)
+        w = whea_latest()
+        if w > self.whea0:
+            self.say(f"Windows logged a corrected hardware error at "
+                     f"{time.strftime('%Y-%m-%d %H:%M:%S', time.localtime(w))}; stopping (exit 3)")
+            sys.exit(3)
 
 
 def dense(m):

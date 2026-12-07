@@ -45,3 +45,20 @@ The processor faults at full boost. Windows saw corrected errors on one P-core. 
 corrupted data, which come from faults it did not catch. This is consistent with the known instability of
 13th/14th-generation Intel desktop processors. Current microcode stops that instability from getting worse but does not
 repair a processor that is already affected. None of the failures is a fault of a method under test.
+
+ADDENDUM, 6 December 2026
+All unclean restarts since the System log begins (2026-07-29), from Kernel-Power 41:
+  2026-08-16 08:38  in Modern Standby (sleep); no bugcheck
+  2026-09-16 16:29  in Modern Standby; no bugcheck
+  2026-10-18 09:53  the power button was pressed
+  2026-11-19 22:15  awake; no bugcheck
+  2026-12-02 17:33  in Modern Standby; bugcheck 0x50 (the one-bit address difference above)
+  2026-12-03 20:49  in Modern Standby; no bugcheck
+  2026-12-06 05:29  in Modern Standby, while Windows Update was downloading; no bugcheck; started again at 10:27.
+                    Nothing of this run was running (stopped 21:32 the day before).
+Correction to MACHINE above: the restarts in sleep predate the 30 November power-plan change. So the instability is
+older than that change, and its cause is not proven. Degradation of this processor family is one candidate. A
+driver or firmware fault in sleep is another.
+No further corrected hardware error has been logged since 21:26:23 on 5 December.
+Mitigation chosen by the author: P-cores capped at 5.0 GHz (PROCFREQMAX1 = 5000 MHz, Balanced plan, AC). A busy P-core
+measured 4.8 GHz afterwards (logical processors 2 and 8 both at 150% of the 3.2 GHz base).

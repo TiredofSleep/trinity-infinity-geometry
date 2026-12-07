@@ -11,8 +11,10 @@ Records the HVGs each ceiling removes. No accuracy is computed here.
   python -I ceil_panels.py fetal_gut [kidney mouse_lung]     (resumable; writes ceil_panels.json and ceil_panels.log)
   python -I ceil_panels.py --out=OTHER.json fetal_gut        (computes only the keys missing from OTHER.json: a recompute
                                                               check, compared by integrity_check.py)
+  python -I ceil_panels.py --hours=10 fetal_gut ...           (stops cleanly before a new key once 10 hours have passed)
 Since 5 December (hardware_faults_2026-12-05.log), each entry also records t_fold and t_end, the window in which its
-fold's data and its panels were made, and the file is written atomically.
+fold's data and its panels were made, and the file is written atomically. Since 6 December the run also stops (exit 3)
+before a new key if Windows has logged a corrected hardware error since it began (atlas_lib.Guard).
 """
 import json
 import os
@@ -30,7 +32,8 @@ import numpy as np  # noqa: E402
 
 from orthojump import CellCover, PairCover  # noqa: E402
 
-OUT = L.out_path(os.path.join(HERE, "ceil_panels.json"))
+OPTS = L.pop_options()
+OUT = os.path.abspath(OPTS.get("out", os.path.join(HERE, "ceil_panels.json")))
 
 
 def main():
@@ -44,6 +47,8 @@ def main():
         log.write(s + "\n")
         log.flush()
 
+    guard = L.Guard(OPTS.get("hours"), say)
+
     for name in names:
         a, source = L.load_atlas(name)
         say(f"{name}: {a.n_obs} cells, {a.n_vars} genes, {a.obs.celltype.nunique()} types, "
@@ -52,6 +57,7 @@ def main():
             todo = [arm for arm in L.ARMS[name] if f"{name}|{arm}|{f}" not in done]
             if not todo:
                 continue
+            guard.check()
             t_fold = time.time()                     # the fold's data are made from here: the window for the CPU log
             tr, te, types = L.fold_data(a, itr, ite)
             sub = L.subsample(tr)
@@ -59,6 +65,7 @@ def main():
             y = tr.obs.celltype.astype(str).values[sub]
             genes_all = list(tr.var_names)
             for arm in todo:
+                guard.check()
                 key = f"{name}|{arm}|{f}"
                 t0 = time.time()
                 keep, q = L.ceiling_pool(X_all, L.CEILINGS[arm])

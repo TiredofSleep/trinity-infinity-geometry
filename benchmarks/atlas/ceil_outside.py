@@ -20,6 +20,9 @@ Amended 5 December, after the CPU faults and before any accuracy was read (hardw
   python -I ceil_outside.py fetal_gut [kidney mouse_lung]    (resumable; writes ceil_outside.json and ceil_outside.log)
   python -I ceil_outside.py --out=OTHER.json fetal_gut       (runs only the keys missing from OTHER.json: a recompute
                                                               check, compared by integrity_check.py)
+  python -I ceil_outside.py --hours=10 fetal_gut ...          (stops cleanly before a new run once 10 hours have passed)
+Since 6 December the run also stops (exit 3) before a new run if Windows has logged a corrected hardware error since it
+began (atlas_lib.Guard).
 """
 import json
 import os
@@ -36,7 +39,8 @@ import atlas_lib as L  # noqa: E402
 L.low_priority()
 import numpy as np  # noqa: E402
 
-OUT = L.out_path(os.path.join(HERE, "ceil_outside.json"))
+OPTS = L.pop_options()
+OUT = os.path.abspath(OPTS.get("out", os.path.join(HERE, "ceil_outside.json")))
 TMP = os.path.join(L.DATA_DIR, "tmp")
 HOME = os.path.expanduser("~")
 JOBS = {"spapros": ("atlas_spapros_job.py", (), 3 * 3600),
@@ -77,6 +81,7 @@ def main():
         log.write(s + "\n")
         log.flush()
 
+    guard = L.Guard(OPTS.get("hours"), say)
     for name in names:
         a, _ = L.load_atlas(name)
         for f, (itr, ite) in enumerate(L.donor_folds(a)):
@@ -85,6 +90,7 @@ def main():
             work = [w for w in work if needs_run(done.get(keyof(w)))]
             if not work:
                 continue
+            guard.check()
             t_fold = time.time()                     # the fold's data are made from here: the window for the CPU log
             tr, _, _ = L.fold_data(a, itr, ite)
             sub = L.subsample(tr)
@@ -101,6 +107,7 @@ def main():
             for _ in range(ATTEMPTS):                # a failed run is tried again after the fold's other runs
                 todo = [w for w in work if needs_run(done.get(keyof(w)))]
                 for arm, m, n in todo:
+                    guard.check()
                     key = keyof((arm, m, n))
                     prev = attempts(done.get(key))
                     script, extra, limit = JOBS[m]
