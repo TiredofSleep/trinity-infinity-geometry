@@ -1,6 +1,10 @@
 """Score every panel of the brightness-ceiling test on the held-out donors' cells (PREREG_2026-12-05_brightness_ceiling.md):
 LR (decides), RF and kNN, balanced accuracy, exactly as atlas_score.py; random = mean over its 5 draws.
 
+Recorded, added 6 December before any accuracy was read (the PREREG's "scGeneFit's label order"): when ceil_orders.json
+exists, scgenefit_orders = scGeneFit 'centers' under five seeded label orders, scored like random (the mean of the five),
+and each order alone as scgenefit_o1 .. scgenefit_o5. No registered score changes.
+
 Also records, per panel: weakest-pair separators and the share of type pairs with none (on the arm's pool, as
 atlas_panels.py computes them), and brightness: the median 0.99 quantile of its genes and its mean raw counts per cell
 on the selection subsample (atlas_lib.panel_brightness).
@@ -22,6 +26,7 @@ L.low_priority()
 import numpy as np  # noqa: E402
 
 OUTSIDE = ("spapros", "scgenefit", "scgenefit_pw")
+MULTI = ("random", "scgenefit_orders")          # several panels per key, scored as the mean over them
 
 
 def main():
@@ -29,6 +34,8 @@ def main():
     assert name in L.ARMS, f"name an atlas from {list(L.ARMS)}"
     P = json.load(open(os.path.join(HERE, "ceil_panels.json")))
     O = json.load(open(os.path.join(HERE, "ceil_outside.json")))
+    p_orders = os.path.join(HERE, "ceil_orders.json")
+    R = json.load(open(p_orders)) if os.path.exists(p_orders) else {}     # recorded: scGeneFit under 5 label orders
     arms = list(L.ARMS[name]) + ([] if "U" in L.ARMS[name] else ["U"])     # U on kidney/lung: scGeneFit only
     rows, desc = [], []
     log = open(os.path.join(HERE, f"ceil_score_{name}.log"), "w", encoding="utf-8")
@@ -58,6 +65,10 @@ def main():
                     o = O.get(f"{name}|{arm}|{f}|{n}|{m}")
                     if o and o.get("sel"):
                         panels[(n, m)] = o["sel"]
+            for n in L.SIZES:
+                o = R.get(f"{name}|{arm}|{f}|{n}|scgenefit_orders")
+                if o and o.get("sel"):
+                    panels[(n, "scgenefit_orders")] = o["sel"]
             if not panels:
                 continue
             X = np.ascontiguousarray(X_all[:, keep])
@@ -66,11 +77,14 @@ def main():
             _, D = L.pair_sharpness(X, y, types, grid)
             sep = D >= np.minimum(L.DELTA, D.max(0))
             for (n, m), g in sorted(panels.items()):
-                draws = g if m == "random" else [g]
+                draws = g if m in MULTI else [g]
                 assert all(x in pos for gg in draws for x in gg), f"{m} chose a gene outside the pool"
                 for clf in ("lr", "rf", "knn"):
-                    v = np.mean([L.score(tr, te, gg, clf) for gg in draws])
-                    rows.append(dict(data=name, arm=arm, fold=f, size=n, method=m, clf=clf, bacc=float(v)))
+                    vs = [L.score(tr, te, gg, clf) for gg in draws]
+                    rows.append(dict(data=name, arm=arm, fold=f, size=n, method=m, clf=clf, bacc=float(np.mean(vs))))
+                    if m == "scgenefit_orders":                       # each order alone too (recorded)
+                        rows += [dict(data=name, arm=arm, fold=f, size=n, method=f"scgenefit_o{s}", clf=clf,
+                                      bacc=float(v)) for s, v in enumerate(vs, 1)]
                 st = [L.separator_stats([pos[x] for x in gg], sep) for gg in draws]
                 br = [L.panel_brightness([pos_all[x] for x in gg], q, X_all, totals) for gg in draws]
                 desc.append(dict(data=name, arm=arm, fold=f, size=n, method=m,

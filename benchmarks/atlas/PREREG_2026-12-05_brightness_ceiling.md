@@ -345,6 +345,42 @@ Downloads:
   older than the 30 November power-plan change, and its cause is not proven
   ([evidence](hardware_faults_2026-12-05.log), addendum).
 
+**scGeneFit's label order: a recorded check added (6 December, evening; no accuracy read on any atlas).**
+- The claude.ai session that wrote the handoff read scGeneFit's code on its own and confirmed the finding above: only
+  consecutive pairs are constrained, and redundancy adds copies of them, never new pairs. It also found that with string
+  labels the order follows Python's hash seed: with numpy's seed fixed, hash seeds 1–4 gave four different 8-gene panels
+  on scikit-learn's digits. It recommended reporting scGeneFit as the mean over at least 5 hash seeds, as a deviation
+  from this registration.
+- **This run does not depend on the hash seed.** It passes integer codes, as registered above. Checked today:
+  - every job here runs under `python -I`, which ignores `PYTHONHASHSEED`: with it set to 0, string hashes still change
+    from run to run;
+  - a set of integer codes iterates in increasing order on every run.
+
+  So the registered panels are reproducible as they stand.
+- The order is still an arbitrary choice: another order constrains another cycle of k pairs.
+- **Added, recorded, not a prediction:** scGeneFit 'centers' under five more label orders.
+  - Order s = 1–5 puts the sorted type names in the order `np.random.default_rng(s).permutation(k)` and codes them in
+    that order. Everything else is the registered call, on the same subsample and pool.
+  - Scripts: [`scgenefit_orders_job.py`](scgenefit_orders_job.py) and [`ceil_orders.py`](ceil_orders.py), which writes
+    `ceil_orders.json`. They run after the registered runs, so that at most two processes run at once. They follow the
+    same rules: the 1-hour limit, the retry rule, the time budget and the hardware-error stop.
+  - Each job also recomputes the registered order (order 0), which must reproduce the registered panel.
+    [`integrity_check.py`](integrity_check.py) compares the two key by key.
+  - [`ceil_score.py`](ceil_score.py) scores the five orders like random: `scgenefit_orders` is the mean of the five,
+    and each order is also scored alone (`scgenefit_o1` … `scgenefit_o5`).
+  - [`ceil_summary.py`](ceil_summary.py) applies the P3/S3 arithmetic to the mean and to each order alone. It also
+    prints frozen − scGeneFit for the registered order, for the mean, and the range over the five orders.
+- **P3 and S3 stay as registered,** on the registered order. The recommended deviation (the mean as the verdict) is not
+  taken: the registered order is deterministic here, and the mean is reported next to it. If the two disagree, the
+  report says so first.
+- **Smoke test on the synthetic atlas** (no real atlas touched):
+  - order 0 reproduced the registered panel at 11 of 11 keys (the twelfth registered run was the planted timeout);
+  - the five orders gave five different panels at every key, sharing 0–5 of 8 genes with order 0;
+  - on that synthetic data, the order alone moved scGeneFit's balanced accuracy at 8 genes from 0.49 to 0.97 within one
+    fold (LR). So the order can matter a lot; on the real atlases it is measured, not assumed.
+- **Cost.** Each LP has about 2,000 variables and at most a few hundred constraints, and solves in under a second. The
+  whole check takes well under an hour.
+
 ## What this will not show
 
 - **Still dissociated cells, not spatial data.**

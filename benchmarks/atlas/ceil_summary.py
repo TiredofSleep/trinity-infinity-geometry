@@ -5,6 +5,11 @@ come from 4 December: atlas_scores_<atlas>.json for frozen, markers, hybrid, spa
 for top_mean; their uncapped scGeneFit panels are new and recorded only. Works on partial results: a prediction whose
 runs are missing prints NOT SCORED.
 
+Recorded, added 6 December before any accuracy was read (the PREREG's "scGeneFit's label order"): scgenefit_orders,
+scGeneFit 'centers' under five seeded label orders (ceil_orders.json; scored by ceil_score.py as the mean of the five,
+and each order alone as scgenefit_o1 .. o5). The summary applies the P3/S3 arithmetic to the mean and to each order,
+marked as recorded. P3 and S3 themselves are computed exactly as registered.
+
   python -I ceil_summary.py      (writes ceil_summary.log)
 """
 import json
@@ -18,7 +23,10 @@ import numpy as np  # noqa: E402
 
 ATL = ("kidney", "mouse_lung", "fetal_gut")
 ARMS = ("U", "P", "S")
-METHODS = ("frozen", "hybrid", "markers", "spapros", "top_mean", "scgenefit", "scgenefit_pw", "random")
+METHODS = ("frozen", "hybrid", "markers", "spapros", "top_mean", "scgenefit", "scgenefit_orders", "scgenefit_pw",
+           "random")
+W = max(13, max(map(len, METHODS)))
+ORDERS = range(1, 6)
 
 
 def load(name):
@@ -43,6 +51,7 @@ def main():
             B[(r["data"], "U", r["fold"], r["size"], "top_mean", r["clf"])] = r["bacc"]
     P = load("ceil_panels.json") or {}
     O = load("ceil_outside.json") or {}
+    R = load("ceil_orders.json") or {}
     out = []
     say = out.append
 
@@ -64,13 +73,13 @@ def main():
     for arm in ARMS:
         for clf in ("lr", "rf", "knn"):
             say(f"\n== arm {arm}, balanced accuracy on held-out donors, {clf.upper()} (mean over folds; folds in brackets)")
-            say("atlas       size  " + "  ".join(f"{m:>13s}" for m in METHODS))
+            say("atlas       size  " + "  ".join(f"{m:>{W}s}" for m in METHODS))
             for d in ATL:
                 for size in (8, 16, 32):
                     cells = []
                     for m in METHODS:
                         v = per_fold(d, arm, size, m, clf)
-                        cells.append(f"{np.mean(list(v.values())):.3f} [{len(v)}]".rjust(13) if v else "-".rjust(13))
+                        cells.append(f"{np.mean(list(v.values())):.3f} [{len(v)}]".rjust(W) if v else "-".rjust(W))
                     if any(c.strip() != "-" for c in cells):
                         say(f"{d:11s} {size:4d}  " + "  ".join(cells))
 
@@ -81,18 +90,24 @@ def main():
                 for m2 in METHODS[1:]:
                     x, se, k, rng = diff(d, arm, size, "frozen", m2)
                     if x is not None:
-                        say(f"  {d:11s} {size:3d}  frozen - {m2:12s} {x:+.3f} ± {se:.3f} ({k})  [{rng[0]:+.3f}..{rng[1]:+.3f}]")
+                        say(f"  {d:11s} {size:3d}  frozen - {m2:{W}s} {x:+.3f} ± {se:.3f} ({k})  [{rng[0]:+.3f}..{rng[1]:+.3f}]")
 
     say("\n== verdicts (as registered; LR, frozen minus the other method)")
 
-    def v_three(m2, arm, label, recorded=False):
+    def verdict3(m2, arm):
+        """the registered three-atlas arithmetic: (HELD | KILLED | MIXED, or None if a run is missing; the differences)"""
         ds = {(d, s): md(d, arm, s, "frozen", m2) for d in ATL for s in (8, 16)}
-        detail = ", ".join(f"{d} {s}: " + ("-" if v is None else f"{v:+.3f}") for (d, s), v in ds.items())
         if any(v is None for v in ds.values()):
-            return f"{label}: NOT SCORED (missing runs) ({detail})"
+            return None, ds
         held = all(v >= 0 for v in ds.values())
         killed = [d for d in ATL if ds[(d, 8)] <= -0.02 and ds[(d, 16)] <= -0.02]
-        v = "HELD" if held else ("KILLED" if len(killed) >= 2 else "MIXED")
+        return ("HELD" if held else ("KILLED" if len(killed) >= 2 else "MIXED")), ds
+
+    def v_three(m2, arm, label, recorded=False):
+        v, ds = verdict3(m2, arm)
+        detail = ", ".join(f"{d} {s}: " + ("-" if x is None else f"{x:+.3f}") for (d, s), x in ds.items())
+        if v is None:
+            return f"{label}: NOT SCORED (missing runs) ({detail})"
         return f"{label}: {v}{' (recorded, not a prediction)' if recorded else ''} ({detail})"
 
     def v_one(m2, arm, d, label):
@@ -112,6 +127,8 @@ def main():
     say(v_three("scgenefit", "S", "S3 ceiling S: frozen >= scGeneFit"))
     say(v_three("scgenefit_pw", "P", "    ceiling P: frozen >= scGeneFit pairwise", recorded=True))
     say(v_three("scgenefit_pw", "S", "    ceiling S: frozen >= scGeneFit pairwise", recorded=True))
+    say(v_three("scgenefit_orders", "P", "    ceiling P: frozen >= scGeneFit, mean of 5 label orders", recorded=True))
+    say(v_three("scgenefit_orders", "S", "    ceiling S: frozen >= scGeneFit, mean of 5 label orders", recorded=True))
 
     ratios = [(k, n, P[k]["cert"][n]["ratio"]) for k in P for n in ("8", "16")]
     if ratios:
@@ -161,10 +178,27 @@ def main():
     for d in ("kidney", "mouse_lung"):
         for s in (8, 16, 32):
             parts = []
-            for m2 in ("top_mean", "scgenefit", "scgenefit_pw"):
+            for m2 in ("top_mean", "scgenefit", "scgenefit_orders", "scgenefit_pw"):
                 x, se, k, _ = diff(d, "U", s, "frozen", m2)
                 parts.append(f"frozen - {m2} " + ("-" if x is None else f"{x:+.3f} ± {se:.3f} ({k})"))
             say(f"  {d:11s} {s:3d}: " + "; ".join(parts))
+
+    say("\n== recorded: scGeneFit 'centers' under five seeded label orders, LR (the registered run codes the types in "
+        "sorted order of their names; the PREREG's \"scGeneFit's label order\")")
+    for arm, tag in (("P", "P3"), ("S", "S3")):
+        say(f"  {tag} arithmetic with each order alone: " + ", ".join(
+            f"order {o} {verdict3(f'scgenefit_o{o}', arm)[0] or 'NOT SCORED'}" for o in ORDERS))
+    for arm in ARMS:
+        for d in ATL:
+            for s in (8, 16, 32):
+                mean = md(d, arm, s, "frozen", "scgenefit_orders")
+                if mean is None:
+                    continue
+                reg = md(d, arm, s, "frozen", "scgenefit")
+                each = [x for x in (md(d, arm, s, "frozen", f"scgenefit_o{o}") for o in ORDERS) if x is not None]
+                say(f"  {arm} {d:11s} {s:2d}: frozen - scGeneFit, registered order "
+                    + ("-" if reg is None else f"{reg:+.3f}") + f"; mean of 5 orders {mean:+.3f}; each order "
+                    f"{min(each):+.3f}..{max(each):+.3f} ({len(each)} orders)")
 
     say("\n== recorded: HVGs removed by each ceiling, per fold (most frequent symbols)")
     for d in ATL:
@@ -204,6 +238,14 @@ def main():
             bad = [k for k, v in O.items() if k.endswith("|" + m) and v["status"] != "ok"]
             say(f"  {m}: {len(xs) - len(bad)}/{len(xs)} ok, mean {np.mean([v['sec'] for v in xs]):.0f} s"
                 + (f"; missing: {', '.join(bad)}" if bad else ""))
+    if R:
+        reg_key = lambda k: k[:-len("scgenefit_orders")] + "scgenefit"  # noqa: E731
+        bad = [k for k, v in R.items() if v["status"] != "ok"]
+        both = [k for k, v in R.items() if v["status"] == "ok" and O.get(reg_key(k), {}).get("status") == "ok"]
+        same = sum(R[k]["sel0"] == O[reg_key(k)]["sel"] for k in both)
+        say(f"  scgenefit_orders (recorded): {len(R) - len(bad)}/{len(R)} ok, "
+            f"mean {np.mean([v['sec'] for v in R.values()]):.0f} s" + (f"; missing: {', '.join(bad)}" if bad else "")
+            + f"; order 0 reproduces the registered panel at {same} of {len(both)} keys")
     with open(os.path.join(HERE, "ceil_summary.log"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(out) + "\n")
     print("\n".join(out))

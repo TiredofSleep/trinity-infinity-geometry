@@ -7,6 +7,9 @@
      - Panels: every method's genes at every size, and the certificate.
      - Outside: the genes chosen by runs that are ok in both files.
   3. Lists outside runs that needed more than one attempt, with each attempt's status.
+  4. Lists panels with fewer genes than their size.
+  5. The recorded label-order check (ceil_orders.json, added 6 December): its order 0 must reproduce the registered
+     scGeneFit panel in ceil_outside.json, key for key. Its runs are also in checks 1 and 3.
 
   python -I integrity_check.py                  (the faulty first hour against the main files, and the recompute files
                                                  ceil_*_check.json when they exist)
@@ -92,8 +95,10 @@ def main():
     for t, i, d in ev:
         say(f"  {local(t)}  event {i}; APIC {d.get('ApicId')}; bank {d.get('MCABank')}; status {d.get('MciStat')}; "
             f"error type {d.get('ErrorType')}")
-    files = [os.path.join(HERE, f) for f in ("ceil_panels.json", "ceil_outside.json", "ceil_panels_check.json",
-                                              "ceil_outside_check.json")]
+    panel_files = [os.path.join(HERE, f) for f in ("ceil_panels.json", "ceil_panels_check.json")]
+    run_files = [os.path.join(HERE, f) for f in ("ceil_outside.json", "ceil_outside_check.json", "ceil_orders.json",
+                                                  "ceil_orders_check.json")]
+    files = panel_files + run_files
     say("")
     say(f"Runs whose window (fold data to panel, +/- {MARGIN} s) contains one:")
     hit = 0
@@ -114,13 +119,14 @@ def main():
         ("ceil_panels_faulty_2026-12-05.json", "ceil_panels.json"),
         ("ceil_outside_faulty_2026-12-05.json", "ceil_outside.json"),
         ("ceil_panels.json", "ceil_panels_check.json"),
-        ("ceil_outside.json", "ceil_outside_check.json")]
+        ("ceil_outside.json", "ceil_outside_check.json"),
+        ("ceil_orders.json", "ceil_orders_check.json")]
     for pa, pb in pairs:
         compare(os.path.join(HERE, pa), os.path.join(HERE, pb))
     say("")
     say("Outside runs with more than one attempt:")
     n = 0
-    for p in files[1::2]:
+    for p in run_files:
         for k, v in (load(p) or {}).items():
             if len(v.get("attempts", [])) > 1:
                 n += 1
@@ -131,7 +137,7 @@ def main():
     # early; this run is pinned to the 4 December library, so every saved panel is checked for its full size
     say("Panels with fewer genes than their size (the select(n) fault fixed in orthojump 0.2.x):")
     short, chosen = [], {}
-    for p in files[0::2]:
+    for p in panel_files:
         for k, v in (load(p) or {}).items():
             for size, P in v.get("panels", {}).items():
                 for m, g in P.items():
@@ -143,6 +149,22 @@ def main():
     for s in short:
         say("  " + s)
     say(f"  {len(short)} panel(s); frozen chosen by {chosen or 'nothing yet'}")
+    say("")
+    say("scGeneFit order 0 of the label-order check (ceil_orders.json) against the registered panel (ceil_outside.json):")
+    R, O = load(os.path.join(HERE, "ceil_orders.json")) or {}, load(os.path.join(HERE, "ceil_outside.json")) or {}
+    same, diff, skipped = 0, [], 0
+    for k, v in R.items():
+        reg = O.get(k[:-len("scgenefit_orders")] + "scgenefit")
+        if v["status"] != "ok" or not reg or reg["status"] != "ok":
+            skipped += 1
+            continue
+        if v["sel0"] == reg["sel"]:
+            same += 1
+        else:
+            diff.append(k)
+    say(f"  identical {same}, different {len(diff)}, not comparable (missing or failed) {skipped}")
+    for k in diff:
+        say(f"    DIFFERENT: {k}")
     with open(os.path.join(HERE, "integrity_check.log"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(LINES) + "\n")
 
