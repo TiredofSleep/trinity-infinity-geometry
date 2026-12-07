@@ -126,6 +126,23 @@ def main():
                 n += 1
                 say(f"  {os.path.basename(p)}: {k}: " + " | ".join(s.splitlines()[0][:90] for s in v["attempts"]))
     say(f"  {n} run(s)")
+    say("")
+    # orthojump 0.2.x (the 6 December handoff) fixed select(n) returning fewer than n picks when the exact ILP stops
+    # early; this run is pinned to the 4 December library, so every saved panel is checked for its full size
+    say("Panels with fewer genes than their size (the select(n) fault fixed in orthojump 0.2.x):")
+    short, chosen = [], {}
+    for p in files[0::2]:
+        for k, v in (load(p) or {}).items():
+            for size, P in v.get("panels", {}).items():
+                for m, g in P.items():
+                    for gg in (g if m == "random" else [g]):
+                        if len(gg) != int(size):
+                            short.append(f"{os.path.basename(p)}: {k} {m} at {size}: {len(gg)} genes")
+            for c in v.get("cert", {}).values():
+                chosen[c["method"]] = chosen.get(c["method"], 0) + 1
+    for s in short:
+        say("  " + s)
+    say(f"  {len(short)} panel(s); frozen chosen by {chosen or 'nothing yet'}")
     with open(os.path.join(HERE, "integrity_check.log"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(LINES) + "\n")
 
