@@ -416,6 +416,27 @@ Downloads:
   logs).
 - **Expected:** every panel made by about 8 pm on 7 December, instead of about 5 am on 8 December.
 
+**The recompute check, run as slots free up (7 December, about 4:30 pm; no accuracy read).**
+- The estimate above was too early. Fetal gut's last panel finishes about 4:30 pm, not noon, and mouse lung's ten
+  panels run on one process. Every panel is now expected by about 3 am on 8 December.
+- So the recompute check runs in the slots the registered processes free this evening, not all at the end. Each
+  atlas's check of one kind starts once that atlas's registered runs of that kind have ended. Mouse lung's panel
+  check is the exception: it waits only until `mouse_lung|P|0` is made. At most 4 processes still run at once.
+  Unchanged: what the check computes (fold 0 of arm P on each atlas: every panel, and the SpaPROS and scGeneFit runs)
+  and how `integrity_check.py` compares it, after the merge.
+- [`ceil_recompute.py`](ceil_recompute.py) makes the check runs compute exactly those keys:
+  - outside: it copies the atlas's other keys into `ceil_outside_check.json`, so `ceil_outside.py --out=` makes only
+    the nine runs of fold 0, arm P;
+  - panels: each check runs with `--hours=0.5`, which stops it before its second key. Every panel key of this run has
+    taken 38 to 152 minutes (fold 0, arm P: 110 for fetal gut, 64 for kidney). Fetal gut's arm U comes first, so
+    `fetal_gut|U|0` is copied in beforehand. If a check stops before its key, it is run again with a longer budget;
+  - afterwards it removes the copies, so the check files hold only keys made twice. It first checks that each key it
+    keeps was made again (a new `t_fold`), and stops if one was not.
+
+  Its smoke test on synthetic files passed: an unfinished atlas refused, a conflicting record refused, a copied key
+  posing as a recomputed one refused, and a key computed beyond fold 0, arm P removed and named.
+- The label-order check still runs after every registered run.
+
 ## What this will not show
 
 - **Still dissociated cells, not spatial data.**
