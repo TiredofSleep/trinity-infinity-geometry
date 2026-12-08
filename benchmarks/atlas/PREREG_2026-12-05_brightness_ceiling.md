@@ -509,6 +509,20 @@ Downloads:
   which shows the seam on a small problem. An atlas with a panel key missing was refused, and a second run skipped
   every key.
 
+**The label-order check moves into a free slot (7 December, 23:45; no accuracy read).**
+- `ceil_orders.py` was to run after the registered runs "so that at most two processes of this test run at once". That
+  limit became 4 on 7 December. The check re-makes scGeneFit panels only (about 5 s each). It reads no panel of
+  `ceil_panels.py`, and every registered SpaPROS and scGeneFit run has ended. So it starts in the next free slot, not
+  after mouse lung's last panel, and should be done before it.
+- Then the ILP report for fetal gut and kidney (all their panels made) takes the next free slot. Both are started by
+  one queue, so that two waiting jobs can't take the same slot. Each waits, like the others, for at least 7 GB free and
+  no new hardware error. Still at most 4 processes.
+- Unchanged: what each script computes, its files, and the order of the end: fold, merge, strip, integrity check,
+  scoring, summary.
+- The panel recompute checks have all ended: `mouse_lung|P|0`, `kidney|P|0` and `fetal_gut|P|0` each match the run
+  in every panel and in the certificate (method, value, bound), greedy kept at 8, 16 and 32 genes. The outside
+  recompute (27 runs) matched earlier. The Outcome reports them in full.
+
 ## What this will not show
 
 - **Still dissociated cells, not spatial data.**
