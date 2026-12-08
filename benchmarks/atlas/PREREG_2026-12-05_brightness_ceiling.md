@@ -492,6 +492,9 @@ Downloads:
   subsample cell × other type), and as many constraints.
 - A key whose second ILP would be kept (its incumbent reaches greedy's value) is flagged as load-dependent; for fold 0
   of arm P its recompute is compared as well.
+- The summary separates the keys where the second ILP returned no incumbent from those where it returned a worse one
+  (asked for by the session, which accepted the correction above). If it returns none at this size, the exact step is
+  inert on these atlases, and the LP certificate is what carries the proof claim.
 - **Smoke test** on the synthetic atlas, on split_smoke's one-process records, with a 10 s limit. Greedy reproduced the
   recorded panel and value at all 10 keys. Status, incumbent, dual bound and gap were captured at every key. The ILP
   stopped on its time limit at every key and would have been kept at 2 of the 10 (incumbent above greedy's value),
