@@ -509,7 +509,7 @@ Downloads:
   which shows the seam on a small problem. An atlas with a panel key missing was refused, and a second run skipped
   every key.
 
-**The label-order check moves into a free slot (7 December, 23:45; no accuracy read).**
+**The label-order check moves into a free slot (7 December, 23:35; no accuracy read).**
 - `ceil_orders.py` was to run after the registered runs "so that at most two processes of this test run at once". That
   limit became 4 on 7 December. The check re-makes scGeneFit panels only (about 5 s each). It reads no panel of
   `ceil_panels.py`, and every registered SpaPROS and scGeneFit run has ended. So it starts in the next free slot, not
