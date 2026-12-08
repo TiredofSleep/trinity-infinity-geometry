@@ -472,6 +472,32 @@ Downloads:
   same `t_fold`, and a panel process still running (in this folder; nothing written).
 - **Expected:** mouse lung's last panel between about 2 and 6 am on 8 December, depending on how long its S keys take.
 
+**CellCover's exact step, reported for every panel (7 December, about 10 pm; a reporting addition; no accuracy read).**
+- The claude.ai session found a reproducibility seam: CellCover's ILP stops on a 60 s wall-clock limit, so under CPU load
+  it can return a different incumbent (identical data and seeds gave two different results on Baron human there). It
+  asked that the summary say, for every frozen panel, whether the ILP or greedy was kept, with the ILP's status and gap,
+  and that any panel which kept the ILP be flagged as load-dependent and its recompute checked. The run is unchanged.
+- **A correction, recorded with it.** `CellCover.select` keeps the ILP's panel when its value is at least greedy's, so a
+  tie goes to the ILP. A panel kept by greedy is timing-independent only while the 60 s ILP cannot reach greedy's value.
+- The run records which panel was kept and the LP certificate, not the ILP's status. So [`ceil_ilp.py`](ceil_ilp.py)
+  solves it again. For every key it rebuilds the same CellCover input as `ceil_panels.py` and runs greedy again (when
+  greedy was kept, it must reproduce the recorded panel and value). It then runs the 60 s ILP through CellCover's own
+  `_lp`, capturing scipy's `milp` result: status and message, the incumbent's value against greedy's, the dual bound,
+  the MIP gap, the node count, the solve time, and whether the ILP would have been kept. A second solve shows what a
+  60 s solve does under its own conditions; the registered solve's status cannot be recovered.
+- It runs once an atlas's panels are all made (mouse lung's after `ceil_split.py fold`), in a free slot (at most 4
+  processes) or after the main results, and its table goes in the summary.
+- So far greedy was kept in all 26 frozen panels and in the recompute of `mouse_lung|P|0`, with certified ratios of
+  98.1 to 99.3% at 8 genes. The ILP has about 2,000 binary and 325,000 to 443,000 continuous variables (two per item:
+  subsample cell × other type), and as many constraints.
+- A key whose second ILP would be kept (its incumbent reaches greedy's value) is flagged as load-dependent; for fold 0
+  of arm P its recompute is compared as well.
+- **Smoke test** on the synthetic atlas, on split_smoke's one-process records, with a 10 s limit. Greedy reproduced the
+  recorded panel and value at all 10 keys. Status, incumbent, dual bound and gap were captured at every key. The ILP
+  stopped on its time limit at every key and would have been kept at 2 of the 10 (incumbent above greedy's value),
+  which shows the seam on a small problem. An atlas with a panel key missing was refused, and a second run skipped
+  every key.
+
 ## What this will not show
 
 - **Still dissociated cells, not spatial data.**
