@@ -23,4 +23,8 @@ as a compute saving, contrast-only organizer.
     (H37) was too easy to separate methods. Include pile-up and calibration shift; cost-aware mode for trigger budgets.
 11. Robotics with stable cuts (from H35/H36): train on several robots/speeds as groups; real IMU terrain datasets.
 12. Stability selection: TESTED (H39, failed). Do not revisit in frequency-ranking form.
-13. Make the ILP deterministic (node/gap limit instead of wall-clock) and log solver status with each panel (seam from H41).
+13. Exact step (seam from H41; redefined 2026-12-08 after the local ILP report). At atlas size the 60 s ILP never
+    finished its root LP: no incumbent on fetal gut and mouse lung, a worse one on kidney (59-86% of greedy), at all
+    35 keys (benchmarks/atlas/ceil_ilp.log). It is inert there, and the LP bound carries the claim. So: switch the
+    exact step to a deterministic work limit, or skip it above a size threshold, and always report the LP-certified
+    ratio.

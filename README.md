@@ -66,5 +66,8 @@ a = cc.audit(lab_panel)    # existing panel: proven ratio, worst class pairs, be
 
 Evidence (see benchmarks/headtohead/RESULTS.md): beats markers, SpaPROS, SepSolve and scGeneFit on single-cell
 panels (held-out donors and fresh data). On low-dimensional dense tables (KEEL) it is top-tier, not best.
+Under brightness ceilings on three held-out-donor atlases (benchmarks/atlas/PREREG_2026-12-05_brightness_ceiling.md)
+it stayed ahead of SpaPROS, scGeneFit and the brightest allowed genes at 8 and 16 genes, with one exception: under
+the strict ceiling, SpaPROS led by 0.013 +/- 0.017 at 16 genes on fetal gut.
 Prior art: test cover, scGeneFit, G-PC, SepSolve. Distinct here: per-pair knife cuts, per-sample coverage with
 diminishing returns, exact small-budget ILP, certificate on that objective, audit mode.
