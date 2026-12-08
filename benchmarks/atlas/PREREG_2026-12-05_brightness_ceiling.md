@@ -437,6 +437,41 @@ Downloads:
   posing as a recomputed one refused, and a key computed beyond fold 0, arm P removed and named.
 - The label-order check still runs after every registered run.
 
+**Mouse lung's panels split across processes (7 December, about 9 pm; no accuracy read).**
+- Mouse lung's ten panels run on one process. Its second key, `mouse_lung|S|0`, has run almost 4 hours (every other
+  panel key of this run took 38 to 152 minutes), so the last panel would come about 8 to 9 am on 8 December, or later.
+  Offered a split across 2 or 3 processes overnight, the author chose it: "Split it overnight".
+- `ceil_panels.py` computes, in order, every key missing from its output file. [`ceil_split.py`](ceil_split.py) gives
+  each extra process its own file, holding a placeholder for every mouse lung key except the ones left to it, so the
+  unchanged script (`--out=`) computes exactly those:
+  - `ceil_panels_lung2.json`: `mouse_lung|S|2` and `mouse_lung|S|4`. It starts once the outside recompute check has
+    ended;
+  - `ceil_panels_lung3.json`: `mouse_lung|P|3`, `mouse_lung|S|3` and `mouse_lung|P|4`. It starts once the panel
+    recompute checks have ended (fetal gut's needs about 8 GB);
+  - the main process goes on in order (`P|1`, `S|1`, `P|2`, ...) until its time budget.
+
+  Each extra process also waits for at least 7 GB of free memory and for no new hardware error, and runs under the same
+  time budget, priority and hardware-error stop. At most 4 processes run at once.
+- **What does not change.** Every key is made by the same code, from the same data, with the same seeds, whichever
+  process makes it. The subsample makes a fresh generator from its seed at every call, the random panels use
+  `default_rng(0)` per key, and a fold's data are made the same way whichever of its arms is computed. The one
+  clock-dependent step is still the 60 s ILP at 8 genes: greedy was kept in all 26 frozen panels of this run so far,
+  and in the recompute of `mouse_lung|P|0`.
+- **Folding.** Once every process writing panels has ended, `ceil_split.py fold` copies the extra files' computed
+  records, never a placeholder, into `ceil_panels.json`. It runs before `ceil_merge.py`. If the main process also made
+  a key left to an extra file (it may reach one before its budget ends), the main file's record is kept, and the two are
+  compared as the recompute check is (panels and certificate); the comparison goes in the Outcome. It stops, writing
+  nothing, if a record is neither a placeholder nor complete, if two extra files made the same key, if the main file
+  holds a placeholder, or if a process writing panels is still running. The extra files and their logs are kept.
+- **Smoke test** on the synthetic atlas, with the real `ceil_panels.py` and the ILP switched off in the copy, so that
+  every panel is deterministic. One process made all 10 keys. Split across a main file (folds 0 and 1) and two extra
+  files, the folded records equalled the one-process records at all 10 keys, in every field but the timings. That
+  includes an S key made without its fold's P key in the same process, and a key made twice, compared and found
+  identical. Every refusal held: a key already made, a key already left to another file, an existing file, an unknown
+  key, an incomplete record, a placeholder in the main file, a key made in two extra files, a changed record with the
+  same `t_fold`, and a panel process still running (in this folder; nothing written).
+- **Expected:** mouse lung's last panel between about 2 and 6 am on 8 December, depending on how long its S keys take.
+
 ## What this will not show
 
 - **Still dissociated cells, not spatial data.**
