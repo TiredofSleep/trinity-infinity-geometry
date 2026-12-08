@@ -13,6 +13,10 @@
 6. Real radiation spectra (H28 was simulated); real MRI scans (H29/H30 were simulated).
 7. Spatial data with held-out sections (agreed with the local session; candidates: Moffitt 2018 MERFISH,
    He 2022 CosMx NSCLC, Zhang 2023 whole-brain MERFISH — verify panel size, donors, label source before registering).
+   Status 2026-12-08: draft preregistration benchmarks/spatial/PREREG_2026-12-08_spatial_heldout.md (held-out
+   animals, so every section of a test animal is held out; Zhang 2023 required, Moffitt 2018 optional, CosMx
+   excluded as form-gated and unlabelled). Scripts smoke-tested on synthetic files. Waiting on the author's yes to
+   the download.
 
 Do not revisit (killed): adaptive / soft-routing trees, pre-sort hybrids, classifier-stage boost, neuron-panel routers, CellCover hash keys for lookups,
 as a compute saving, contrast-only organizer.

@@ -54,9 +54,11 @@ As in the atlas tests (`../atlas/atlas_lib.py`), except where stated here.
   - cells with `high_quality_transfer` True; if that leaves under half of a mouse's annotated cells, all of its
     annotated cells are used instead;
   - counts from the raw h5ad (must be integers), all 1,122 genes, then `normalize_total(1e4)` and `log1p`.
+  - a drawn cell with no counts in any gene is dropped (and counted), since it cannot be normalized.
 - M:
   - label = `Cell_class` without "Ambiguous";
-  - the 155 panel genes without Fos and the blanks;
+  - the 155 panel genes without Fos and the blanks, and without any gene that is missing (empty) in a drawn cell;
+    the genes dropped this way are recorded;
   - the published values (counts per cell volume ×1000) go through `log1p` without further normalization.
 - **Drawn once, before anything else** (seed 20261208): at most 3,000 cells per type from each animal. Every later
   step uses only these cells. This keeps memory near the atlas tests.
@@ -67,19 +69,21 @@ As in the atlas tests (`../atlas/atlas_lib.py`), except where stated here.
 - M: `GroupKFold(5)` by `Animal_ID`.
 - A type is kept if it has ≥ 15 training cells (as before), and test cells are limited to kept types.
 
-**Candidates.** Every panel gene (Z 1,122, M 155): no HVG step and no brightness ceiling. Imaging panels are
+**Candidates.** Every panel gene (Z 1,122, M up to 155): no HVG step and no brightness ceiling. Imaging panels are
 already designed for imaging.
 
 **Methods.** All choose from the same candidates and the same selection subsample (≤ 500 cells per type, as before):
 - frozen CellCover, δ = 0.7, with the exact step off: `select(n, exact_up_to=0)`.
   - Under the ceiling run's ILP report, the 60 s ILP was inert at atlas size at 35 of 35 keys. Turning it off makes
     every panel deterministic (queue item 13).
-  - The LP certificate is computed at 8 and 16 genes, as before.
+  - The LP certificate is computed at 8 and 16 genes only. The ceiling run also computed it at 32, where no
+    prediction used it.
 - the others, as in the ceiling test:
   - hybrid;
   - markers;
   - top_mean (brightest genes by training mean);
-  - SpaPROS (documented defaults);
+  - SpaPROS (documented defaults). It chooses among genes flagged `highly_variable`, so every panel gene is
+    flagged, as every candidate was in the atlas tests;
   - scGeneFit 'centers' (labels as integer codes in sorted name order);
   - random (mean of 5).
 
@@ -116,7 +120,8 @@ already designed for imaging.
   - Reason: an imaging panel is already chosen to separate these types, so any sensible method does well.
   - Miss: ≥ +0.05 on any dataset.
 - **R7 (classifiers agree).** At 8 genes, frozen − SpaPROS has the same sign under LR, RF and kNN on each dataset.
-  - Miss: any classifier flips it.
+  - Miss: any classifier flips it, that is, one classifier gives a positive difference and another a negative one.
+    An exact zero flips nothing.
 
 **Recorded, with no prediction:**
 - hybrid, random and scgenefit_pw;
@@ -132,7 +137,35 @@ already designed for imaging.
 - The LP certificate is the slow step: about 29 minutes at 8 genes for a kidney fold (205,000 items). Z's selection
   subsample has up to about 560,000 items (34 types × 500 cells × 33 other types), so certificates may take 1–2 hours
   per size. They are computed at 8 and 16 only.
+- Memory: the certificate makes a dense copy of the cover matrix (items × genes, 8 bytes each), about 5 GB on Z, so
+  a panel process may peak near 10 GB. At most two panel processes run at once on this 32 GB PC.
+- SpaPROS took a median of 18 minutes per panel in the ceiling run (about 10,000 cells, 2,000 genes). Z has 9 runs.
 - Expected: about a day for Z, plus a few hours for M.
+
+## Scripts (written 8 December, before any data were fetched)
+
+- `spatial_lib.py`: the two loaders, the one-time draw, folds, kept types, the classifiers' draw. It reuses
+  `../atlas/atlas_lib.py` unchanged.
+- `spatial_panels.py`: frozen, hybrid, markers, top_mean, random; certificates.
+- `spatial_outside.py`: SpaPROS and scGeneFit through `../atlas/atlas_spapros_job.py` and `../atlas/scgenefit_job.py`,
+  unchanged, with the ceiling test's limits and retry rule.
+- `spatial_score.py`: LR, RF, kNN on the held-out animals; separators and brightness.
+- `spatial_summary.py`: the verdicts above, computed as written here.
+- A fold can run as its own process (`--folds=`, each with its own output file); the readers merge the files and stop
+  if one key differs between them.
+- Before any data, the scripts ran end to end on synthetic files in the real layout (`smoke_test.log`). Those files
+  had these traps:
+  - genes in another order than `gene.csv`;
+  - unannotated cells in the matrix;
+  - one mouse stored dense;
+  - one mouse under half `high_quality_transfer`;
+  - a class above the 3,000 cap;
+  - a class in only one mouse;
+  - for M, Fos, blanks, "Ambiguous" and genes missing in some animals.
+
+  No number from the smoke test is a result. It found one bug, fixed before any data were fetched: SpaPROS stopped
+  because the subsample had no `highly_variable` flag, which the atlas subsamples always carried. The scripts and the
+  synthetic generator are in `smoke/`.
 
 ## Needs the author's yes before anything runs
 
