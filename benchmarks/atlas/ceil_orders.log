@@ -1,0 +1,180 @@
+fetal_gut|P|0: pool 1995 genes, subsample 9201 cells
+fetal_gut|S|0: pool 1964 genes, subsample 9201 cells
+fetal_gut|U|0: pool 2000 genes, subsample 9201 cells
+fetal_gut|U|0|8|scgenefit_orders: ok; 6 s
+fetal_gut|U|0|16|scgenefit_orders: ok; 5 s
+fetal_gut|U|0|32|scgenefit_orders: ok; 5 s
+fetal_gut|P|0|8|scgenefit_orders: ok; 5 s
+fetal_gut|P|0|16|scgenefit_orders: ok; 5 s
+fetal_gut|P|0|32|scgenefit_orders: ok; 5 s
+fetal_gut|S|0|8|scgenefit_orders: ok; 5 s
+fetal_gut|S|0|16|scgenefit_orders: ok; 5 s
+fetal_gut|S|0|32|scgenefit_orders: ok; 5 s
+fetal_gut|P|1: pool 1996 genes, subsample 9248 cells
+fetal_gut|S|1: pool 1962 genes, subsample 9248 cells
+fetal_gut|U|1: pool 2000 genes, subsample 9248 cells
+fetal_gut|U|1|8|scgenefit_orders: ok; 5 s
+fetal_gut|U|1|16|scgenefit_orders: ok; 5 s
+fetal_gut|U|1|32|scgenefit_orders: ok; 5 s
+fetal_gut|P|1|8|scgenefit_orders: ok; 5 s
+fetal_gut|P|1|16|scgenefit_orders: ok; 5 s
+fetal_gut|P|1|32|scgenefit_orders: ok; 5 s
+fetal_gut|S|1|8|scgenefit_orders: ok; 5 s
+fetal_gut|S|1|16|scgenefit_orders: ok; 5 s
+fetal_gut|S|1|32|scgenefit_orders: ok; 5 s
+fetal_gut|P|2: pool 1994 genes, subsample 9283 cells
+fetal_gut|S|2: pool 1965 genes, subsample 9283 cells
+fetal_gut|U|2: pool 2000 genes, subsample 9283 cells
+fetal_gut|U|2|8|scgenefit_orders: ok; 5 s
+fetal_gut|U|2|16|scgenefit_orders: ok; 5 s
+fetal_gut|U|2|32|scgenefit_orders: ok; 5 s
+fetal_gut|P|2|8|scgenefit_orders: ok; 5 s
+fetal_gut|P|2|16|scgenefit_orders: ok; 5 s
+fetal_gut|P|2|32|scgenefit_orders: ok; 5 s
+fetal_gut|S|2|8|scgenefit_orders: ok; 5 s
+fetal_gut|S|2|16|scgenefit_orders: ok; 5 s
+fetal_gut|S|2|32|scgenefit_orders: ok; 5 s
+fetal_gut|P|3: pool 1994 genes, subsample 8800 cells
+fetal_gut|S|3: pool 1971 genes, subsample 8800 cells
+fetal_gut|U|3: pool 2000 genes, subsample 8800 cells
+fetal_gut|U|3|8|scgenefit_orders: ok; 6 s
+fetal_gut|U|3|16|scgenefit_orders: ok; 5 s
+fetal_gut|U|3|32|scgenefit_orders: ok; 5 s
+fetal_gut|P|3|8|scgenefit_orders: ok; 5 s
+fetal_gut|P|3|16|scgenefit_orders: ok; 5 s
+fetal_gut|P|3|32|scgenefit_orders: ok; 5 s
+fetal_gut|S|3|8|scgenefit_orders: ok; 5 s
+fetal_gut|S|3|16|scgenefit_orders: ok; 5 s
+fetal_gut|S|3|32|scgenefit_orders: ok; 5 s
+fetal_gut|P|4: pool 1995 genes, subsample 9424 cells
+fetal_gut|S|4: pool 1962 genes, subsample 9424 cells
+fetal_gut|U|4: pool 2000 genes, subsample 9424 cells
+fetal_gut|U|4|8|scgenefit_orders: ok; 5 s
+fetal_gut|U|4|16|scgenefit_orders: ok; 5 s
+fetal_gut|U|4|32|scgenefit_orders: ok; 5 s
+fetal_gut|P|4|8|scgenefit_orders: ok; 6 s
+fetal_gut|P|4|16|scgenefit_orders: ok; 5 s
+fetal_gut|P|4|32|scgenefit_orders: ok; 5 s
+fetal_gut|S|4|8|scgenefit_orders: ok; 5 s
+fetal_gut|S|4|16|scgenefit_orders: ok; 5 s
+fetal_gut|S|4|32|scgenefit_orders: ok; 5 s
+kidney|P|0: pool 1998 genes, subsample 7332 cells
+kidney|S|0: pool 1939 genes, subsample 7332 cells
+kidney|U|0: pool 2000 genes, subsample 7332 cells
+kidney|P|0|8|scgenefit_orders: ok; 6 s
+kidney|P|0|16|scgenefit_orders: ok; 5 s
+kidney|P|0|32|scgenefit_orders: ok; 5 s
+kidney|S|0|8|scgenefit_orders: ok; 5 s
+kidney|S|0|16|scgenefit_orders: ok; 5 s
+kidney|S|0|32|scgenefit_orders: ok; 5 s
+kidney|U|0|8|scgenefit_orders: ok; 6 s
+kidney|U|0|16|scgenefit_orders: ok; 5 s
+kidney|U|0|32|scgenefit_orders: ok; 5 s
+kidney|P|1: pool 1999 genes, subsample 7385 cells
+kidney|S|1: pool 1932 genes, subsample 7385 cells
+kidney|U|1: pool 2000 genes, subsample 7385 cells
+kidney|P|1|8|scgenefit_orders: ok; 5 s
+kidney|P|1|16|scgenefit_orders: ok; 6 s
+kidney|P|1|32|scgenefit_orders: ok; 5 s
+kidney|S|1|8|scgenefit_orders: ok; 5 s
+kidney|S|1|16|scgenefit_orders: ok; 5 s
+kidney|S|1|32|scgenefit_orders: ok; 5 s
+kidney|U|1|8|scgenefit_orders: ok; 6 s
+kidney|U|1|16|scgenefit_orders: ok; 6 s
+kidney|U|1|32|scgenefit_orders: ok; 5 s
+kidney|P|2: pool 1999 genes, subsample 6025 cells
+kidney|S|2: pool 1930 genes, subsample 6025 cells
+kidney|U|2: pool 2000 genes, subsample 6025 cells
+kidney|P|2|8|scgenefit_orders: ok; 6 s
+kidney|P|2|16|scgenefit_orders: ok; 6 s
+kidney|P|2|32|scgenefit_orders: ok; 6 s
+kidney|S|2|8|scgenefit_orders: ok; 5 s
+kidney|S|2|16|scgenefit_orders: ok; 5 s
+kidney|S|2|32|scgenefit_orders: ok; 5 s
+kidney|U|2|8|scgenefit_orders: ok; 6 s
+kidney|U|2|16|scgenefit_orders: ok; 5 s
+kidney|U|2|32|scgenefit_orders: ok; 5 s
+kidney|P|3: pool 1997 genes, subsample 7230 cells
+kidney|S|3: pool 1928 genes, subsample 7230 cells
+kidney|U|3: pool 2000 genes, subsample 7230 cells
+kidney|P|3|8|scgenefit_orders: ok; 5 s
+kidney|P|3|16|scgenefit_orders: ok; 5 s
+kidney|P|3|32|scgenefit_orders: ok; 5 s
+kidney|S|3|8|scgenefit_orders: ok; 5 s
+kidney|S|3|16|scgenefit_orders: ok; 5 s
+kidney|S|3|32|scgenefit_orders: ok; 5 s
+kidney|U|3|8|scgenefit_orders: ok; 5 s
+kidney|U|3|16|scgenefit_orders: ok; 5 s
+kidney|U|3|32|scgenefit_orders: ok; 5 s
+kidney|P|4: pool 2000 genes, subsample 7373 cells
+kidney|S|4: pool 1933 genes, subsample 7373 cells
+kidney|U|4: pool 2000 genes, subsample 7373 cells
+kidney|P|4|8|scgenefit_orders: ok; 5 s
+kidney|P|4|16|scgenefit_orders: ok; 5 s
+kidney|P|4|32|scgenefit_orders: ok; 5 s
+kidney|S|4|8|scgenefit_orders: ok; 5 s
+kidney|S|4|16|scgenefit_orders: ok; 5 s
+kidney|S|4|32|scgenefit_orders: ok; 5 s
+kidney|U|4|8|scgenefit_orders: ok; 5 s
+kidney|U|4|16|scgenefit_orders: ok; 5 s
+kidney|U|4|32|scgenefit_orders: ok; 5 s
+mouse_lung|P|0: pool 1990 genes, subsample 8208 cells
+mouse_lung|S|0: pool 1932 genes, subsample 8208 cells
+mouse_lung|U|0: pool 2000 genes, subsample 8208 cells
+mouse_lung|P|0|8|scgenefit_orders: ok; 5 s
+mouse_lung|P|0|16|scgenefit_orders: ok; 6 s
+mouse_lung|P|0|32|scgenefit_orders: ok; 5 s
+mouse_lung|S|0|8|scgenefit_orders: ok; 5 s
+mouse_lung|S|0|16|scgenefit_orders: ok; 6 s
+mouse_lung|S|0|32|scgenefit_orders: ok; 5 s
+mouse_lung|U|0|8|scgenefit_orders: ok; 5 s
+mouse_lung|U|0|16|scgenefit_orders: ok; 6 s
+mouse_lung|U|0|32|scgenefit_orders: ok; 5 s
+mouse_lung|P|1: pool 1990 genes, subsample 7852 cells
+mouse_lung|S|1: pool 1933 genes, subsample 7852 cells
+mouse_lung|U|1: pool 2000 genes, subsample 7852 cells
+mouse_lung|P|1|8|scgenefit_orders: ok; 5 s
+mouse_lung|P|1|16|scgenefit_orders: ok; 5 s
+mouse_lung|P|1|32|scgenefit_orders: ok; 5 s
+mouse_lung|S|1|8|scgenefit_orders: ok; 5 s
+mouse_lung|S|1|16|scgenefit_orders: ok; 5 s
+mouse_lung|S|1|32|scgenefit_orders: ok; 5 s
+mouse_lung|U|1|8|scgenefit_orders: ok; 5 s
+mouse_lung|U|1|16|scgenefit_orders: ok; 5 s
+mouse_lung|U|1|32|scgenefit_orders: ok; 5 s
+mouse_lung|P|2: pool 1989 genes, subsample 7973 cells
+mouse_lung|S|2: pool 1935 genes, subsample 7973 cells
+mouse_lung|U|2: pool 2000 genes, subsample 7973 cells
+mouse_lung|P|2|8|scgenefit_orders: ok; 5 s
+mouse_lung|P|2|16|scgenefit_orders: ok; 6 s
+mouse_lung|P|2|32|scgenefit_orders: ok; 5 s
+mouse_lung|S|2|8|scgenefit_orders: ok; 6 s
+mouse_lung|S|2|16|scgenefit_orders: ok; 5 s
+mouse_lung|S|2|32|scgenefit_orders: ok; 5 s
+mouse_lung|U|2|8|scgenefit_orders: ok; 6 s
+mouse_lung|U|2|16|scgenefit_orders: ok; 5 s
+mouse_lung|U|2|32|scgenefit_orders: ok; 5 s
+mouse_lung|P|3: pool 1989 genes, subsample 7880 cells
+mouse_lung|S|3: pool 1932 genes, subsample 7880 cells
+mouse_lung|U|3: pool 2000 genes, subsample 7880 cells
+mouse_lung|P|3|8|scgenefit_orders: ok; 6 s
+mouse_lung|P|3|16|scgenefit_orders: ok; 6 s
+mouse_lung|P|3|32|scgenefit_orders: ok; 5 s
+mouse_lung|S|3|8|scgenefit_orders: ok; 5 s
+mouse_lung|S|3|16|scgenefit_orders: ok; 6 s
+mouse_lung|S|3|32|scgenefit_orders: ok; 5 s
+mouse_lung|U|3|8|scgenefit_orders: ok; 5 s
+mouse_lung|U|3|16|scgenefit_orders: ok; 5 s
+mouse_lung|U|3|32|scgenefit_orders: ok; 6 s
+mouse_lung|P|4: pool 1992 genes, subsample 7997 cells
+mouse_lung|S|4: pool 1934 genes, subsample 7997 cells
+mouse_lung|U|4: pool 2000 genes, subsample 7997 cells
+mouse_lung|P|4|8|scgenefit_orders: ok; 6 s
+mouse_lung|P|4|16|scgenefit_orders: ok; 6 s
+mouse_lung|P|4|32|scgenefit_orders: ok; 6 s
+mouse_lung|S|4|8|scgenefit_orders: ok; 5 s
+mouse_lung|S|4|16|scgenefit_orders: ok; 5 s
+mouse_lung|S|4|32|scgenefit_orders: ok; 5 s
+mouse_lung|U|4|8|scgenefit_orders: ok; 5 s
+mouse_lung|U|4|16|scgenefit_orders: ok; 6 s
+mouse_lung|U|4|32|scgenefit_orders: ok; 5 s

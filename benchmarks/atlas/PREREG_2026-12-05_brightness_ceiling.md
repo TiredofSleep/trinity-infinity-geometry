@@ -531,3 +531,177 @@ Downloads:
   - no tuning of scGeneFit's epsilon, which its README calls the most important parameter;
   - no SpaPROS soft penalty.
 - **Three atlases.** Two of them have been looked at closely already; only atlas C is blind.
+
+## Outcome (8 December 2026)
+
+Run from 19:52 on 6 December to 02:18 on 8 December, after the faulty hour of 5 December (kept as evidence, not used);
+scoring and summary until 06:07. Every key was made: 35 panel keys (fetal gut 15, kidney 10, mouse lung 10), 105
+SpaPROS runs, 135 scGeneFit runs and 135 pairwise ones. No run failed, timed out or needed a second attempt. Logs:
+[`ceil_panels.log`](ceil_panels.log), [`ceil_panels_kidney.log`](ceil_panels_kidney.log),
+[`ceil_panels_lung2.log`](ceil_panels_lung2.log), [`ceil_panels_lung3.log`](ceil_panels_lung3.log),
+[`ceil_panels_lung4.log`](ceil_panels_lung4.log), [`ceil_outside.log`](ceil_outside.log),
+[`ceil_outside_lung.log`](ceil_outside_lung.log), [`ceil_panels_check.log`](ceil_panels_check.log),
+[`ceil_outside_check.log`](ceil_outside_check.log), [`ceil_orders.log`](ceil_orders.log), [`ceil_ilp.log`](ceil_ilp.log),
+[`integrity_check.log`](integrity_check.log), [`ceil_score_fetal_gut.log`](ceil_score_fetal_gut.log),
+[`ceil_score_kidney.log`](ceil_score_kidney.log), [`ceil_score_mouse_lung.log`](ceil_score_mouse_lung.log),
+[`ceil_summary.log`](ceil_summary.log). Folds are numbered 0–4, as in the logs.
+
+**Verdicts, as registered.** LR; frozen minus the other method; mean ± s.e. over the 5 held-out-donor folds.
+
+| | kidney, 8 | kidney, 16 | mouse lung, 8 | mouse lung, 16 | fetal gut, 8 | fetal gut, 16 | Verdict |
+|---|---|---|---|---|---|---|---|
+| A1 frozen ≥ markers, no ceiling | — | — | — | — | +0.182 ± 0.023 | +0.097 ± 0.014 | **HELD** |
+| A2 frozen ≥ SpaPROS, no ceiling | — | — | — | — | +0.147 ± 0.018 | +0.028 ± 0.019 | **HELD** |
+| P1 frozen ≥ SpaPROS | +0.131 ± 0.031 | +0.059 ± 0.017 | +0.146 ± 0.032 | +0.023 ± 0.047 | +0.152 ± 0.013 | +0.036 ± 0.014 | **HELD** |
+| P2 frozen ≥ top_mean | +0.180 ± 0.015 | +0.179 ± 0.015 | +0.049 ± 0.014 | +0.072 ± 0.024 | +0.206 ± 0.013 | +0.102 ± 0.022 | **HELD** |
+| P3 frozen ≥ scGeneFit | +0.098 ± 0.025 | +0.083 ± 0.008 | +0.099 ± 0.017 | +0.111 ± 0.030 | +0.141 ± 0.010 | +0.042 ± 0.012 | **HELD** |
+| S1 frozen ≥ SpaPROS | +0.088 ± 0.032 | +0.065 ± 0.023 | +0.146 ± 0.020 | +0.070 ± 0.018 | +0.052 ± 0.024 | −0.013 ± 0.017 | **MIXED** |
+| S2 frozen ≥ top_mean | +0.169 ± 0.017 | +0.165 ± 0.023 | +0.175 ± 0.009 | +0.132 ± 0.021 | +0.056 ± 0.034 | +0.051 ± 0.020 | **HELD** |
+| S3 frozen ≥ scGeneFit | +0.074 ± 0.044 | +0.132 ± 0.019 | +0.097 ± 0.011 | +0.139 ± 0.012 | +0.046 ± 0.010 | +0.004 ± 0.017 | **HELD** |
+
+- **S1, atlas by atlas** (as the rule asks for MIXED):
+  - HELD on kidney and on mouse lung.
+  - On fetal gut frozen leads at 8 genes. At 16, SpaPROS leads by 0.013 ± 0.017: on 2 of the 5 folds (by 0.075 on
+    fold 0, by 0.021 on fold 3), with frozen ahead by 0.003–0.022 on the other three.
+  - That is less than the 0.02 that would count toward KILLED, and it happens on one atlas.
+- **C2 (certificate): HELD.** Every frozen panel is proven ≥ 97.3% of optimal at 8 genes (lowest: mouse_lung|P|3 and
+  mouse_lung|S|1) and ≥ 98.3% at 16, on all 35 fold-arms. Greedy was kept in all 105 frozen panels, and in the 9 of the
+  recompute check.
+- **Product kill: not triggered.** C2 held, and SpaPROS beat both frozen and hybrid at every size on no atlas.
+- **R3 (rival, mine): MISSED.** I predicted that under ceiling S, frozen − SpaPROS at 8 genes would fall below +0.05 on
+  at least two atlases. It was +0.088 (kidney), +0.146 (mouse lung) and +0.052 (fetal gut).
+- **R4 (rival, mine): HELD.** Under ceiling S, frozen − top_mean at 8 genes grew: +0.169 against +0.152 without a
+  ceiling on kidney, and +0.175 against +0.067 on mouse lung.
+- **R5 (rival, mine): HELD.** Under ceiling P at 8 genes, frozen − SpaPROS is positive under LR, RF and kNN on every
+  atlas (+0.124 to +0.165).
+- **scGeneFit's label order** (recorded; the author's Option A).
+  - P3 and S3 also hold on each of the five other orders alone and on their mean, so the registered order and the mean
+    agree on both verdicts.
+  - The order matters within a cell. At S, kidney, 32 genes, frozen − scGeneFit is +0.065 to +0.249 over the five
+    orders and +0.269 with the registered one. At S, fetal gut, 16 genes, the registered order is the least favourable
+    to frozen (+0.004, against +0.007 to +0.085).
+  - Order 0 reproduced the registered panel at 135 of 135 keys.
+- **Wins of frozen** per (atlas, fold, size, classifier), 135 cells per arm, under P and then S:
+
+  | against | SpaPROS | top_mean | scGeneFit | hybrid |
+  |---|---|---|---|---|
+  | P | 114 | 132 | 132 | 83 |
+  | S | 109 | 128 | 124 | 75 |
+
+**Recorded.**
+- Balanced accuracy on the held-out donors under ceiling S, LR, mean over folds (arms U and P, RF and kNN in the summary
+  log):
+
+  | | frozen | hybrid | SpaPROS | scGeneFit | top_mean | markers | random |
+  |---|---|---|---|---|---|---|---|
+  | kidney, 8 | 0.353 | 0.351 | 0.265 | 0.279 | 0.184 | 0.226 | 0.062 |
+  | kidney, 16 | 0.545 | 0.532 | 0.481 | 0.414 | 0.381 | 0.421 | 0.092 |
+  | mouse lung, 8 | 0.431 | 0.415 | 0.285 | 0.334 | 0.256 | 0.250 | 0.134 |
+  | mouse lung, 16 | 0.619 | 0.564 | 0.550 | 0.481 | 0.488 | 0.416 | 0.220 |
+  | fetal gut, 8 | 0.385 | 0.416 | 0.333 | 0.339 | 0.329 | 0.324 | 0.135 |
+  | fetal gut, 16 | 0.554 | 0.604 | 0.567 | 0.550 | 0.502 | 0.533 | 0.215 |
+
+- What each ceiling removes, of the 2,000 HVGs per fold:
+
+  | ceiling | kidney | mouse lung | fetal gut |
+  |---|---|---|---|
+  | P | 0–3 (MALAT1 in 4 folds) | 8–11 | 4–6 (hemoglobins and MALAT1) |
+  | S | 61–72 | 65–68 | 29–38 |
+
+  On fetal gut, P changed none of the frozen or hybrid panels: all 15 equal arm U's.
+- At 8 genes under S (kidney, mouse lung, fetal gut):
+
+  | | raw counts per cell from the panel's genes | share of type pairs no panel gene separates |
+  |---|---|---|
+  | frozen | 16, 14, 27 | 0.09, 0.09, 0.10 |
+  | SpaPROS | 11, 7, 16 | 0.30, 0.29, 0.30 |
+  | scGeneFit | 14, 12, 45 | 0.19, 0.16, 0.16 |
+  | top_mean | 21, 23, 56 | 0.40, 0.31, 0.23 |
+- Panel keys took 38–152 minutes each; the exception was mouse_lung|S|0, at 4.6 hours. Peak memory was 4.8–10.4 GB.
+  SpaPROS runs took 18 minutes on average, scGeneFit's 4–7 s.
+
+**Checks.**
+- **Recompute check** (fold 0 of arm P on each atlas, made a second time):
+  - panels: identical at 3 of 3 keys, in every panel and in the certificate;
+  - SpaPROS and scGeneFit: identical at 27 of 27 runs.
+- **The faulty hour.** Its one finished panel key (fetal_gut|U|0) matches the clean run. Of its 19 outside runs, 16
+  match; the other 3 had failed then, so they can't be compared.
+- **Hardware errors.** Windows logged no corrected hardware error after the two of 5 December, and no result's window
+  contains one.
+- No panel has fewer genes than its size.
+- **The end, in the registered order:**
+  - fold: 5 records added; no key had been made twice, so none was compared;
+  - merge, strip and integrity check;
+  - scoring, as three processes, one per atlas, within the limit of four;
+  - summary.
+
+  Mouse lung's ILP report ran after the fold, beside scoring (four processes).
+
+**CellCover's exact step (the ILP report).** The 60 s ILP at 8 genes was solved again for all 35 keys. Greedy, run again,
+reproduced the recorded panel and value at every key. The solver stopped on its time limit at every key. No key's ILP
+reached greedy's value, so none would have been kept, and no panel is load-dependent.
+
+| | keys | what the 60 s ILP returned | its genes' cover value, against greedy's | the call returned after |
+|---|---|---|---|---|
+| fetal gut | 15 | no incumbent, no bound | — | 100–173 s |
+| kidney | 10 | a worse incumbent | 59–86% | 62–63 s |
+| mouse lung | 10 | no incumbent, no bound | — | 107–177 s |
+
+- **Kidney's bound.** HiGHS explored 0 nodes. Its dual bound (1121–1210) is 8–20% above the LP certificate's bound, so it
+  is weaker than the bound the certificate already uses.
+- **The gap is meaningless here.** HiGHS's reported gap (692 to 27,804) is relative to its own objective for the
+  incumbent (0.04 to 1.74), not to the cover value of the incumbent's genes (557 to 928). It says nothing about the
+  panel.
+- **So at this size the exact step is inert on all three atlases.** It never finds a panel as good as greedy's, and on
+  two atlases no panel at all. What carries the proof claim is the LP certificate: 97.3–99.6% at 8, 16 and 32 genes.
+
+**A fifth process (found 8 December, 02:19).**
+- **How it started.** At 22:25 on 7 December, the first launcher for lung3 was stopped so that lung3 could start at once
+  (the 22:27 note above). It was still waiting for the recompute checks. The stop ended its wrapper but not the script's
+  own bash process. When the checks ended, at 23:32, that script started a second
+  `ceil_panels.py --out=ceil_panels_lung3.json mouse_lung`, with the same arguments as the lung3 run already going.
+- **What it broke.**
+  - Two processes wrote `ceil_panels_lung3.json`.
+  - Five runs of this test were going, one over the limit of four: 23:32–00:59, 01:06–01:20 and 01:21–01:55.
+  - The slot counters missed it. They counted runs by distinct arguments, and the two lung3 runs had the same ones.
+    That is also why lung4, the label-order check and the ILP report each started.
+- **How it was found and stopped.** At 02:19, from a garbled line in lung3's output and the doubled `mouse_lung|P|3`
+  line in [`ceil_panels_lung3.log`](ceil_panels_lung3.log). The script's bash was stopped first, then its run. The main
+  process, by then making `mouse_lung|S|2` a second time, was stopped too, before it saved anything.
+- **Effect on the results: none found.**
+  - The second run made `mouse_lung|P|3` again. Its log line equals the first in every field but the time: pool 1989,
+    28 types, proven ≥ 97.3%, 16: 98.8%.
+  - It saved at about 01:04, over the first record. lung3's own save at 01:55 put back its `P|3`, along with `S|3`.
+  - Both folded records carry lung3's fold time (22:27:06) and its timings, so each key was made by one process. The
+    second run's full record was overwritten, so it could not be compared.
+  - Panels are deterministic apart from the 60 s ILP, which never returned anything on mouse lung (above). No hardware
+    error was logged.
+- **For later runs:** after stopping a launcher, check by process ID that its script and children are gone, and count
+  runs by process, not by arguments.
+
+**Honest reading.**
+- **Atlas C, the blind one, replicated 4 December.** Frozen beat markers and SpaPROS at 8 and 16 genes without a
+  ceiling (A1, A2), though only by +0.028 ± 0.019 against SpaPROS at 16.
+- **Ceiling P, SpaPROS's own limit, barely binds on these atlases:** at most 11 of 2,000 HVGs, and on fetal gut no
+  frozen panel changed. So P1–P3 mostly repeat the no-ceiling comparison, against baselines re-run under the limit. The
+  informative arm is S.
+- **Under S, frozen loses 0.06–0.12 at 8 genes, and its lead over SpaPROS shrinks unevenly:**
+
+  | | frozen − SpaPROS at 8 genes, no ceiling → S | lead kept |
+  |---|---|---|
+  | mouse lung | +0.148 → +0.146 | all |
+  | kidney | +0.151 → +0.088 | about 60% |
+  | fetal gut | +0.147 → +0.052 | about a third |
+
+  At 16 genes on fetal gut none of the lead is left. So brightness carries part of the margin on two atlases, though
+  not enough of it for R3.
+- **R4: the brightest allowed genes fall further behind.** On kidney and mouse lung they fall further behind frozen
+  under S. Fetal gut, which R4 did not cover, goes the other way: frozen − top_mean at 8 genes is +0.225 without a
+  ceiling and +0.056 under S.
+- **Where frozen slips, the hybrid holds.** The hybrid is also orthojump (knife-edge pair cover, then markers). Under S
+  on fetal gut it beats frozen on 5 of 5 folds at 8 and at 16 genes (by 0.031 ± 0.008 and 0.050 ± 0.014), and beats
+  SpaPROS by +0.083 and +0.037.
+- **Brightness within a ceiling.** Frozen still uses brighter genes than SpaPROS, but top_mean's are brighter still and
+  score far lower. The ceiling caps single genes, not a panel's total brightness.
+- **What the certificate covers.** It bounds the cover objective, not accuracy, and at this size the exact step adds
+  nothing to it.
