@@ -74,3 +74,40 @@ have <= 10 types; the >= 15-type atlas test (and CK-tree's real test) still need
 ## Library
 orthojump.CellCover (v0.2.0): select(n) returns the panel, coverage, value, and LP bound ("proven >= X% of optimal").
 Reproduces the benchmark panels exactly (libcheck.py). tests/test_cellcover.py: 4 tests; suite 12/12 pass.
+
+## Prior work (checked 2026-12-04)
+Pair-separating selection is established: the classic test-cover problem; scGeneFit (Nat Commun 2021, LP);
+G-PC (ILP set cover per cell type); SepSolve (Genome Res 2025, LP of c-separation). Our distinct pieces: per-pair
+knife cuts, per-sample coverage with diminishing returns ("converge, then tighten"), exact small-budget ILP, and an
+LP certificate on that accuracy-aligned objective. Claims must be "beats them", not "first to optimize".
+
+## H10: vs SepSolve (HiGHS port, default and tuned via its own optimize_c) and scGeneFit — PASS
+Same 4 gene dataset groups, 8 and 16 genes. CellCover >= both in 8/8 groups (LR).
+Overall wins: vs SepSolve-tuned 39/64 (+0.018), SepSolve default 49/64 (+0.094), scGeneFit 59/64 (+0.121), markers 54/64 (+0.053).
+Note: SepSolve's LP is degenerate at default c (many zero-violation optima); its Gurobi run could land on a different vertex.
+
+## H11: many-class tabular (KEEL: letter, satimage, texture, segment, penbased, vowel) — FAIL
+CellCover beats ANOVA, mRMR, MI on 5/6; but only 3/6 vs RF importance and 3/6 vs SepSolve-tuned. Kill not triggered.
+Bug found during this test: select(n) could return < n picks when the ILP saturated (few candidate features).
+Fixed (pad with geometric continuation), regression test added (13/13 pass). Fix changed only vowel (0.656 -> 0.686);
+verdict unchanged. Gene results unaffected (all 90 saved panels full size).
+Reading: the edge is on high-dimensional, sparse, many-candidate data (genes); on 13-36 dense features it is top-tier, not best.
+
+## Delta sensitivity (greedy, LR)
+delta 0.5 clearly worse (up to -0.11 at 8 genes); 0.7 vs 0.8 close, 0.8 slightly better at 8 genes. The a priori 0.7
+was not the best value; production should choose delta by inner CV on the reference.
+
+## SpaPROS on all 5 fresh folds (completed 2026-12-05) — CORRECTS the 2-fold figure above
+LR: muscle 8 0.801 vs 0.792; muscle 16 0.888 vs 0.876; pbmc68k 8 0.677 vs 0.677; pbmc68k 16 0.713 vs 0.647.
+Frozen CellCover vs SpaPROS: 29/40 wins, mean +0.021 (the 2-fold 15/16, +0.045 was optimistic).
+
+## Audit mode (orthojump.CellCover.audit)
+Pancreas human1, 16 genes: markers proven 97.3% of best, SpaPROS 97.8%, CellCover 99.6%. Suggested swaps are
+biologically sensible (SpaPROS weak on endothelial vs stellate -> add PLVAP; markers weak on stellate subtypes -> add PDGFRB).
+Tests: 14/14 pass.
+
+## Bottom line (2026-12-05)
+- Single-cell panels: consistent, modest edge over the best published methods (SpaPROS +0.021, SepSolve-tuned +0.018,
+  markers +0.053-0.072), larger at tight budgets; every panel ships with a proven optimality ratio and an audit.
+- Generic low-dimensional tables: top tier, not best (H11 failed).
+- Open: >= 15-type atlas with held-out donors; delta by inner CV; SpaPROS/SepSolve tuned beyond defaults.

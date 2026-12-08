@@ -44,7 +44,7 @@ class CellCoverResult:
 
 
 class CellCover:
-    def __init__(self, X, y, names=None, delta: float = 0.7, n_cuts: int = 32):
+    def __init__(self, X, y, names=None, delta: float = 0.7, n_cuts: int = 32, groups=None, min_group_cells: int = 5):
         X = np.asarray(X.toarray() if sps.issparse(X) else X, dtype=np.float32)
         y = np.asarray(y).astype(str)
         self.names = list(names) if names is not None else list(range(X.shape[1]))
@@ -53,6 +53,17 @@ class CellCover:
         idx = [np.where(y == c)[0] for c in self.classes]
         G = X.shape[1]
         above = [(X[ix][:, None, :] > grid[None]).mean(0) for ix in idx]
+        # v0.3 stable cuts: per-group class profiles (a cut must stay sharp inside every qualifying group)
+        gprof = []
+        if groups is not None:
+            groups = np.asarray(groups)
+            for g in np.unique(groups):
+                prof = {}
+                for ci, c in enumerate(self.classes):
+                    m = (groups == g) & (y == c)
+                    if m.sum() >= min_group_cells:
+                        prof[ci] = (X[m][:, None, :] > grid[None]).mean(0)
+                gprof.append(prof)
         cols, wts, self.sharp = [], [], {}
         for a in range(len(self.classes)):
             xa = X[idx[a]]
@@ -65,6 +76,12 @@ class CellCover:
                 cut = grid[k, np.arange(G)]
                 D = np.abs(diff).max(0)
                 ok = D >= min(delta, D.max())          # floor: the bluntest pair keeps its best cuts
+                for prof in gprof:                      # v0.3: same cut must also be sharp within each group
+                    if a in prof and b in prof:
+                        gd = np.abs(prof[a] - prof[b])[k, np.arange(G)]
+                        ok_g = ok & (gd >= delta)
+                        if ok_g.any():
+                            ok = ok_g
                 self.sharp[(self.classes[a], self.classes[b])] = D
                 cols.append(np.where(up[None], xa > cut[None], xa <= cut[None]) & ok[None])
                 wts.append(np.full(len(idx[a]), 1.0 / len(idx[a])))
@@ -81,19 +98,46 @@ class CellCover:
         return CellCoverResult([self.names[i] for i in idx], self._value(idx), 1.5 * float(self.w.sum()),
                                float((self.w * (cnt >= 1)).sum() / self.w.sum()), bound, method)
 
-    def greedy(self, n: int, conv_frac: float = 0.01) -> list[int]:
+    def greedy(self, n: int, conv_frac: float = 0.01, fixed=None, second: float = 0.5, prior=None) -> list[int]:
+        """n = total panel size; fixed = indices that are already on the panel (add-on mode)."""
         Cf = self.C.astype(np.float32)
-        cnt = np.zeros(self.C.shape[1]); ch: list[int] = []; geo = False; W = self.w.sum()
-        for _ in range(min(n, self.C.shape[0])):
+        ch: list[int] = [int(i) for i in (fixed or [])]
+        cnt = self.C[ch].sum(0).astype(float) if ch else np.zeros(self.C.shape[1]); geo = False; W = self.w.sum()
+        boost = np.ones(self.C.shape[0]) if prior is None else np.asarray(prior, float)
+        for _ in range(max(0, min(n, self.C.shape[0]) - len(ch))):
             if not geo:
-                gain = Cf @ (self.w * np.where(cnt == 0, 1.0, np.where(cnt == 1, 0.5, 0.0))).astype(np.float32)
-                gain[ch] = -1
+                gain = Cf @ (self.w * np.where(cnt == 0, 1.0, np.where(cnt == 1, second, 0.0))).astype(np.float32)
+                gain = gain * boost; gain[ch] = -1
                 if gain.max() < conv_frac * W:
                     geo = True
             if geo:
-                gain = Cf @ (self.w * 0.5 ** cnt).astype(np.float32)
+                gain = (Cf @ (self.w * 0.5 ** cnt).astype(np.float32)) * boost
                 gain[ch] = -1
             g = int(gain.argmax()); ch.append(g); cnt += self.C[g]
+        return ch
+
+    def _continue(self, start: list[int], n: int) -> list[int]:
+        """Extend a partial panel to n picks with geometric gains (each extra correct cut halves the cloud)."""
+        Cf = self.C.astype(np.float32); ch = list(start)
+        cnt = self.C[ch].sum(0).astype(float) if ch else np.zeros(self.C.shape[1])
+        while len(ch) < min(n, self.C.shape[0]):
+            gain = Cf @ (self.w * 0.5 ** cnt).astype(np.float32); gain[ch] = -1
+            g = int(gain.argmax()); ch.append(g); cnt += self.C[g]
+        return ch
+
+    def greedy_cost(self, cost, budget: float, conv_frac: float = 0.01) -> list[int]:
+        """Cost-aware selection: greedy by gain per unit cost while the budget lasts (phase 1, then halving)."""
+        cost = np.asarray(cost, float); Cf = self.C.astype(np.float32)
+        cnt = np.zeros(self.C.shape[1]); ch: list[int] = []; spent = 0.0; geo = False; W = self.w.sum()
+        while True:
+            afford = np.where((cost <= budget - spent + 1e-9))[0]; afford = np.setdiff1d(afford, ch)
+            if len(afford) == 0: break
+            if not geo:
+                gain = Cf[afford] @ (self.w * np.where(cnt == 0, 1.0, np.where(cnt == 1, 0.5, 0.0))).astype(np.float32)
+                if gain.max() < conv_frac * W: geo = True
+            if geo:
+                gain = Cf[afford] @ (self.w * 0.5 ** cnt).astype(np.float32)
+            g = int(afford[np.argmax(gain / cost[afford])]); ch.append(g); cnt += self.C[g]; spent += cost[g]
         return ch
 
     def _lp(self, n: int, integral: bool, time_limit: float):
@@ -110,11 +154,46 @@ class CellCover:
                  integrality=np.concatenate([np.ones(G), np.zeros(2 * I)]), options={"time_limit": time_limit})
         return (None, None) if m.x is None else (-m.fun, [int(g) for g in np.where(m.x[:G] > 0.5)[0]][:n])
 
+    def audit(self, panel, top_swaps: int = 5, worst_pairs: int = 5) -> dict:
+        """Score an existing panel: proven distance from the best panel of the same size, the class pairs it
+        sorts worst, and the single swaps (drop one, add one) that raise the objective most."""
+        pos = {nm: i for i, nm in enumerate(self.names)}
+        idx = [pos[p] for p in panel if p in pos]
+        missing = [p for p in panel if p not in pos]
+        n = len(idx); val = self._value(idx); bound = self._lp(n, False, 0)[0] if n else None
+        cnt = self.C[idx].sum(0) if idx else np.zeros(self.C.shape[1])
+        # per ordered class pair: weighted share of samples with >= 1 correct cut
+        pairs, start = [], 0
+        for a in self.classes:
+            for b in self.classes:
+                if a == b:
+                    continue
+                k = int(round(1.0 / self.w[start])) if self.w[start] > 0 else 0
+                seg = slice(start, start + k); pairs.append(((a, b), float((cnt[seg] >= 1).mean()))); start += k
+        pairs.sort(key=lambda t: t[1])
+        swaps = []
+        if idx:
+            Cf = self.C.astype(np.float32); out = np.setdiff1d(np.arange(self.C.shape[0]), idx)
+            for j, g in enumerate(idx):
+                rest = idx[:j] + idx[j + 1:]; c0 = self.C[rest].sum(0) if rest else np.zeros(self.C.shape[1])
+                mult = self.w * np.where(c0 == 0, 1.0, np.where(c0 == 1, 0.5, 0.0))
+                gain = Cf[out] @ mult.astype(np.float32); best = int(gain.argmax())
+                new_val = float((self.w * ((c0 >= 1) + 0.5 * (c0 >= 2))).sum() + gain[best])
+                if new_val > val + 1e-9:
+                    swaps.append(dict(drop=self.names[g], add=self.names[int(out[best])], gain=new_val - val))
+            swaps.sort(key=lambda s: -s["gain"])
+        return dict(size=n, value=val, bound=bound, ratio=(val / bound) if bound else None,
+                    coverage=float((self.w * (cnt >= 1)).sum() / self.w.sum()), worst_pairs=pairs[:worst_pairs],
+                    swaps=swaps[:top_swaps], not_in_reference=missing)
+
     def select(self, n: int, exact_up_to: int = 8, certify: bool = True, time_limit: float = 60.0) -> CellCoverResult:
         idx, method = self.greedy(n), "greedy"
         if n <= exact_up_to:
             _, ex = self._lp(n, True, time_limit)
             if ex is not None and self._value(ex) >= self._value(idx):
-                idx, method = ex, "exact-ILP"
+                # the ILP may stop early when extra picks add no phase-1 value: fill the budget
+                # with the greedy continuation (phase 2 keeps stacking evidence)
+                ex = ex + [g for g in self._continue(ex, n) if g not in ex]
+                idx, method = ex[:n], "exact-ILP"
         bound = self._lp(n, False, 0)[0] if certify else None
         return self._result(idx, method, bound)

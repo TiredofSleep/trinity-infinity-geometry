@@ -53,3 +53,18 @@ First benchmark: gene panels for single-cell / spatial transcriptomics on PBMC3k
 - Counting works on groups, never by listing pairs, so 100k states are fine for `greedy`.
 - `greedy` is the standard set-cover greedy; it is near-optimal in practice but not guaranteed minimal. Use `exact` when the candidate list is small.
 - Tests: `python3 tests/test_core.py` (counts are checked against brute force on random problems).
+
+## CellCover (v0.2.x): panels that sort individual samples, with proof
+
+```python
+from orthojump import CellCover
+cc = CellCover(X_reference, labels, names=gene_names)   # delta=0.7 default; choose by inner CV in production
+r = cc.select(16)          # panel + "proven >= X% of optimal" (LP bound over all candidates)
+print(r.report())
+a = cc.audit(lab_panel)    # existing panel: proven ratio, worst class pairs, best single swaps
+```
+
+Evidence (see benchmarks/headtohead/RESULTS.md): beats markers, SpaPROS, SepSolve and scGeneFit on single-cell
+panels (held-out donors and fresh data). On low-dimensional dense tables (KEEL) it is top-tier, not best.
+Prior art: test cover, scGeneFit, G-PC, SepSolve. Distinct here: per-pair knife cuts, per-sample coverage with
+diminishing returns, exact small-budget ILP, certificate on that objective, audit mode.

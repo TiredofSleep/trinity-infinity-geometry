@@ -1,0 +1,1 @@
+{"data": "human", "introduced": ["acinar", "delta", "activated_stellate", "gamma"], "intro": {"alpha": 0, "beta": 0, "ductal": 0, "acinar": 1, "delta": 3, "activated_stellate": 5, "gamma": 7}, "v3": {"acinar": 1, "activated_stellate": 1}, "leiden": {"acinar": 0, "delta": 0, "activated_stellate": 0, "gamma": 0}, "v3_within3": 0.5, "v3_ever": 0.5, "leiden_within3": 1.0}

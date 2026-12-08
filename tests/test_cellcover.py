@@ -27,3 +27,30 @@ def test_exact_never_worse_than_greedy():
 def test_greedy_keeps_adding_after_convergence():
     X, y = toy(3); cc = CellCover(X, y)
     assert len(set(cc.greedy(12))) == 12
+
+def test_select_always_fills_budget():
+    # few informative features: the exact solver saturates early; select must still return n picks
+    rng = np.random.default_rng(4); y = np.repeat(["a", "b", "c", "d"], 40)
+    X = rng.integers(0, 3, (160, 10)).astype(np.float32); X[:, 0] = np.repeat([0, 1, 2, 3], 40)
+    cc = CellCover(X, y)
+    for n in (2, 5, 8):
+        assert len(cc.select(n).chosen) == n
+
+def test_audit_flags_weak_panel_and_suggests_markers():
+    X, y = toy(5); cc = CellCover(X, y)
+    weak = cc.audit([10, 11, 12])
+    good = cc.audit([0, 1, 2])
+    assert weak["ratio"] < good["ratio"] and good["ratio"] > 0.99
+    assert weak["swaps"] and weak["swaps"][0]["add"] in (0, 1, 2)
+    assert good["swaps"] == []
+
+def test_addon_keeps_base_and_fills_gaps():
+    X, y = toy(6); cc = CellCover(X, y)
+    ch = cc.greedy(4, fixed=[10, 11])
+    assert ch[:2] == [10, 11] and len(ch) == 4 and len(set(ch) & {0, 1, 2}) == 2
+
+def test_cost_aware_respects_budget_and_prefers_cheap():
+    X, y = toy(7); cc = CellCover(X, y)
+    cost = np.ones(X.shape[1]); cost[0] = 10.0                   # marker 0 too expensive
+    ch = cc.greedy_cost(cost, budget=3.0)
+    assert cost[ch].sum() <= 3.0 and 0 not in ch and {1, 2} <= set(ch)
