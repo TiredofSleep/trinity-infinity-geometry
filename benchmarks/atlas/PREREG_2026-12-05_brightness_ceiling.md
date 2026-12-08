@@ -471,6 +471,14 @@ Downloads:
   key, an incomplete record, a placeholder in the main file, a key made in two extra files, a changed record with the
   same `t_fold`, and a panel process still running (in this folder; nothing written).
 - **Expected:** mouse lung's last panel between about 2 and 6 am on 8 December, depending on how long its S keys take.
+- **Changed before lung3 started (7 December, 22:27; no accuracy read).** The author closed a game that held about
+  6 GB, leaving 13 GB free. `ceil_panels_lung3.json`, which no process had opened, was seeded again with
+  `mouse_lung|P|3` and `mouse_lung|S|3` only, and started at once (four processes: the main one, lung2, fetal gut's
+  recompute check and lung3). `mouse_lung|P|4` went to a new `ceil_panels_lung4.json`, which starts once fewer than 4
+  panel processes run (when lung2 or the fetal gut check ends), with the same memory and hardware-error waits. Still at
+  most 4 processes; nothing else changes. If, once every key is made, the main process is making a key already made
+  elsewhere, it is stopped there (nothing it has saved is lost), so that the fold need not wait for a duplicate.
+  Now expected: the last panel about 1 to 3 am, if keys take 1 to 1.5 hours as most have.
 
 **CellCover's exact step, reported for every panel (7 December, about 10 pm; a reporting addition; no accuracy read).**
 - The claude.ai session found a reproducibility seam: CellCover's ILP stops on a 60 s wall-clock limit, so under CPU load
