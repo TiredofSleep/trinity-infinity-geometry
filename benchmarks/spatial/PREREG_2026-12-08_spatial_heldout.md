@@ -1,8 +1,10 @@
-# Preregistration DRAFT (8 December 2026): gene panels on imaging spatial data, held-out animals
+# Preregistration (8 December 2026): gene panels on imaging spatial data, held-out animals
 
-**Status: DRAFT, not registered.** Nothing is downloaded and no data are read. This file becomes the registration
-when the author says yes to the downloads. That yes, with its date, is written here before any file is fetched.
-Until then any part can change.
+**Status: REGISTERED on 8 December 2026.** The author said yes to the Zhuang download that day, in these words:
+"yes, download zhuang and start the run". This was written and committed before any file was fetched.
+- M (Moffitt) was not downloaded. It joins the test only if its file arrives before any Z accuracy is computed;
+  otherwise every verdict is read on Z alone, as stated below.
+- Any later change is an amendment: dated, explained here, and made before any accuracy is read.
 
 ## Why this test
 
@@ -168,6 +170,8 @@ already designed for imaging.
   synthetic generator are in `smoke/`.
 
 ## Needs the author's yes before anything runs
+
+Given for Z on 8 December 2026 (see Status). M: not given.
 
 - **Z:** download the 9 files listed in `CANDIDATES_2026-12-08.md` from the Allen bucket (4.22 GB) into
   `~/orthojump_data/spatial/zhuang/`.
