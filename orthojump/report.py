@@ -69,12 +69,12 @@ def analyze(X, y, names, n=8, panel=None, groups=None, n_flag=5):
     blocks = _blocks(cc, y)
     out = dict(n_cells=int(len(y)), n_candidates=len(names), classes=cc.classes, budget=n,
                counts={c: int((y == c).sum()) for c in cc.classes},
-               cellcover=dict(genes=res.chosen, method=res.method, coverage=res.coverage, ratio=res.ratio,
+               cellcover=dict(genes=res.chosen, method=res.method, coverage=res.coverage, ratio=res.ratio, notes=list(res.notes),
                               **_panel_view(cc, X, y, [pos[g] for g in res.chosen], blocks, n_flag)))
     if panel:
         known = [g for g in panel if g in pos]
         a = cc.audit(known)
-        out["user"] = dict(genes=known, missing=[g for g in panel if g not in pos], coverage=a["coverage"], ratio=a["ratio"],
+        out["user"] = dict(genes=known, missing=[g for g in panel if g not in pos], coverage=a["coverage"], ratio=a["ratio"], notes=a.get("notes", []),
                            swaps=a["swaps"], **_panel_view(cc, X, y, [pos[g] for g in known], blocks, n_flag))
     return out
 
@@ -136,6 +136,7 @@ def render_html(r, title="Panel design report", dataset=""):
              "</div>",
              "<h2>Recommended panel</h2><div class='genes'>" + "".join(f"<span class='chip'>{html.escape(g)}</span>" for g in cc["genes"]) + "</div>",
              f"<p class='note'>Chosen by CellCover ({html.escape(cc['method'])}). The certificate bounds how much better any panel of this size could do on the coverage objective.</p>",
+             "".join(f"<p class='note warn'>{html.escape(t[:1].upper() + t[1:])}.</p>" for t in cc.get("notes", [])),
              "<h2>Blind spots and fixes</h2><p class='note'>The class pairs this panel confuses most on the reference, and the single measurement that adds the missing sharp cut.</p>",
              _flag_table(cc),
              "<h2>Where the panel confuses classes</h2><p class='note'>Row = true class, column = called class; darker orange = more confusion. Hover a square for the rate.</p>",

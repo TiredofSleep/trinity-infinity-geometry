@@ -12,7 +12,10 @@ Convergence ("converge, then tighten"):
 Small budgets are polished by an exact integer program on the phase-1 objective.
 
 Certificate: the LP relaxation bounds the best phase-1 value any panel of that size can reach, over all
-candidate measurements. value / bound is a proven optimality ratio.
+candidate measurements. value / bound is a proven optimality ratio. By default (certify="auto") it is skipped above
+MAX_CERT_ITEMS items, and the result says so: the exact LP took 29 min at 205k items and 1.5-3.3 h at about 540k, and a
+fast Lagrangian bound missed its registered check (benchmarks/atlas/PREREG_2026-12-10_lagrangian_bound.md).
+certify=True computes it at any size.
 """
 from __future__ import annotations
 
@@ -41,6 +44,14 @@ class CellCoverResult:
         if self.bound is not None:
             s += f"; LP bound {self.bound:.2f} -> proven >= {100 * self.ratio:.1f}% of optimal"
         return s
+
+
+MAX_CERT_ITEMS = 250_000
+
+
+def _skip_note(items: int) -> str:
+    return (f"certificate skipped: {items:,} items > {MAX_CERT_ITEMS:,}, where the exact LP takes about half an hour "
+            f"to hours; pass certify=True to compute it anyway")
 
 
 class CellCover:
@@ -154,13 +165,17 @@ class CellCover:
                  integrality=np.concatenate([np.ones(G), np.zeros(2 * I)]), options={"time_limit": time_limit})
         return (None, None) if m.x is None else (-m.fun, [int(g) for g in np.where(m.x[:G] > 0.5)[0]][:n])
 
-    def audit(self, panel, top_swaps: int = 5, worst_pairs: int = 5) -> dict:
+    def _certify(self, certify) -> bool:
+        """certify = True / False, or "auto": only up to MAX_CERT_ITEMS items."""
+        return bool(certify) if certify != "auto" else self.C.shape[1] <= MAX_CERT_ITEMS
+
+    def audit(self, panel, top_swaps: int = 5, worst_pairs: int = 5, certify="auto") -> dict:
         """Score an existing panel: proven distance from the best panel of the same size, the class pairs it
         sorts worst, and the single swaps (drop one, add one) that raise the objective most."""
         pos = {nm: i for i, nm in enumerate(self.names)}
         idx = [pos[p] for p in panel if p in pos]
         missing = [p for p in panel if p not in pos]
-        n = len(idx); val = self._value(idx); bound = self._lp(n, False, 0)[0] if n else None
+        n = len(idx); val = self._value(idx); bound = self._lp(n, False, 0)[0] if n and self._certify(certify) else None
         cnt = self.C[idx].sum(0) if idx else np.zeros(self.C.shape[1])
         # per ordered class pair: weighted share of samples with >= 1 correct cut
         pairs, start = [], 0
@@ -184,9 +199,10 @@ class CellCover:
             swaps.sort(key=lambda s: -s["gain"])
         return dict(size=n, value=val, bound=bound, ratio=(val / bound) if bound else None,
                     coverage=float((self.w * (cnt >= 1)).sum() / self.w.sum()), worst_pairs=pairs[:worst_pairs],
-                    swaps=swaps[:top_swaps], not_in_reference=missing)
+                    swaps=swaps[:top_swaps], not_in_reference=missing,
+                    notes=[_skip_note(self.C.shape[1])] if n and certify == "auto" and not self._certify(certify) else [])
 
-    def select(self, n: int, exact_up_to: int = 8, certify: bool = True, time_limit: float = 60.0) -> CellCoverResult:
+    def select(self, n: int, exact_up_to: int = 8, certify="auto", time_limit: float = 60.0) -> CellCoverResult:
         idx, method = self.greedy(n), "greedy"
         if n <= exact_up_to:
             _, ex = self._lp(n, True, time_limit)
@@ -195,5 +211,8 @@ class CellCover:
                 # with the greedy continuation (phase 2 keeps stacking evidence)
                 ex = ex + [g for g in self._continue(ex, n) if g not in ex]
                 idx, method = ex[:n], "exact-ILP"
-        bound = self._lp(n, False, 0)[0] if certify else None
-        return self._result(idx, method, bound)
+        do = self._certify(certify)
+        res = self._result(idx, method, self._lp(n, False, 0)[0] if do else None)
+        if certify == "auto" and not do:
+            res.notes.append(_skip_note(self.C.shape[1]))
+        return res

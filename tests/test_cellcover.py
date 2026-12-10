@@ -62,3 +62,25 @@ def test_report_runs_and_renders():
     assert set(r["cellcover"]["genes"]) == {"g0", "g1", "g2"} and r["user"]["missing"] == ["nope"]
     page = render_html(r, "t", "toy")
     assert page.startswith("<!DOCTYPE html>") and "Blind spots" in page and "Audit of your current panel" in page
+
+
+def test_certificate_skipped_above_size_threshold_unless_forced():
+    import orthojump.cellcover as M
+    X, y = toy(3)
+    cc = CellCover(X, y)
+    keep = M.MAX_CERT_ITEMS
+    try:
+        M.MAX_CERT_ITEMS = cc.C.shape[1] - 1                     # this toy problem now counts as "large"
+        auto = cc.select(3, exact_up_to=0)
+        assert auto.bound is None and auto.ratio is None and "certificate skipped" in auto.notes[0]
+        forced = cc.select(3, exact_up_to=0, certify=True)
+        assert forced.bound is not None and forced.bound >= forced.value - 1e-9 and not forced.notes
+        off = cc.select(3, exact_up_to=0, certify=False)
+        assert off.bound is None and not off.notes
+        a = cc.audit(auto.chosen)
+        assert a["bound"] is None and "certificate skipped" in a["notes"][0]
+        assert cc.audit(auto.chosen, certify=True)["bound"] is not None
+    finally:
+        M.MAX_CERT_ITEMS = keep
+    assert cc.select(3, exact_up_to=0).bound is not None         # small problems keep their certificate
+
