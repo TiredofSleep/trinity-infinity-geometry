@@ -9,7 +9,7 @@
    like select() has: add-on = fixed variables at 1; cost-aware = knapsack constraint sum(cost x) <= budget.
 4. Budget-aware stable cuts (from H31): stable cuts for small panels, pooled for larger ones. Chosen AFTER seeing
    pancreas results, so test only on fresh data (kidney, lung, fetal gut atlases on the local PC).
-5. Hyperspectral band selection (Indian Pines, Salinas, Pavia) with the radiation harness (deferred: data host).
+5. Hyperspectral band selection: DONE as H45 (Addendum 36), narrow pass. Data on the HybridSN GitHub mirror. Next: compare against published HSI band-selection methods (OPBS, ISSC, E-FDPC, BS-Nets) on fully disjoint regions, and time CellCover vs SFS-LDA.
 6. Real radiation spectra (H28 was simulated); real MRI scans (H29/H30 were simulated).
 7. Spatial data with held-out sections (agreed with the local session; candidates: Moffitt 2018 MERFISH,
    He 2022 CosMx NSCLC, Zhang 2023 whole-brain MERFISH — verify panel size, donors, label source before registering).
@@ -20,9 +20,11 @@
    Status 2026-12-09: DONE (registered 8 December; run on Zhang 2023 alone, the author declined Moffitt). Outcome in
    the PREREG: Q1-Q4 held (frozen beats markers, SpaPROS, scGeneFit and top_mean at 8 and 16 genes on all 3
    held-out mice), C3 held (>= 99.4%), no product kill; R6 (mine) missed, R7 held.
+   Next (2026-12-10, claude.ai session): human spatial data from a different lab, standing in for M, with the same
+   hybrid arm as item 14.
 
 Do not revisit (killed): adaptive / soft-routing trees, pre-sort hybrids, classifier-stage boost, neuron-panel routers, CellCover hash keys for lookups,
-as a compute saving, contrast-only organizer.
+as a compute saving, contrast-only organizer, qubit readout by raw time-bin selection (H47), double-cover "code" panels (H46).
 8. Cost-aware at realistic budgets (from H33 seam): costs scaled so budgets buy 8-32 genes; register before running.
 9. Add-on vs SepSolve on human (H32): SepSolve's LP with fixed base was strongest there; check whether CellCover's
    add-on should weight pairs the base already covers weakly (ties into item 1, pair weighting).
@@ -35,3 +37,27 @@ as a compute saving, contrast-only organizer.
     35 keys (benchmarks/atlas/ceil_ilp.log). It is inert there, and the LP bound carries the claim. So: switch the
     exact step to a deterministic work limit, or skip it above a size threshold, and always report the LP-certified
     ratio.
+    Decision 2026-12-10 (claude.ai session): a cheaper bound, reported as work-limited. Lagrangian dual of the coverage
+    LP: relax the coverage rows with u_i in [0, w_i]; B(u) = sum_i (w_i - u_i) + the sum of the n largest column sums
+    c_g(u) = sum_{i in g} u_i is an upper bound for every such u. Minimize by projected subgradient, warm-started from
+    the greedy panel's covered items; keep items x genes sparse; extend to the levels as the LP does (one z per item
+    per level). Report ">= x% of optimal, Lagrangian bound after N s". Keep the exact LP under about 250k items.
+    Registered check before use: on kidney the Lagrangian bound must come within 0.5% of the LP bound in <= 60 s; if
+    not, skip the certificate above a size threshold and say so. (Local timing: the LP took 29 min at 205k items on
+    kidney, and 2.9-3.3 h at about 540k items on whole-brain MERFISH.)
+14. Flow / mass cytometry marker panels (the real small-budget market: 4-20 markers). Levine_32dim (32 markers,
+    14 gated populations, donors H1/H2; arcsinh cofactor 5), select on one donor, score on the other; budgets 4/6/8/12;
+    comparators CellCover, SCMER (prior art, tested on this dataset), MiniMarS (2025 bioRxiv, wraps geneBasisR, sc2marker, CiteFuse etc.), SepSolve, mRMR, markers, random. Optional second:
+    Samusik_01 (39 markers, 24 populations). Note fpSelection (fluorophore assignment) is a different, physics-side
+    problem CellCover does not address.
+    Decision 2026-12-10 (claude.ai session): the next test, run as written, with rivals added: CellCover (Johns
+    Hopkins, eLife 2025; see 16), PhenotypeCover (pip install phenotype-cover) and RECOMBINE (Genome Research, May
+    2026); plus hybrid as a second named arm. Frozen stays the default; hybrid replaces frozen only if, on fresh data,
+    it beats frozen at 16 genes by >= 0.01 on >= 2/3 folds and is not worse than -0.005 at 8 and 32; otherwise it is a
+    footnote. Then human spatial (item 7). Cost-aware budgets (item 8) wait.
+15. Loss-map product feature (from H43; fix tested in H44: workflow works, gene choice ~ pair contrast): report per pair = inner-CV confusion (flags trouble) + loss-map explanation
+    (missing sharp cut) + best single add/swap to fix it; test whether the suggested fix reduces held-out confusion
+    for that pair more than a random or centroid-guided addition.
+16. Name collision (2026-12-10, claude.ai session): "CellCover" is already a published Johns Hopkins method (eLife
+    2025; binarized set cover, one panel per cell type; R and Python packages). Rename before anything goes public;
+    the code keeps the name until then. geneCover (label-free) is out of scope.

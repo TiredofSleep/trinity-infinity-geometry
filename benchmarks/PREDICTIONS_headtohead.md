@@ -536,3 +536,112 @@ Tuned delta varied widely (calo 0.9, robot 0.5-0.6, human 0.6-0.9) with no accur
 SEAM: frozen human here 0.785 vs 0.813 in Addendum 30 with identical data and seeds. Likely cause: the ILP's 60 s time
 limit under CPU load returns different incumbents. Fix before shipping: deterministic stopping (node or gap limit),
 and record solver status/gap with every panel.
+
+## Addendum 34 (2026-12-08, before running): the loss map (author's "lossy space" intuition)
+For a panel, predicted loss for an unordered type pair {A,B} = 1 - mean of the two ordered coverages (share of A cells
+with >= 1 real knife cut among the panel genes placing them on A's side vs B, and the same for B vs A), computed on
+TRAINING data from CellCover's coverage matrix. No classifier is trained to make this prediction.
+Actual loss = held-out confusion between A and B for the LR reader on that panel: (A called B + B called A)/(nA + nB).
+Panels: CellCover, markers, SepSolve-tuned at 8 and 16 genes. Data: pancreas human/mouse held-out donor; muscle,
+pbmc68k stratified 5-fold. Pairs with both types present in the test split.
+Predictors compared: (1) loss map; (2) centroid distance (negative Euclidean distance between class means in
+standardized panel space, training data); (3) inner 3-fold cross-validated LR confusion on training data (strong,
+standard, but needs training classifiers).
+Score: Spearman correlation across pairs per (dataset, fold, panel, size), averaged; plus top-5 overlap.
+- H43a: mean Spearman(loss map, actual) >= 0.4.  - H43b: loss map >= centroid distance.
+- H43c (reported): loss map vs inner-CV confusion.
+- Kill: mean Spearman <= 0.1.
+
+## H43 RESULTS (2026-12-08): loss map
+H43a PASS: mean Spearman(loss map, held-out confusion) = 0.486 (human 0.428, mouse 0.315, muscle 0.459, pbmc68k 0.628).
+H43b PASS narrowly: centroid distance 0.476 (top-5 overlap: centroid 0.533 vs loss map 0.504).
+H43c: inner-CV LR confusion better: 0.521, top-5 0.623. Kill not triggered.
+Reading: as a predictor the loss map ~ centroid distance, below classifier-based CV; its distinct value is explanation
+(which pair lacks a sharp cut, and which candidate would add one). Product: flag trouble with inner CV; explain and fix
+with the loss map.
+
+## Addendum 35 (2026-12-08, before running): does the loss map's fix repair the flagged pair?
+Panels at 8 genes: CellCover, markers, SepSolve-tuned. Flag the 3 pairs with the highest inner 3-fold CV LR confusion
+on training data (the product's trouble flag). For each flagged pair {A,B}, add ONE gene by:
+(a) LOSS-MAP FIX: the candidate whose real knife cuts cover the most still-uncovered A-vs-B and B-vs-A items
+    (pair-specific coverage gain, items weighted as in CellCover);
+(b) PAIR-CONTRAST FIX: the candidate with the largest |standardized mean difference| between A and B (training);
+(c) GENERIC NEXT: CellCover's next greedy pick for the whole panel;
+(d) RANDOM: mean over 5 random candidates.
+Score: reduction in held-out confusion for that pair (before minus after, LR reader retrained on 9 genes), and change
+in overall balanced accuracy. Data: pancreas human/mouse held-out donor; muscle, pbmc68k stratified 5-fold.
+- H44a: loss-map fix beats random on mean pair-confusion reduction on >= 3 of 4 datasets.
+- H44b: loss-map fix >= pair-contrast fix on >= 3 of 4.
+- Kill: loss-map fix <= random on >= 3 of 4.
+
+## H44 RESULTS (2026-12-08): loss-map fix
+H44a PASS 4/4: mean flagged-pair confusion reduction, lossmap vs random: human 0.111 vs -0.001, mouse 0.022 vs 0.002,
+muscle 0.028 vs 0.000, pbmc68k 0.022 vs -0.002 (flagged pairs' prior confusion: 0.162 / 0.051 / 0.082 / 0.140).
+H44b FAIL 2/4: pair-contrast fix (largest standardized A-B mean difference) as good or better on mouse (0.032) and
+muscle (0.036); lossmap better on human and pbmc68k. Case level: lossmap > contrast 34, ties 69 (same gene), < 41, of 144.
+Overall bacc +0.01-0.04 for any targeted or generic addition. Kill not triggered.
+Reading: flag-then-fix works; the loss map's gene choice is not better than a simple pair contrast. Product feature =
+the workflow (find blind spots, fix each), not a unique selector.
+
+## Addendum 36 (2026-12-08, before running): H45, hyperspectral band selection (new domain)
+
+Question: does CellCover pick better small band sets than standard band-selection methods on real hyperspectral images, scored on held-out image regions?
+
+Data: Indian Pines (200 bands, 16 classes), Salinas (204 bands, 16 classes), Pavia University (103 bands, 9 classes); public .mat files from the HybridSN GitHub mirror.
+Split: checkerboard of spatial blocks (6x6 grid); fold A = black blocks, fold B = white; select and train on one, test on the other, then swap. 3 grid offsets x 2 swaps = 6 runs per dataset. Classes need >= 20 px on both sides or are dropped for that run. Selection/training set capped at 300 px per class; test set capped at 2,000 px per class (seeded).
+Methods at budgets 4, 6, 8 (12 reported, not scored): CellCover greedy (delta 0.7, defaults; greedy only, no ILP, because of compute), random (mean of 10 draws), uniform spacing, ANOVA F top-k, mutual-information top-k, mRMR (MI relevance minus mean |corr| redundancy), and a wrapper: sequential forward selection with LDA and 3-fold inner CV on the selection set. All bands as a ceiling.
+Classifier (primary): SVM RBF on standardized bands, C=100, gamma=scale. Secondary: random forest 200 trees. Metric: balanced accuracy on the held-out side.
+
+Predictions:
+- P1 (pass/kill): averaged over 3 datasets x 3 budgets (SVM), CellCover beats the best filter method (random, uniform, F, MI, mRMR; best chosen per cell after the fact) by >= 0.02, and wins >= 6 of 9 cells. Kill if CellCover's mean is below the best filter's mean: hyperspectral drops off the target list.
+- P2: CellCover is within 0.01 of the SFS-LDA wrapper or better on average. (The wrapper is the expensive gold standard; losing to it by more than 0.01 means CellCover is only a cheap filter here.)
+- P3: the margin over the best filter at 12 bands is smaller than at 4 bands (small-budget edge, as on genes).
+
+### Addendum 36 results (2026-12-08): H45 PASS, narrowly (benchmarks/hsi/)
+SVM, mean balanced accuracy over 6 held-out runs per cell; d = CellCover minus best filter (picked per cell after the fact).
+- P1 PASS: mean d over 9 cells = +0.023 (threshold 0.02); CellCover wins 8 of 9 cells. Per dataset at 4/6/8 bands: Indian Pines +0.034/+0.045/+0.048, Salinas +0.028/+0.012/+0.006, Pavia U +0.030/-0.016/+0.019. Per-run, against the best filter in each run: wins 16/18, 13/18, 15/18 at 4/6/8. Random forest agrees (8 of 9 cells).
+- P2 PASS: CellCover minus the SFS-LDA wrapper = -0.006 on average (within 0.01). Ahead on Salinas, behind on Indian Pines and Pavia. A tie with the expensive wrapper, not a win.
+- P3 PASS: margin over best filter falls from +0.031 at 4 bands to +0.010 at 12.
+Seams: the best "filter" was usually random or uniform spacing; F, MI and mRMR were weak (they pick neighbouring, redundant bands). No published hyperspectral-specific methods (OPBS, ISSC, BS-Nets, E-FDPC) were tested; that is the real bar. Checkerboard blocks touch, so some spatial leakage, equal for all methods. Timing not measured. Greedy only, no ILP certificate.
+
+## Addendum 37 (2026-12-08, before running): H46, panels as codes: robustness to a failed marker
+Idea (author + coding-theory angle): a panel is a code; a good one survives a lost channel. An earlier exploratory test (H5, old pair-cover hybrid) was mixed; this retests with current CellCover.
+Data: (a) human pancreas, 4 held-out donors (prep.fold), logistic regression as in H5; budgets 8, 16; comparators markers and SpaPROS (saved selections). (b) hyperspectral, the 18 H45 runs, SVM; budgets 8, 12; comparators uniform, mRMR, SFS-LDA (saved H45 bands).
+CellCover variants: default (second cut 0.5) and "code" (second cut 1.0, i.e. covering each item twice counts fully).
+Failure modes, every single marker failing in turn:
+- known: marker removed, classifier retrained. Metric: mean post-failure balanced accuracy; also worst single failure.
+- silent: classifier trained on the full panel; at test the failed marker reads its training 1st-percentile value (dead channel). Metric: mean post-failure balanced accuracy.
+Predictions:
+- P1 (pass/kill): CellCover default has the highest mean post-failure balanced accuracy (known) among CellCover-default vs all non-CellCover comparators in >= 3 of 4 (data, budget) cells [pancreas 8/16, HSI 8/12; HSI cells averaged over 3 datasets], and beats the best comparator by >= 0.01 on average. Kill: below the best comparator on average; then "robust panels" is not a selling point.
+- P2: code variant loses less than default under silent failure (mean drop from its own base) in >= 3 of 4 cells, with base accuracy within 0.01 of default.
+- P3: under silent failure, SFS-LDA (tuned for the intact set) drops more than CellCover default on HSI at both budgets.
+- Cost note (before running): HSI test set capped at 500 px per class (H45 used 2,000) to fit the compute; same seeds otherwise.
+
+### Addendum 37 results (2026-12-08): H46 FAIL (not killed) (benchmarks/codes/)
+Mean post-failure balanced accuracy, known failure (marker removed, retrained), CellCover default minus best comparator:
+pancreas 8 +0.033 (vs SpaPROS), pancreas 16 +0.018 (vs markers), HSI 8 -0.005 (vs SFS-LDA), HSI 12 -0.011 (vs SFS-LDA).
+- P1 FAIL: wins 2 of 4 (needed 3), mean +0.009 (needed 0.01). Kill not triggered (mean above best comparator). Robustness tracks base accuracy; no separate edge.
+- P2 FAIL: the "code" variant (second cut 1.0) did not reduce silent-failure loss meaningfully (0.080 vs 0.081, 0.039 vs 0.043, 0.392 vs 0.403, 0.336 vs 0.336) and cost 0.039 base accuracy on pancreas at 8 genes.
+- P3 PASS: under silent failure SFS-LDA lost more than CellCover on HSI (0.425 vs 0.403 at 8; 0.361 vs 0.336 at 12). But uniform and mRMR lost less than both: a dead band wrecks every SVM (drops 0.30-0.43); panel choice is not the fix, a failure-aware classifier is.
+Observation (reported metric, not a prediction): pancreas at 8 genes, worst single known failure: CellCover 0.643 vs SpaPROS 0.598, markers 0.601.
+Verdict: "panels as error-correcting codes" via double covering does not pay. Do not revisit by reweighting the second cut. If revisited: change the classifier (failure-aware decoding), not the selector.
+
+## Addendum 38 (2026-12-08, before running): H47, qubit readout window selection on SIMULATED traces (smoke test only)
+Status: simulation. A pass only greenlights a real-data run (Zenodo, via Claude Code); it is not product evidence. A fail drops the qubit-readout lead.
+Model: dispersive readout, demodulated IQ, 2 us record in 100 bins of 20 ns. Resonator rings up with time constant 100 ns toward a state-dependent steady point (|0> at 1+0j, |1> at -0.2+0.9j, |2> at -0.5+0.6j, so |2> sits close to |1>). T1 = 20 us decay during readout (2->1 at rate 2/T1, 1->0 at 1/T1), field relaxes to the new point with the same time constant. 1% preparation error (label kept, state flipped). White complex Gaussian noise per bin, sigma set so the 0/1 full-trace matched filter reaches roughly 95-97% fidelity.
+Scenarios: A = one qutrit (3 classes, 200 features: I and Q per bin). B = two qutrits multiplexed (9 classes, 400 features), qubit 2's state leaks into qubit 1's channel at 15% amplitude and vice versa at 10%.
+Train: 300 shots per class. Test: 2,000 per class drawn with drift (noise x1.1, steady points rotated 3 degrees). 3 seeds per scenario.
+Budgets: k = 4, 8, 16 scalar features (single bin I or Q values).
+Methods: CellCover greedy; uniform-spaced bins; ANOVA F top-k; mRMR; SFS-LDA (3-fold inner CV). References (not budgeted): full-trace matched filter (projections on class-mean differences) + LDA; boxcar (mean I and Q per channel over the whole window) + LDA. Classifier on selected features: LDA (hardware-friendly). Metric: balanced accuracy.
+Predictions:
+- P1 (pass/kill): CellCover beats the best of uniform/F/mRMR (picked per cell) by >= 0.01 averaged over 2 scenarios x 3 budgets, winning >= 4 of 6 cells. Kill: below best filter on average.
+- P2: CellCover at k = 16 within 0.01 of the full-trace matched filter in scenario B.
+- P3: CellCover within 0.01 of SFS-LDA on average.
+
+### Addendum 38 results (2026-12-08): H47 KILLED (benchmarks/qubit/)
+Deviation: calibration landed at 0.98 0/1 fidelity (target 0.95-0.97); not retuned after seeing results.
+- P1 KILL: CellCover minus best filter averaged -0.027, 1 win of 6. Scenario A: -0.038/-0.081/-0.039 at 4/8/16 (ANOVA F best). Scenario B: +0.005/-0.009/-0.002.
+- P2 FAIL: scenario B at 16 bins 0.444 vs full-trace matched filter 0.798 (-0.354).
+- P3 FAIL: -0.023 vs SFS-LDA.
+Why: single time bins are each mostly noise; the information is spread evenly across the record and has to be summed. Picking raw samples is the wrong unit. Boxcar integration (2 numbers per channel) beat every 16-bin panel by ~0.2-0.4 and edged the matched filter under drift (0.830 vs 0.798 in B).
+Verdict: qubit readout dropped. Do not revisit with raw-sample selection. (Selecting among integration windows would be a new, post-hoc hypothesis, and boxcar/matched filter already sit near the ceiling.)

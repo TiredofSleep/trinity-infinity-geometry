@@ -54,3 +54,11 @@ def test_cost_aware_respects_budget_and_prefers_cheap():
     cost = np.ones(X.shape[1]); cost[0] = 10.0                   # marker 0 too expensive
     ch = cc.greedy_cost(cost, budget=3.0)
     assert cost[ch].sum() <= 3.0 and 0 not in ch and {1, 2} <= set(ch)
+
+def test_report_runs_and_renders():
+    from orthojump.report import analyze, render_html
+    X, y = toy(8); names = [f"g{i}" for i in range(X.shape[1])]
+    r = analyze(X, y, names, n=3, panel=["g10", "g11", "nope"])
+    assert set(r["cellcover"]["genes"]) == {"g0", "g1", "g2"} and r["user"]["missing"] == ["nope"]
+    page = render_html(r, "t", "toy")
+    assert page.startswith("<!DOCTYPE html>") and "Blind spots" in page and "Audit of your current panel" in page

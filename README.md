@@ -69,5 +69,18 @@ panels (held-out donors and fresh data). On low-dimensional dense tables (KEEL) 
 Under brightness ceilings on three held-out-donor atlases (benchmarks/atlas/PREREG_2026-12-05_brightness_ceiling.md)
 it stayed ahead of SpaPROS, scGeneFit and the brightest allowed genes at 8 and 16 genes, with one exception: under
 the strict ceiling, SpaPROS led by 0.013 +/- 0.017 at 16 genes on fetal gut.
+On imaging data (whole-brain MERFISH, 1,122-gene panel, 3 held-out mice; benchmarks/spatial/
+PREREG_2026-12-08_spatial_heldout.md) it beat SpaPROS by 0.155 at 8 genes and 0.123 at 16, with every panel proven
+>= 99.4% of optimal; SpaPROS was level by 32 genes.
 Prior art: test cover, scGeneFit, G-PC, SepSolve. Distinct here: per-pair knife cuts, per-sample coverage with
 diminishing returns, exact small-budget ILP, certificate on that objective, audit mode.
+
+## Panel design report (demo / deliverable)
+
+```bash
+python -m orthojump.report data.h5ad --label cell_type --n 8 --panel current_panel.txt --donor donor --out report.html
+python -m orthojump.report table.csv --label cell_type --n 8 --out report.html     # rows = cells, columns = measurements
+```
+One self-contained HTML page: recommended panel + LP certificate, expected accuracy (3-fold CV), confusion heatmap,
+blind spots with one suggested addition each, and (with --panel) an audit of the user's current panel with best swaps.
+Sample: benchmarks/demo/sample_report.html (Baron human pancreas, 8 genes, vs a textbook marker panel).
