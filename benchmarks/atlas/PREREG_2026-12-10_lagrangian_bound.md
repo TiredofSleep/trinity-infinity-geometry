@@ -60,3 +60,38 @@ one found is reported.
 ## Prediction (mine)
 
 R8: on kidney every decisive case comes within 0.5% by 20 s, and every gap after 60 s is below 0.2%.
+
+## Outcome (10 December 2026)
+
+Run once, 10 December, 07:24-07:58, on all 10 kidney keys (`lagrangian_check.log/.json`). Nothing else heavy ran on
+the PC during the check, so no key was rerun. Every greedy panel matched the recorded frozen panel and value.
+
+**Verdicts:**
+- **L1 VALID: HELD.** The bound was above the recorded LP bound at all 30 cases.
+- **L2 FAST: MISSED.** 19 of the 20 decisive cases came within 0.5% of the LP bound within 60 s, all of them by 17.3 s.
+  The one miss was kidney|P|3 at 8 genes: +0.536% after 60 s, and it never reached 0.5%.
+- **The check FAILS.** Under the registered branch, the certificate is skipped above a size threshold and the report
+  says so. The library change follows in its own commit.
+- **R8 (mine): MISSED.** One decisive case never came within 0.5%, and the gaps after 60 s were up to +0.536% at 8
+  genes and +0.315% at 16 genes, not below 0.2%.
+
+**What was measured** (gap = (bound - LP) / LP; 10 keys per size; 162,675-206,780 items, 3.3-6.7 million nonzeros):
+
+| size | warm start | within 1% by | within 0.5% | gap after 60 s |
+|---|---|---|---|---|
+| 8 genes | +5.3% to +11.6% | 9.0 s (all 10) | 9 of 10, by 17.3 s | +0.26% to +0.54% (median +0.38%) |
+| 16 genes | +1.9% to +4.6% | 6.4 s (all 10) | 10 of 10, by 9.6 s | +0.13% to +0.32% (median +0.19%) |
+| 32 genes | +0.5% to +2.1% | 5.7 s (all 10) | 10 of 10, by 8.5 s | +0.04% to +0.10% (median +0.07%) |
+
+The sparse copy took 3.8-6.0 s of each budget, and each size ran 1,232-2,028 subgradient steps.
+
+**What this shows.**
+- The bound is valid and fast. It was within 1% of the exact LP in under 10 s at every case, where the LP takes 29
+  minutes.
+- Plain subgradient stalls 0.3-0.5% above the LP at 8 genes, where the greedy panel's warm start is furthest from the
+  bound. At 16 and 32 genes it is comfortably inside 0.5%.
+- As registered, it does not replace the exact LP.
+- Not run, and each would need its own registration on keys it has not seen:
+  - a labelled, looser certificate ("≥ x%, Lagrangian bound after 60 s"), with a tolerance fixed in advance;
+  - a stronger dual method (bundle or volume steps).
+  Spatial Zhuang's recorded LP bounds (8 and 16 genes, about 540k items, 3 folds) are unseen by this bound.
