@@ -45,6 +45,15 @@ as a compute saving, contrast-only organizer, qubit readout by raw time-bin sele
     Registered check before use: on kidney the Lagrangian bound must come within 0.5% of the LP bound in <= 60 s; if
     not, skip the certificate above a size threshold and say so. (Local timing: the LP took 29 min at 205k items on
     kidney, and 2.9-3.3 h at about 540k items on whole-brain MERFISH.)
+    Outcome 2026-12-10 (benchmarks/atlas/PREREG_2026-12-10_lagrangian_bound.md, registered 3c3ba10, Outcome e865fc3):
+    FAIL as registered. The bound was valid at all 30 kidney cases (10 keys x 8/16/32 genes) and within 1% of the LP in
+    under 10 s everywhere, but within 0.5% in 60 s at 19 of the 20 decisive cases: kidney|P|3 at 8 genes stalled at
+    +0.536%. At 8 genes plain subgradient ends 0.26-0.54% above the LP; at 16 genes 0.13-0.32%; at 32 genes 0.04-0.10%.
+    Registered branch taken (9629322): select() and audit() default to certify="auto", which skips the certificate
+    above 250,000 items and says so (the report shows the note); certify=True still forces it. Older benchmark scripts
+    that call select(n) with the default all ran at <= 221,616 items, so they would still certify. Open, each needing
+    its own registration on unseen keys (spatial Zhuang's recorded LP bounds are unseen): a labelled looser certificate
+    with a tolerance fixed in advance, or a stronger dual method.
 14. Flow / mass cytometry marker panels (the real small-budget market: 4-20 markers). Levine_32dim (32 markers,
     14 gated populations, donors H1/H2; arcsinh cofactor 5), select on one donor, score on the other; budgets 4/6/8/12;
     comparators CellCover, SCMER (prior art, tested on this dataset), MiniMarS (2025 bioRxiv, wraps geneBasisR, sc2marker, CiteFuse etc.), SepSolve, mRMR, markers, random. Optional second:
@@ -55,6 +64,12 @@ as a compute saving, contrast-only organizer, qubit readout by raw time-bin sele
     2026); plus hybrid as a second named arm. Frozen stays the default; hybrid replaces frozen only if, on fresh data,
     it beats frozen at 16 genes by >= 0.01 on >= 2/3 folds and is not worse than -0.005 at 8 and 32; otherwise it is a
     footnote. Then human spatial (item 7). Cost-aware budgets (item 8) wait.
+    Status 2026-12-10 (local): DRAFT preregistration and scripts in benchmarks/cytometry/ (PREREG_2026-12-10_cytometry.md,
+    CANDIDATES_2026-12-10.md), smoke-tested on synthetic data. Waiting on the author's yes to the download (Levine_32dim
+    from Bioconductor ExperimentHub, 44 MB; FlowRepository's TLS certificate has expired) and the installs (rdata reader;
+    PhenotypeCover; Hopkins CellCover + gurobipy trial license; SCMER + torch). MiniMarS and RECOMBINE are R-only, and R
+    is not installed: proposed to skip. The hybrid rule needs mapping to budgets 4/6/8/12 (proposed: +0.01 at 8 markers
+    on both folds; >= -0.005 at 4 and 12).
 15. Loss-map product feature (from H43; fix tested in H44: workflow works, gene choice ~ pair contrast): report per pair = inner-CV confusion (flags trouble) + loss-map explanation
     (missing sharp cut) + best single add/swap to fix it; test whether the suggested fix reduces held-out confusion
     for that pair more than a random or centroid-guided addition.
