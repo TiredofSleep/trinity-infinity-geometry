@@ -1,0 +1,19 @@
+  Zhuang-ABCA-1: {'annotated': 2846908, 'high_quality': 2846908, 'rule': 'high_quality_transfer', 'drawn': 94183, 'classes': 34, 'sections': 147, 'matrix_cells': 4167870, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-2: {'annotated': 1227408, 'high_quality': 1227408, 'rule': 'high_quality_transfer', 'drawn': 89354, 'classes': 34, 'sections': 66, 'matrix_cells': 1915594, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-3: {'annotated': 1585843, 'high_quality': 1585843, 'rule': 'high_quality_transfer', 'drawn': 87370, 'classes': 34, 'sections': 23, 'matrix_cells': 2081549, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-4: {'annotated': 162578, 'high_quality': 162578, 'rule': 'high_quality_transfer', 'drawn': 36085, 'classes': 25, 'sections': 3, 'matrix_cells': 215278, 'genes_matched_by': 'gene_identifier'}
+zhuang: 306992 cells drawn, 1122 genes, 34 types, 4 animals, 239 sections; loaded in 184 s, peak 2.0 GB
+# note added by hand, 2026-12-09 07:25: Windows Update restarted the PC at 01:33 on 2026-12-09 (System event 1074, TrustedInstaller; no hardware error logged). The run above was killed in fold 0's first certificate after about 3 h; no fold had been saved and no accuracy had been computed. Restarted at 2026-12-09 07:25.
+  Zhuang-ABCA-1: {'annotated': 2846908, 'high_quality': 2846908, 'rule': 'high_quality_transfer', 'drawn': 94183, 'classes': 34, 'sections': 147, 'matrix_cells': 4167870, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-2: {'annotated': 1227408, 'high_quality': 1227408, 'rule': 'high_quality_transfer', 'drawn': 89354, 'classes': 34, 'sections': 66, 'matrix_cells': 1915594, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-3: {'annotated': 1585843, 'high_quality': 1585843, 'rule': 'high_quality_transfer', 'drawn': 87370, 'classes': 34, 'sections': 23, 'matrix_cells': 2081549, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-4: {'annotated': 162578, 'high_quality': 162578, 'rule': 'high_quality_transfer', 'drawn': 36085, 'classes': 25, 'sections': 3, 'matrix_cells': 215278, 'genes_matched_by': 'gene_identifier'}
+zhuang: 306992 cells drawn, 1122 genes, 34 types, 4 animals, 239 sections; loaded in 173 s, peak 2.0 GB
+  zhuang|0 8 genes: frozen greedy, proven >= 99.5%; 11873 s, peak 7.5 GB
+  zhuang|0 16 genes: frozen greedy, proven >= 99.7%; 7867 s, peak 7.5 GB
+  zhuang|0 32 genes: frozen greedy; 3 s, peak 7.5 GB
+zhuang|0: 34 types; 1122 genes; 532884 items (cover density 0.010); test 94183 cells from Zhuang-ABCA-1; frozen proven >= 99.5% at 8, 99.7% at 16; 19749 s, peak 7.5 GB
+  zhuang|1 8 genes: frozen greedy, proven >= 99.4%; 11510 s, peak 7.6 GB
+  zhuang|1 16 genes: frozen greedy, proven >= 99.7%; 19949 s, peak 7.6 GB
+  zhuang|1 32 genes: frozen greedy; 4 s, peak 7.6 GB
+zhuang|1: 34 types; 1122 genes; 547107 items (cover density 0.010); test 89354 cells from Zhuang-ABCA-2; frozen proven >= 99.4% at 8, 99.7% at 16; 31468 s, peak 7.6 GB

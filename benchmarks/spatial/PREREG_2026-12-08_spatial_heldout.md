@@ -190,3 +190,88 @@ Given for Z on 8 December 2026 (see Status). M: not given.
   method gets the same normalization.
 - **Mouse brain only**, with no human tissue.
 - **SpaPROS and scGeneFit at documented settings only.**
+
+## Outcome (9 December 2026)
+
+Run from 22:33 on 8 December to 22:00 on 9 December. Every key was made: 3 panel folds, 27 runs of SpaPROS, scGeneFit
+and scGeneFit pairwise (9 each, all ok on the first attempt) and 3 score folds. Fold k holds out mouse ABCA-(k+1);
+ABCA-4 always trains. Logs: [`spatial_panels.log`](spatial_panels.log), [`spatial_panels_f2.log`](spatial_panels_f2.log),
+[`spatial_outside.log`](spatial_outside.log), [`spatial_score_zhuang_f0.log`](spatial_score_zhuang_f0.log),
+[`spatial_score_zhuang_f1.log`](spatial_score_zhuang_f1.log), [`spatial_score_zhuang_f2.log`](spatial_score_zhuang_f2.log),
+[`spatial_summary.log`](spatial_summary.log).
+
+**Interruptions** (none changed a method or a number):
+- Windows Update restarted the PC at 01:33 on 9 December (System event 1074; no hardware error logged). The panel run
+  had saved nothing yet: it was 3 h into fold 0's first certificate. SpaPROS and scGeneFit had saved folds 0 and 1.
+  Both runs restarted at 07:25 from what was saved. Notes added by hand to the logs say so.
+- From 08:49, fold 2's panels ran in a second process with its own file
+  ([`spatial_panels_f2.json`](spatial_panels_f2.json)), a split the scripts allow. Both files hold the same draw.
+- The fold 1 panel process was suspended from 17:05 to 21:06 while the author played a game. Nothing was lost, but its
+  16-gene time (19,949 s) and fold time (31,468 s) include those 4 hours.
+
+**M is not in the test.** Its file was never downloaded. Scoring first started at 17:00, when the window I had given
+the author closed. The author then asked about M, so I stopped the scoring at 17:04, before any result was written,
+and the author answered "no just go". Scoring was paused again for the game and ran from 21:06. Every verdict below is
+read on Z alone, as registered.
+
+**Verdicts, as registered.** LR; frozen minus the other method; mean ± s.e. over the 3 held-out mice, with the
+per-fold range.
+
+| | Z, 8 genes | Z, 16 genes | Verdict |
+|---|---|---|---|
+| Q1 frozen ≥ markers | +0.238 ± 0.002 (+0.234 to +0.241) | +0.311 ± 0.015 (+0.295 to +0.341) | **HELD** |
+| Q2 frozen ≥ SpaPROS | +0.155 ± 0.007 (+0.148 to +0.168) | +0.123 ± 0.016 (+0.102 to +0.154) | **HELD** |
+| Q3 frozen ≥ scGeneFit | +0.060 ± 0.008 (+0.043 to +0.068) | +0.066 ± 0.016 (+0.046 to +0.098) | **HELD** |
+| Q4 frozen ≥ top_mean | +0.142 ± 0.009 (+0.124 to +0.153) | +0.208 ± 0.010 (+0.195 to +0.227) | **HELD** |
+
+All 24 per-fold differences behind the table are positive.
+
+- **C3 (certificate): HELD.** Every frozen panel is proven ≥ 99.4% of optimal at 8 genes and ≥ 99.7% at 16, on all 3
+  folds (lowest: fold 1 at 8 genes; fold 2 is ≥ 100.0% at both sizes).
+- **Product kill: not triggered.** C3 held, and SpaPROS beat neither frozen nor hybrid at 8 or 16 genes. At 32 genes
+  frozen and SpaPROS are level: +0.007 ± 0.008, with SpaPROS ahead by 0.008 on one fold.
+- **R6 (rival, mine): MISSED.** I predicted that inside a panel already designed for these types, frozen − SpaPROS at
+  8 genes would fall below +0.05. It is +0.155 ± 0.007, as large as on the dissociated atlases (+0.13 to +0.15).
+- **R7 (rival, mine): HELD.** At 8 genes, frozen − SpaPROS is positive under all three classifiers: LR +0.155,
+  RF +0.175, kNN +0.156.
+
+**Recorded.**
+- Balanced accuracy on the held-out mice, LR, mean over the 3 folds (RF and kNN in the summary log):
+
+  | | frozen | hybrid | SpaPROS | scGeneFit | scGeneFit pairwise | top_mean | markers | random |
+  |---|---|---|---|---|---|---|---|---|
+  | 8 genes | 0.447 | 0.443 | 0.292 | 0.388 | 0.317 | 0.305 | 0.209 | 0.146 |
+  | 16 genes | 0.648 | 0.660 | 0.525 | 0.581 | 0.513 | 0.440 | 0.336 | 0.171 |
+  | 32 genes | 0.798 | 0.793 | 0.792 | 0.752 | 0.703 | 0.643 | 0.613 | 0.386 |
+
+- **hybrid** (orthojump's knife-edge pair cover, then markers) is level with frozen at 8 genes (frozen ahead by
+  0.004 ± 0.005) and at 32 (0.006 ± 0.006). At 16 it leads on all 3 folds, by 0.010 to 0.015.
+- **The mice differ little.** Frozen scores 0.444 to 0.451 at 8 genes and 0.624 to 0.682 at 16.
+- **What frozen picks.** Its 8 genes are the same on folds 0 and 1, and one differs on fold 2: Slc32a1 and Slc17a6
+  (vesicular transporters for GABA and glutamate, which split inhibitory from excitatory neurons), then Ptk2b, Zic1,
+  Ddc, Coro6 (Sox10 on fold 2), Dlx6os1 and Cdhr1. SpaPROS's 8 change more from fold to fold (fold 0: Gnrh1, Ret,
+  Ctss, Gja1, Cbln1, Ppp1r1b, Tal1, Cldn5; 4 to 6 of them shared between any two folds, against 7 or 8 for frozen).
+- At 8 genes, mean over folds:
+
+  | | frozen | hybrid | SpaPROS | scGeneFit | scGeneFit pairwise | top_mean | markers | random |
+  |---|---|---|---|---|---|---|---|---|
+  | raw counts per cell from the panel's genes | 20 | 18 | 7 | 19 | 30 | 28 | 3 | 3 |
+  | share of type pairs no panel gene separates | 0.12 | 0.10 | 0.52 | 0.25 | 0.34 | 0.36 | 0.62 | 0.89 |
+
+- **Certificates and compute.** 532,884 to 547,470 items per fold (cover density 0.009 to 0.010). A certificate took
+  2.9 to 3.3 h at 8 genes and 1.5 to 2.2 h at 16 (fold 1 without the pause), against the 1 to 2 h guessed above. Peak
+  memory 7.6 GB per panel process and 7.0 GB per score process. SpaPROS took 1,609 s per run on average, scGeneFit
+  3 s, pairwise 8 s.
+- **The draw.** On all four mice every annotated cell is a high-quality transfer, so the fallback rule never applied.
+  No duplicate cell labels and no zero-count cells. Drawn: 94,183, 89,354, 87,370 and 36,085 cells (ABCA-1 to 4);
+  ABCA-4, which only trains, has 25 of the 34 types.
+
+**What this shows.**
+- On imaging data, choosing 8 or 16 genes inside a 1,122-gene MERFISH panel and testing on a mouse the choice never
+  saw, frozen beats markers, SpaPROS, scGeneFit and top_mean on every fold, by 0.043 to 0.341. Each frozen panel comes
+  with a proof that it is ≥ 99.4% of optimal for the cover objective. That bounds the cover, not accuracy.
+- My rival prediction failed. I expected a designed panel to leave little room between sensible methods. The margin
+  over SpaPROS at 8 genes is the same as on dissociated atlases.
+- The advantage is at small panels. By 32 genes SpaPROS is level with frozen.
+- The limits above stand. Z's labels were transferred through these same genes, every method chooses inside a panel
+  already designed for these types, and this is one dataset (four mice from one lab), mouse brain only.

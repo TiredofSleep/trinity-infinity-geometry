@@ -17,6 +17,9 @@
    animals, so every section of a test animal is held out; Zhang 2023 required, Moffitt 2018 optional, CosMx
    excluded as form-gated and unlabelled). Scripts smoke-tested on synthetic files. Waiting on the author's yes to
    the download.
+   Status 2026-12-09: DONE (registered 8 December; run on Zhang 2023 alone, the author declined Moffitt). Outcome in
+   the PREREG: Q1-Q4 held (frozen beats markers, SpaPROS, scGeneFit and top_mean at 8 and 16 genes on all 3
+   held-out mice), C3 held (>= 99.4%), no product kill; R6 (mine) missed, R7 held.
 
 Do not revisit (killed): adaptive / soft-routing trees, pre-sort hybrids, classifier-stage boost, neuron-panel routers, CellCover hash keys for lookups,
 as a compute saving, contrast-only organizer.
