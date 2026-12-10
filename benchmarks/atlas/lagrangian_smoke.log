@@ -1,0 +1,19 @@
+trial 0 k=8 G=100 items=3080 n=2: greedy 44.0545 LP 44.0545 start 47.3273 Lagrangian 44.0545 gap +0.0000% steps 5209 valid True
+trial 0 k=8 G=100 items=3080 n=4: greedy 63.5636 LP 63.5636 start 75.9636 Lagrangian 63.5636 gap +0.0000% steps 5100 valid True
+trial 0 k=8 G=100 items=3080 n=8: greedy 80.7545 LP 80.7545 start 82.8909 Lagrangian 80.7545 gap -0.0000% steps 4880 valid True
+trial 1 k=10 G=75 items=4050 n=2: greedy 60.3556 LP 60.3556 start 66.6556 Lagrangian 60.3556 gap -0.0000% steps 4884 valid True
+trial 1 k=10 G=75 items=4050 n=4: greedy 90.1667 LP 90.1667 start 108.1889 Lagrangian 90.1667 gap +0.0000% steps 4861 valid True
+trial 1 k=10 G=75 items=4050 n=8: greedy 124.8000 LP 124.8000 start 132.0778 Lagrangian 124.8000 gap +0.0000% steps 4322 valid True
+trial 2 k=10 G=54 items=4680 n=2: greedy 58.9231 LP 58.9231 start 74.5577 Lagrangian 58.9231 gap +0.0000% steps 4574 valid True
+trial 2 k=10 G=54 items=4680 n=4: greedy 95.9423 LP 95.9423 start 115.5577 Lagrangian 95.9423 gap -0.0000% steps 4266 valid True
+trial 2 k=10 G=54 items=4680 n=8: greedy 126.8558 LP 126.8558 start 131.8462 Lagrangian 126.8558 gap +0.0000% steps 4200 valid True
+trial 3 k=8 G=105 items=2800 n=2: greedy 26.5300 LP 27.3920 start 37.9900 Lagrangian 27.3920 gap +0.0000% steps 4495 valid True
+trial 3 k=8 G=105 items=2800 n=4: greedy 48.9400 LP 54.3900 start 72.0600 Lagrangian 54.3900 gap +0.0000% steps 4838 valid True
+trial 3 k=8 G=105 items=2800 n=8: greedy 82.3900 LP 82.3900 start 83.3200 Lagrangian 82.3900 gap -0.0000% steps 42 valid True
+trial 4 k=7 G=62 items=2520 n=2: greedy 28.1500 LP 28.1500 start 33.7667 Lagrangian 28.1500 gap +0.0000% steps 4797 valid True
+trial 4 k=7 G=62 items=2520 n=4: greedy 45.5000 LP 45.5000 start 55.7417 Lagrangian 45.5034 gap +0.0074% steps 4396 valid True
+trial 4 k=7 G=62 items=2520 n=8: greedy 61.4000 LP 61.4000 start 62.3000 Lagrangian 61.4000 gap +0.0000% steps 4038 valid True
+trial 5 k=11 G=94 items=5170 n=2: greedy 75.7553 LP 75.7553 start 85.7340 Lagrangian 75.7553 gap -0.0000% steps 4352 valid True
+trial 5 k=11 G=94 items=5170 n=4: greedy 110.3723 LP 110.3723 start 128.9894 Lagrangian 110.3723 gap -0.0000% steps 4489 valid True
+trial 5 k=11 G=94 items=5170 n=8: greedy 151.5745 LP 151.5745 start 160.8723 Lagrangian 151.5745 gap +0.0000% steps 4110 valid True
+18 problems: below the LP (invalid) 0; within 5e-6 of the LP at 17; largest gap +0.0074%
