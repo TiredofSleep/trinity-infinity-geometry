@@ -126,3 +126,38 @@ All were made on 11 December 2026, before any accuracy was computed.
   SummarizedExperiment keeps its assays. It now walks an environment's frame and hash table, and skips code objects.
   The download matched its size and MD5, and the converted file matches the published shape: 265,627 cells, of which
   104,184 are gated in 14 populations; 32 type markers; 72,463 gated cells from H1 and 31,721 from H2.
+- **A2. PhenotypeCover.**
+  - (a) Its `fit()` calls scikit-learn helpers that were removed in versions 1.6-1.8 (`_get_tags`, and
+    `_validate_data` with `force_all_finite`). The installed scikit-learn is 1.9.1, so `fit()` fails.
+    `cyto_outside.py` therefore runs the body of `fit()` itself: the package's own `pairwise_differences` on the same
+    inputs. Only the input check is skipped (array conversion and a finiteness test, done here with an assert).
+  - (b) The registered coverage of 10^6 never fills any class pair, which turns the multicover into a one-at-a-time
+    ranking. That is not how the method is meant to run. The authors' experiment code
+    (euxhenh/phenotype-cover-experiments, `src/utils/experiment.py`) sets the panel size through the coverage (1 to
+    19), with multiplier None.
+  - So the coverage is now the smallest integer c >= 1, up to 100, at which the uncapped greedy picks at least n
+    markers, and the panel is `select(c, max_iters=n)`. If no c up to 100 reaches n, the largest selection is completed
+    by markers and recorded as short.
+  - The input stays arcsinh(x / 5), the same for every method. The authors also z-scored; that is not done here.
+- **A3. CellCover (Johns Hopkins).**
+  - (a) Its `weight()` default, `top_num_gene=6000`, cannot run with 32 markers: numpy's argpartition needs a value no
+    larger than the number of features. It is set to min(6000, number of markers), which keeps the default's meaning:
+    every marker is a candidate.
+  - (b) Some populations may have no covering solution: fewer than 3 markers pass the weight filter, or no set covers
+    95% of the population's cells at depth 3. Such a population contributes no markers, and this is recorded. The
+    round-robin continues over the other populations, and a short panel is completed by markers, as registered.
+  - (c) Gurobi runs with 2 threads and no console output, for gentle compute. The optimum is unchanged up to Gurobi's
+    default gap.
+- **A4. SCMER.**
+  - Its default lasso range, [1e-8, 1e-2], cannot reach small panels on 32 markers. It was probed on fold 0's selection
+    subsample (6,128 cells) at 4 markers; panels only, no accuracy.
+    - The tuning ended at lasso 0.008 with 30 of 32 weights nonzero.
+    - SCMER warned that it stopped before reaching the target, after 24 minutes.
+    - A toy problem behaved the same way.
+  - So `tune` now runs over [1e-8, 1]. That range contains the default one, and the package's own warning asks for
+    such a change.
+  - If more than n weights are still nonzero, the panel is SCMER's own cut: `get_mask(target_n_features=n)`, its n
+    largest weights, not the markers order.
+  - With fewer than n, the panel is completed by markers, as registered.
+  - Panels are listed by weight. The final lasso and SCMER's warnings are recorded.
+  - It runs in-process (`n_threads=1`) with 4 torch threads. That doesn't change the method, only its speed.
