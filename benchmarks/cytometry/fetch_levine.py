@@ -94,6 +94,9 @@ def _deref(o):
     return o.referenced_object if _tname(o) == "REF" and getattr(o, "referenced_object", None) is not None else o
 
 
+_SKIP = {"CLO", "BCODE", "EXTPTR", "WEAKREF", "NAMESPACE", "SPECIAL", "BUILTIN", "PACKAGE"}
+
+
 def walk(root):
     """every matrix (numeric with dim), factor (integer with levels) and string vector reachable from root."""
     mats, factors, strs, seen, stack = [], [], [], set(), [root]
@@ -103,6 +106,13 @@ def walk(root):
             continue
         seen.add(id(o))
         t, at = _tname(o), _attrs(o)
+        if t in _SKIP:  # code, pointers, namespaces: no data
+            continue
+        if t == "ENV":  # an environment's bindings live in its frame or hash table (the assays do, here)
+            for part in (getattr(o.value, "frame", None), getattr(o.value, "hash_table", None)):
+                if part is not None and hasattr(part, "info"):
+                    stack.append(part)
+            continue
         if t in ("INT", "REAL", "LGL") and "dim" in at:
             dim = [int(x) for x in np.ravel(_deref(at["dim"]).value)]
             names = None

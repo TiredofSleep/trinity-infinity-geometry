@@ -120,4 +120,9 @@ Expected total: 1-2 hours.
 
 ## Amendments
 
-None yet.
+All were made on 11 December 2026, before any accuracy was computed.
+
+- **A1. Reading the file.** `fetch_levine.py`'s reader did not enter R environments, which is where the
+  SummarizedExperiment keeps its assays. It now walks an environment's frame and hash table, and skips code objects.
+  The download matched its size and MD5, and the converted file matches the published shape: 265,627 cells, of which
+  104,184 are gated in 14 populations; 32 type markers; 72,463 gated cells from H1 and 31,721 from H2.
