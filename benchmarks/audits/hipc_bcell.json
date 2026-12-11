@@ -1,0 +1,360 @@
+{
+ "n_cells": 8366,
+ "n_candidates": 224,
+ "classes": [
+  "B intermediate",
+  "B memory",
+  "B naive",
+  "Plasmablast",
+  "other"
+ ],
+ "budget": 7,
+ "counts": {
+  "B intermediate": 2000,
+  "B memory": 2000,
+  "B naive": 2000,
+  "Plasmablast": 366,
+  "other": 2000
+ },
+ "cellcover": {
+  "genes": [
+   "CD22",
+   "CD27",
+   "CD38-2",
+   "IgD",
+   "CD19",
+   "CD72",
+   "CD268"
+  ],
+  "method": "exact-ILP",
+  "coverage": 0.9575579234972678,
+  "ratio": 0.9999999999992605,
+  "notes": [],
+  "bacc_cv": 0.903931693989071,
+  "pairs": [
+   {
+    "a": "B intermediate",
+    "b": "B naive",
+    "confusion": 0.1105,
+    "coverage": 0.7895,
+    "fix": "CD39",
+    "fix_alt": "CD45RB"
+   },
+   {
+    "a": "B intermediate",
+    "b": "B memory",
+    "confusion": 0.08875,
+    "coverage": 0.86275,
+    "fix": "CD39",
+    "fix_alt": "IgM"
+   },
+   {
+    "a": "Plasmablast",
+    "b": "other",
+    "confusion": 0.009298393913778529,
+    "coverage": 0.9626775956284153,
+    "fix": "CD39",
+    "fix_alt": "CD71"
+   },
+   {
+    "a": "B memory",
+    "b": "B naive",
+    "confusion": 0.006,
+    "coverage": 0.9684999999999999,
+    "fix": "CD39",
+    "fix_alt": "CD305"
+   },
+   {
+    "a": "B memory",
+    "b": "other",
+    "confusion": 0.00175,
+    "coverage": 0.9984999999999999,
+    "fix": "CD21",
+    "fix_alt": null
+   },
+   {
+    "a": "B memory",
+    "b": "Plasmablast",
+    "confusion": 0.0016906170752324597,
+    "coverage": 0.99975
+   },
+   {
+    "a": "B intermediate",
+    "b": "Plasmablast",
+    "confusion": 0.0008453085376162299,
+    "coverage": 0.9944016393442623
+   },
+   {
+    "a": "B intermediate",
+    "b": "other",
+    "confusion": 0.0005,
+    "coverage": 0.9995
+   },
+   {
+    "a": "B naive",
+    "b": "Plasmablast",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "B naive",
+    "b": "other",
+    "confusion": 0.0,
+    "coverage": 1.0
+   }
+  ],
+  "flagged": [
+   {
+    "a": "B intermediate",
+    "b": "B naive",
+    "confusion": 0.1105,
+    "coverage": 0.7895,
+    "fix": "CD39",
+    "fix_alt": "CD45RB"
+   },
+   {
+    "a": "B intermediate",
+    "b": "B memory",
+    "confusion": 0.08875,
+    "coverage": 0.86275,
+    "fix": "CD39",
+    "fix_alt": "IgM"
+   },
+   {
+    "a": "Plasmablast",
+    "b": "other",
+    "confusion": 0.009298393913778529,
+    "coverage": 0.9626775956284153,
+    "fix": "CD39",
+    "fix_alt": "CD71"
+   },
+   {
+    "a": "B memory",
+    "b": "B naive",
+    "confusion": 0.006,
+    "coverage": 0.9684999999999999,
+    "fix": "CD39",
+    "fix_alt": "CD305"
+   },
+   {
+    "a": "B memory",
+    "b": "other",
+    "confusion": 0.00175,
+    "coverage": 0.9984999999999999,
+    "fix": "CD21",
+    "fix_alt": null
+   }
+  ],
+  "conf_mat": {
+   "B intermediate|B intermediate": 0.7765,
+   "B intermediate|B memory": 0.0875,
+   "B intermediate|B naive": 0.1345,
+   "B intermediate|Plasmablast": 0.0005,
+   "B intermediate|other": 0.001,
+   "B memory|B intermediate": 0.09,
+   "B memory|B memory": 0.8975,
+   "B memory|B naive": 0.009,
+   "B memory|Plasmablast": 0.001,
+   "B memory|other": 0.0025,
+   "B naive|B intermediate": 0.0865,
+   "B naive|B memory": 0.003,
+   "B naive|B naive": 0.9105,
+   "B naive|Plasmablast": 0.0,
+   "B naive|other": 0.0,
+   "Plasmablast|B intermediate": 0.00273224043715847,
+   "Plasmablast|B memory": 0.00546448087431694,
+   "Plasmablast|B naive": 0.0,
+   "Plasmablast|Plasmablast": 0.9371584699453552,
+   "Plasmablast|other": 0.0546448087431694,
+   "other|B intermediate": 0.0,
+   "other|B memory": 0.001,
+   "other|B naive": 0.0,
+   "other|Plasmablast": 0.001,
+   "other|other": 0.998
+  }
+ },
+ "user": {
+  "genes": [
+   "CD24",
+   "CD19",
+   "CD27",
+   "CD38-1",
+   "CD20",
+   "CD3-2",
+   "IgD"
+  ],
+  "missing": [],
+  "coverage": 0.8497506830601091,
+  "ratio": 0.8331241662615052,
+  "notes": [],
+  "swaps": [
+   {
+    "drop": "CD24",
+    "add": "CD22",
+    "gain": 3.039339780807495
+   },
+   {
+    "drop": "CD38-1",
+    "add": "CD22",
+    "gain": 3.039339780807495
+   },
+   {
+    "drop": "CD3-2",
+    "add": "CD22",
+    "gain": 3.039339780807495
+   },
+   {
+    "drop": "CD20",
+    "add": "CD22",
+    "gain": 2.0776533684652385
+   },
+   {
+    "drop": "CD27",
+    "add": "CD22",
+    "gain": 1.448027019292276
+   }
+  ],
+  "bacc_cv": 0.8845601092896175,
+  "pairs": [
+   {
+    "a": "B intermediate",
+    "b": "B memory",
+    "confusion": 0.12175,
+    "coverage": 0.86275,
+    "fix": "CD39",
+    "fix_alt": "IgM"
+   },
+   {
+    "a": "B intermediate",
+    "b": "B naive",
+    "confusion": 0.1125,
+    "coverage": 0.7895,
+    "fix": "CD39",
+    "fix_alt": "CD45RB"
+   },
+   {
+    "a": "B memory",
+    "b": "Plasmablast",
+    "confusion": 0.009298393913778529,
+    "coverage": 0.0,
+    "fix": "CD22",
+    "fix_alt": "CD38-2"
+   },
+   {
+    "a": "Plasmablast",
+    "b": "other",
+    "confusion": 0.006762468300929839,
+    "coverage": 0.9626775956284153,
+    "fix": "CD39",
+    "fix_alt": "CD71"
+   },
+   {
+    "a": "B memory",
+    "b": "B naive",
+    "confusion": 0.00675,
+    "coverage": 0.9684999999999999,
+    "fix": "CD39",
+    "fix_alt": "CD305"
+   },
+   {
+    "a": "B intermediate",
+    "b": "Plasmablast",
+    "confusion": 0.0016906170752324597,
+    "coverage": 0.9200792349726776
+   },
+   {
+    "a": "B intermediate",
+    "b": "other",
+    "confusion": 0.001,
+    "coverage": 0.9975
+   },
+   {
+    "a": "B memory",
+    "b": "other",
+    "confusion": 0.001,
+    "coverage": 0.99675
+   },
+   {
+    "a": "B naive",
+    "b": "other",
+    "confusion": 0.0005,
+    "coverage": 1.0
+   },
+   {
+    "a": "B naive",
+    "b": "Plasmablast",
+    "confusion": 0.0,
+    "coverage": 0.99975
+   }
+  ],
+  "flagged": [
+   {
+    "a": "B intermediate",
+    "b": "B memory",
+    "confusion": 0.12175,
+    "coverage": 0.86275,
+    "fix": "CD39",
+    "fix_alt": "IgM"
+   },
+   {
+    "a": "B intermediate",
+    "b": "B naive",
+    "confusion": 0.1125,
+    "coverage": 0.7895,
+    "fix": "CD39",
+    "fix_alt": "CD45RB"
+   },
+   {
+    "a": "B memory",
+    "b": "Plasmablast",
+    "confusion": 0.009298393913778529,
+    "coverage": 0.0,
+    "fix": "CD22",
+    "fix_alt": "CD38-2"
+   },
+   {
+    "a": "Plasmablast",
+    "b": "other",
+    "confusion": 0.006762468300929839,
+    "coverage": 0.9626775956284153,
+    "fix": "CD39",
+    "fix_alt": "CD71"
+   },
+   {
+    "a": "B memory",
+    "b": "B naive",
+    "confusion": 0.00675,
+    "coverage": 0.9684999999999999,
+    "fix": "CD39",
+    "fix_alt": "CD305"
+   }
+  ],
+  "conf_mat": {
+   "B intermediate|B intermediate": 0.699,
+   "B intermediate|B memory": 0.1565,
+   "B intermediate|B naive": 0.1405,
+   "B intermediate|Plasmablast": 0.002,
+   "B intermediate|other": 0.002,
+   "B memory|B intermediate": 0.087,
+   "B memory|B memory": 0.898,
+   "B memory|B naive": 0.0105,
+   "B memory|Plasmablast": 0.003,
+   "B memory|other": 0.0015,
+   "B naive|B intermediate": 0.0845,
+   "B naive|B memory": 0.003,
+   "B naive|B naive": 0.912,
+   "B naive|Plasmablast": 0.0,
+   "B naive|other": 0.0005,
+   "Plasmablast|B intermediate": 0.0,
+   "Plasmablast|B memory": 0.04371584699453552,
+   "Plasmablast|B naive": 0.0,
+   "Plasmablast|Plasmablast": 0.9153005464480874,
+   "Plasmablast|other": 0.040983606557377046,
+   "other|B intermediate": 0.0,
+   "other|B memory": 0.0005,
+   "other|B naive": 0.0005,
+   "other|Plasmablast": 0.0005,
+   "other|other": 0.9985
+  }
+ }
+}

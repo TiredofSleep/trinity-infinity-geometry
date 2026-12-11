@@ -83,3 +83,11 @@ as a compute saving, contrast-only organizer, qubit readout by raw time-bin sele
     tube is complete (HLA-DR, in four tubes, and CD38, in three, are absent). Evidence and table:
     benchmarks/audits/HIPC_TUBES_COVERAGE_2026-12-11.md. Fair alternative proposed, awaiting the author's yes: Hao 2021
     CITE-seq (GSE164378; 228 antibodies, 8 donors; ~109 MB of antibody counts + metadata), with held-out-donor folds.
+    DONE 2026-12-11 (author's yes; registered 9ab4fba): Hao lacks CCR7 and CXCR3, so 3 tubes audited, leave one donor
+    out. ProofPanel - tube (LR): Treg +0.017 (HELD), B cell +0.015 (HELD), DC/mono/NK -0.010 (MIXED); certificates
+    >= 99.1%; reports hipc_treg/bcell/dcmononk.html. Outcome: benchmarks/audits/PREREG_2026-12-11_hipc_protein.md.
+
+18. Clone groups (from the 2026-12-11 protein audit): ProofPanel picked both CD4 clones in every Treg fold, and the
+    Treg report suggests adding a second CD4 clone. Candidates that measure one target (antibody clones; probes of one
+    gene) should form a group with at most one pick; the audit's swap suggestions should respect it. Test it on the same
+    Hao folds before shipping (the registered run is unchanged).

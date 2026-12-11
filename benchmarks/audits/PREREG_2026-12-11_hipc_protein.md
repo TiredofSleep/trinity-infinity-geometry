@@ -101,4 +101,49 @@ One process at below-normal priority with 2 BLAS threads. It runs alongside the 
 
 ## Amendments
 
-None yet.
+None.
+
+## Outcome (11 December 2026, run 16:41-16:46)
+
+The run took 4 minutes. Outputs:
+- `hipc_audit.log` and `hipc_audit.json`: the numbers;
+- `hipc_treg.html`, `hipc_bcell.html` and `hipc_dcmononk.html`: the three product reports (each with a `.json`).
+
+All scores are LR balanced accuracy on the held-out donor, as a mean over 8 donors. SE is the standard error of the
+mean difference.
+
+| Tube | Tube | ProofPanel | ProofPanel - tube (SE) | ProofPanel ahead | A1 |
+|---|---|---|---|---|---|
+| Treg | 0.8266 | 0.8439 | +0.0173 (0.0099) | 5 of 8 donors | **HELD** |
+| B cell | 0.8791 | 0.8944 | +0.0153 (0.0064) | 7 of 8 | **HELD** |
+| DC/mono/NK | 0.9457 | 0.9354 | -0.0103 (0.0071) | 2 of 8 | **MIXED** |
+
+- **A2 HELD.** The lowest certificate was 99.1%, and every Treg panel was proven at 100.0%.
+- **R11 (mine) MISSED.** Treg came in at +0.0173, short of +0.02.
+- **R12 (mine) HELD.** B cell +0.0153 and DC/mono/NK -0.0103, both within 0.02.
+- **Recorded.**
+  - RF points the same way: Treg +0.0096, B cell +0.0156, DC/mono/NK -0.0097.
+  - The references, in the order Treg, B cell, DC/mono/NK: markers 0.8002, 0.8421 and 0.9387; random 0.3948, 0.4334
+    and 0.5349.
+  - The largest single DC/mono/NK loss is donor P8, at -0.055.
+
+**What it says.**
+- **The two lymphocyte tubes.** A same-size pick from the antibody list sorts Hao's labelled populations a little
+  better on new donors, by +0.015 to +0.017. The gain is on the hardest classes. In the pooled reports, recall rose for
+  Treg memory (0.66 to 0.72), Treg naive (0.80 to 0.84) and B intermediate (0.70 to 0.78).
+- **The DC/mono/NK tube.** The classic design is slightly better. ProofPanel's frozen panels left out CD14 and HLA-DR
+  and lost recall on CD14 monocytes (0.947 for the tube against 0.903 in the pooled report).
+- **The margins are small.** None of the three differences reaches 0.02.
+
+**A defect the audit exposed.** ProofPanel treats two clones of one target as two separate measurements.
+- In every Treg fold it picked both CD4 clones (CD4-1 and CD4-2).
+- The Treg report then suggests adding the second CD4 clone to the tube.
+- With antibody counts, two clones average out counting noise. A real panel would not spend a channel that way.
+- Product fix (queued): group clones by target and allow one per group. Nothing was changed here, because the run is
+  registered.
+
+**Caveats, as registered.**
+- The labels partly come from protein.
+- Single antibodies only; no fluorochrome or spillover limits.
+- One study and one chemistry.
+- The T cell and Th1/2/17 tubes are not audited (no CCR7 or CXCR3 in the panel).

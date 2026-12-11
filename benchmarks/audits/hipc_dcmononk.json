@@ -1,0 +1,534 @@
+{
+ "n_cells": 11804,
+ "n_candidates": 226,
+ "classes": [
+  "CD14 Mono",
+  "CD16 Mono",
+  "Lineage+ (T/B)",
+  "NK",
+  "NK CD56bright",
+  "cDC",
+  "pDC"
+ ],
+ "budget": 7,
+ "counts": {
+  "CD14 Mono": 2000,
+  "CD16 Mono": 2000,
+  "Lineage+ (T/B)": 2000,
+  "NK": 2000,
+  "NK CD56bright": 943,
+  "cDC": 2000,
+  "pDC": 861
+ },
+ "cellcover": {
+  "genes": [
+   "CD56-2",
+   "CLEC12A",
+   "CD123",
+   "CD16",
+   "CD304",
+   "CD55",
+   "LinDump(CD3-2+CD19+CD20)"
+  ],
+  "method": "exact-ILP",
+  "coverage": 0.9872923234334385,
+  "ratio": 0.999999999998994,
+  "notes": [],
+  "bacc_cv": 0.9469172960806802,
+  "pairs": [
+   {
+    "a": "CD14 Mono",
+    "b": "cDC",
+    "confusion": 0.062,
+    "coverage": 0.9275,
+    "fix": "CD11b-1",
+    "fix_alt": null
+   },
+   {
+    "a": "NK",
+    "b": "NK CD56bright",
+    "confusion": 0.042133876996262316,
+    "coverage": 0.9119997348886533,
+    "fix": "CD39",
+    "fix_alt": "CD117"
+   },
+   {
+    "a": "CD14 Mono",
+    "b": "CD16 Mono",
+    "confusion": 0.037,
+    "coverage": 0.94175,
+    "fix": "CD39",
+    "fix_alt": "CD99"
+   },
+   {
+    "a": "CD16 Mono",
+    "b": "cDC",
+    "confusion": 0.019,
+    "coverage": 0.9555,
+    "fix": "CD39",
+    "fix_alt": "Integrin-7"
+   },
+   {
+    "a": "Lineage+ (T/B)",
+    "b": "NK CD56bright",
+    "confusion": 0.004757050628610262,
+    "coverage": 0.9994697773064687,
+    "fix": "CD56-1",
+    "fix_alt": "CD335"
+   },
+   {
+    "a": "Lineage+ (T/B)",
+    "b": "NK",
+    "confusion": 0.0025,
+    "coverage": 0.99925
+   },
+   {
+    "a": "Lineage+ (T/B)",
+    "b": "cDC",
+    "confusion": 0.0025,
+    "coverage": 0.99925
+   },
+   {
+    "a": "cDC",
+    "b": "pDC",
+    "confusion": 0.0017476406850751485,
+    "coverage": 0.9994192799070848
+   },
+   {
+    "a": "NK CD56bright",
+    "b": "cDC",
+    "confusion": 0.0013591573224600749,
+    "coverage": 1.0
+   },
+   {
+    "a": "CD16 Mono",
+    "b": "NK",
+    "confusion": 0.00125,
+    "coverage": 0.99975
+   },
+   {
+    "a": "CD14 Mono",
+    "b": "pDC",
+    "confusion": 0.0010485844110450892,
+    "coverage": 1.0
+   },
+   {
+    "a": "CD14 Mono",
+    "b": "NK CD56bright",
+    "confusion": 0.0010193679918450561,
+    "coverage": 0.99975
+   },
+   {
+    "a": "NK",
+    "b": "cDC",
+    "confusion": 0.00075,
+    "coverage": 0.99975
+   },
+   {
+    "a": "CD16 Mono",
+    "b": "pDC",
+    "confusion": 0.0006990562740300594,
+    "coverage": 1.0
+   },
+   {
+    "a": "CD16 Mono",
+    "b": "Lineage+ (T/B)",
+    "confusion": 0.0005,
+    "coverage": 0.99975
+   },
+   {
+    "a": "CD16 Mono",
+    "b": "NK CD56bright",
+    "confusion": 0.0003397893306150187,
+    "coverage": 1.0
+   },
+   {
+    "a": "CD14 Mono",
+    "b": "Lineage+ (T/B)",
+    "confusion": 0.00025,
+    "coverage": 1.0
+   },
+   {
+    "a": "CD14 Mono",
+    "b": "NK",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "Lineage+ (T/B)",
+    "b": "pDC",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "NK",
+    "b": "pDC",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "NK CD56bright",
+    "b": "pDC",
+    "confusion": 0.0,
+    "coverage": 1.0
+   }
+  ],
+  "flagged": [
+   {
+    "a": "CD14 Mono",
+    "b": "cDC",
+    "confusion": 0.062,
+    "coverage": 0.9275,
+    "fix": "CD11b-1",
+    "fix_alt": null
+   },
+   {
+    "a": "NK",
+    "b": "NK CD56bright",
+    "confusion": 0.042133876996262316,
+    "coverage": 0.9119997348886533,
+    "fix": "CD39",
+    "fix_alt": "CD117"
+   },
+   {
+    "a": "CD14 Mono",
+    "b": "CD16 Mono",
+    "confusion": 0.037,
+    "coverage": 0.94175,
+    "fix": "CD39",
+    "fix_alt": "CD99"
+   },
+   {
+    "a": "CD16 Mono",
+    "b": "cDC",
+    "confusion": 0.019,
+    "coverage": 0.9555,
+    "fix": "CD39",
+    "fix_alt": "Integrin-7"
+   },
+   {
+    "a": "Lineage+ (T/B)",
+    "b": "NK CD56bright",
+    "confusion": 0.004757050628610262,
+    "coverage": 0.9994697773064687,
+    "fix": "CD56-1",
+    "fix_alt": "CD335"
+   }
+  ],
+  "conf_mat": {
+   "CD14 Mono|CD14 Mono": 0.9035,
+   "CD14 Mono|CD16 Mono": 0.0255,
+   "CD14 Mono|Lineage+ (T/B)": 0.0,
+   "CD14 Mono|NK": 0.0,
+   "CD14 Mono|NK CD56bright": 0.0,
+   "CD14 Mono|cDC": 0.071,
+   "CD14 Mono|pDC": 0.0,
+   "CD16 Mono|CD14 Mono": 0.0485,
+   "CD16 Mono|CD16 Mono": 0.927,
+   "CD16 Mono|Lineage+ (T/B)": 0.0005,
+   "CD16 Mono|NK": 0.001,
+   "CD16 Mono|NK CD56bright": 0.0005,
+   "CD16 Mono|cDC": 0.0225,
+   "CD16 Mono|pDC": 0.0,
+   "Lineage+ (T/B)|CD14 Mono": 0.0005,
+   "Lineage+ (T/B)|CD16 Mono": 0.0005,
+   "Lineage+ (T/B)|Lineage+ (T/B)": 0.9935,
+   "Lineage+ (T/B)|NK": 0.0015,
+   "Lineage+ (T/B)|NK CD56bright": 0.0035,
+   "Lineage+ (T/B)|cDC": 0.0005,
+   "Lineage+ (T/B)|pDC": 0.0,
+   "NK|CD14 Mono": 0.0,
+   "NK|CD16 Mono": 0.0015,
+   "NK|Lineage+ (T/B)": 0.0035,
+   "NK|NK": 0.962,
+   "NK|NK CD56bright": 0.033,
+   "NK|cDC": 0.0,
+   "NK|pDC": 0.0,
+   "NK CD56bright|CD14 Mono": 0.003181336161187699,
+   "NK CD56bright|CD16 Mono": 0.0,
+   "NK CD56bright|Lineage+ (T/B)": 0.007423117709437964,
+   "NK CD56bright|NK": 0.061505832449628844,
+   "NK CD56bright|NK CD56bright": 0.9278897136797455,
+   "NK CD56bright|cDC": 0.0,
+   "NK CD56bright|pDC": 0.0,
+   "cDC|CD14 Mono": 0.053,
+   "cDC|CD16 Mono": 0.0155,
+   "cDC|Lineage+ (T/B)": 0.0045,
+   "cDC|NK": 0.0015,
+   "cDC|NK CD56bright": 0.002,
+   "cDC|cDC": 0.9215,
+   "cDC|pDC": 0.002,
+   "pDC|CD14 Mono": 0.003484320557491289,
+   "pDC|CD16 Mono": 0.0023228803716608595,
+   "pDC|Lineage+ (T/B)": 0.0,
+   "pDC|NK": 0.0,
+   "pDC|NK CD56bright": 0.0,
+   "pDC|cDC": 0.0011614401858304297,
+   "pDC|pDC": 0.9930313588850174
+  }
+ },
+ "user": {
+  "genes": [
+   "CD56-2",
+   "CD123",
+   "CD11c",
+   "CD16",
+   "LinDump(CD3-2+CD19+CD20)",
+   "CD14",
+   "HLA-DR"
+  ],
+  "missing": [],
+  "coverage": 0.9871866738565345,
+  "ratio": 0.9809828325067554,
+  "notes": [],
+  "swaps": [
+   {
+    "drop": "HLA-DR",
+    "add": "CD55",
+    "gain": 0.7543944762330597
+   },
+   {
+    "drop": "CD11c",
+    "add": "CLEC12A",
+    "gain": 0.08040314545849014
+   },
+   {
+    "drop": "CD14",
+    "add": "CD11b-1",
+    "gain": 0.04009068542752203
+   }
+  ],
+  "bacc_cv": 0.9526897259433997,
+  "pairs": [
+   {
+    "a": "NK",
+    "b": "NK CD56bright",
+    "confusion": 0.043153244988107374,
+    "coverage": 0.9119997348886533,
+    "fix": "CD39",
+    "fix_alt": "CD117"
+   },
+   {
+    "a": "CD14 Mono",
+    "b": "cDC",
+    "confusion": 0.03425,
+    "coverage": 0.93475,
+    "fix": "CD35",
+    "fix_alt": "CD11b-1"
+   },
+   {
+    "a": "CD14 Mono",
+    "b": "CD16 Mono",
+    "confusion": 0.026,
+    "coverage": 0.94175,
+    "fix": "CD39",
+    "fix_alt": "CD99"
+   },
+   {
+    "a": "CD16 Mono",
+    "b": "cDC",
+    "confusion": 0.02325,
+    "coverage": 0.9555,
+    "fix": "CD39",
+    "fix_alt": "Integrin-7"
+   },
+   {
+    "a": "NK CD56bright",
+    "b": "cDC",
+    "confusion": 0.0067957866123003734,
+    "coverage": 0.99925,
+    "fix": "CLEC12A",
+    "fix_alt": "CD335"
+   },
+   {
+    "a": "Lineage+ (T/B)",
+    "b": "NK CD56bright",
+    "confusion": 0.004757050628610262,
+    "coverage": 0.9994697773064687
+   },
+   {
+    "a": "CD16 Mono",
+    "b": "pDC",
+    "confusion": 0.003495281370150297,
+    "coverage": 1.0
+   },
+   {
+    "a": "Lineage+ (T/B)",
+    "b": "NK",
+    "confusion": 0.0025,
+    "coverage": 0.99925
+   },
+   {
+    "a": "Lineage+ (T/B)",
+    "b": "cDC",
+    "confusion": 0.0025,
+    "coverage": 0.99875
+   },
+   {
+    "a": "cDC",
+    "b": "pDC",
+    "confusion": 0.0020971688220901784,
+    "coverage": 0.9912813588850174
+   },
+   {
+    "a": "CD16 Mono",
+    "b": "NK",
+    "confusion": 0.002,
+    "coverage": 0.99975
+   },
+   {
+    "a": "NK",
+    "b": "cDC",
+    "confusion": 0.0015,
+    "coverage": 1.0
+   },
+   {
+    "a": "CD14 Mono",
+    "b": "NK CD56bright",
+    "confusion": 0.0010193679918450561,
+    "coverage": 1.0
+   },
+   {
+    "a": "CD16 Mono",
+    "b": "Lineage+ (T/B)",
+    "confusion": 0.00075,
+    "coverage": 0.99975
+   },
+   {
+    "a": "CD14 Mono",
+    "b": "pDC",
+    "confusion": 0.0006990562740300594,
+    "coverage": 1.0
+   },
+   {
+    "a": "Lineage+ (T/B)",
+    "b": "pDC",
+    "confusion": 0.0003495281370150297,
+    "coverage": 0.9994192799070848
+   },
+   {
+    "a": "NK",
+    "b": "pDC",
+    "confusion": 0.0003495281370150297,
+    "coverage": 1.0
+   },
+   {
+    "a": "CD16 Mono",
+    "b": "NK CD56bright",
+    "confusion": 0.0003397893306150187,
+    "coverage": 1.0
+   },
+   {
+    "a": "CD14 Mono",
+    "b": "Lineage+ (T/B)",
+    "confusion": 0.00025,
+    "coverage": 1.0
+   },
+   {
+    "a": "CD14 Mono",
+    "b": "NK",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "NK CD56bright",
+    "b": "pDC",
+    "confusion": 0.0,
+    "coverage": 1.0
+   }
+  ],
+  "flagged": [
+   {
+    "a": "NK",
+    "b": "NK CD56bright",
+    "confusion": 0.043153244988107374,
+    "coverage": 0.9119997348886533,
+    "fix": "CD39",
+    "fix_alt": "CD117"
+   },
+   {
+    "a": "CD14 Mono",
+    "b": "cDC",
+    "confusion": 0.03425,
+    "coverage": 0.93475,
+    "fix": "CD35",
+    "fix_alt": "CD11b-1"
+   },
+   {
+    "a": "CD14 Mono",
+    "b": "CD16 Mono",
+    "confusion": 0.026,
+    "coverage": 0.94175,
+    "fix": "CD39",
+    "fix_alt": "CD99"
+   },
+   {
+    "a": "CD16 Mono",
+    "b": "cDC",
+    "confusion": 0.02325,
+    "coverage": 0.9555,
+    "fix": "CD39",
+    "fix_alt": "Integrin-7"
+   },
+   {
+    "a": "NK CD56bright",
+    "b": "cDC",
+    "confusion": 0.0067957866123003734,
+    "coverage": 0.99925,
+    "fix": "CLEC12A",
+    "fix_alt": "CD335"
+   }
+  ],
+  "conf_mat": {
+   "CD14 Mono|CD14 Mono": 0.947,
+   "CD14 Mono|CD16 Mono": 0.02,
+   "CD14 Mono|Lineage+ (T/B)": 0.0,
+   "CD14 Mono|NK": 0.0,
+   "CD14 Mono|NK CD56bright": 0.0,
+   "CD14 Mono|cDC": 0.0325,
+   "CD14 Mono|pDC": 0.0005,
+   "CD16 Mono|CD14 Mono": 0.032,
+   "CD16 Mono|CD16 Mono": 0.9345,
+   "CD16 Mono|Lineage+ (T/B)": 0.0015,
+   "CD16 Mono|NK": 0.0035,
+   "CD16 Mono|NK CD56bright": 0.0005,
+   "CD16 Mono|cDC": 0.027,
+   "CD16 Mono|pDC": 0.001,
+   "Lineage+ (T/B)|CD14 Mono": 0.0005,
+   "Lineage+ (T/B)|CD16 Mono": 0.0,
+   "Lineage+ (T/B)|Lineage+ (T/B)": 0.992,
+   "Lineage+ (T/B)|NK": 0.0025,
+   "Lineage+ (T/B)|NK CD56bright": 0.003,
+   "Lineage+ (T/B)|cDC": 0.002,
+   "Lineage+ (T/B)|pDC": 0.0,
+   "NK|CD14 Mono": 0.0,
+   "NK|CD16 Mono": 0.0005,
+   "NK|Lineage+ (T/B)": 0.0025,
+   "NK|NK": 0.962,
+   "NK|NK CD56bright": 0.0325,
+   "NK|cDC": 0.002,
+   "NK|pDC": 0.0005,
+   "NK CD56bright|CD14 Mono": 0.003181336161187699,
+   "NK CD56bright|CD16 Mono": 0.0,
+   "NK CD56bright|Lineage+ (T/B)": 0.008483563096500531,
+   "NK CD56bright|NK": 0.06574761399787911,
+   "NK CD56bright|NK CD56bright": 0.9141039236479321,
+   "NK CD56bright|cDC": 0.008483563096500531,
+   "NK CD56bright|pDC": 0.0,
+   "cDC|CD14 Mono": 0.036,
+   "cDC|CD16 Mono": 0.0195,
+   "cDC|Lineage+ (T/B)": 0.003,
+   "cDC|NK": 0.001,
+   "cDC|NK CD56bright": 0.006,
+   "cDC|cDC": 0.932,
+   "cDC|pDC": 0.0025,
+   "pDC|CD14 Mono": 0.0011614401858304297,
+   "pDC|CD16 Mono": 0.009291521486643438,
+   "pDC|Lineage+ (T/B)": 0.0011614401858304297,
+   "pDC|NK": 0.0,
+   "pDC|NK CD56bright": 0.0,
+   "pDC|cDC": 0.0011614401858304297,
+   "pDC|pDC": 0.9872241579558653
+  }
+ }
+}
