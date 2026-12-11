@@ -1,0 +1,40 @@
+levine32: folds ['levine32|0', 'levine32|1']
+
+LR balanced accuracy, mean over folds (per fold in brackets)
+method                                   4                     6                     8                    12
+frozen                 0.655 [0.611 0.699]   0.804 [0.767 0.841]   0.894 [0.870 0.919]   0.982 [0.985 0.980]
+hybrid                 0.581 [0.611 0.550]   0.764 [0.763 0.765]   0.874 [0.879 0.870]   0.969 [0.984 0.955]
+markers                0.430 [0.501 0.359]   0.589 [0.635 0.542]   0.700 [0.766 0.635]   0.946 [0.980 0.913]
+sepsolve               0.527 [0.601 0.454]   0.528 [0.665 0.391]   0.515 [0.620 0.410]   0.619 [0.695 0.542]
+mrmr                   0.719 [0.738 0.699]   0.813 [0.800 0.827]   0.852 [0.870 0.834]   0.916 [0.984 0.848]
+phenotype_cover        0.543 [0.575 0.511]   0.679 [0.713 0.644]   0.726 [0.770 0.682]   0.968 [0.983 0.954]
+hopkins_cellcover      0.609 [0.654 0.563]   0.731 [0.801 0.662]   0.724 [0.637 0.810]   0.975 [0.976 0.975]
+scmer                  0.550 [0.550 0.550]   0.727 [0.695 0.758]   0.803 [0.823 0.783]   0.868 [0.887 0.848]
+random                 0.306 [0.322 0.290]   0.354 [0.381 0.327]   0.487 [0.516 0.459]   0.664 [0.688 0.641]
+
+Verdicts (frozen minus the other method, LR, fold mean)
+  K1 frozen >= markers: HELD  (4: +0.225, 6: +0.215, 8: +0.194, 12: +0.036)
+  K2 frozen >= sepsolve: HELD  (4: +0.128, 6: +0.276, 8: +0.380, 12: +0.364)
+  K3 frozen >= mrmr: MIXED  (4: -0.063, 6: -0.009, 8: +0.043, 12: +0.066)
+  K4 frozen >= phenotype_cover: HELD  (4: +0.112, 6: +0.125, 8: +0.169, 12: +0.014)
+  K5 frozen >= hopkins_cellcover: HELD  (4: +0.047, 6: +0.073, 8: +0.171, 12: +0.007)
+  K6 frozen >= scmer: HELD  (4: +0.105, 6: +0.077, 8: +0.091, 12: +0.115)
+  C4 certificate >= 95% everywhere: HELD (lowest 97.9% at levine32|1, 4 markers)
+  KILL (a rival ahead of frozen and hybrid by >= 0.02 at every budget): not triggered
+  HYBRID replaces frozen: no (footnote)  (hybrid - frozen at 8 per fold +0.009 -0.049; fold mean at 4 -0.075, at 12 -0.013)
+  R9 frozen - markers >= +0.05 at 4 markers: HELD (+0.225)
+  R10 |frozen - SepSolve| <= 0.02 at 12 markers: MISSED (+0.364)
+
+Recorded: RF and kNN (frozen minus each method, fold mean)
+  rf vs markers: 4: +0.234, 6: +0.210, 8: +0.202, 12: +0.027
+  rf vs sepsolve: 4: +0.120, 6: +0.278, 8: +0.380, 12: +0.350
+  rf vs mrmr: 4: -0.062, 6: -0.018, 8: +0.041, 12: +0.061
+  rf vs phenotype_cover: 4: +0.108, 6: +0.125, 8: +0.179, 12: +0.009
+  rf vs hopkins_cellcover: 4: +0.058, 6: +0.073, 8: +0.158, 12: +0.004
+  rf vs scmer: 4: +0.112, 6: +0.079, 8: +0.093, 12: +0.124
+  knn vs markers: 4: +0.224, 6: +0.211, 8: +0.185, 12: +0.057
+  knn vs sepsolve: 4: +0.127, 6: +0.287, 8: +0.394, 12: +0.450
+  knn vs mrmr: 4: -0.051, 6: -0.007, 8: +0.041, 12: +0.060
+  knn vs phenotype_cover: 4: +0.125, 6: +0.133, 8: +0.166, 12: +0.019
+  knn vs hopkins_cellcover: 4: +0.067, 6: +0.097, 8: +0.164, 12: +0.019
+  knn vs scmer: 4: +0.106, 6: +0.066, 8: +0.091, 12: +0.123

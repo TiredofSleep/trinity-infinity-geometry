@@ -70,6 +70,12 @@ as a compute saving, contrast-only organizer, qubit readout by raw time-bin sele
     PhenotypeCover; Hopkins CellCover + gurobipy trial license; SCMER + torch). MiniMarS and RECOMBINE are R-only, and R
     is not installed: proposed to skip. The hybrid rule needs mapping to budgets 4/6/8/12 (proposed: +0.01 at 8 markers
     on both folds; >= -0.005 at 4 and 12).
+    Status 2026-12-11: DONE (registered 78d1a0c; amendments A1-A4 before any accuracy; panels committed 3015b07).
+    Levine_32dim, two folds (H1/H2). Frozen beats markers, SepSolve, PhenotypeCover, Hopkins CellCover and SCMER at
+    every budget (K1, K2, K4-K6 HELD); mRMR leads at 4 and 6 markers (K3 MIXED: -0.063, -0.009; frozen +0.043 at 8,
+    +0.066 at 12). C4 held (>= 97.9%); no kill; hybrid a footnote; R9 held, R10 missed (SepSolve below random at 12).
+    MiniMarS and RECOMBINE skipped (need R; the author's call). Outcome in benchmarks/cytometry/PREREG_2026-12-10_cytometry.md.
+
 15. Loss-map product feature (from H43; fix tested in H44: workflow works, gene choice ~ pair contrast): report per pair = inner-CV confusion (flags trouble) + loss-map explanation
     (missing sharp cut) + best single add/swap to fix it; test whether the suggested fix reduces held-out confusion
     for that pair more than a random or centroid-guided addition.

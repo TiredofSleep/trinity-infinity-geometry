@@ -161,3 +161,84 @@ All were made on 11 December 2026, before any accuracy was computed.
   - With fewer than n, the panel is completed by markers, as registered.
   - Panels are listed by weight. The final lasso and SCMER's warnings are recorded.
   - It runs in-process (`n_threads=1`) with 4 torch threads. That doesn't change the method, only its speed.
+
+## Outcome (11 December 2026)
+
+**Runs.** Each run below took the time shown. No arm failed and no accuracy was read before scoring.
+
+| Run | Time | Notes |
+|---|---|---|
+| `cyto_panels.py` | 16:03-16:14 | frozen, hybrid, markers, mRMR, SepSolve, random |
+| `cyto_outside.py` | 16:29-17:29 | PhenotypeCover, Hopkins CellCover and SCMER, as amended in A2-A4 |
+| `cyto_score.py` | 17:29-17:40 | scoring |
+
+Every panel was committed (3015b07) before scoring started. Outputs: `cyto_panels.*`, `cyto_outside.*`,
+`cyto_scores.json`, `cyto_score.log` and `cyto_summary.log`.
+
+**MiniMarS and RECOMBINE stay out.** They need R, and the author said to skip them (item 3 of the registration). HOME_TODO
+of 11 December still lists them; that list was written before the author's answer.
+
+**Scores.** LR balanced accuracy on the held-out donor, as a mean over the two folds. The folds are train H1/test H2
+and train H2/test H1.
+
+| method | 4 | 6 | 8 | 12 |
+|---|---|---|---|---|
+| frozen | 0.655 | 0.804 | **0.894** | **0.982** |
+| hybrid | 0.581 | 0.764 | 0.874 | 0.969 |
+| mRMR | **0.719** | **0.813** | 0.852 | 0.916 |
+| Hopkins CellCover | 0.609 | 0.731 | 0.724 | 0.975 |
+| SCMER | 0.550 | 0.727 | 0.803 | 0.868 |
+| PhenotypeCover | 0.543 | 0.679 | 0.726 | 0.968 |
+| SepSolve | 0.527 | 0.528 | 0.515 | 0.619 |
+| markers | 0.430 | 0.589 | 0.700 | 0.946 |
+| random (mean of 5) | 0.306 | 0.354 | 0.487 | 0.664 |
+
+**Verdicts, as registered.** Each difference is frozen minus the other method, by LR, as a fold mean.
+
+| | 4 | 6 | 8 | 12 | Verdict |
+|---|---|---|---|---|---|
+| K1 frozen >= markers | +0.225 | +0.215 | +0.194 | +0.036 | **HELD** |
+| K2 frozen >= SepSolve | +0.128 | +0.276 | +0.380 | +0.364 | **HELD** |
+| K3 frozen >= mRMR | -0.063 | -0.009 | +0.043 | +0.066 | **MIXED** |
+| K4 frozen >= PhenotypeCover | +0.112 | +0.125 | +0.169 | +0.014 | **HELD** |
+| K5 frozen >= Hopkins CellCover | +0.047 | +0.073 | +0.171 | +0.007 | **HELD** |
+| K6 frozen >= SCMER | +0.105 | +0.077 | +0.091 | +0.115 | **HELD** |
+
+- **C4 (certificate): HELD.** Every frozen panel is proven >= 97.9% of optimal. The lowest is fold 1 at 4 markers;
+  the others are 98.5-100.0%.
+- **Kill: not triggered.** No rival is ahead of both frozen and hybrid by 0.02 at every budget.
+- **Hybrid: a footnote.**
+  - At 8 markers, hybrid - frozen is +0.009 on fold 0 and -0.049 on fold 1.
+  - The fold means are -0.075 at 4 markers and -0.013 at 12.
+  - Frozen stays the default.
+- **R9 (mine): HELD.** frozen - markers is +0.225 at 4 markers.
+- **R10 (mine): MISSED.** |frozen - SepSolve| is 0.364 at 12 markers.
+  - I expected every method to reach the ceiling by 12 of 32 markers. SepSolve did not get there; the next section
+    says why.
+- **RF and kNN agree in sign with LR on every comparison.** mRMR is ahead at 4 and 6 markers under all three
+  classifiers.
+
+**What it shows.**
+- **Frozen versus the published methods.** Frozen beats every published marker-selection method in the test at every
+  budget, with one exception: mRMR at the two smallest budgets.
+  - mRMR's lead comes from fold 0. Trained on H1, frozen's 4 markers were HLA-DR, CD45, CD19 and CD123 (0.611), while
+    mRMR took HLA-DR, CD38, CD34 and CD123 (0.738).
+  - On fold 1 (trained on H2), frozen chose exactly mRMR's 4 markers, and the two tie at 0.699.
+  - By 8 markers frozen is ahead on both folds.
+- **SepSolve is below random at 12 markers** (0.619 against 0.664).
+  - Its tuning chose c = 0.90 to 1.00.
+  - Its panels leave out CD3 and HLA-DR at every budget, and lean on markers of small populations (CD41, CD61, CD133,
+    CD15, CD117).
+  - This is SepSolve's own workflow on the same arcsinh values every method saw. Whether another scaling would rescue
+    it is untested.
+- **Hopkins CellCover could not solve many populations at its strict thresholds.**
+  - 8 of 14 populations were unsolved on fold 0 at 4-8 markers, and 12, 12 and 5 on fold 1 at 4, 6 and 8 markers.
+  - Its small panels are therefore built from a few populations. This is recorded under A3(b).
+- **Completions.** SCMER returned 5 of 6 and 10 of 12 markers on fold 0; both panels were completed by markers, as
+  registered.
+- **PhenotypeCover's coverage.** It was 1 at 4, 6 and 8 markers and 2 at 12, on both folds.
+
+**What this will not show.**
+- One dataset: two donors from one study, gated by its authors on these markers.
+- Fold 0 tests on H2's 31,721 cells and fold 1 on H1's 72,463.
+- The MiniMarS and RECOMBINE comparisons were not run.
