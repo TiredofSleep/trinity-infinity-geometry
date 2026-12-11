@@ -73,6 +73,9 @@ as a compute saving, contrast-only organizer, qubit readout by raw time-bin sele
 15. Loss-map product feature (from H43; fix tested in H44: workflow works, gene choice ~ pair contrast): report per pair = inner-CV confusion (flags trouble) + loss-map explanation
     (missing sharp cut) + best single add/swap to fix it; test whether the suggested fix reduces held-out confusion
     for that pair more than a random or centroid-guided addition.
-16. Name collision (2026-12-10, claude.ai session): "CellCover" is already a published Johns Hopkins method (eLife
-    2025; binarized set cover, one panel per cell type; R and Python packages). Rename before anything goes public;
-    the code keeps the name until then. geneCover (label-free) is out of scope.
+16. RENAME (decided 2026-12-10): the product is ProofPanel (CellCover is taken by a published Johns Hopkins method, eLife 2025). Rename the class/module and package, keep a CellCover alias for one version, reserve "proofpanel" on PyPI and GitHub. Wording rule everywhere: "certified within X% of the best possible coverage", never "proven optimal panel". Report strings and README heading already switched.
+    HOLD (HOME_TODO 2026-12-11): stay fully private while the author weighs selling or exclusively licensing. Do NOT
+    reserve the name on PyPI or GitHub yet; publish and push nothing public. The code rename itself goes ahead (HOME_TODO
+    item 3). geneCover (label-free) is out of scope.
+
+17. Public-panel audits (lead-generation examples). Tried 2026-12-10 on PBMC3k (RNA) with the HIPC / Stanford HIMC DC/mono/NK tube (CD56, CD123, CD11c, CD16, CD3+19+20 dump, CD14, HLA-DR): NOT FAIR, not for use. Two of seven markers (NCAM1, IL3RA) are barely detected as RNA, and the dump's CD3E is sparse, so the tube looks weak (CV bacc 0.70 vs 0.89 for a free 7-gene pick) for reasons that are about RNA, not the panel. Rule: audit protein panels only against protein reference data. Next: fetch CITE-seq with protein counts (10x pbmc_10k_protein_v3, cf.10xgenomics.com; blocked in the cloud workspace) and audit the five HIPC tubes on the ADT counts, ProofPanel picking from the same antibody list at the same budget. Gene panels (Xenium/MERSCOPE add-ons, RNAscope sets) can be audited against scRNA.

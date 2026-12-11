@@ -1,0 +1,359 @@
+{
+ "n_cells": 2623,
+ "n_candidates": 8867,
+ "classes": [
+  "CD14+ Monocytes",
+  "Dendritic cells",
+  "FCGR3A+ Monocytes",
+  "Lineage+ (T/B)",
+  "NK cells"
+ ],
+ "budget": 7,
+ "counts": {
+  "CD14+ Monocytes": 480,
+  "Dendritic cells": 37,
+  "FCGR3A+ Monocytes": 150,
+  "Lineage+ (T/B)": 1802,
+  "NK cells": 154
+ },
+ "cellcover": {
+  "genes": [
+   "S100A8",
+   "FCER1A",
+   "FCGR3A",
+   "GNLY",
+   "LST1",
+   "HLA-DQA1",
+   "TYROBP"
+  ],
+  "method": "exact-ILP",
+  "coverage": 0.998245200738958,
+  "ratio": 0.9999999999998282,
+  "bacc_cv": 0.8940170816599785,
+  "pairs": [
+   {
+    "a": "CD14+ Monocytes",
+    "b": "FCGR3A+ Monocytes",
+    "confusion": 0.05238095238095238,
+    "coverage": 0.9916666666666667,
+    "fix": "IFITM2",
+    "fix_alt": "RHOC"
+   },
+   {
+    "a": "Lineage+ (T/B)",
+    "b": "NK cells",
+    "confusion": 0.015848670756646217,
+    "coverage": 0.994810960404745,
+    "fix": "RPL32",
+    "fix_alt": "GZMB"
+   },
+   {
+    "a": "CD14+ Monocytes",
+    "b": "Dendritic cells",
+    "confusion": 0.007736943907156673,
+    "coverage": 0.9989583333333334,
+    "fix": "RPL5",
+    "fix_alt": "CLEC10A"
+   },
+   {
+    "a": "Dendritic cells",
+    "b": "FCGR3A+ Monocytes",
+    "confusion": 0.0053475935828877,
+    "coverage": 1.0,
+    "fix": "NOC2L",
+    "fix_alt": "CLEC10A"
+   },
+   {
+    "a": "FCGR3A+ Monocytes",
+    "b": "Lineage+ (T/B)",
+    "confusion": 0.004098360655737705,
+    "coverage": 0.9986126526082131,
+    "fix": "FGR",
+    "fix_alt": "MS4A7"
+   },
+   {
+    "a": "FCGR3A+ Monocytes",
+    "b": "NK cells",
+    "confusion": 0.003289473684210526,
+    "coverage": 1.0
+   },
+   {
+    "a": "Dendritic cells",
+    "b": "Lineage+ (T/B)",
+    "confusion": 0.0032626427406199023,
+    "coverage": 1.0
+   },
+   {
+    "a": "CD14+ Monocytes",
+    "b": "Lineage+ (T/B)",
+    "confusion": 0.0026292725679228747,
+    "coverage": 0.9984033943766186
+   },
+   {
+    "a": "CD14+ Monocytes",
+    "b": "NK cells",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "Dendritic cells",
+    "b": "NK cells",
+    "confusion": 0.0,
+    "coverage": 1.0
+   }
+  ],
+  "flagged": [
+   {
+    "a": "CD14+ Monocytes",
+    "b": "FCGR3A+ Monocytes",
+    "confusion": 0.05238095238095238,
+    "coverage": 0.9916666666666667,
+    "fix": "IFITM2",
+    "fix_alt": "RHOC"
+   },
+   {
+    "a": "Lineage+ (T/B)",
+    "b": "NK cells",
+    "confusion": 0.015848670756646217,
+    "coverage": 0.994810960404745,
+    "fix": "RPL32",
+    "fix_alt": "GZMB"
+   },
+   {
+    "a": "CD14+ Monocytes",
+    "b": "Dendritic cells",
+    "confusion": 0.007736943907156673,
+    "coverage": 0.9989583333333334,
+    "fix": "RPL5",
+    "fix_alt": "CLEC10A"
+   },
+   {
+    "a": "Dendritic cells",
+    "b": "FCGR3A+ Monocytes",
+    "confusion": 0.0053475935828877,
+    "coverage": 1.0,
+    "fix": "NOC2L",
+    "fix_alt": "CLEC10A"
+   },
+   {
+    "a": "FCGR3A+ Monocytes",
+    "b": "Lineage+ (T/B)",
+    "confusion": 0.004098360655737705,
+    "coverage": 0.9986126526082131,
+    "fix": "FGR",
+    "fix_alt": "MS4A7"
+   }
+  ],
+  "conf_mat": {
+   "CD14+ Monocytes|CD14+ Monocytes": 0.9604166666666667,
+   "CD14+ Monocytes|Dendritic cells": 0.004166666666666667,
+   "CD14+ Monocytes|FCGR3A+ Monocytes": 0.025,
+   "CD14+ Monocytes|Lineage+ (T/B)": 0.010416666666666666,
+   "CD14+ Monocytes|NK cells": 0.0,
+   "Dendritic cells|CD14+ Monocytes": 0.05405405405405406,
+   "Dendritic cells|Dendritic cells": 0.8108108108108109,
+   "Dendritic cells|FCGR3A+ Monocytes": 0.0,
+   "Dendritic cells|Lineage+ (T/B)": 0.13513513513513514,
+   "Dendritic cells|NK cells": 0.0,
+   "FCGR3A+ Monocytes|CD14+ Monocytes": 0.14,
+   "FCGR3A+ Monocytes|Dendritic cells": 0.006666666666666667,
+   "FCGR3A+ Monocytes|FCGR3A+ Monocytes": 0.8333333333333334,
+   "FCGR3A+ Monocytes|Lineage+ (T/B)": 0.013333333333333334,
+   "FCGR3A+ Monocytes|NK cells": 0.006666666666666667,
+   "Lineage+ (T/B)|CD14+ Monocytes": 0.0005549389567147614,
+   "Lineage+ (T/B)|Dendritic cells": 0.0005549389567147614,
+   "Lineage+ (T/B)|FCGR3A+ Monocytes": 0.003329633740288568,
+   "Lineage+ (T/B)|Lineage+ (T/B)": 0.9889012208657048,
+   "Lineage+ (T/B)|NK cells": 0.006659267480577136,
+   "NK cells|CD14+ Monocytes": 0.0,
+   "NK cells|Dendritic cells": 0.0,
+   "NK cells|FCGR3A+ Monocytes": 0.0,
+   "NK cells|Lineage+ (T/B)": 0.12337662337662338,
+   "NK cells|NK cells": 0.8766233766233766
+  }
+ },
+ "user": {
+  "genes": [
+   "ITGAX",
+   "FCGR3A",
+   "LIN_DUMP(CD3E+CD19+MS4A1)",
+   "CD14",
+   "HLA-DRA"
+  ],
+  "missing": [
+   "NCAM1",
+   "IL3RA"
+  ],
+  "coverage": 0.8423213466161581,
+  "ratio": 0.6349059770763841,
+  "swaps": [
+   {
+    "drop": "ITGAX",
+    "add": "LST1",
+    "gain": 7.181241035461426
+   },
+   {
+    "drop": "LIN_DUMP(CD3E+CD19+MS4A1)",
+    "add": "LST1",
+    "gain": 7.181241035461426
+   },
+   {
+    "drop": "CD14",
+    "add": "LST1",
+    "gain": 7.181241035461426
+   },
+   {
+    "drop": "FCGR3A",
+    "add": "LST1",
+    "gain": 4.04435084754299
+   },
+   {
+    "drop": "HLA-DRA",
+    "add": "LST1",
+    "gain": 1.2779386507979105
+   }
+  ],
+  "bacc_cv": 0.7028317350675841,
+  "pairs": [
+   {
+    "a": "CD14+ Monocytes",
+    "b": "Lineage+ (T/B)",
+    "confusion": 0.06310254163014899,
+    "coverage": 0.0,
+    "fix": "LYZ",
+    "fix_alt": "S100A9"
+   },
+   {
+    "a": "CD14+ Monocytes",
+    "b": "FCGR3A+ Monocytes",
+    "confusion": 0.05396825396825397,
+    "coverage": 0.9116666666666666,
+    "fix": "S100A8",
+    "fix_alt": "RHOC"
+   },
+   {
+    "a": "Lineage+ (T/B)",
+    "b": "NK cells",
+    "confusion": 0.04294478527607362,
+    "coverage": 0.8835096645862461,
+    "fix": "GNLY",
+    "fix_alt": "GZMB"
+   },
+   {
+    "a": "FCGR3A+ Monocytes",
+    "b": "NK cells",
+    "confusion": 0.039473684210526314,
+    "coverage": 0.9501731601731602,
+    "fix": "CD247",
+    "fix_alt": "GZMB"
+   },
+   {
+    "a": "CD14+ Monocytes",
+    "b": "Dendritic cells",
+    "confusion": 0.0367504835589942,
+    "coverage": 0.8677646396396397,
+    "fix": "FCER1A",
+    "fix_alt": null
+   },
+   {
+    "a": "Dendritic cells",
+    "b": "FCGR3A+ Monocytes",
+    "confusion": 0.0053475935828877,
+    "coverage": 0.9833333333333334
+   },
+   {
+    "a": "FCGR3A+ Monocytes",
+    "b": "Lineage+ (T/B)",
+    "confusion": 0.003586065573770492,
+    "coverage": 0.9941731409544949
+   },
+   {
+    "a": "Dendritic cells",
+    "b": "Lineage+ (T/B)",
+    "confusion": 0.0032626427406199023,
+    "coverage": 0.9230284668686444
+   },
+   {
+    "a": "CD14+ Monocytes",
+    "b": "NK cells",
+    "confusion": 0.0,
+    "coverage": 0.9128111471861472
+   },
+   {
+    "a": "Dendritic cells",
+    "b": "NK cells",
+    "confusion": 0.0,
+    "coverage": 0.9967532467532467
+   }
+  ],
+  "flagged": [
+   {
+    "a": "CD14+ Monocytes",
+    "b": "Lineage+ (T/B)",
+    "confusion": 0.06310254163014899,
+    "coverage": 0.0,
+    "fix": "LYZ",
+    "fix_alt": "S100A9"
+   },
+   {
+    "a": "CD14+ Monocytes",
+    "b": "FCGR3A+ Monocytes",
+    "confusion": 0.05396825396825397,
+    "coverage": 0.9116666666666666,
+    "fix": "S100A8",
+    "fix_alt": "RHOC"
+   },
+   {
+    "a": "Lineage+ (T/B)",
+    "b": "NK cells",
+    "confusion": 0.04294478527607362,
+    "coverage": 0.8835096645862461,
+    "fix": "GNLY",
+    "fix_alt": "GZMB"
+   },
+   {
+    "a": "FCGR3A+ Monocytes",
+    "b": "NK cells",
+    "confusion": 0.039473684210526314,
+    "coverage": 0.9501731601731602,
+    "fix": "CD247",
+    "fix_alt": "GZMB"
+   },
+   {
+    "a": "CD14+ Monocytes",
+    "b": "Dendritic cells",
+    "confusion": 0.0367504835589942,
+    "coverage": 0.8677646396396397,
+    "fix": "FCER1A",
+    "fix_alt": null
+   }
+  ],
+  "conf_mat": {
+   "CD14+ Monocytes|CD14+ Monocytes": 0.7541666666666667,
+   "CD14+ Monocytes|Dendritic cells": 0.004166666666666667,
+   "CD14+ Monocytes|FCGR3A+ Monocytes": 0.029166666666666667,
+   "CD14+ Monocytes|Lineage+ (T/B)": 0.2125,
+   "CD14+ Monocytes|NK cells": 0.0,
+   "Dendritic cells|CD14+ Monocytes": 0.4594594594594595,
+   "Dendritic cells|Dendritic cells": 0.4594594594594595,
+   "Dendritic cells|FCGR3A+ Monocytes": 0.0,
+   "Dendritic cells|Lineage+ (T/B)": 0.08108108108108109,
+   "Dendritic cells|NK cells": 0.0,
+   "FCGR3A+ Monocytes|CD14+ Monocytes": 0.13333333333333333,
+   "FCGR3A+ Monocytes|Dendritic cells": 0.006666666666666667,
+   "FCGR3A+ Monocytes|FCGR3A+ Monocytes": 0.7733333333333333,
+   "FCGR3A+ Monocytes|Lineage+ (T/B)": 0.02,
+   "FCGR3A+ Monocytes|NK cells": 0.06666666666666667,
+   "Lineage+ (T/B)|CD14+ Monocytes": 0.023307436182019976,
+   "Lineage+ (T/B)|Dendritic cells": 0.001664816870144284,
+   "Lineage+ (T/B)|FCGR3A+ Monocytes": 0.0022197558268590455,
+   "Lineage+ (T/B)|Lineage+ (T/B)": 0.9622641509433962,
+   "Lineage+ (T/B)|NK cells": 0.010543840177580466,
+   "NK cells|CD14+ Monocytes": 0.0,
+   "NK cells|Dendritic cells": 0.0,
+   "NK cells|FCGR3A+ Monocytes": 0.012987012987012988,
+   "NK cells|Lineage+ (T/B)": 0.42207792207792205,
+   "NK cells|NK cells": 0.564935064935065
+  }
+ }
+}

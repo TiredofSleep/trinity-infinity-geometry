@@ -3,7 +3,7 @@
     python -m orthojump.report data.h5ad --label cell_type --n 8 [--panel my_genes.txt] [--donor donor] --out report.html
     python -m orthojump.report table.csv --label cell_type --n 8 --out report.html      (rows = cells, columns = measurements)
 
-What it shows: the CellCover panel and its LP certificate; expected accuracy (inner cross-validation); the blind
+What it shows: the ProofPanel panel and its LP certificate; expected accuracy (inner cross-validation); the blind
 spots (class pairs most often confused) with one suggested addition per blind spot; and, if --panel is given, the same
 audit for the user's existing panel side by side. Everything is computed from the reference data supplied.
 """
@@ -135,7 +135,7 @@ def render_html(r, title="Panel design report", dataset=""):
              f"<div class='kpi'><b>{_pct(cc['coverage'])}</b><span>of cell-vs-class comparisons with at least one sharp cut</span></div>",
              "</div>",
              "<h2>Recommended panel</h2><div class='genes'>" + "".join(f"<span class='chip'>{html.escape(g)}</span>" for g in cc["genes"]) + "</div>",
-             f"<p class='note'>Chosen by CellCover ({html.escape(cc['method'])}). The certificate bounds how much better any panel of this size could do on the coverage objective.</p>",
+             f"<p class='note'>Chosen by ProofPanel ({html.escape(cc['method'])}). The certificate bounds how much better any panel of this size could do on the coverage objective.</p>",
              "".join(f"<p class='note warn'>{html.escape(t[:1].upper() + t[1:])}.</p>" for t in cc.get("notes", [])),
              "<h2>Blind spots and fixes</h2><p class='note'>The class pairs this panel confuses most on the reference, and the single measurement that adds the missing sharp cut.</p>",
              _flag_table(cc),
@@ -157,7 +157,7 @@ def render_html(r, title="Panel design report", dataset=""):
                 for s in u["swaps"]) + "</table>")
     parts.append("<h2>How to read this</h2><p class='note'>Accuracy is estimated by cross-validation on the reference you supplied; a new donor, batch or "
                  "instrument usually scores lower. The certificate is a mathematical bound on the coverage objective, not on accuracy. "
-                 "CellCover works best when each measurement means something on its own (genes, protein markers, energy windows) and when the "
+                 "ProofPanel works best when each measurement means something on its own (genes, protein markers, energy windows) and when the "
                  "budget is small relative to the number of classes.</p></main></body></html>")
     return "".join(parts)
 

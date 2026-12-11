@@ -54,7 +54,7 @@ First benchmark: gene panels for single-cell / spatial transcriptomics on PBMC3k
 - `greedy` is the standard set-cover greedy; it is near-optimal in practice but not guaranteed minimal. Use `exact` when the candidate list is small.
 - Tests: `python3 tests/test_core.py` (counts are checked against brute force on random problems).
 
-## CellCover (v0.2.x): panels that sort individual samples, with proof
+## ProofPanel (v0.2.x; code class still named CellCover until the rename): panels that sort individual samples, with proof
 
 ```python
 from orthojump import CellCover
