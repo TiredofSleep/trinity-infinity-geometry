@@ -83,6 +83,11 @@ as a compute saving, contrast-only organizer, qubit readout by raw time-bin sele
     HOLD (HOME_TODO 2026-12-11): stay fully private while the author weighs selling or exclusively licensing. Do NOT
     reserve the name on PyPI or GitHub yet; publish and push nothing public. The code rename itself goes ahead (HOME_TODO
     item 3). geneCover (label-free) is out of scope.
+    Status 2026-12-11: code rename DONE (v0.3.0). Class ProofPanel / ProofPanelResult in orthojump/proofpanel.py; the
+    old names (CellCover, CellCoverResult, module orthojump.cellcover as the same module object, report key "cellcover")
+    stay for 0.3.x and go in 0.4. Result text now says "certified within X% of the best possible coverage". 19/19 tests
+    pass; the audit smoke test gives identical panels and numbers through the old names. Not done: renaming the package
+    (orthojump) itself, which waits on the author's naming and licensing decision; no PyPI or GitHub reservation.
 
 17. Public-panel audits (lead-generation examples). Tried 2026-12-10 on PBMC3k (RNA) with the HIPC / Stanford HIMC DC/mono/NK tube (CD56, CD123, CD11c, CD16, CD3+19+20 dump, CD14, HLA-DR): NOT FAIR, not for use. Two of seven markers (NCAM1, IL3RA) are barely detected as RNA, and the dump's CD3E is sparse, so the tube looks weak (CV bacc 0.70 vs 0.89 for a free 7-gene pick) for reasons that are about RNA, not the panel. Rule: audit protein panels only against protein reference data. Next: fetch CITE-seq with protein counts (10x pbmc_10k_protein_v3, cf.10xgenomics.com; blocked in the cloud workspace) and audit the five HIPC tubes on the ADT counts, ProofPanel picking from the same antibody list at the same budget. Gene panels (Xenium/MERSCOPE add-ons, RNAscope sets) can be audited against scRNA.
     Status 2026-12-11 (local): NOT RUN on pbmc_10k_protein_v3. Its 14 antibodies cover 11 of the 23 tube markers; no

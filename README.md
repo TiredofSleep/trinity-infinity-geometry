@@ -54,15 +54,19 @@ First benchmark: gene panels for single-cell / spatial transcriptomics on PBMC3k
 - `greedy` is the standard set-cover greedy; it is near-optimal in practice but not guaranteed minimal. Use `exact` when the candidate list is small.
 - Tests: `python3 tests/test_core.py` (counts are checked against brute force on random problems).
 
-## ProofPanel (v0.2.x; code class still named CellCover until the rename): panels that sort individual samples, with proof
+## ProofPanel (v0.3): panels that sort individual samples, with a certificate
 
 ```python
-from orthojump import CellCover
-cc = CellCover(X_reference, labels, names=gene_names)   # delta=0.7 default; choose by inner CV in production
-r = cc.select(16)          # panel + "proven >= X% of optimal" (LP bound over all candidates)
+from orthojump import ProofPanel
+pp = ProofPanel(X_reference, labels, names=gene_names)   # delta=0.7 default; choose by inner CV in production
+r = pp.select(16)          # panel, certified within X% of the best possible coverage (LP bound over all candidates)
 print(r.report())
-a = cc.audit(lab_panel)    # existing panel: proven ratio, worst class pairs, best single swaps
+a = pp.audit(lab_panel)    # existing panel: certified share, worst class pairs, best single swaps
 ```
+
+Renamed from CellCover in 0.3.0; that name belongs to a published Johns Hopkins method (eLife 2025). The old names
+(`CellCover`, `CellCoverResult`, the module `orthojump.cellcover`, and the report's `"cellcover"` key) still work in
+0.3.x and go in 0.4. Benchmark scripts written before 0.3.0 use them and run unchanged.
 
 Evidence (see benchmarks/headtohead/RESULTS.md): beats markers, SpaPROS, SepSolve and scGeneFit on single-cell
 panels (held-out donors and fresh data). On low-dimensional dense tables (KEEL) it is top-tier, not best.
@@ -70,8 +74,14 @@ Under brightness ceilings on three held-out-donor atlases (benchmarks/atlas/PRER
 it stayed ahead of SpaPROS, scGeneFit and the brightest allowed genes at 8 and 16 genes, with one exception: under
 the strict ceiling, SpaPROS led by 0.013 +/- 0.017 at 16 genes on fetal gut.
 On imaging data (whole-brain MERFISH, 1,122-gene panel, 3 held-out mice; benchmarks/spatial/
-PREREG_2026-12-08_spatial_heldout.md) it beat SpaPROS by 0.155 at 8 genes and 0.123 at 16, with every panel proven
->= 99.4% of optimal; SpaPROS was level by 32 genes.
+PREREG_2026-12-08_spatial_heldout.md) it beat SpaPROS by 0.155 at 8 genes and 0.123 at 16, with every panel certified
+within 0.6% of the best possible coverage; SpaPROS was level by 32 genes.
+On mass cytometry (Levine_32dim, select on one donor, score on the other; benchmarks/cytometry/
+PREREG_2026-12-10_cytometry.md) it beat markers, SepSolve, PhenotypeCover, the Johns Hopkins CellCover and SCMER at 4,
+6, 8 and 12 markers; mRMR led at 4 and 6 markers (by 0.063 and 0.009), and ProofPanel led at 8 and 12.
+Against three classic HIPC flow tubes on CITE-seq antibody counts (8 held-out donors; benchmarks/audits/
+PREREG_2026-12-11_hipc_protein.md), a 7-antibody pick from the same list was ahead on the Treg (+0.017) and B cell
+(+0.015) tubes and behind on DC/mono/NK (-0.010).
 Prior art: test cover, scGeneFit, G-PC, SepSolve. Distinct here: per-pair knife cuts, per-sample coverage with
 diminishing returns, exact small-budget ILP, certificate on that objective, audit mode.
 

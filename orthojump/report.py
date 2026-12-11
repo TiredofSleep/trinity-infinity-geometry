@@ -22,7 +22,7 @@ from sklearn.model_selection import StratifiedKFold, cross_val_predict
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
-from .cellcover import CellCover
+from .proofpanel import ProofPanel
 
 
 def _lr():
@@ -63,14 +63,15 @@ def _panel_view(cc, X, y, idx, blocks, n_flag=5, seed=0):
 
 def analyze(X, y, names, n=8, panel=None, groups=None, n_flag=5):
     X = np.asarray(X.toarray() if sps.issparse(X) else X, dtype=np.float32); y = np.asarray(y).astype(str); names = list(names)
-    cc = CellCover(X, y, names=names, groups=groups)
+    cc = ProofPanel(X, y, names=names, groups=groups)
     res = cc.select(n)
     pos = {g: i for i, g in enumerate(names)}
     blocks = _blocks(cc, y)
     out = dict(n_cells=int(len(y)), n_candidates=len(names), classes=cc.classes, budget=n,
                counts={c: int((y == c).sum()) for c in cc.classes},
-               cellcover=dict(genes=res.chosen, method=res.method, coverage=res.coverage, ratio=res.ratio, notes=list(res.notes),
-                              **_panel_view(cc, X, y, [pos[g] for g in res.chosen], blocks, n_flag)))
+               proofpanel=dict(genes=res.chosen, method=res.method, coverage=res.coverage, ratio=res.ratio, notes=list(res.notes),
+                               **_panel_view(cc, X, y, [pos[g] for g in res.chosen], blocks, n_flag)))
+    out["cellcover"] = out["proofpanel"]          # old key, kept for 0.3.x only (the same object)
     if panel:
         known = [g for g in panel if g in pos]
         a = cc.audit(known)
@@ -123,7 +124,7 @@ def _flag_table(view):
 
 
 def render_html(r, title="Panel design report", dataset=""):
-    cc = r["cellcover"]
+    cc = r["proofpanel"] if "proofpanel" in r else r["cellcover"]   # reports made before 0.3.0
     parts = [f"<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
              f"<title>{html.escape(title)}</title><meta name='claude:search' content='A panel design report: a recommended small set of measurements for telling cell types or classes apart, with a certificate of how close it is to the best possible, expected accuracy, a heatmap of which classes get confused, blind spots with one suggested addition each, and an audit of an existing panel. Also called a marker panel report or probe panel audit.'>"
              f"<style>{CSS}</style></head><body><main>",
