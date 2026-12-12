@@ -137,8 +137,14 @@ def assess(pp, names, n, frozen_committed, cert_committed, lp):
                 first_cut_share=cc["value"] / W, frozen_first_cut_share=cf["value"] / W,
                 cert=dict(ratio=cc["ratio"], kind=cc["kind"], lp=lpb, online=cc["online"], sec_lp=sec, lp_tried=lp),
                 frozen_cert=dict(ratio=cf["ratio"], kind=cf["kind"], online=cf["online"]),
-                default_objective_ratio=pp._value(ci) / cert_committed["bound"],
+                # the human test stored no LP bound at 32 genes: no ratio there (fixed 12 December, after the human
+                # part stopped at plaque fold 0, 32 genes; no rule or score changes)
+                default_objective_ratio=None if cert_committed["bound"] is None else pp._value(ci) / cert_committed["bound"],
                 frozen_default_objective_ratio=cert_committed["ratio"])
+
+
+def pct(x):
+    return "n/a" if x is None else f"{100 * x:.1f}%"
 
 
 def line(n, unit, a, lr, lr_frozen):
@@ -147,8 +153,8 @@ def line(n, unit, a, lr, lr_frozen):
             f"           LR candidate {lr:.3f}, frozen {lr_frozen:.3f} ({lr - lr_frozen:+.3f}); first-cut coverage "
             f"{a['first_cut_share']:.3f} (frozen {a['frozen_first_cut_share']:.3f}); certificate "
             f"{100 * a['cert']['ratio']:.1f}% ({a['cert']['kind']}; frozen's panel {100 * a['frozen_cert']['ratio']:.1f}%)"
-            f"; on the default's objective {100 * a['default_objective_ratio']:.1f}% "
-            f"(frozen {100 * a['frozen_default_objective_ratio']:.1f}%)")
+            f"; on the default's objective {pct(a['default_objective_ratio'])} "
+            f"(frozen {pct(a['frozen_default_objective_ratio'])})")
 
 
 # ---------------------------------------------------------------- NR1: cytometry
