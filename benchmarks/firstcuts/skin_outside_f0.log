@@ -1,0 +1,15 @@
+2026-12-12 13:25: skin_outside --genes=both
+skin|0: 434 genes, subsample 22500 cells, 45 types
+skin|0|8|mrmr: ok; 41 s
+skin|0|16|mrmr: ok; 42 s
+skin|0|32|mrmr: ok; 40 s
+skin|0|8|sepsolve: ok; 74 s
+skin|0|16|sepsolve: ok; 101 s
+skin|0|32|sepsolve: ok; 135 s
+skin|0|8|scgenefit: ok; 4 s
+skin|0|16|scgenefit: ok; 3 s
+skin|0|32|scgenefit: ok; 4 s
+skin|0|8|spapros: ok; 2339 s
+skin|0|16|spapros: ok; 2329 s
+skin|0|32|spapros: ok; 2603 s
+skin|0: rivals done in 7717 s

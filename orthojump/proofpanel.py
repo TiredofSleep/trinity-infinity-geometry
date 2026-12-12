@@ -20,7 +20,8 @@ budget from the markers order (classes in turn, each class's genes by standardiz
 arm of the benchmarks; it led frozen at 16 genes on mouse MERFISH and carotid plaque and trailed it in cytometry and
 on SEA-AD (benchmarks/spatial_human/PREREG_2026-12-11_human_spatial.md). It ignores groups=.
 
-First cuts first (0.3.3, an option under test; the default is unchanged): select(n, first_cuts=True). Before the
+First cuts first (0.3.3; KILLED on its fresh test, 12 December 2026, so not recommended; the default is unchanged):
+select(n, first_cuts=True). Before the
 default's phase 1 it runs a stage that credits first cuts only (an item cut for the first time earns its weight; a second
 cut earns nothing) while that stage's best gain is at least conv_frac of the total weight; phase 1 and phase 2 then run
 exactly as in the default, on the default's items, weights, knives and floor. Its certificate is on first-cut coverage
@@ -28,6 +29,8 @@ exactly as in the default, on the default's items, weights, knives and floor. It
 limit) and the online bound (coverage plus the n largest single-measurement gains, valid because coverage is monotone
 and submodular); the result says which. Registered before any code in
 benchmarks/firstcuts/PREREG_2026-12-12_first_cuts_first.md, with its test, kill and non-regression rules. No exact step.
+On the fresh skin MERFISH test it trailed SepSolve by 0.0105 at 8 genes (the kill line was 0.005) while staying within
+0.002 of the default; the option is kept as the tested code.
 Two earlier candidates are in history, not in the package: the second-cut cap (withdrawn before its test; 8eb33c1) and
 graded accumulation (rejected by its mouse MERFISH non-regression check; 101ef35).
 
@@ -177,7 +180,7 @@ class ProofPanel:
             g = int(gain.argmax()); ch.append(g); cnt += self.C[g]
         return ch
 
-    # --- first cuts first (an option under test; benchmarks/firstcuts/PREREG_2026-12-12_first_cuts_first.md)
+    # --- first cuts first (killed on its fresh test; benchmarks/firstcuts/PREREG_2026-12-12_first_cuts_first.md)
     def first_cuts_trace(self, n: int, conv_frac: float = 0.01) -> tuple[list[int], list[str]]:
         """the candidate's picks and the stage of each: "A" (first cuts only: an item cut for the first time earns its
         weight, a second cut nothing) while A's best gain is at least conv_frac x total weight, then the default's
@@ -355,7 +358,7 @@ class ProofPanel:
     def select(self, n: int, exact_up_to: int = 8, certify="auto", time_limit: float = 60.0,
                hybrid: bool = False, first_cuts: bool = False) -> ProofPanelResult:
         """hybrid=True: the hybrid recipe (pair cover, then markers) instead of the default cover; no exact step.
-        first_cuts=True: first cuts first (under test); no exact step; value, maximum, coverage and certificate are on
+        first_cuts=True: first cuts first (killed); no exact step; value, maximum, coverage and certificate are on
         first-cut coverage. Its online bound is always computed unless certify=False; its LP bound follows certify
         (certify="auto": only up to MAX_CERT_ITEMS items)."""
         if hybrid and first_cuts:

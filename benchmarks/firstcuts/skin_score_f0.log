@@ -1,0 +1,3 @@
+2026-12-12 16:10: skin_score --genes=both
+skin fold 0 scored: 27 panels; classifiers trained on 84998 of 530864 training cells, tested on 266486; 2205 s, peak 10.0 GB
+  8 genes, LR: first_cuts 0.190, frozen 0.190, hybrid 0.190, markers 0.117, mrmr 0.177, random 0.074, scgenefit 0.186, sepsolve 0.209, spapros 0.182

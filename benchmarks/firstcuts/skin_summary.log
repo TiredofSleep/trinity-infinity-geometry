@@ -1,0 +1,41 @@
+2026-12-12 17:31: skin_summary; gene set both
+data: {'matrix_cells': 1201886, 'labelled_kept': 1085812, 'dropped': 116074, 'drawn': 797350, 'gene_set': 'both', 'panel_genes': 434, 'other_panel_nonzeros': {'NSv1-only genes in NSv2 cells': 0, 'NSv2-only genes in NSv1 cells': 0}, 'cells_by_panel': {'NSv1': 289438, 'NSv2': 507912}, 'zero_count_cells_dropped': 0, 'cells': 797350, 'genes': 434, 'types': 45, 'donors': 22}
+fold 0: 45 types; 990,000 items -> 468 patterns; 720 floor ordered pairs; test donors D011, D028, D048, D083, D086, D134, D145, D165 (266486 cells: {'NSv1': 77030, 'NSv2': 189456})
+fold 1: 45 types; 990,000 items -> 971 patterns; 528 floor ordered pairs; test donors D018, D082, D107, D119, D141, D151, D173 (264553 cells: {'NSv1': 99954, 'NSv2': 164599})
+fold 2: 45 types; 990,000 items -> 387 patterns; 728 floor ordered pairs; test donors D004, D042, D077, D084, D142, D143, D149 (266311 cells: {'NSv1': 112454, 'NSv2': 153857})
+
+Balanced accuracy, LR fold means (RF, kNN):
+   8 genes: first_cuts 0.179 (0.167, 0.174); frozen 0.181 (0.167, 0.173); hybrid 0.179 (0.167, 0.174); sepsolve 0.190 (0.171, 0.172); spapros 0.176 (0.173, 0.177); mrmr 0.174 (0.156, 0.160); scgenefit 0.181 (0.169, 0.172); markers 0.119 (0.109, 0.112); random 0.071 (0.062, 0.061)
+  16 genes: first_cuts 0.305 (0.288, 0.292); frozen 0.307 (0.291, 0.294); hybrid 0.305 (0.289, 0.290); sepsolve 0.310 (0.296, 0.296); spapros 0.293 (0.281, 0.286); mrmr 0.268 (0.258, 0.252); scgenefit 0.282 (0.265, 0.271); markers 0.210 (0.192, 0.198); random 0.109 (0.095, 0.097)
+  32 genes: first_cuts 0.440 (0.442, 0.413); frozen 0.440 (0.443, 0.413); hybrid 0.450 (0.452, 0.423); sepsolve 0.451 (0.447, 0.424); spapros 0.451 (0.441, 0.426); mrmr 0.382 (0.389, 0.349); scgenefit 0.357 (0.348, 0.319); markers 0.401 (0.389, 0.387); random 0.180 (0.157, 0.157)
+
+candidate - SepSolve: 8: -0.010, 16: -0.005, 32: -0.011 | by fold at 8: -0.018, -0.016, +0.003; at 16: -0.014, -0.001, +0.001
+candidate - frozen:   8: -0.002, 16: -0.002, 32: -0.000 | by fold at 8: +0.000, -0.008, +0.003; at 16: -0.007, -0.000, +0.000
+candidate - hybrid: 8: -0.000, 16: -0.000, 32: -0.010
+candidate - spapros: 8: +0.003, 16: +0.012, 32: -0.011
+candidate - mrmr: 8: +0.006, 16: +0.037, 32: +0.058
+candidate - scgenefit: 8: -0.002, 16: +0.024, 32: +0.083
+candidate - markers: 8: +0.061, 16: +0.095, 32: +0.039
+candidate - random: 8: +0.108, 16: +0.196, 32: +0.260
+
+G1 (candidate - SepSolve >= -0.005 at 8 and 16): -0.010, -0.005 -> KILLED
+G2 (candidate - frozen >= -0.01 at 8 and 16): -0.002, -0.002 -> HELD
+C6 (certificate >= 95% at 8 and 16 on every fold): fold 0 8: 100.0% (LP bound), fold 0 16: 100.0% (LP bound), fold 1 8: 100.0% (LP bound), fold 1 16: 100.0% (LP bound), fold 2 8: 100.0% (LP bound), fold 2 16: 100.0% (LP bound) -> HELD
+Uninformative clause (panels equal frozen's as sets at 8 and 16 on every fold): no
+R15 (frozen trails SepSolve by >= 0.02 at 16 genes): -0.002 -> MISSED
+
+Panels and certificates:
+  fold 0  8: stages AAAAAAAA; dropped [], added []; first-cut coverage 0.415 (frozen 0.415); certificate 100.0% (LP bound; frozen's panel 100.0%); default's objective 100.0% (frozen 100.0%)
+  fold 0 16: stages AAAAAAAAAAAAAAAA; dropped ['G0S2'], added ['KLK7']; first-cut coverage 0.643 (frozen 0.642); certificate 100.0% (LP bound; frozen's panel 99.8%); default's objective 99.8% (frozen 100.0%)
+  fold 0 32: stages AAAAAAAAAAAAAAAAAAAAAAAA11111222; dropped [], added []; first-cut coverage 0.823 (frozen 0.823); certificate 92.9% (online bound; frozen's panel 92.9%)
+  fold 1  8: stages AAAAAAAA; dropped ['C1R', 'IRF8'], added ['S100A8', 'CD207']; first-cut coverage 0.453 (frozen 0.449); certificate 100.0% (LP bound; frozen's panel 99.0%); default's objective 98.9% (frozen 100.0%)
+  fold 1 16: stages AAAAAAAAAAAAAAAA; dropped ['G0S2'], added ['CCR7']; first-cut coverage 0.659 (frozen 0.658); certificate 100.0% (LP bound; frozen's panel 99.9%); default's objective 99.9% (frozen 100.0%)
+  fold 1 32: stages AAAAAAAAAAAAAAAAAAAAAAAA11111222; dropped [], added []; first-cut coverage 0.815 (frozen 0.815); certificate 89.8% (online bound; frozen's panel 89.8%)
+  fold 2  8: stages AAAAAAAA; dropped ['KRT75'], added ['KRT79']; first-cut coverage 0.413 (frozen 0.412); certificate 100.0% (LP bound; frozen's panel 99.8%); default's objective 99.9% (frozen 100.0%)
+  fold 2 16: stages AAAAAAAAAAAAAAAA; dropped [], added []; first-cut coverage 0.649 (frozen 0.649); certificate 100.0% (LP bound; frozen's panel 100.0%); default's objective 100.0% (frozen 100.0%)
+  fold 2 32: stages AAAAAAAAAAAAAAAAAAAAAAAAA1112222; dropped [], added []; first-cut coverage 0.827 (frozen 0.827); certificate 93.4% (online bound; frozen's panel 93.4%)
+
+D1 (pairs at r >= 0.8 per panel, mean): first_cuts 0.00, frozen 0.00, hybrid 0.00, sepsolve 0.00, spapros 0.00, mrmr 0.00, scgenefit 0.00, markers 0.00, random 0.00
+
+Verdicts: {"G1": "KILLED", "G2": "HELD", "C6": "HELD", "uninformative": false, "R15": "MISSED"}
+Next: frozen stays the default (G1 did not hold)

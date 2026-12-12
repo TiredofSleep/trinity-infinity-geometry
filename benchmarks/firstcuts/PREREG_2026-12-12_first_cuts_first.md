@@ -1,11 +1,11 @@
 # Preregistration (12 December 2026): first cuts first
 
-**Status (12 December 2026): development reruns done (NR1 and NR2 HELD; plaque shows the development kill condition). The author approved the fresh test (A1). Amendment A2 (the candidate genes) and the skin code were committed before any skin expression value was read; the fresh test is running. Registered (design) the same day.** It is the third candidate for the plaque loss to SepSolve.
+**Status (12 December 2026): done. On the fresh skin test G1 KILLED the candidate (candidate - SepSolve -0.0105 at 8 genes); G2 and C6 HELD. The candidate is dropped; frozen stays the default.** Before that: NR1 and NR2 HELD; plaque showed the development kill condition; the author approved the fresh test (A1); A2 and the skin code were committed (32cc80b) before any skin expression value was read. Registered (design) the same day. It is the third candidate for the plaque loss to SepSolve.
 - **The earlier candidates.** The second-cut cap was withdrawn before its test. Graded accumulation was rejected by its
   mouse MERFISH non-regression check (16c5b0c).
 - **No code yet.** No code for this candidate had been written.
-- **No test data read for accuracy.** The fresh test data has been downloaded and checked, but no expression value
-  has been read.
+- **No test data read for accuracy before the code.** The fresh test data was downloaded and checked; no expression
+  value was read until the skin code and A2 were committed (32cc80b).
 - **The author's decisions** (in chat, 12 December): "yes, third candidate; detailed labels, drop Doublet and
   Unknown".
 - **Carried over unchanged from the graded registration** (`../graded/PREREG_2026-12-12_graded_accumulation.md`):
@@ -282,6 +282,61 @@ used the online bound, both at 100%.
   - 532,884 items merge to 95,236 distinct patterns (1,552,573 nonzeros);
   - the LP took 56 s at 8 genes and 22 s at 16, against its 60-minute limit;
   - its certificates were 99.4% and 98.7%; peak memory 4.5 GB.
+
+## Fresh test results (12 December 2026)
+
+**G1 KILLED, so the candidate is dropped and frozen stays the default.** G2 HELD and C6 HELD; the uninformative clause
+did not apply; R15 (mine) MISSED. The code is 32cc80b (with A2), run the same afternoon.
+
+**The data.** 797,350 cells drawn: 45 types, 22 donors, 434 genes (A2). A2's check came back clean: no panel-only gene
+has a nonzero count in any cell of the other panel. Each fold tests about 265,000 cells from 7 or 8 held-out donors;
+the classifiers train on about 85,000.
+
+**Balanced accuracy (LR, fold means; chance is 0.022 with 45 types):**
+
+| Genes | candidate | frozen | hybrid | SepSolve | SpaPROS | mRMR | scGeneFit | markers | random |
+|---|---|---|---|---|---|---|---|---|---|
+| 8 | 0.179 | 0.181 | 0.179 | 0.190 | 0.176 | 0.174 | 0.181 | 0.119 | 0.071 |
+| 16 | 0.305 | 0.307 | 0.305 | 0.310 | 0.293 | 0.268 | 0.282 | 0.210 | 0.109 |
+| 32 | 0.440 | 0.440 | 0.450 | 0.451 | 0.451 | 0.382 | 0.357 | 0.401 | 0.180 |
+
+**Verdicts:**
+- **G1: KILLED.** Candidate - SepSolve: -0.0105 at 8 genes (folds -0.018, -0.016, +0.003) and -0.0045 at 16 (-0.014,
+  -0.001, +0.001). The 8-gene result alone fails.
+- **G2: HELD.** Candidate - frozen: -0.002 at 8 and at 16 genes (folds +0.000, -0.008, +0.003; -0.007, -0.000,
+  +0.000).
+- **C6: HELD.** 100.0% at 8 and 16 genes on every fold, on the LP bound. Each LP took under a second: the 990,000
+  items merge to 387-971 patterns.
+- **Uninformative: no.** One or two genes changed on each fold at 8 or 16 genes:
+  - fold 0: 16 genes, G0S2 -> KLK7;
+  - fold 1: 8 genes, C1R and IRF8 -> S100A8 and CD207; 16 genes, G0S2 -> CCR7;
+  - fold 2: 8 genes, KRT75 -> KRT79.
+
+  The 32-gene panels are frozen's on every fold.
+- **R15 (mine): MISSED.** Frozen trails SepSolve by 0.002 at 16 genes, not by 0.02.
+
+**Recorded, not decisive:**
+- **RF and kNN.** Candidate - SepSolve: RF -0.004 at 8 genes and -0.007 at 16; kNN +0.002 and -0.004. Candidate -
+  frozen stays within 0.003 either way under every classifier and size.
+- **Stage A** ran through all 8 and all 16 picks on every fold (and 24-25 of the 32).
+- **Where the default finishes.** Frozen's panels reach 100.0% of the default's LP bound at 8 and 16 genes on every
+  fold, so the default greedy is provably optimal here. The candidate's panels reach 98.9-100%.
+- **D1:** no pair at r >= 0.8 in any panel, for every method.
+- **Cost.** Panels took about 30 s per fold; SpaPROS 32-43 min per run; scoring 37-42 min per fold at a peak of 9-10 GB
+  (the random forests), so at most two folds were scored at a time.
+
+**What it says:**
+- **The kill is frozen's gap, not first cuts.** The candidate is within 0.002 of frozen here, and frozen itself trails
+  SepSolve by 0.009 at 8 genes.
+- **The registered caveat came true.** "The 8-gene loss may stand." On skin almost every item is cut by at most one or
+  two genes (cover density 0.28-0.35%; 528-728 of the 1,980 ordered pairs are floor pairs). So the default's first
+  picks are already first-cut picks, and the candidate changed one or two genes.
+- **Skin's gap to SepSolve is small.** Frozen - SepSolve is -0.009, -0.002 and -0.011 at 8, 16 and 32 genes. On
+  plaque it was -0.023, -0.062 and -0.022.
+- **The task is hard.** The best 8-gene panel reaches 0.19 balanced accuracy over 45 detailed types.
+
+**Next (as registered):** the candidate is dropped and frozen stays the default. `first_cuts=True` stays in 0.3.3 as
+the tested code, marked as killed in the README and the docstring; whether to remove it is the author's call.
 
 ## Amendments
 

@@ -63,7 +63,7 @@ r = pp.select(16)          # panel, certified within X% of the best possible cov
 print(r.report())
 a = pp.audit(lab_panel)    # existing panel: certified share, worst class pairs, best single swaps
 h = pp.select(16, hybrid=True)   # option (0.3.1): cover every class pair once, then fill from the markers order
-f = pp.select(16, first_cuts=True)   # under test (0.3.3): first cuts before second cuts; not a claim
+f = pp.select(16, first_cuts=True)   # killed on its fresh test (0.3.3): kept as the tested code; not recommended
 ```
 
 `hybrid=True` (0.3.1) is the hybrid arm of the benchmarks, and it reproduces all 18 of their human spatial hybrid
@@ -71,10 +71,11 @@ panels exactly (benchmarks/spatial_human/check_hybrid_flag.log). It led the defa
 carotid plaque and trailed it in cytometry, so the default is unchanged (see the Decision in
 benchmarks/spatial_human/PREREG_2026-12-11_human_spatial.md).
 
-`first_cuts=True` (0.3.3) is a candidate under test, registered before its code in
+`first_cuts=True` (0.3.3) was a candidate, registered before its code in
 benchmarks/firstcuts/PREREG_2026-12-12_first_cuts_first.md. It credits only first cuts until they converge, then runs
-the default's phases, and its certificate is on first-cut coverage. The default stays the default unless it passes its
-registered tests.
+the default's phases, and its certificate is on first-cut coverage. It held its development checks (a gain in
+cytometry) but was killed on the fresh skin MERFISH test: it trailed SepSolve by 0.0105 at 8 genes (the kill line was
+0.005) while staying within 0.002 of the default. The default is unchanged.
 
 Renamed from CellCover in 0.3.0; that name belongs to a published Johns Hopkins method (eLife 2025). The old names
 (`CellCover`, `CellCoverResult`, the module `orthojump.cellcover`, and the report's `"cellcover"` key) still work in

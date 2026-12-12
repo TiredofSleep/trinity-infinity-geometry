@@ -1,0 +1,18 @@
+2026-12-12 13:25: skin_panels --genes=both; orthojump 0.3.3
+  skin: {'matrix_cells': 1201886, 'labelled_kept': 1085812, 'dropped': 116074, 'drawn': 797350, 'gene_set': 'both', 'panel_genes': 434, 'other_panel_nonzeros': {'NSv1-only genes in NSv2 cells': 0, 'NSv2-only genes in NSv1 cells': 0}, 'cells_by_panel': {'NSv1': 289438, 'NSv2': 507912}, 'zero_count_cells_dropped': 0, 'cells': 797350, 'genes': 434, 'types': 45, 'donors': 22}
+skin: 797350 cells drawn, 434 genes, 45 types, 22 donors, 114 samples; loaded in 23 s, peak 1.6 GB
+skin|0: 45 types; 990,000 items -> 468 distinct patterns; 720 floor ordered pairs of 1980
+  skin|0 8 genes: stages AAAAAAAA; same genes as frozen; certificate 100.0% (LP bound; frozen's panel 100.0%); default's objective 100.0% (frozen 100.0%); 6 s, peak 3.2 GB
+  skin|0 16 genes: stages AAAAAAAAAAAAAAAA; differs from frozen; certificate 100.0% (LP bound; frozen's panel 99.8%); default's objective 99.8% (frozen 100.0%); 8 s, peak 3.2 GB
+  skin|0 32 genes: stages AAAAAAAAAAAAAAAAAAAAAAAA11111222; same genes as frozen; certificate 92.9% (online bound; frozen's panel 92.9%); 12 s, peak 3.2 GB
+skin|0: train D004, D018, D042, D077, D082, D084, D107, D119, D141, D142, D143, D149, D151, D173; test D011, D028, D048, D083, D086, D134, D145, D165 (266486 cells: {'NSv1': 77030, 'NSv2': 189456}); 29 s, peak 3.2 GB
+skin|1: 45 types; 990,000 items -> 971 distinct patterns; 528 floor ordered pairs of 1980
+  skin|1 8 genes: stages AAAAAAAA; differs from frozen; certificate 100.0% (LP bound; frozen's panel 99.0%); default's objective 98.9% (frozen 100.0%); 7 s, peak 3.4 GB
+  skin|1 16 genes: stages AAAAAAAAAAAAAAAA; differs from frozen; certificate 100.0% (LP bound; frozen's panel 99.9%); default's objective 99.9% (frozen 100.0%); 9 s, peak 3.4 GB
+  skin|1 32 genes: stages AAAAAAAAAAAAAAAAAAAAAAAA11111222; same genes as frozen; certificate 89.8% (online bound; frozen's panel 89.8%); 12 s, peak 3.4 GB
+skin|1: train D004, D011, D028, D042, D048, D077, D083, D084, D086, D134, D142, D143, D145, D149, D165; test D018, D082, D107, D119, D141, D151, D173 (264553 cells: {'NSv1': 99954, 'NSv2': 164599}); 31 s, peak 3.4 GB
+skin|2: 45 types; 990,000 items -> 387 distinct patterns; 728 floor ordered pairs of 1980
+  skin|2 8 genes: stages AAAAAAAA; differs from frozen; certificate 100.0% (LP bound; frozen's panel 99.8%); default's objective 99.9% (frozen 100.0%); 7 s, peak 3.6 GB
+  skin|2 16 genes: stages AAAAAAAAAAAAAAAA; same genes as frozen; certificate 100.0% (LP bound; frozen's panel 100.0%); default's objective 100.0% (frozen 100.0%); 9 s, peak 3.6 GB
+  skin|2 32 genes: stages AAAAAAAAAAAAAAAAAAAAAAAAA1112222; same genes as frozen; certificate 93.4% (online bound; frozen's panel 93.4%); 12 s, peak 3.6 GB
+skin|2: train D011, D018, D028, D048, D082, D083, D086, D107, D119, D134, D141, D145, D151, D165, D173; test D004, D042, D077, D084, D142, D143, D149 (266311 cells: {'NSv1': 112454, 'NSv2': 153857}); 31 s, peak 3.6 GB
