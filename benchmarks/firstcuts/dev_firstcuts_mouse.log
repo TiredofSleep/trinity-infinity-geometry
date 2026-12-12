@@ -1,0 +1,24 @@
+2026-12-12 12:25: dev_firstcuts mouse; orthojump 0.3.3; development data
+
+zhuang|0: 34 types; 532,884 items; 34 floor ordered pairs of 1122
+   8 genes: dropped ['ENSMUSG00000020836'], added ['ENSMUSG00000074622']; stages AAAAAAAA
+           LR candidate 0.449, frozen 0.445 (+0.004); first-cut coverage 0.872 (frozen 0.856); certificate 90.1% (online bound; frozen's panel 87.0%); on the default's objective 98.9% (frozen 99.5%)
+  16 genes: dropped ['ENSMUSG00000020836'], added ['ENSMUSG00000041378']; stages AAAAAAAAAAA11111
+           LR candidate 0.635, frozen 0.637 (-0.002); first-cut coverage 0.936 (frozen 0.935); certificate 92.8% (online bound; frozen's panel 92.8%); on the default's objective 100.0% (frozen 99.7%)
+  (62 s, peak 6.1 GB)
+
+zhuang|1: 34 types; 547,107 items; 34 floor ordered pairs of 1122
+   8 genes: dropped ['ENSMUSG00000020836', 'ENSMUSG00000090063'], added ['ENSMUSG00000021948', 'ENSMUSG00000026890']; stages AAAAAAAA
+           LR candidate 0.432, frozen 0.444 (-0.012); first-cut coverage 0.875 (frozen 0.858); certificate 89.4% (online bound; frozen's panel 86.9%); on the default's objective 98.3% (frozen 99.4%)
+  16 genes: dropped ['ENSMUSG00000020836'], added ['ENSMUSG00000038255']; stages AAAAAAAAAAA11111
+           LR candidate 0.631, frozen 0.624 (+0.007); first-cut coverage 0.939 (frozen 0.939); certificate 93.0% (online bound; frozen's panel 92.9%); on the default's objective 100.0% (frozen 99.7%)
+  (60 s, peak 6.2 GB)
+
+zhuang|2: 34 types; 547,470 items; 34 floor ordered pairs of 1122
+   8 genes: dropped ['ENSMUSG00000033006'], added ['ENSMUSG00000026890']; stages AAAAAAAA
+           LR candidate 0.445, frozen 0.451 (-0.006); first-cut coverage 0.869 (frozen 0.860); certificate 89.3% (online bound; frozen's panel 88.7%); on the default's objective 98.8% (frozen 100.0%)
+  16 genes: dropped ['ENSMUSG00000001504'], added ['ENSMUSG00000001985']; stages AAAAAAAAAAA11111
+           LR candidate 0.695, frozen 0.682 (+0.014); first-cut coverage 0.934 (frozen 0.938); certificate 92.3% (online bound; frozen's panel 93.0%); on the default's objective 99.9% (frozen 100.0%)
+  (61 s, peak 6.2 GB)
+
+NR2: HELD (8: -0.005, 16: +0.006)

@@ -1,0 +1,73 @@
+2026-12-12 12:32: dev_firstcuts human; orthojump 0.3.3; development data
+
+plaque|0: 16 types; 107,850 items; 48 floor ordered pairs of 240
+   8 genes: same genes as frozen; stages AAAAAAAA
+           LR candidate 0.437, frozen 0.437 (+0.000); first-cut coverage 0.749 (frozen 0.749); certificate 100.0% (LP bound; frozen's panel 100.0%); on the default's objective 100.0% (frozen 100.0%)
+           SepSolve 0.479, SpaPROS 0.400, hybrid 0.431; LP 0 s; mast-cell genes: candidate ['CPA3'], frozen ['CPA3']
+  16 genes: dropped ['TPSB2', 'S100A8'], added ['COL18A1', 'TRAC']; stages AAAAAAAAAAAAAAAA
+           LR candidate 0.628, frozen 0.582 (+0.046); first-cut coverage 0.901 (frozen 0.881); certificate 100.0% (LP bound; frozen's panel 97.8%); on the default's objective 97.8% (frozen 100.0%)
+           SepSolve 0.642, SpaPROS 0.619, hybrid 0.623; LP 0 s; mast-cell genes: candidate ['CPA3'], frozen ['CPA3', 'TPSB2']
+  32 genes: same genes as frozen; stages AAAAAAAAAAAAAAAA1111122222222222
+           LR candidate 0.695, frozen 0.696 (-0.002); first-cut coverage 0.932 (frozen 0.932); certificate 100.0% (LP bound; frozen's panel 100.0%); on the default's objective n/a (frozen n/a)
+           SepSolve 0.727, SpaPROS 0.724, hybrid 0.702; LP 0 s; mast-cell genes: candidate ['CPA3', 'TPSB2', 'KIT'], frozen ['CPA3', 'TPSB2', 'KIT']
+  (20 s)
+
+plaque|1: 16 types; 107,325 items; 28 floor ordered pairs of 240
+   8 genes: same genes as frozen; stages AAAAAAAA
+           LR candidate 0.381, frozen 0.382 (-0.000); first-cut coverage 0.797 (frozen 0.797); certificate 100.0% (LP bound; frozen's panel 100.0%); on the default's objective 100.0% (frozen 100.0%)
+           SepSolve 0.442, SpaPROS 0.399, hybrid 0.392; LP 0 s; mast-cell genes: candidate ['CPA3'], frozen ['CPA3']
+  16 genes: dropped ['TAGLN', 'TPSB2', 'VIM'], added ['CTSD', 'COL18A1', 'MYH11']; stages AAAAAAAAAAAAAAA1
+           LR candidate 0.549, frozen 0.521 (+0.029); first-cut coverage 0.932 (frozen 0.908); certificate 99.3% (LP bound; frozen's panel 96.7%); on the default's objective 99.8% (frozen 100.0%)
+           SepSolve 0.583, SpaPROS 0.537, hybrid 0.553; LP 0 s; mast-cell genes: candidate ['CPA3'], frozen ['CPA3', 'TPSB2']
+  32 genes: same genes as frozen; stages AAAAAAAAAAAAAAA11112222222222222
+           LR candidate 0.614, frozen 0.622 (-0.007); first-cut coverage 0.954 (frozen 0.954); certificate 100.0% (online bound; frozen's panel 100.0%); on the default's objective n/a (frozen n/a)
+           SepSolve 0.625, SpaPROS 0.635, hybrid 0.602; LP 0 s; mast-cell genes: candidate ['CPA3', 'TPSB2', 'KIT'], frozen ['CPA3', 'TPSB2', 'KIT']
+  (20 s)
+
+plaque|2: 16 types; 102,075 items; 44 floor ordered pairs of 240
+   8 genes: same genes as frozen; stages AAAAAAAA
+           LR candidate 0.433, frozen 0.433 (+0.000); first-cut coverage 0.782 (frozen 0.782); certificate 100.0% (LP bound; frozen's panel 100.0%); on the default's objective 100.0% (frozen 100.0%)
+           SepSolve 0.401, SpaPROS 0.419, hybrid 0.439; LP 0 s; mast-cell genes: candidate ['CPA3'], frozen ['CPA3']
+  16 genes: dropped ['COL1A2', 'KIT', 'S100A8'], added ['VIM', 'CTSD', 'TRAC']; stages AAAAAAAAAAAAAAAA
+           LR candidate 0.593, frozen 0.541 (+0.052); first-cut coverage 0.925 (frozen 0.899); certificate 99.1% (LP bound; frozen's panel 96.3%); on the default's objective 97.5% (frozen 99.8%)
+           SepSolve 0.606, SpaPROS 0.590, hybrid 0.600; LP 0 s; mast-cell genes: candidate ['CPA3'], frozen ['CPA3', 'KIT']
+  32 genes: same genes as frozen; stages AAAAAAAAAAAAAAAAA111222222222222
+           LR candidate 0.632, frozen 0.633 (-0.000); first-cut coverage 0.942 (frozen 0.942); certificate 100.0% (online bound; frozen's panel 100.0%); on the default's objective n/a (frozen n/a)
+           SepSolve 0.664, SpaPROS 0.671, hybrid 0.650; LP 0 s; mast-cell genes: candidate ['CPA3', 'TPSB2', 'KIT'], frozen ['CPA3', 'TPSB2', 'KIT']
+  (21 s)
+
+cah|0: 15 types; 95,144 items; 4 floor ordered pairs of 210
+   8 genes: dropped ['LAMP5'], added ['CALB2']; stages AAAAAAAA
+           LR candidate 0.575, frozen 0.557 (+0.018); first-cut coverage 0.893 (frozen 0.880); certificate 97.3% (LP bound; frozen's panel 96.0%); on the default's objective 97.6% (frozen 98.3%)
+           SepSolve 0.557, SpaPROS 0.500, hybrid 0.572; LP 3 s
+  16 genes: dropped ['LAMP5'], added ['RAB3B']; stages AAAAAAAAAAA11111
+           LR candidate 0.761, frozen 0.770 (-0.010); first-cut coverage 0.974 (frozen 0.975); certificate 99.0% (LP bound; frozen's panel 99.1%); on the default's objective 99.3% (frozen 99.1%)
+           SepSolve 0.752, SpaPROS 0.759, hybrid 0.762; LP 1 s
+  32 genes: same genes as frozen; stages AAAAAAAAAAA111111122222222222222
+           LR candidate 0.850, frozen 0.850 (+0.000); first-cut coverage 0.989 (frozen 0.989); certificate 99.9% (LP bound; frozen's panel 99.9%); on the default's objective n/a (frozen n/a)
+           SepSolve 0.853, SpaPROS 0.857, hybrid 0.837; LP 0 s
+  (33 s)
+
+cah|1: 15 types; 94,360 items; 4 floor ordered pairs of 210
+   8 genes: dropped ['LAMP5', 'SOX10'], added ['LAMP2', 'C1QC']; stages AAAAAAAA
+           LR candidate 0.550, frozen 0.521 (+0.028); first-cut coverage 0.901 (frozen 0.874); certificate 97.8% (LP bound; frozen's panel 94.8%); on the default's objective 97.4% (frozen 99.1%)
+           SepSolve 0.567, SpaPROS 0.562, hybrid 0.574; LP 6 s
+  16 genes: dropped ['SOX10', 'AQP4'], added ['VCAN', 'SPARCL1']; stages AAAAAAAAAAAA1111
+           LR candidate 0.761, frozen 0.739 (+0.022); first-cut coverage 0.976 (frozen 0.976); certificate 99.1% (LP bound; frozen's panel 99.1%); on the default's objective 99.5% (frozen 99.5%)
+           SepSolve 0.724, SpaPROS 0.762, hybrid 0.737; LP 2 s
+  32 genes: same genes as frozen; stages AAAAAAAAAAAA11111122222222222222
+           LR candidate 0.828, frozen 0.828 (+0.000); first-cut coverage 0.992 (frozen 0.992); certificate 99.9% (LP bound; frozen's panel 99.9%); on the default's objective n/a (frozen n/a)
+           SepSolve 0.834, SpaPROS 0.839, hybrid 0.814; LP 0 s
+  (37 s)
+
+cah|2: 15 types; 95,816 items; 4 floor ordered pairs of 210
+   8 genes: dropped ['ELAVL2', 'PDE10A', 'SOX10'], added ['MOG', 'DRD1', 'C1QB']; stages AAAAAAAA
+           LR candidate 0.572, frozen 0.514 (+0.058); first-cut coverage 0.904 (frozen 0.879); certificate 98.6% (LP bound; frozen's panel 95.9%); on the default's objective 94.9% (frozen 98.2%)
+           SepSolve 0.546, SpaPROS 0.556, hybrid 0.563; LP 5 s
+  16 genes: dropped ['PDE10A', 'SPARCL1'], added ['EDNRB', 'CA12']; stages AAAAAAAAAA111112
+           LR candidate 0.751, frozen 0.760 (-0.009); first-cut coverage 0.967 (frozen 0.967); certificate 98.5% (LP bound; frozen's panel 98.5%); on the default's objective 99.3% (frozen 99.1%)
+           SepSolve 0.748, SpaPROS 0.777, hybrid 0.744; LP 2 s
+  32 genes: dropped ['PDE10A'], added ['PENK']; stages AAAAAAAAAA1111122222222222222222
+           LR candidate 0.849, frozen 0.846 (+0.003); first-cut coverage 0.990 (frozen 0.990); certificate 99.9% (LP bound; frozen's panel 99.9%); on the default's objective n/a (frozen n/a)
+           SepSolve 0.842, SpaPROS 0.840, hybrid 0.827; LP 1 s
+  (36 s)

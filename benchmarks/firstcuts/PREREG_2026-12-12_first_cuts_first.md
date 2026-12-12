@@ -1,6 +1,6 @@
 # Preregistration (12 December 2026): first cuts first
 
-**Status: REGISTERED (design) on 12 December 2026.** It is the third candidate for the plaque loss to SepSolve.
+**Status (12 December 2026): development reruns done. NR1 and NR2 HELD; plaque development shows the kill condition, so the numbers go to the author before the fresh test (fresh data unread). Registered (design) the same day.** It is the third candidate for the plaque loss to SepSolve.
 - **The earlier candidates.** The second-cut cap was withdrawn before its test. Graded accumulation was rejected by its
   mouse MERFISH non-regression check (16c5b0c).
 - **No code yet.** No code for this candidate had been written.
@@ -189,6 +189,95 @@ The Human Skin MERFISH Atlas (Zenodo 16795569, CC BY 4.0).
   - Bound 2 may be loose at 8 genes.
   - So C6 may miss even if accuracy holds.
 - **One fresh dataset,** with 45 types: more than any earlier imaging test.
+
+## Development results and status (12 December 2026)
+
+**Status: NR1 and NR2 HELD. Plaque development shows the kill condition.** By the registration, the numbers go to the
+author before the fresh test, and the author decides. The fresh data stays unread.
+
+**Provenance.**
+- **Source:** [`dev_firstcuts.py`](dev_firstcuts.py), committed (4da3f1f) after the code (a29da3a) and before any of
+  its numbers.
+- **Logs:** `dev_firstcuts_{cyto,mouse,human,summary}.log`, with the matching `.json`.
+- **One fix after a crash (874168f).** The human part stopped at plaque fold 0, 32 genes, because the human test stored
+  no LP bound at 32 genes. It now records n/a for that one ratio. No rule, panel or score changed. The part was rerun
+  from the start, and it reproduced the fold-0 numbers printed before the crash.
+- **The default is unchanged.** It reproduced every committed frozen panel and objective value: cytometry 8, mouse 6,
+  plaque and SEA-AD 18.
+
+**NR1, cytometry: HELD, with a gain.**
+- Levine_32dim has no floor pairs, so every change comes from stage A skipping second cuts.
+
+| Markers | candidate - frozen | by fold |
+|---|---|---|
+| 4 | +0.031 | +0.128, -0.066 |
+| 6 | +0.039 | +0.078, +0.000 |
+| 8 | +0.075 | +0.099, +0.052 |
+| 12 | -0.000 | -0.000, -0.000 (same panels) |
+
+- **Margins over the rivals** (candidate - rival at 4/6/8/12):
+  - markers +0.256/+0.254/+0.269/+0.036;
+  - SepSolve +0.159/+0.315/+0.455/+0.363;
+  - mRMR -0.033/+0.030/+0.118/+0.066 (frozen trailed mRMR at 4 and 6; the candidate trails only at 4);
+  - PhenotypeCover +0.143/+0.165/+0.244/+0.014;
+  - the Johns Hopkins CellCover +0.077/+0.112/+0.246/+0.007;
+  - SCMER +0.136/+0.116/+0.167/+0.114.
+- **Certificates** (first-cut coverage, LP bound): 96.8-100%. Each LP took under a second.
+- **First-cut coverage at 8 markers:** 0.998 and 0.997, against frozen's 0.977 and 0.987.
+
+**NR2, mouse MERFISH: HELD.**
+- **8 genes:** -0.005 (folds +0.004, -0.012, -0.006).
+- **16 genes:** +0.006 (folds -0.002, +0.007, +0.014).
+- **Other classifiers:** RF -0.008 / +0.004; kNN -0.004 / +0.003.
+- **Panels:** one or two genes changed in each.
+- **Certificates:** online bound only, since the LP was not tried at this scale. 89.3-90.1% at 8 genes and 92.3-93.0%
+  at 16. Frozen's own panels score the same on that bound.
+
+**Plaque (development only).** LR fold means:
+
+| Genes | candidate | - frozen | - hybrid | - SepSolve | - SpaPROS |
+|---|---|---|---|---|---|
+| 8 | 0.417 | -0.000 | -0.004 | -0.023 | +0.011 |
+| 16 | 0.590 | +0.042 | -0.002 | -0.020 | +0.008 |
+| 32 | 0.647 | -0.003 | -0.004 | -0.025 | -0.029 |
+
+- **At 16 genes, by fold:** +0.046, +0.029, +0.052 over frozen; -0.014, -0.034, -0.013 against SepSolve.
+  - RF: +0.042 over frozen, -0.015 against SepSolve.
+  - kNN: +0.027 and -0.037.
+- **What changed.**
+  - **8 genes:** no panel changed. Frozen's first eight picks were first-cut picks already.
+  - **16 genes:** every fold dropped its second mast-cell gene (TPSB2 or KIT), and two folds dropped S100A8. These are
+    the duplicates the replay identified. In their place: COL18A1, TRAC, CTSD, VIM and MYH11.
+  - **32 genes:** panels identical to frozen's.
+
+**SEA-AD (development only; internal).**
+
+| Genes | - frozen | - SepSolve |
+|---|---|---|
+| 8 | +0.035 | +0.009 |
+| 16 | +0.001 | +0.016 |
+| 32 | +0.001 | -0.001 |
+
+**Certificates on plaque and SEA-AD:** 97.3-100%, almost all on the LP bound (each LP under 10 s). Two 32-gene panels
+used the online bound, both at 100%.
+
+**My rivals.**
+- **R19: HELD.** No second mast-cell gene in the 16-gene plaque panel on 3 of 3 folds.
+- **R20: HELD.** +0.042 over frozen at 16 genes.
+- **R21: HELD.** Still trails SepSolve by 0.023 at 8 genes.
+
+**The development kill condition: shown** (-0.023 at 8 genes, -0.020 at 16).
+
+**D1:** no pair at r ≥ 0.8 or with the same target in any panel (cytometry, mouse, plaque, SEA-AD), for every method.
+
+**Reading (not a verdict).**
+- **The mechanism is confirmed where it acts.** At 16 genes on plaque, stage A removed exactly the second-cut
+  purchases. The gap to SepSolve fell from 0.063 to 0.020.
+- **The 8-gene loss stands, as the caveat said.** The remaining 0.023 there is not caused by second cuts.
+- **Cytometry, the lead claim, improves at 4-8 markers.**
+- **Risk to C6 on the fresh data.** On mouse, the scale nearest the skin data, the online bound alone certifies only
+  89-93%, below 95%. Whether the LP finishes within its 60 minutes at that scale is measured in `lp_feasibility.py`
+  (not registered; reported below when done).
 
 ## Amendments
 

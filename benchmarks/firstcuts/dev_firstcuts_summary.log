@@ -1,0 +1,62 @@
+2026-12-12 12:36: dev_firstcuts summary; orthojump 0.3.3; development data
+NR1 cytometry (candidate - frozen, LR fold mean; rejected below -0.01 at any budget): 4: +0.031, 6: +0.039, 8: +0.075, 12: -0.000 -> HELD
+  candidate - markers: +0.256, +0.254, +0.269, +0.036
+  candidate - sepsolve: +0.159, +0.315, +0.455, +0.363
+  candidate - mrmr: -0.033, +0.030, +0.118, +0.066
+  candidate - phenotype_cover: +0.143, +0.165, +0.244, +0.014
+  candidate - hopkins_cellcover: +0.077, +0.112, +0.246, +0.007
+  candidate - scmer: +0.136, +0.116, +0.167, +0.114
+  levine32|0|12: stages AAAAAAAA1122; certificate 100.0% (LP bound)
+  levine32|0|4: stages AAAA; certificate 96.8% (LP bound)
+  levine32|0|6: stages AAAAAA; certificate 100.0% (LP bound)
+  levine32|0|8: stages AAAAAAAA; certificate 100.0% (LP bound)
+  levine32|1|12: stages AAAAAAAA1112; certificate 100.0% (LP bound)
+  levine32|1|4: stages AAAA; certificate 97.2% (LP bound)
+  levine32|1|6: stages AAAAAA; certificate 99.7% (LP bound)
+  levine32|1|8: stages AAAAAAAA; certificate 100.0% (LP bound)
+NR2 mouse MERFISH (candidate - frozen, LR fold mean; rejected below -0.01 at 8 or 16 genes): 8: -0.005, 16: +0.006 -> HELD
+  rf: 8: -0.008, 16: +0.004
+  knn: 8: -0.004, 16: +0.003
+  zhuang|0|16: stages AAAAAAAAAAA11111; certificate 92.8% (online bound)
+  zhuang|0|8: stages AAAAAAAA; certificate 90.1% (online bound)
+  zhuang|1|16: stages AAAAAAAAAAA11111; certificate 93.0% (online bound)
+  zhuang|1|8: stages AAAAAAAA; certificate 89.4% (online bound)
+  zhuang|2|16: stages AAAAAAAAAAA11111; certificate 92.3% (online bound)
+  zhuang|2|8: stages AAAAAAAA; certificate 89.3% (online bound)
+Plaque and SEA-AD (development only; LR fold means, candidate minus each):
+  plaque  8: candidate 0.417 | - frozen -0.000, - hybrid -0.004, - SepSolve -0.023, - SpaPROS +0.011
+  plaque 16: candidate 0.590 | - frozen +0.042, - hybrid -0.002, - SepSolve -0.020, - SpaPROS +0.008
+  plaque 32: candidate 0.647 | - frozen -0.003, - hybrid -0.004, - SepSolve -0.025, - SpaPROS -0.029
+  cah  8: candidate 0.566 | - frozen +0.035, - hybrid -0.004, - SepSolve +0.009, - SpaPROS +0.027
+  cah 16: candidate 0.757 | - frozen +0.001, - hybrid +0.010, - SepSolve +0.016, - SpaPROS -0.008
+  cah 32: candidate 0.842 | - frozen +0.001, - hybrid +0.017, - SepSolve -0.001, - SpaPROS -0.003
+  plaque 16, rf: - frozen +0.042, - SepSolve -0.015
+  plaque 16, knn: - frozen +0.027, - SepSolve -0.037
+  R19 (16-gene plaque panels hold no second mast-cell gene on >= 2 of 3 folds): 3 of 3 -> HELD
+  R20 (candidate - frozen >= +0.01 at 16 genes on plaque): +0.042 -> HELD
+  R21 (candidate still trails SepSolve by more than 0.005 at 8 genes on plaque): -0.023 -> HELD
+  Plaque development shows the kill condition (trails SepSolve by more than 0.005 at 8 or 16): YES (-0.023 at 8, -0.020 at 16)
+  cah|0|16: stages AAAAAAAAAAA11111; certificate 99.0% (LP bound); dropped ['LAMP5'], added ['RAB3B']
+  cah|0|32: stages AAAAAAAAAAA111111122222222222222; certificate 99.9% (LP bound); dropped [], added []
+  cah|0|8: stages AAAAAAAA; certificate 97.3% (LP bound); dropped ['LAMP5'], added ['CALB2']
+  cah|1|16: stages AAAAAAAAAAAA1111; certificate 99.1% (LP bound); dropped ['SOX10', 'AQP4'], added ['VCAN', 'SPARCL1']
+  cah|1|32: stages AAAAAAAAAAAA11111122222222222222; certificate 99.9% (LP bound); dropped [], added []
+  cah|1|8: stages AAAAAAAA; certificate 97.8% (LP bound); dropped ['LAMP5', 'SOX10'], added ['LAMP2', 'C1QC']
+  cah|2|16: stages AAAAAAAAAA111112; certificate 98.5% (LP bound); dropped ['PDE10A', 'SPARCL1'], added ['EDNRB', 'CA12']
+  cah|2|32: stages AAAAAAAAAA1111122222222222222222; certificate 99.9% (LP bound); dropped ['PDE10A'], added ['PENK']
+  cah|2|8: stages AAAAAAAA; certificate 98.6% (LP bound); dropped ['ELAVL2', 'PDE10A', 'SOX10'], added ['MOG', 'DRD1', 'C1QB']
+  plaque|0|16: stages AAAAAAAAAAAAAAAA; certificate 100.0% (LP bound); dropped ['TPSB2', 'S100A8'], added ['COL18A1', 'TRAC']
+  plaque|0|32: stages AAAAAAAAAAAAAAAA1111122222222222; certificate 100.0% (LP bound); dropped [], added []
+  plaque|0|8: stages AAAAAAAA; certificate 100.0% (LP bound); dropped [], added []
+  plaque|1|16: stages AAAAAAAAAAAAAAA1; certificate 99.3% (LP bound); dropped ['TAGLN', 'TPSB2', 'VIM'], added ['CTSD', 'COL18A1', 'MYH11']
+  plaque|1|32: stages AAAAAAAAAAAAAAA11112222222222222; certificate 100.0% (online bound); dropped [], added []
+  plaque|1|8: stages AAAAAAAA; certificate 100.0% (LP bound); dropped [], added []
+  plaque|2|16: stages AAAAAAAAAAAAAAAA; certificate 99.1% (LP bound); dropped ['COL1A2', 'KIT', 'S100A8'], added ['VIM', 'CTSD', 'TRAC']
+  plaque|2|32: stages AAAAAAAAAAAAAAAAA111222222222222; certificate 100.0% (online bound); dropped [], added []
+  plaque|2|8: stages AAAAAAAA; certificate 100.0% (LP bound); dropped [], added []
+D1 near-duplicate pairs (mean count per panel; same target or r >= 0.8):
+  cyto: first_cuts 0.00, frozen 0.00, hopkins_cellcover 0.00, hybrid 0.00, markers 0.00, mrmr 0.00, phenotype_cover 0.00, random 0.00, scmer 0.00, sepsolve 0.00
+  mouse: first_cuts 0.00, frozen 0.00, hybrid 0.00, markers 0.00, random 0.00, scgenefit 0.00, scgenefit_pw 0.00, spapros 0.00, top_mean 0.00
+  human: first_cuts 0.00, frozen 0.00, hopkins_cellcover 0.00, hybrid 0.00, markers 0.00, mrmr 0.00, phenotype_cover 0.00, random 0.00, scgenefit 0.00, sepsolve 0.00, spapros 0.00, top_mean 0.00
+Verdicts: {"NR1": "HELD", "NR2": "HELD", "plaque_development_hold": "YES"}
+Next: the numbers go to the author before the fresh test; the author decides

@@ -1,0 +1,31 @@
+2026-12-12 12:25: dev_firstcuts cyto; orthojump 0.3.3; development data
+
+levine32|0: 14 populations; 79,664 items; 0 floor ordered pairs of 182
+   4 markers: dropped ['CD45(Sm154)Di', 'CD19(Nd142)Di'], added ['CD38(Er167)Di', 'CD34(Nd148)Di']; stages AAAA
+           LR candidate 0.738, frozen 0.611 (+0.128); first-cut coverage 0.909 (frozen 0.902); certificate 96.8% (LP bound; frozen's panel 96.1%); on the default's objective 97.5% (frozen 99.0%)
+           LP 0 s
+   6 markers: dropped ['CD45(Sm154)Di'], added ['CD38(Er167)Di']; stages AAAAAA
+           LR candidate 0.845, frozen 0.767 (+0.078); first-cut coverage 0.976 (frozen 0.962); certificate 100.0% (LP bound; frozen's panel 98.6%); on the default's objective 99.2% (frozen 98.5%)
+           LP 0 s
+   8 markers: dropped ['CD45(Sm154)Di', 'CD7(Dy162)Di'], added ['CD16(Ho165)Di', 'CD8(Nd146)Di']; stages AAAAAAAA
+           LR candidate 0.969, frozen 0.870 (+0.099); first-cut coverage 0.998 (frozen 0.977); certificate 100.0% (LP bound; frozen's panel 97.9%); on the default's objective 98.5% (frozen 99.5%)
+           LP 0 s
+  12 markers: same genes as frozen; stages AAAAAAAA1122
+           LR candidate 0.984, frozen 0.985 (-0.000); first-cut coverage 0.999 (frozen 0.999); certificate 100.0% (LP bound; frozen's panel 100.0%); on the default's objective 99.7% (frozen 99.7%)
+           LP 0 s
+
+levine32|1: 14 populations; 71,500 items; 0 floor ordered pairs of 182
+   4 markers: dropped ['CD38(Er167)Di'], added ['CD19(Nd142)Di']; stages AAAA
+           LR candidate 0.633, frozen 0.699 (-0.066); first-cut coverage 0.905 (frozen 0.908); certificate 97.2% (LP bound; frozen's panel 97.5%); on the default's objective 98.7% (frozen 97.9%)
+           LP 0 s
+   6 markers: same genes as frozen; stages AAAAAA
+           LR candidate 0.841, frozen 0.841 (+0.000); first-cut coverage 0.974 (frozen 0.974); certificate 99.7% (LP bound; frozen's panel 99.7%); on the default's objective 99.8% (frozen 99.8%)
+           LP 0 s
+   8 markers: dropped ['CD11b(Nd144)Di'], added ['CD8(Nd146)Di']; stages AAAAAAAA
+           LR candidate 0.971, frozen 0.919 (+0.052); first-cut coverage 0.997 (frozen 0.987); certificate 100.0% (LP bound; frozen's panel 99.0%); on the default's objective 98.9% (frozen 100.0%)
+           LP 0 s
+  12 markers: same genes as frozen; stages AAAAAAAA1112
+           LR candidate 0.980, frozen 0.980 (-0.000); first-cut coverage 0.999 (frozen 0.999); certificate 100.0% (LP bound; frozen's panel 100.0%); on the default's objective 99.7% (frozen 99.7%)
+           LP 0 s
+
+NR1: HELD (4: +0.031, 6: +0.039, 8: +0.075, 12: -0.000)
