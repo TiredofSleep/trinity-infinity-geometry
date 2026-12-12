@@ -130,12 +130,13 @@ def test_hybrid_is_an_option_and_the_default_is_unchanged():
     assert len(h.chosen) == 5 and h.method == "hybrid" and h.notes
     assert h.bound + 1e-6 >= h.value                  # the same certificate bounds any panel of that size
 
-# --- graded accumulation (registered 12 December 2026: benchmarks/graded/PREREG_2026-12-12_graded_accumulation.md) ---
+# --- first cuts first (registered 12 December 2026: benchmarks/firstcuts/PREREG_2026-12-12_first_cuts_first.md) ---
+# (graded accumulation's tests left with its code: rejected, in history at 101ef35)
 from itertools import combinations as _comb
 
 def coded_toy(seed):
-    # five big classes told apart by a two-gene code (d and e share it and differ only on a graded gene), and one
-    # small class s halfway on both code genes, with two clean markers of its own (genes 3 and 29)
+    # five big classes told apart by a two-gene code (d and e share it and differ only on a graded gene, 10), and one
+    # small class s halfway on both code genes, with two clean markers of its own (genes 3 and 29): the plaque pattern
     rng = np.random.default_rng(seed)
     y = np.array([c for c in "abcde" for _ in range(60)] + ["s"] * 15)
     X = rng.normal(0, 1, (len(y), 30)).astype(np.float32)
@@ -168,14 +169,14 @@ def greedy_030(pp, n, conv_frac=0.01):
         g = int(gain.argmax()); ch.append(g); cnt += pp.C[g]
     return ch
 
-class GradedReference:
-    """the registered definitions, written out from the registration's text (knives, items, sharp and floor pairs,
-    graded credit, value, greedy), sharing no code with ProofPanel"""
+class FirstCutsReference:
+    """the registered candidate written out from the registration's text (knives, items, weights, floor, cuts; stage A,
+    then the default's phase 1 and phase 2; first-cut coverage), sharing no code with ProofPanel"""
     def __init__(self, X, y, delta=0.7):
         X = np.asarray(X, np.float32); classes = sorted(set(y))
         grid = np.quantile(X, np.linspace(0.02, 0.98, 32), axis=0)
         above = {c: (X[y == c][:, None, :] > grid[None]).mean(0) for c in classes}
-        frozen, credit, is_floor, w = [], [], [], []
+        cuts, w = [], []
         for A in classes:
             xa = X[y == A]
             for B in classes:
@@ -184,80 +185,109 @@ class GradedReference:
                 diff = above[A] - above[B]; k = np.abs(diff).argmax(0); G = X.shape[1]
                 D = np.abs(diff)[k, np.arange(G)]; up = diff[k, np.arange(G)] > 0; t = grid[k, np.arange(G)]
                 side = np.where(up[None], xa > t[None], xa <= t[None])          # samples x genes
-                floor = D.max() < delta
-                frozen.append(side & (D >= min(delta, D.max()))[None])
-                credit.append(side * (D / delta)[None] if floor else (side & (D >= delta)[None]).astype(float))
-                is_floor += [floor] * len(xa); w += [1.0 / len(xa)] * len(xa)
-        self.C0 = np.concatenate(frozen, 0).T                                     # frozen's cuts, genes x items
-        self.E = np.concatenate(credit, 0).T                                      # candidate's credit, genes x items
-        self.fl = np.array(is_floor); self.w = np.array(w)
+                cuts.append(side & (D >= min(delta, D.max()))[None]); w += [1.0 / len(xa)] * len(xa)
+        self.C = np.concatenate(cuts, 0).T                                        # genes x items
+        self.w = np.array(w)
 
-    def value(self, P):
-        c = self.E[list(P)].sum(0)
-        return float((self.w * np.where(self.fl, np.minimum(1, c), (c >= 1) + 0.5 * (c >= 2))).sum())
+    def F(self, P):
+        P = list(P)
+        return float((self.w * self.C[P].any(0)).sum()) if P else 0.0
 
     def greedy(self, n, conv_frac=0.01):
-        sh = ~self.fl; Cs = (self.E * sh[None]).astype(np.float32); Ef = self.E[:, self.fl]; wf = self.w[self.fl]
-        ch, c, geo, W = [], np.zeros(len(self.w)), False, self.w.sum()
-        for _ in range(min(n, self.E.shape[0])):
-            room = np.maximum(0, 1 - c[self.fl]); fg = np.minimum(Ef, room[None]) @ wf
-            if not geo:
-                gain = Cs @ (self.w * np.where(c == 0, 1.0, np.where(c == 1, 0.5, 0.0)) * sh).astype(np.float32) + fg
-                gain[ch] = -1
-                if gain.max() < conv_frac * W:
-                    geo = True
-            if geo:
-                gain = Cs @ (self.w * 0.5 ** c * sh).astype(np.float32) + fg; gain[ch] = -1
-            g = int(gain.argmax()); ch.append(g); c = c + self.E[g]
-        return ch
+        credit = [lambda c: (c == 0) * 1.0,                                       # stage A: first cuts only
+                  lambda c: np.where(c == 0, 1.0, np.where(c == 1, 0.5, 0.0)),    # the default's phase 1
+                  lambda c: 0.5 ** c]                                              # the default's phase 2
+        Cf, W = self.C.astype(np.float32), self.w.sum()
+        ch, stages, c, stage = [], [], np.zeros(len(self.w)), 0
+        for _ in range(min(n, self.C.shape[0])):
+            while True:
+                gain = Cf @ (self.w * credit[stage](c)).astype(np.float32); gain[ch] = -1
+                if stage == 2 or gain.max() >= conv_frac * W:
+                    break
+                stage += 1
+            g = int(gain.argmax()); ch.append(g); stages.append("A12"[stage]); c = c + self.C[g]
+        return ch, stages
 
 def test_default_greedy_is_unchanged():
     for X, y in [toy(0), toy(3), coded_toy(20), floor_toy()]:
         pp = ProofPanel(X, y)
         for n in (1, 4, 8, 12):
             assert pp.greedy(n) == greedy_030(pp, n)
-            assert pp.select(n, exact_up_to=0, certify=False).chosen == [pp.names[i] for i in greedy_030(pp, n)]
-    X, y = floor_toy(); assert (ProofPanel(X, y).C == GradedReference(X, y).C0).all()   # the cuts themselves
+            want = [pp.names[i] for i in greedy_030(pp, n)]
+            assert pp.select(n, exact_up_to=0, certify=False).chosen == want
+            assert pp.select(n, exact_up_to=0, certify=False, first_cuts=False).chosen == want
+        assert (pp.C == FirstCutsReference(X, y).C).all()                         # the cuts themselves
 
-def test_graded_equals_default_when_no_pair_is_floor():
-    for X, y in [toy(0), toy(1), toy(4)]:
-        pp = ProofPanel(X, y); assert not pp._floor
-        for n in range(1, 13):
-            assert pp.greedy_graded(n) == pp.greedy(n)
-        r = pp.select(6, graded=True, certify=False)
-        assert r.chosen == pp.select(6, exact_up_to=0, certify=False).chosen
-        assert abs(r.value - pp._value(pp.greedy(6))) < 1e-9
-
-def test_graded_matches_an_independent_reference():
+def test_first_cuts_matches_an_independent_reference():
     rng = np.random.default_rng(12)
-    for seed in (11, 13, 14):
-        X, y = floor_toy(seed); pp = ProofPanel(X, y); ref = GradedReference(X, y)
-        assert pp._floor and ref.fl.any() and not ref.fl.all()                  # floor and sharp pairs both present
-        for n in (2, 4, 8, 12):
-            assert pp.greedy_graded(n) == ref.greedy(n)
+    for X, y in [toy(0), toy(1), coded_toy(20), coded_toy(23), floor_toy(11), floor_toy(13)]:
+        pp, ref = ProofPanel(X, y), FirstCutsReference(X, y)
+        for n in (1, 3, 4, 6, 10):
+            ch, st = pp.first_cuts_trace(n)
+            assert (ch, st) == ref.greedy(n)
+            assert pp.greedy_first_cuts(n) == ch
+            assert pp.select(n, first_cuts=True, certify=False).chosen == [pp.names[i] for i in ch]
+        assert pp.first_cuts_trace(10)[1][0] == "A" and set(pp.first_cuts_trace(10)[1]) - {"A"}   # stage A, then more
         for _ in range(20):
             P = list(rng.choice(X.shape[1], size=int(rng.integers(1, 9)), replace=False))
-            assert abs(pp._graded_value(P)[0] - ref.value(P)) < 1e-6
-        raw4, raw8 = (ref.E[pp.greedy_graded(n)][:, ref.fl].sum(0) for n in (4, 8))
-        assert ((raw4 > 0) & (raw4 < 1)).any() and (raw8 > 1).any()            # partial credit and the cap both occur
-        assert pp.select(8, graded=True, certify=False).method == "greedy-graded"
+            assert abs(pp.first_cut_value(P) - ref.F(P)) < 1e-9
 
-def test_graded_bounds_are_valid():
+def test_first_cuts_skips_the_small_class_second_marker():
+    # the plaque pattern: at 4 genes the default buys both of the small class's clean markers (3 and 29); the
+    # candidate buys one of them and the graded gene (10) instead; the second marker returns once stage A converges
+    for seed in (20, 21, 22, 23, 24):
+        X, y = coded_toy(seed); pp = ProofPanel(X, y)
+        assert {3, 29} <= set(pp.greedy(4))
+        ch, st = pp.first_cuts_trace(4)
+        assert len({3, 29} & set(ch)) == 1 and 10 in ch and st == ["A"] * 4
+        ch5, st5 = pp.first_cuts_trace(5)
+        assert {3, 29} <= set(ch5) and st5[-1] == "1"
+
+def test_merging_leaves_the_lp_optimum_unchanged():
+    for X, y in [toy(1), floor_toy(11), coded_toy(21)]:
+        pp = ProofPanel(X, y)
+        P, wu = pp._merged_items()
+        assert P.shape[0] < int(pp.C.any(0).sum())                                # something was merged
+        assert abs(wu.sum() - pp.w[pp.C.any(0)].sum()) < 1e-9                     # no weight lost
+        for n in (1, 2, 4, 7):
+            a, b = pp.first_cut_lp_bound(n), pp.first_cut_lp_bound(n, merge=False)
+            assert a is not None and b is not None and abs(a - b) < 1e-7
+
+def test_first_cut_bounds_are_valid():
     X, y = floor_toy(15, G=10); pp = ProofPanel(X, y); rng = np.random.default_rng(16)
     for n in (2, 3, 5):
-        exact, kind, both = pp.graded_bound(n)
-        assert kind == "per-item LP" and both["coarse"] + 1e-7 >= both["per_item"]
-        best = max(pp._graded_value(list(P))[0] for P in _comb(range(10), n))   # every panel of size n
-        assert exact + 1e-7 >= best >= pp._graded_value(pp.greedy_graded(n))[0] - 1e-9
-        for _ in range(10):
-            assert exact + 1e-7 >= pp._graded_value(list(rng.choice(10, n, replace=False)))[0]
-    r = pp.select(3, graded=True, certify=True)
-    assert r.bound + 1e-7 >= r.value and "certificate: per-item LP" in r.notes[0]
+        best = max(pp.first_cut_value(P) for P in _comb(range(10), n))            # every panel of size n
+        lp = pp.first_cut_lp_bound(n)
+        assert lp + 1e-7 >= best >= pp.first_cut_value(pp.greedy_first_cuts(n)) - 1e-12
+        for P in [pp.greedy_first_cuts(n), pp.greedy(n)] + [list(rng.choice(10, n, replace=False)) for _ in range(10)]:
+            assert pp.first_cut_online_bound(P, n) + 1e-9 >= best
+            c = pp.first_cut_certificate(P, lp)
+            assert c["bound"] == min(lp, c["online"]) and c["ratio"] <= 1 + 1e-9
+            assert c["kind"] == ("LP bound" if lp <= c["online"] else "online bound")
 
-def test_graded_and_hybrid_are_exclusive():
+def test_first_cuts_result_and_certify_rules():
+    import orthojump.proofpanel as M
+    X, y = floor_toy(11); pp = ProofPanel(X, y)
+    r = pp.select(6, first_cuts=True, certify=True)
+    idx = [pp.names.index(g) for g in r.chosen]
+    assert r.method == "first-cuts" and abs(r.value - pp.first_cut_value(idx)) < 1e-12
+    assert abs(r.max_value - pp.w.sum()) < 1e-9 and abs(r.coverage - r.value / r.max_value) < 1e-12
+    assert r.bound + 1e-7 >= r.value and "first cuts first: stage A" in r.notes[0] and "certificate" in r.notes[0]
+    assert r.bound_kind in ("LP bound", "online bound") and r.bound_kind in r.report()
+    off = pp.select(6, first_cuts=True, certify=False)
+    assert off.bound is None and "certificate" not in off.notes[0] and len(off.notes) == 1
+    keep = M.MAX_CERT_ITEMS
+    try:
+        M.MAX_CERT_ITEMS = pp.C.shape[1] - 1                                      # this toy now counts as "large"
+        auto = pp.select(6, first_cuts=True)
+        assert auto.bound_kind == "online bound" and auto.bound is not None and "LP bound skipped" in auto.notes[1]
+    finally:
+        M.MAX_CERT_ITEMS = keep
+
+def test_first_cuts_and_hybrid_are_exclusive():
     X, y = toy(2); pp = ProofPanel(X, y)
     try:
-        pp.select(3, graded=True, hybrid=True)
+        pp.select(3, first_cuts=True, hybrid=True)
         assert False, "should refuse"
     except ValueError:
         pass

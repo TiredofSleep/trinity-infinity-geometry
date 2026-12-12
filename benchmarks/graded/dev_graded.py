@@ -1,5 +1,6 @@
 """Development reruns for graded accumulation (PREREG_2026-12-12_graded_accumulation.md), run after the candidate's
-code was committed (919628b). No fresh data is read here.
+code was committed (919628b). No fresh data is read here. It runs at 919628b-101ef35: the graded option was removed
+from the package in 0.3.3 (note added 12 December 2026, after its results).
 
   NR1 (decisive)  cytometry, Levine_32dim, budgets 4/6/8/12: rejected if graded - frozen < -0.01 at any budget
   NR2 (decisive)  mouse MERFISH (Zhuang), 8 and 16 genes: rejected if graded - frozen < -0.01 at 8 or 16 genes
