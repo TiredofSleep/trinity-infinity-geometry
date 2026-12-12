@@ -129,3 +129,93 @@ def test_hybrid_is_an_option_and_the_default_is_unchanged():
     h = pp.select(5, hybrid=True)
     assert len(h.chosen) == 5 and h.method == "hybrid" and h.notes
     assert h.bound + 1e-6 >= h.value                  # the same certificate bounds any panel of that size
+
+# --- second-cut cap (registered 12 December 2026: benchmarks/second_cuts/PREREG_2026-12-12_second_cut_cap.md) ---
+
+def coded_toy(seed):
+    # five big classes told apart by a two-gene code (d and e share it and differ only on a graded gene), and one
+    # small class s halfway on both code genes, with two clean markers of its own (genes 3 and 29)
+    rng = np.random.default_rng(seed)
+    y = np.array([c for c in "abcde" for _ in range(60)] + ["s"] * 15)
+    X = rng.normal(0, 1, (len(y), 30)).astype(np.float32)
+    for c, (u, v) in {"a": (3, 3), "b": (3, 0), "c": (0, 3), "s": (1.5, 1.5)}.items():
+        X[y == c, 0] += u; X[y == c, 1] += v
+    X[y == "s", 3] += 4; X[y == "s", 29] += 4
+    X[y == "e", 10] += 1.2
+    return X, y
+
+def greedy_030(pp, n, conv_frac=0.01):
+    # ProofPanel 0.3.0's greedy, copied, as the reference for "the default is unchanged"
+    Cf = pp.C.astype(np.float32); ch = []; cnt = np.zeros(pp.C.shape[1]); geo = False; W = pp.w.sum()
+    for _ in range(min(n, pp.C.shape[0])):
+        if not geo:
+            gain = Cf @ (pp.w * np.where(cnt == 0, 1.0, np.where(cnt == 1, 0.5, 0.0))).astype(np.float32)
+            gain[ch] = -1
+            if gain.max() < conv_frac * W:
+                geo = True
+        if geo:
+            gain = Cf @ (pp.w * 0.5 ** cnt).astype(np.float32); gain[ch] = -1
+        g = int(gain.argmax()); ch.append(g); cnt += pp.C[g]
+    return ch
+
+def greedy_cap_reference(pp, y, n, small_frac=0.5, done_frac=0.9, conv_frac=0.01):
+    # the registered rule, written out independently: item classes rebuilt from the labels (ordered pairs (a, b),
+    # a-major, each block = a's samples), small = fewer than half the median class size, finished = 90% of the weight
+    # of its cuttable items has a cut, then every item involving it earns nothing
+    classes = sorted(set(y)); size = {c: int((y == c).sum()) for c in classes}
+    own = np.concatenate([[a] * size[a] for a in classes for b in classes if b != a])
+    other = np.concatenate([[b] * size[a] for a in classes for b in classes if b != a])
+    small = [c for c in classes if size[c] < small_frac * np.median(list(size.values()))]
+    cuttable = pp.C.any(0); live = np.ones(pp.C.shape[1]); finished = set()
+    Cf = pp.C.astype(np.float32); ch = []; cnt = np.zeros(pp.C.shape[1]); geo = False; W = pp.w.sum()
+    for _ in range(min(n, pp.C.shape[0])):
+        if not geo:
+            gain = Cf @ (pp.w * live * np.where(cnt == 0, 1.0, np.where(cnt == 1, 0.5, 0.0))).astype(np.float32)
+            gain[ch] = -1
+            if gain.max() < conv_frac * W:
+                geo = True
+        if geo:
+            gain = Cf @ (pp.w * live * 0.5 ** cnt).astype(np.float32); gain[ch] = -1
+        g = int(gain.argmax()); ch.append(g); cnt += pp.C[g]
+        for c in small:
+            inv = (own == c) | (other == c)
+            if c not in finished and pp.w[inv & cuttable & (cnt >= 1)].sum() >= done_frac * pp.w[inv & cuttable].sum():
+                finished.add(c); live[inv] = 0.0
+    return ch
+
+def test_default_greedy_is_unchanged_by_the_cap_code():
+    for X, y in [toy(0), toy(3), coded_toy(20)]:
+        pp = ProofPanel(X, y)
+        for n in (1, 4, 8, 12):
+            assert pp.greedy(n) == greedy_030(pp, n)
+            assert pp.select(n, exact_up_to=0, certify=False).chosen == [pp.names[i] for i in greedy_030(pp, n)]
+
+def test_cap_equals_default_when_no_class_is_small():
+    rng = np.random.default_rng(9); y = np.repeat(["a", "b", "c", "d"], [60, 50, 40, 35])   # 35 >= half of 45
+    X = rng.normal(0, 1, (len(y), 20)).astype(np.float32)
+    for i, c in enumerate("abcd"):
+        X[y == c, i] += 3
+    for X_, y_ in [(X, y), toy(1)]:
+        pp = ProofPanel(X_, y_)
+        for n in range(1, 13):
+            assert pp.greedy(n, cap=True) == pp.greedy(n)
+        assert "no small class" in pp.select(6, cap=True, certify=False).notes[0]
+
+def test_cap_stops_credit_on_a_finished_small_class():
+    for seed in (20, 21, 22, 23, 24):
+        X, y = coded_toy(seed); pp = ProofPanel(X, y)
+        frozen, capped = pp.greedy(4), pp.greedy(4, cap=True)
+        assert {3, 29} <= set(frozen) and 10 not in frozen        # the default buys the small class's second marker
+        assert len({3, 29} & set(capped)) == 1 and 10 in capped    # the cap spends that pick on the graded pair
+        r = pp.select(4, cap=True, certify=False)
+        assert r.method == "greedy-cap" and "s (small) finished at" in r.notes[0]
+        for n in (4, 8, 12):
+            assert pp.greedy(n, cap=True) == greedy_cap_reference(pp, y, n)
+
+def test_cap_and_hybrid_are_exclusive():
+    X, y = toy(2); pp = ProofPanel(X, y)
+    try:
+        pp.select(3, cap=True, hybrid=True)
+        assert False, "should refuse"
+    except ValueError:
+        pass
