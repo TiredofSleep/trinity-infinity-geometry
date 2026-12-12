@@ -284,4 +284,6 @@ used the online bound, both at 100%.
 
 ## Amendments
 
-None yet.
+**A1 (12 December 2026): the author's decision on the fresh test.** The development kill condition showed on plaque
+(above). The author decided, in chat, before any skin code was written or any skin expression value read: "yes, run
+the fresh skin test". The verdicts, protocol and dataset are unchanged.
