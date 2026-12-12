@@ -20,7 +20,8 @@ budget from the markers order (classes in turn, each class's genes by standardiz
 arm of the benchmarks; it led frozen at 16 genes on mouse MERFISH and carotid plaque and trailed it in cytometry and
 on SEA-AD (benchmarks/spatial_human/PREREG_2026-12-11_human_spatial.md). It ignores groups=.
 
-Graded accumulation (0.3.2, an option under test; the default is unchanged): select(n, graded=True). On a floor
+Graded accumulation (0.3.2; REJECTED 12 December 2026 by its registered non-regression check on mouse MERFISH,
+-0.013 at 16 genes; kept off by default, for the record, until the next candidate replaces it): select(n, graded=True). On a floor
 pair (no measurement at D >= delta) every measurement adds credit D/delta to an item whose sample lies on its class's
 side of that measurement's knife, and the item's total is capped at 1 (no second-cut level); sharp pairs are scored
 exactly as in the default. Its certificate is the LP on that objective (per item, 30-minute limit) or a coarser valid

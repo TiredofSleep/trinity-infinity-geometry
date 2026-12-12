@@ -39,6 +39,11 @@
    on classes cut away from all others outbid unsplit pairs) is in the Outcome (e1cb201). The fix is registered as
    benchmarks/second_cuts/PREREG_2026-12-12_second_cut_cap.md (12f31cb): option (b), the class-size cap, select(n,
    cap=True) (8eb33c1); its test dataset is chosen by a fixed rule, and SepSolve is the kill.
+   Later 12-12: the cap was WITHDRAWN before its test (development data: the objective, not the greedy, causes the
+   8-gene loss). Its replacement, graded accumulation (benchmarks/graded/, registered 53b231d), was REJECTED by its
+   registered non-regression check on mouse MERFISH (-0.013 at 16 genes; 16c5b0c), so the fresh test was not run and
+   the fresh data stays unread. Both candidates kept the second-cut credit on sharp pairs; SepSolve gives every pair
+   nothing past its threshold.
 
 Do not revisit (killed): adaptive / soft-routing trees, pre-sort hybrids, classifier-stage boost, neuron-panel routers, CellCover hash keys for lookups,
 as a compute saving, contrast-only organizer, qubit readout by raw time-bin selection (H47), double-cover "code" panels (H46).
