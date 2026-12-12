@@ -14,6 +14,12 @@ Convergence ("converge, then tighten"):
            (each extra correct cut halves the leftover cloud), so later picks keep stacking evidence.
 Small budgets are polished by an exact integer program on the phase-1 objective.
 
+Hybrid (0.3.1, an option; the default is unchanged): select(n, hybrid=True) covers every class pair once with the
+single-cut pair cover (orthojump.PairCover, k = 1, on the same knife sharpness and floor), then fills the rest of the
+budget from the markers order (classes in turn, each class's genes by standardized mean difference). It is the hybrid
+arm of the benchmarks; it led frozen at 16 genes on mouse MERFISH and carotid plaque and trailed it in cytometry and
+on SEA-AD (benchmarks/spatial_human/PREREG_2026-12-11_human_spatial.md). It ignores groups=.
+
 Certificate: the LP relaxation bounds the best phase-1 value any panel of that size can reach, over all
 candidate measurements. value / bound is the certified share of the best possible value. By default (certify="auto") it is skipped above
 MAX_CERT_ITEMS items, and the result says so: the exact LP took 29 min at 205k items and 1.5-3.3 h at about 540k, and a
@@ -24,8 +30,12 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from itertools import combinations
+
 import numpy as np
 import scipy.sparse as sps
+
+from .cover import PairCover
 
 
 @dataclass
@@ -58,11 +68,32 @@ def _skip_note(items: int) -> str:
             f"to hours; pass certify=True to compute it anyway")
 
 
+def _marker_order(X, y, classes):
+    """Markers order: classes in turn, each class's measurements by (class mean - rest mean) / sd, best first.
+    Identical to benchmarks/atlas/atlas_lib.marker_order, which the hybrid arm of the benchmarks used."""
+    sd = X.std(0) + 1e-9
+    orders = [list(np.argsort(-((X[y == t].mean(0) - X[y != t].mean(0)) / sd))) for t in classes]
+
+    def take(n):
+        out, ptr = [], [0] * len(classes)
+        while len(out) < n:
+            for i in range(len(classes)):
+                while orders[i][ptr[i]] in out:
+                    ptr[i] += 1
+                out.append(orders[i][ptr[i]])
+                ptr[i] += 1
+                if len(out) == n:
+                    break
+        return out
+    return take
+
+
 class ProofPanel:
     def __init__(self, X, y, names=None, delta: float = 0.7, n_cuts: int = 32, groups=None, min_group_cells: int = 5):
         X = np.asarray(X.toarray() if sps.issparse(X) else X, dtype=np.float32)
         y = np.asarray(y).astype(str)
         self.names = list(names) if names is not None else list(range(X.shape[1]))
+        self.delta, self._X, self._y = delta, X, y        # kept for select(hybrid=True)
         self.classes = sorted(set(y))
         grid = np.quantile(X, np.linspace(0.02, 0.98, n_cuts), axis=0)
         idx = [np.where(y == c)[0] for c in self.classes]
@@ -169,6 +200,17 @@ class ProofPanel:
                  integrality=np.concatenate([np.ones(G), np.zeros(2 * I)]), options={"time_limit": time_limit})
         return (None, None) if m.x is None else (-m.fun, [int(g) for g in np.where(m.x[:G] > 0.5)[0]][:n])
 
+    def _hybrid(self, n: int) -> tuple[list[int], int]:
+        """single-cut pair cover over unordered class pairs (knife sharpness D >= min(delta, the pair's best D)),
+        then the markers order; returns (indices, how many came from the cover)"""
+        n = min(n, self.C.shape[0])
+        pairs = list(combinations(range(len(self.classes)), 2))
+        D = np.stack([self.sharp[(self.classes[a], self.classes[b])] for a, b in pairs], 1)
+        sep = D >= np.minimum(self.delta, D.max(0))
+        edge = [int(g) for g in PairCover(list(range(self.C.shape[0])), pairs, sep, k=1).greedy(budget=n).chosen]
+        rest = [int(g) for g in _marker_order(self._X, self._y, self.classes)(n + len(edge)) if g not in edge]
+        return edge + rest[: n - len(edge)], len(edge)
+
     def _certify(self, certify) -> bool:
         """certify = True / False, or "auto": only up to MAX_CERT_ITEMS items."""
         return bool(certify) if certify != "auto" else self.C.shape[1] <= MAX_CERT_ITEMS
@@ -206,7 +248,17 @@ class ProofPanel:
                     swaps=swaps[:top_swaps], not_in_reference=missing,
                     notes=[_skip_note(self.C.shape[1])] if n and certify == "auto" and not self._certify(certify) else [])
 
-    def select(self, n: int, exact_up_to: int = 8, certify="auto", time_limit: float = 60.0) -> ProofPanelResult:
+    def select(self, n: int, exact_up_to: int = 8, certify="auto", time_limit: float = 60.0,
+               hybrid: bool = False) -> ProofPanelResult:
+        """hybrid=True: the hybrid recipe (pair cover, then markers) instead of the default cover; no exact step."""
+        if hybrid:
+            idx, n_edge = self._hybrid(n)
+            do = self._certify(certify)
+            res = self._result(idx, "hybrid", self._lp(len(idx), False, 0)[0] if do else None)
+            res.notes.append(f"hybrid: {n_edge} from the single-cut pair cover, {len(idx) - n_edge} from the markers order")
+            if certify == "auto" and not do:
+                res.notes.append(_skip_note(self.C.shape[1]))
+            return res
         idx, method = self.greedy(n), "greedy"
         if n <= exact_up_to:
             _, ex = self._lp(n, True, time_limit)

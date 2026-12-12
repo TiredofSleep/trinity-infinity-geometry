@@ -62,14 +62,26 @@ pp = ProofPanel(X_reference, labels, names=gene_names)   # delta=0.7 default; ch
 r = pp.select(16)          # panel, certified within X% of the best possible coverage (LP bound over all candidates)
 print(r.report())
 a = pp.audit(lab_panel)    # existing panel: certified share, worst class pairs, best single swaps
+h = pp.select(16, hybrid=True)   # option (0.3.1): cover every class pair once, then fill from the markers order
 ```
+
+`hybrid=True` (0.3.1) is the hybrid arm of the benchmarks, and it reproduces all 18 of their human spatial hybrid
+panels exactly (benchmarks/spatial_human/check_hybrid_flag.log). It led the default at 16 genes on mouse MERFISH and
+carotid plaque and trailed it in cytometry, so the default is unchanged (see the Decision in
+benchmarks/spatial_human/PREREG_2026-12-11_human_spatial.md).
 
 Renamed from CellCover in 0.3.0; that name belongs to a published Johns Hopkins method (eLife 2025). The old names
 (`CellCover`, `CellCoverResult`, the module `orthojump.cellcover`, and the report's `"cellcover"` key) still work in
 0.3.x and go in 0.4. Benchmark scripts written before 0.3.0 use them and run unchanged.
 
-Evidence (see benchmarks/headtohead/RESULTS.md): beats markers, SpaPROS, SepSolve and scGeneFit on single-cell
-panels (held-out donors and fresh data). On low-dimensional dense tables (KEEL) it is top-tier, not best.
+Evidence in short (held-out donors, mice or patients throughout): ahead of scGeneFit, PhenotypeCover and the Johns
+Hopkins CellCover in every test that ran them. Ahead of SpaPROS on single-cell atlases (one exception, under a
+brightness ceiling) and on mouse MERFISH, but not on human Xenium (carotid plaque: ahead at 8 genes, behind at 16
+and 32). Behind SepSolve on carotid plaque, tissue with graded cell states (by 0.023 at 8 genes and 0.063 at 16);
+ahead of it on the single-cell head-to-heads and in mass cytometry. The details follow.
+Single-cell head-to-heads (benchmarks/headtohead/RESULTS.md): ahead of markers, SpaPROS, SepSolve and scGeneFit on
+held-out donors and fresh data (of tuned SepSolve, by 0.018 on average). On low-dimensional dense tables (KEEL) it is
+top-tier, not best.
 Under brightness ceilings on three held-out-donor atlases (benchmarks/atlas/PREREG_2026-12-05_brightness_ceiling.md)
 it stayed ahead of SpaPROS, scGeneFit and the brightest allowed genes at 8 and 16 genes, with one exception: under
 the strict ceiling, SpaPROS led by 0.013 +/- 0.017 at 16 genes on fetal gut.

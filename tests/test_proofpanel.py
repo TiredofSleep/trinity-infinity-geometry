@@ -97,3 +97,35 @@ def test_old_names_still_work_for_one_version():
     a, b = orthojump.CellCover(X, y).select(3, exact_up_to=0), ProofPanel(X, y).select(3, exact_up_to=0)
     assert a.chosen == b.chosen and a.bound == b.bound
     assert "certified within" in b.report() and "optimal" not in b.report()
+
+def test_hybrid_flag_matches_the_benchmark_recipe():
+    # select(n, hybrid=True) must pick exactly what the benchmarks' hybrid arm built: the single-cut pair cover on
+    # atlas_lib.pair_sharpness with the floor, then atlas_lib.marker_order (benchmarks/spatial_human/human_panels.py)
+    import os, sys
+    from orthojump import PairCover
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "benchmarks", "atlas"))
+    import atlas_lib as L
+    rng = np.random.default_rng(6); types = ["a", "b", "c", "d", "e"]
+    y = np.repeat(types, 50)
+    X = rng.gamma(1.0, 1.0, (250, 40)).astype(np.float32)
+    for i, t in enumerate(types):
+        X[y == t, i] += 2.0 if i < 3 else 0.5     # sharp markers for a, b, c; only graded ones for d and e
+    pp = ProofPanel(X, y, delta=0.7)
+    grid = np.quantile(X, np.linspace(0.02, 0.98, 32), axis=0)
+    pairs, D = L.pair_sharpness(X, y, types, grid)
+    assert (D.max(0) < 0.7).any()                 # at least one blunt pair, so the floor is exercised
+    sep = D >= np.minimum(0.7, D.max(0))
+    mk = L.marker_order(X, y, types)
+    for n in (3, 6, 10):
+        edge = [int(g) for g in PairCover(list(range(40)), pairs, sep, k=1).greedy(budget=n).chosen]
+        want = edge + [g for g in mk(n + len(edge)) if g not in edge][: n - len(edge)]
+        r = pp.select(n, hybrid=True, certify=False)
+        assert r.chosen == want and r.method == "hybrid" and len(r.chosen) == n
+
+def test_hybrid_is_an_option_and_the_default_is_unchanged():
+    X, y = toy(7); pp = ProofPanel(X, y)
+    a, b = pp.select(5), pp.select(5, hybrid=False)
+    assert a.chosen == b.chosen and a.method in ("greedy", "exact-ILP")
+    h = pp.select(5, hybrid=True)
+    assert len(h.chosen) == 5 and h.method == "hybrid" and h.notes
+    assert h.bound + 1e-6 >= h.value                  # the same certificate bounds any panel of that size
