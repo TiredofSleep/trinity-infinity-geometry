@@ -331,4 +331,24 @@ fresh data), and on the committed panels of the protein audit.
 
 ## Amendments
 
-None yet.
+**A1 (12 December 2026): the test dataset, picked by the rule, recorded before any download.**
+- **The pick.** The Human Skin MERFISH Atlas (Restrepo et al., *Nat Genet* 2026), Zenodo 16795569, CC BY 4.0.
+  - **File:** `merfish.integrated_annotated.h5ad`, 3,280,003,238 bytes, md5 `8d11329603920a3ec599a2bf6df3b9a6`.
+    Checked against the record's API.
+  - **Contents:** 22 donors (`donor_id`), 1,201,886 cells, raw counts in `layers['counts']`.
+  - **Labels:** `cell_type.broad` (18 types, per the paper) and `cell_type.detailed` (45).
+- **The full search.** Every candidate and the first requirement each failed is in
+  [`DATASET_SEARCH_2026-12-12.md`](DATASET_SEARCH_2026-12-12.md).
+- **Three judgement calls,** recorded so the author can overrule them:
+  - "not stated" counts as failed, since the rule forbids judging from a data file. HPV16 vulvar CosMx, with 25
+    donors, fails on that;
+  - GEO states no licence, so it fails requirement 5. That removes the pulmonary fibrosis Xenium, with 35 lungs;
+  - the literal reading of requirement 3 does not affect the pick.
+- **Label level.** This reading is fixed now, before the file is opened. The test uses the coarsest author level with
+  at least 12 types that also holds two states of one listed lineage, which is requirement 3 at the level used. It is
+  `cell_type.broad` if its exact labels qualify, otherwise `cell_type.detailed`. Which level is used is recorded
+  before any accuracy.
+- **What the data is for.** Graded accumulation was rejected (NR2), so the dataset stays unread for accuracy until a
+  later candidate is registered and its code is committed.
+- **The download.** The author approved downloading it on 12 December. It goes into a new, empty directory, and its
+  checksum is verified. Only its label and donor columns are read before then.
