@@ -130,7 +130,8 @@ def test_hybrid_is_an_option_and_the_default_is_unchanged():
     assert len(h.chosen) == 5 and h.method == "hybrid" and h.notes
     assert h.bound + 1e-6 >= h.value                  # the same certificate bounds any panel of that size
 
-# --- second-cut cap (registered 12 December 2026: benchmarks/second_cuts/PREREG_2026-12-12_second_cut_cap.md) ---
+# --- graded accumulation (registered 12 December 2026: benchmarks/graded/PREREG_2026-12-12_graded_accumulation.md) ---
+from itertools import combinations as _comb
 
 def coded_toy(seed):
     # five big classes told apart by a two-gene code (d and e share it and differ only on a graded gene), and one
@@ -142,6 +143,15 @@ def coded_toy(seed):
         X[y == c, 0] += u; X[y == c, 1] += v
     X[y == "s", 3] += 4; X[y == "s", 29] += 4
     X[y == "e", 10] += 1.2
+    return X, y
+
+def floor_toy(seed=11, G=12):
+    # a and b have sharp markers; c and d share one (gene 2) and differ only on four graded genes, so (c, d) is a floor pair
+    rng = np.random.default_rng(seed); y = np.repeat(["a", "b", "c", "d"], 50)
+    X = rng.normal(0, 1, (200, G)).astype(np.float32)
+    X[y == "a", 0] += 4; X[y == "b", 1] += 4; X[np.isin(y, ["c", "d"]), 2] += 4
+    for g in (3, 4, 5, 6):
+        X[y == "d", g] += 0.8
     return X, y
 
 def greedy_030(pp, n, conv_frac=0.01):
@@ -158,64 +168,96 @@ def greedy_030(pp, n, conv_frac=0.01):
         g = int(gain.argmax()); ch.append(g); cnt += pp.C[g]
     return ch
 
-def greedy_cap_reference(pp, y, n, small_frac=0.5, done_frac=0.9, conv_frac=0.01):
-    # the registered rule, written out independently: item classes rebuilt from the labels (ordered pairs (a, b),
-    # a-major, each block = a's samples), small = fewer than half the median class size, finished = 90% of the weight
-    # of its cuttable items has a cut, then every item involving it earns nothing
-    classes = sorted(set(y)); size = {c: int((y == c).sum()) for c in classes}
-    own = np.concatenate([[a] * size[a] for a in classes for b in classes if b != a])
-    other = np.concatenate([[b] * size[a] for a in classes for b in classes if b != a])
-    small = [c for c in classes if size[c] < small_frac * np.median(list(size.values()))]
-    cuttable = pp.C.any(0); live = np.ones(pp.C.shape[1]); finished = set()
-    Cf = pp.C.astype(np.float32); ch = []; cnt = np.zeros(pp.C.shape[1]); geo = False; W = pp.w.sum()
-    for _ in range(min(n, pp.C.shape[0])):
-        if not geo:
-            gain = Cf @ (pp.w * live * np.where(cnt == 0, 1.0, np.where(cnt == 1, 0.5, 0.0))).astype(np.float32)
-            gain[ch] = -1
-            if gain.max() < conv_frac * W:
-                geo = True
-        if geo:
-            gain = Cf @ (pp.w * live * 0.5 ** cnt).astype(np.float32); gain[ch] = -1
-        g = int(gain.argmax()); ch.append(g); cnt += pp.C[g]
-        for c in small:
-            inv = (own == c) | (other == c)
-            if c not in finished and pp.w[inv & cuttable & (cnt >= 1)].sum() >= done_frac * pp.w[inv & cuttable].sum():
-                finished.add(c); live[inv] = 0.0
-    return ch
+class GradedReference:
+    """the registered definitions, written out from the registration's text (knives, items, sharp and floor pairs,
+    graded credit, value, greedy), sharing no code with ProofPanel"""
+    def __init__(self, X, y, delta=0.7):
+        X = np.asarray(X, np.float32); classes = sorted(set(y))
+        grid = np.quantile(X, np.linspace(0.02, 0.98, 32), axis=0)
+        above = {c: (X[y == c][:, None, :] > grid[None]).mean(0) for c in classes}
+        frozen, credit, is_floor, w = [], [], [], []
+        for A in classes:
+            xa = X[y == A]
+            for B in classes:
+                if B == A:
+                    continue
+                diff = above[A] - above[B]; k = np.abs(diff).argmax(0); G = X.shape[1]
+                D = np.abs(diff)[k, np.arange(G)]; up = diff[k, np.arange(G)] > 0; t = grid[k, np.arange(G)]
+                side = np.where(up[None], xa > t[None], xa <= t[None])          # samples x genes
+                floor = D.max() < delta
+                frozen.append(side & (D >= min(delta, D.max()))[None])
+                credit.append(side * (D / delta)[None] if floor else (side & (D >= delta)[None]).astype(float))
+                is_floor += [floor] * len(xa); w += [1.0 / len(xa)] * len(xa)
+        self.C0 = np.concatenate(frozen, 0).T                                     # frozen's cuts, genes x items
+        self.E = np.concatenate(credit, 0).T                                      # candidate's credit, genes x items
+        self.fl = np.array(is_floor); self.w = np.array(w)
 
-def test_default_greedy_is_unchanged_by_the_cap_code():
-    for X, y in [toy(0), toy(3), coded_toy(20)]:
+    def value(self, P):
+        c = self.E[list(P)].sum(0)
+        return float((self.w * np.where(self.fl, np.minimum(1, c), (c >= 1) + 0.5 * (c >= 2))).sum())
+
+    def greedy(self, n, conv_frac=0.01):
+        sh = ~self.fl; Cs = (self.E * sh[None]).astype(np.float32); Ef = self.E[:, self.fl]; wf = self.w[self.fl]
+        ch, c, geo, W = [], np.zeros(len(self.w)), False, self.w.sum()
+        for _ in range(min(n, self.E.shape[0])):
+            room = np.maximum(0, 1 - c[self.fl]); fg = np.minimum(Ef, room[None]) @ wf
+            if not geo:
+                gain = Cs @ (self.w * np.where(c == 0, 1.0, np.where(c == 1, 0.5, 0.0)) * sh).astype(np.float32) + fg
+                gain[ch] = -1
+                if gain.max() < conv_frac * W:
+                    geo = True
+            if geo:
+                gain = Cs @ (self.w * 0.5 ** c * sh).astype(np.float32) + fg; gain[ch] = -1
+            g = int(gain.argmax()); ch.append(g); c = c + self.E[g]
+        return ch
+
+def test_default_greedy_is_unchanged():
+    for X, y in [toy(0), toy(3), coded_toy(20), floor_toy()]:
         pp = ProofPanel(X, y)
         for n in (1, 4, 8, 12):
             assert pp.greedy(n) == greedy_030(pp, n)
             assert pp.select(n, exact_up_to=0, certify=False).chosen == [pp.names[i] for i in greedy_030(pp, n)]
+    X, y = floor_toy(); assert (ProofPanel(X, y).C == GradedReference(X, y).C0).all()   # the cuts themselves
 
-def test_cap_equals_default_when_no_class_is_small():
-    rng = np.random.default_rng(9); y = np.repeat(["a", "b", "c", "d"], [60, 50, 40, 35])   # 35 >= half of 45
-    X = rng.normal(0, 1, (len(y), 20)).astype(np.float32)
-    for i, c in enumerate("abcd"):
-        X[y == c, i] += 3
-    for X_, y_ in [(X, y), toy(1)]:
-        pp = ProofPanel(X_, y_)
+def test_graded_equals_default_when_no_pair_is_floor():
+    for X, y in [toy(0), toy(1), toy(4)]:
+        pp = ProofPanel(X, y); assert not pp._floor
         for n in range(1, 13):
-            assert pp.greedy(n, cap=True) == pp.greedy(n)
-        assert "no small class" in pp.select(6, cap=True, certify=False).notes[0]
+            assert pp.greedy_graded(n) == pp.greedy(n)
+        r = pp.select(6, graded=True, certify=False)
+        assert r.chosen == pp.select(6, exact_up_to=0, certify=False).chosen
+        assert abs(r.value - pp._value(pp.greedy(6))) < 1e-9
 
-def test_cap_stops_credit_on_a_finished_small_class():
-    for seed in (20, 21, 22, 23, 24):
-        X, y = coded_toy(seed); pp = ProofPanel(X, y)
-        frozen, capped = pp.greedy(4), pp.greedy(4, cap=True)
-        assert {3, 29} <= set(frozen) and 10 not in frozen        # the default buys the small class's second marker
-        assert len({3, 29} & set(capped)) == 1 and 10 in capped    # the cap spends that pick on the graded pair
-        r = pp.select(4, cap=True, certify=False)
-        assert r.method == "greedy-cap" and "s (small) finished at" in r.notes[0]
-        for n in (4, 8, 12):
-            assert pp.greedy(n, cap=True) == greedy_cap_reference(pp, y, n)
+def test_graded_matches_an_independent_reference():
+    rng = np.random.default_rng(12)
+    for seed in (11, 13, 14):
+        X, y = floor_toy(seed); pp = ProofPanel(X, y); ref = GradedReference(X, y)
+        assert pp._floor and ref.fl.any() and not ref.fl.all()                  # floor and sharp pairs both present
+        for n in (2, 4, 8, 12):
+            assert pp.greedy_graded(n) == ref.greedy(n)
+        for _ in range(20):
+            P = list(rng.choice(X.shape[1], size=int(rng.integers(1, 9)), replace=False))
+            assert abs(pp._graded_value(P)[0] - ref.value(P)) < 1e-6
+        raw4, raw8 = (ref.E[pp.greedy_graded(n)][:, ref.fl].sum(0) for n in (4, 8))
+        assert ((raw4 > 0) & (raw4 < 1)).any() and (raw8 > 1).any()            # partial credit and the cap both occur
+        assert pp.select(8, graded=True, certify=False).method == "greedy-graded"
 
-def test_cap_and_hybrid_are_exclusive():
+def test_graded_bounds_are_valid():
+    X, y = floor_toy(15, G=10); pp = ProofPanel(X, y); rng = np.random.default_rng(16)
+    for n in (2, 3, 5):
+        exact, kind, both = pp.graded_bound(n)
+        assert kind == "per-item LP" and both["coarse"] + 1e-7 >= both["per_item"]
+        best = max(pp._graded_value(list(P))[0] for P in _comb(range(10), n))   # every panel of size n
+        assert exact + 1e-7 >= best >= pp._graded_value(pp.greedy_graded(n))[0] - 1e-9
+        for _ in range(10):
+            assert exact + 1e-7 >= pp._graded_value(list(rng.choice(10, n, replace=False)))[0]
+    r = pp.select(3, graded=True, certify=True)
+    assert r.bound + 1e-7 >= r.value and "certificate: per-item LP" in r.notes[0]
+
+def test_graded_and_hybrid_are_exclusive():
     X, y = toy(2); pp = ProofPanel(X, y)
     try:
-        pp.select(3, cap=True, hybrid=True)
+        pp.select(3, graded=True, hybrid=True)
         assert False, "should refuse"
     except ValueError:
         pass
