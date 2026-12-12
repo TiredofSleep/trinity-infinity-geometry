@@ -352,3 +352,22 @@ fresh data), and on the committed panels of the protein audit.
   later candidate is registered and its code is committed.
 - **The download.** The author approved downloading it on 12 December. It goes into a new, empty directory, and its
   checksum is verified. Only its label and donor columns are read before then.
+
+**A1, after the download (12 December 2026).** Only the label and donor columns and the counts layer's shape and dtype
+were read. No expression value has been read.
+- **Checks.** md5 verified. 1,201,886 cells, 22 donors and 562 genes. `layers['counts']` is a CSR matrix.
+- **Broad level: 18 types.**
+  - Fibro, Grn KC, EC, Bas KC, Peri, Mac/DC, Spn KC, Seb, HFE, Ecc Gland, Adipo, Lym, Ecc Duct, Schwann, LEC, Mast,
+    Plasma, LC.
+  - Fibroblasts and mural cells are single labels. The only split within a listed lineage is Mac/DC against LC
+    (Langerhans cells).
+- **Detailed level: 47 labels.**
+  - Fibroblast states: Retic Fib I, II and III, Papil Fib, Perivasc Fib I and II, DS, DP.
+  - Mural: Peri and SM.
+  - Myeloid: Mac, Mono, CD1C+ DC, CLEC9A+ DC, CCR7+ DC, LC.
+  - Two labels that are not cell types: "Doublet" (112,480 cells) and "Unknown" (3,594). At the broad level those
+    cells carry ordinary type labels.
+- **Two questions for the author, flagged before any accuracy.** They go into the next candidate's registration.
+  1. **The level.** Under the literal reading fixed above, broad qualifies (Mac/DC and LC are two myeloid types). But
+     broad does not label the fibroblast and mural gradients the test was meant to probe, and detailed does.
+  2. **QC.** Whether cells labelled Doublet or Unknown are dropped before the draw, at whichever level is used.
