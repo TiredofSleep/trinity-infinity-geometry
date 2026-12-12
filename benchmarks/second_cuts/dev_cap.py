@@ -1,4 +1,7 @@
-"""Development run of the second-cut cap (PREREG_2026-12-12_second_cut_cap.md, "Development"): plaque and SEA-AD,
+"""WITHDRAWN 12 December 2026 (PREREG amendment A1): the cap was removed from the package afterwards; this script runs at
+commit 8eb33c1.
+
+Development run of the second-cut cap (PREREG_2026-12-12_second_cut_cap.md, "Development"): plaque and SEA-AD,
 the six folds of the human spatial test. DEVELOPMENT DATA ONLY: no verdict is read here and nothing is tuned.
 
 For each fold it rebuilds the selection subsample exactly as ../spatial_human/human_panels.py did, then:

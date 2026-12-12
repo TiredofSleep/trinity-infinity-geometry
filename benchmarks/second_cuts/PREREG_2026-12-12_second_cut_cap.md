@@ -1,6 +1,6 @@
 # Preregistration (12 December 2026): capping second cuts on small, finished classes
 
-**Status: REGISTERED (design) on 12 December 2026.**
+**Status: WITHDRAWN on 12 December 2026 (amendment A1), before any test file was read. Registered (design) the same day.**
 - **No code yet.** No code for the fix had been written.
 - **No test data yet.** No file of the test dataset had been chosen or read.
 - **Fixed now:**
@@ -230,4 +230,14 @@ unchanged on real data. No definition has been changed.
 
 ## Amendments
 
-None yet.
+**A1 (12 December 2026): the cap is WITHDRAWN, before any test file was read.**
+- **Decision.** The author, via the claude.ai session of 12 December, decided not to run the fresh test with the cap.
+- **Reason.** The development data show the cap cannot touch the 8-gene loss, because the objective is the cause, not
+  the greedy. Frozen's 8-gene plaque panels already sit at their own LP bound, and the cap changed none of them.
+  Fresh datasets are scarce, so none is spent on a candidate expected to fail.
+- **Why it is legitimate.** No fresh data had been read: the test dataset had been neither chosen nor downloaded.
+- **What carries over.** The dataset rule and the protocol carry over, unchanged, to the replacement candidate:
+  graded accumulation ([`../graded/PREREG_2026-12-12_graded_accumulation.md`](../graded/PREREG_2026-12-12_graded_accumulation.md)).
+  R15 carries over with them.
+- **What is void.** F1, F2 and R16.
+- **The code.** The cap is removed from the package. It stays in history at 8eb33c1, where `dev_cap.py` runs.
