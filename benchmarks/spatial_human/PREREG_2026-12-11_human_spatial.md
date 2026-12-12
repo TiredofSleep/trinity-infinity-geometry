@@ -185,4 +185,11 @@ At most two processes at a time, below-normal priority, 2 BLAS threads each; Gur
 
 ## Amendments
 
-None yet.
+- **A1 (11 December 2026, 19:50, before any accuracy was computed; no scoring had run).**
+  - **What ran.** Three processes ran at once, not the "at most two" in the Compute section:
+    - one panels process for both datasets in turn;
+    - one rivals process per dataset.
+  - **Subprocesses.** Each rivals process runs at most one SpaPROS or scGeneFit job at a time. That makes at most five
+    working interpreters, all at below-normal priority; total CPU load was about 52%.
+  - **Effect.** It is within the standing limit of about six workers and changes no number: every method is seeded, and
+    none depends on what else is running.
