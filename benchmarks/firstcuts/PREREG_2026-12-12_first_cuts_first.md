@@ -1,6 +1,6 @@
 # Preregistration (12 December 2026): first cuts first
 
-**Status (12 December 2026): development reruns done. NR1 and NR2 HELD; plaque development shows the kill condition, so the numbers go to the author before the fresh test (fresh data unread). Registered (design) the same day.** It is the third candidate for the plaque loss to SepSolve.
+**Status (12 December 2026): development reruns done (NR1 and NR2 HELD; plaque shows the development kill condition). The author approved the fresh test (A1). Amendment A2 (the candidate genes) and the skin code were committed before any skin expression value was read; the fresh test is running. Registered (design) the same day.** It is the third candidate for the plaque loss to SepSolve.
 - **The earlier candidates.** The second-cut cap was withdrawn before its test. Graded accumulation was rejected by its
   mouse MERFISH non-regression check (16c5b0c).
 - **No code yet.** No code for this candidate had been written.
@@ -142,7 +142,8 @@ The Human Skin MERFISH Atlas (Zenodo 16795569, CC BY 4.0).
   (`layers['counts']`) go through `normalize_total(1e4)` and `log1p`.
 - **Folds.** `GroupKFold(3)` by donor. A type is kept if it has at least 15 training cells.
 - **Selection.** On the subsample of at most 500 cells per type.
-- **Candidates:** all 562 panel genes.
+- **Candidates:** all 562 panel genes. *Changed by A2, before any expression value was read: the 434 genes on both
+  of the atlas's gene panels.*
 - **Methods:**
   - the candidate, `select(n, exact_up_to=0, first_cuts=True)`;
   - frozen;
@@ -287,3 +288,22 @@ used the online bound, both at 100%.
 **A1 (12 December 2026): the author's decision on the fresh test.** The development kill condition showed on plaque
 (above). The author decided, in chat, before any skin code was written or any skin expression value read: "yes, run
 the fresh skin test". The verdicts, protocol and dataset are unchanged.
+
+**A2 (12 December 2026): the candidate genes are the 434 measured in every cell.** Made while writing the loader,
+from the file's metadata (`var['gene_panel']`, `obs['gene_panel']`), before any skin expression value was read and
+before any skin accuracy existed. The author approved it in chat, also before any skin expression value was read:
+"ok, go ahead with A2".
+- **What the metadata shows.** The atlas was measured with two gene panels. 434 genes are on both. 62 are only on
+  NSv1, the panel of 6 donors (382,605 kept cells); 66 are only on NSv2, the panel of the other 16 donors (703,207
+  kept cells). No donor was measured with both.
+- **Why it matters.** A gene a cell's panel did not measure reads as zero in that cell. The folds hold out donors of
+  both panels, so such a gene could sort types by which donors carry them, in selection and in scoring alike. That
+  would test the atlas's two panels, not the methods.
+- **The change.** "Candidates: all 562 panel genes" becomes "the 434 genes on both panels". `normalize_total` runs
+  on the same 434 genes, so every cell's total counts the same genes.
+- **Unchanged.** The draw (it uses labels and donors only), the folds, the methods, the sizes, the scoring and every
+  verdict.
+- **A check, recorded when the data loads:** the number of nonzero counts each panel-only gene has in the other
+  panel's drawn cells (expected: none).
+- **The code**, committed with this amendment: `skin_lib.py` (loader; `--genes=all` keeps the 562 and is not the
+  registered test), `skin_panels.py`, `skin_outside.py`, `skin_score.py`, `skin_summary.py`.
