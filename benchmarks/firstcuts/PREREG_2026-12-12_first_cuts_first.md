@@ -275,9 +275,12 @@ used the online bound, both at 100%.
   purchases. The gap to SepSolve fell from 0.063 to 0.020.
 - **The 8-gene loss stands, as the caveat said.** The remaining 0.023 there is not caused by second cuts.
 - **Cytometry, the lead claim, improves at 4-8 markers.**
-- **Risk to C6 on the fresh data.** On mouse, the scale nearest the skin data, the online bound alone certifies only
-  89-93%, below 95%. Whether the LP finishes within its 60 minutes at that scale is measured in `lp_feasibility.py`
-  (not registered; reported below when done).
+- **Risk to C6 on the fresh data: small.** On mouse, the scale nearest the skin data, the online bound alone
+  certifies only 89-93%, below 95%. But the LP finishes quickly at that scale (`lp_feasibility.py`, not registered;
+  fold 0, no accuracy):
+  - 532,884 items merge to 95,236 distinct patterns (1,552,573 nonzeros);
+  - the LP took 56 s at 8 genes and 22 s at 16, against its 60-minute limit;
+  - its certificates were 99.4% and 98.7%; peak memory 4.5 GB.
 
 ## Amendments
 
