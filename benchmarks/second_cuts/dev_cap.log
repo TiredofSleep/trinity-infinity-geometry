@@ -1,0 +1,82 @@
+DEVELOPMENT DATA ONLY (PREREG_2026-12-12_second_cut_cap.md): no verdict is read. orthojump 0.3.1
+
+plaque|0: 16 classes; selection subsample sizes: median 500, small (< half the median): Mast-cell 144, Plasma-cell 46
+   8 genes: cap: Mast-cell (small) finished at 3 picks; Plasma-cell (small) finished at 4 picks
+           same panel as frozen; value / frozen's LP bound 1.0000
+           LR: frozen 0.437, cap 0.437, hybrid 0.431, sepsolve 0.479, spapros 0.400
+  16 genes: cap: Mast-cell (small) finished at 3 picks; Plasma-cell (small) finished at 4 picks
+           dropped TPSB2; added MYH11; value / frozen's LP bound 0.9904
+           LR: frozen 0.582, cap 0.592, hybrid 0.623, sepsolve 0.642, spapros 0.619
+  32 genes: cap: Mast-cell (small) finished at 3 picks; Plasma-cell (small) finished at 4 picks
+           dropped TPSB2, KIT; added ABCD4, ABO
+           LR: frozen 0.696, cap 0.686, hybrid 0.702, sepsolve 0.727, spapros 0.724
+  (19 s)
+
+plaque|1: 16 classes; selection subsample sizes: median 500, small (< half the median): Mast-cell 77, Plasma-cell 78
+   8 genes: cap: Mast-cell (small) finished at 5 picks; Plasma-cell (small) finished at 4 picks
+           same panel as frozen; value / frozen's LP bound 1.0000
+           LR: frozen 0.382, cap 0.382, hybrid 0.392, sepsolve 0.442, spapros 0.399
+  16 genes: cap: Mast-cell (small) finished at 5 picks; Plasma-cell (small) finished at 4 picks
+           dropped TPSB2; added CTSD; value / frozen's LP bound 0.9975
+           LR: frozen 0.521, cap 0.536, hybrid 0.553, sepsolve 0.583, spapros 0.537
+  32 genes: cap: Mast-cell (small) finished at 5 picks; Plasma-cell (small) finished at 4 picks
+           dropped TPSB2, KIT, CD79A, TPSAB1; added DSTN, CCL18, A2ML1, ABCC9
+           LR: frozen 0.622, cap 0.617, hybrid 0.602, sepsolve 0.625, spapros 0.635
+  (20 s)
+
+plaque|2: 16 classes; selection subsample sizes: median 500, small (< half the median): Mast-cell 149, Plasma-cell 54, VSMC_modul 102
+   8 genes: cap: Mast-cell (small) finished at 5 picks; Plasma-cell (small) finished at 6 picks; VSMC_modul (small) not finished
+           same panel as frozen; value / frozen's LP bound 1.0000
+           LR: frozen 0.433, cap 0.433, hybrid 0.439, sepsolve 0.401, spapros 0.419
+  16 genes: cap: Mast-cell (small) finished at 5 picks; Plasma-cell (small) finished at 6 picks; VSMC_modul (small) finished at 16 picks
+           dropped KIT; added VIM; value / frozen's LP bound 0.9927
+           LR: frozen 0.541, cap 0.579, hybrid 0.600, sepsolve 0.606, spapros 0.590
+  32 genes: cap: Mast-cell (small) finished at 5 picks; Plasma-cell (small) finished at 6 picks; VSMC_modul (small) finished at 16 picks
+           dropped KIT, TPSB2; added ABO, ACKR1
+           LR: frozen 0.633, cap 0.631, hybrid 0.650, sepsolve 0.664, spapros 0.671
+  (18 s)
+
+cah|0: 15 classes; selection subsample sizes: median 500, small (< half the median): CN LAMP5-CXCL14 GABA 153, STR RSPO2 GABA 143
+   8 genes: cap: CN LAMP5-CXCL14 GABA (small) finished at 3 picks; STR RSPO2 GABA (small) not finished
+           dropped WLS, SLC35F1; added AQP4, CALB2; value / frozen's LP bound 0.9752
+           LR: frozen 0.557, cap 0.513, hybrid 0.572, sepsolve 0.557, spapros 0.500
+  16 genes: cap: CN LAMP5-CXCL14 GABA (small) finished at 3 picks; STR RSPO2 GABA (small) finished at 11 picks
+           dropped WLS; added VCAN; value / frozen's LP bound 0.9882
+           LR: frozen 0.770, cap 0.742, hybrid 0.762, sepsolve 0.752, spapros 0.759
+  32 genes: cap: CN LAMP5-CXCL14 GABA (small) finished at 3 picks; STR RSPO2 GABA (small) finished at 11 picks
+           dropped WLS, GRIK3, NTNG1, RPH3A; added CLU, ENPP2, SPARCL1, C1QA
+           LR: frozen 0.850, cap 0.834, hybrid 0.837, sepsolve 0.853, spapros 0.857
+  (27 s)
+
+cah|1: 15 classes; selection subsample sizes: median 500, small (< half the median): CN LAMP5-CXCL14 GABA 120, STR RSPO2 GABA 120
+   8 genes: cap: CN LAMP5-CXCL14 GABA (small) finished at 6 picks; STR RSPO2 GABA (small) not finished
+           same panel as frozen; value / frozen's LP bound 0.9908
+           LR: frozen 0.521, cap 0.522, hybrid 0.574, sepsolve 0.567, spapros 0.562
+  16 genes: cap: CN LAMP5-CXCL14 GABA (small) finished at 6 picks; STR RSPO2 GABA (small) finished at 13 picks
+           dropped ETV1; added VIP; value / frozen's LP bound 0.9929
+           LR: frozen 0.739, cap 0.736, hybrid 0.737, sepsolve 0.724, spapros 0.762
+  32 genes: cap: CN LAMP5-CXCL14 GABA (small) finished at 6 picks; STR RSPO2 GABA (small) finished at 13 picks
+           dropped KCNC2, PENK, GRIK3, KCNIP1; added ADORA2A, C1QA, NEK5, FOXP2
+           LR: frozen 0.828, cap 0.825, hybrid 0.814, sepsolve 0.834, spapros 0.839
+  (28 s)
+
+cah|2: 15 classes; selection subsample sizes: median 500, small (< half the median): CN LAMP5-CXCL14 GABA 177, STR RSPO2 GABA 167
+   8 genes: cap: CN LAMP5-CXCL14 GABA (small) finished at 7 picks; STR RSPO2 GABA (small) not finished
+           same panel as frozen; value / frozen's LP bound 0.9823
+           LR: frozen 0.514, cap 0.514, hybrid 0.563, sepsolve 0.546, spapros 0.556
+  16 genes: cap: CN LAMP5-CXCL14 GABA (small) finished at 7 picks; STR RSPO2 GABA (small) finished at 12 picks
+           dropped LAMP5; added CA12; value / frozen's LP bound 0.9841
+           LR: frozen 0.760, cap 0.762, hybrid 0.744, sepsolve 0.748, spapros 0.777
+  32 genes: cap: CN LAMP5-CXCL14 GABA (small) finished at 7 picks; STR RSPO2 GABA (small) finished at 12 picks
+           dropped LAMP5, RPH3A, KCNIP1, GRIK3; added ADORA2A, FCGR2A, ENPP2, SLC27A6
+           LR: frozen 0.846, cap 0.839, hybrid 0.827, sepsolve 0.842, spapros 0.840
+  (28 s)
+
+Fold means, LR (cap minus each), development data only:
+  plaque  8: cap 0.417 | - frozen +0.000, - hybrid -0.004, - SepSolve -0.023, - SpaPROS +0.011
+  plaque 16: cap 0.569 | - frozen +0.021, - hybrid -0.023, - SepSolve -0.042, - SpaPROS -0.013
+  plaque 32: cap 0.645 | - frozen -0.006, - hybrid -0.007, - SepSolve -0.028, - SpaPROS -0.032
+  cah  8: cap 0.516 | - frozen -0.015, - hybrid -0.053, - SepSolve -0.040, - SpaPROS -0.023
+  cah 16: cap 0.747 | - frozen -0.010, - hybrid -0.001, - SepSolve +0.005, - SpaPROS -0.019
+  cah 32: cap 0.832 | - frozen -0.009, - hybrid +0.006, - SepSolve -0.011, - SpaPROS -0.013
+RF and kNN rows are in dev_cap.json.

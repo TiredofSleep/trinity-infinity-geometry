@@ -185,6 +185,49 @@ As in the human spatial test ([`../spatial_human/`](../spatial_human/)), except 
 
 None yet. They are written after this registration and smoke-tested on synthetic files before any test file is read.
 
+## Development results (12 December 2026; development data only, no verdict)
+
+Source: [`dev_cap.py`](dev_cap.py), [`dev_cap.log`](dev_cap.log), [`dev_cap.json`](dev_cap.json). The cap code was
+committed (8eb33c1) before this run. The default `select` reproduced all 18 committed frozen panels, so the default is
+unchanged on real data. No definition has been changed.
+
+**What the cap did.**
+- **Small classes.** On plaque: mast and plasma cells on every fold, plus modulated VSMCs on fold 2. On SEA-AD: two
+  GABAergic types.
+- **When they finished.** Mast and plasma cells finished after 3-6 picks. Other classes' markers cut most of their
+  items before their own markers were picked.
+- **Panels at 8 genes.** Unchanged on every plaque fold, and on 2 of 3 SEA-AD folds.
+- **Panels at 16 genes.** One gene changed per fold. On plaque, the second mast-cell gene (TPSB2 or KIT) gave way to
+  MYH11, CTSD or VIM. S100A8 next to S100A9, and TAGLN next to ACTA2, stayed.
+- **Panels at 32 genes.** 2-4 genes changed.
+- **Certificate.** The panel's value fell to 97.5-99.8% of frozen's LP bound.
+
+**LR fold means (development data only).** "Gap to SepSolve" = fix minus SepSolve.
+
+| Data | Genes | fix - frozen | Gap to SepSolve, fix | Gap to SepSolve, frozen | fix - hybrid |
+|---|---|---|---|---|---|
+| plaque | 8 | +0.000 | -0.023 | -0.023 | -0.004 |
+| plaque | 16 | +0.021 | -0.042 | -0.063 | -0.023 |
+| plaque | 32 | -0.006 | -0.028 | -0.022 | -0.007 |
+| SEA-AD | 8 | -0.015 | -0.040 | -0.026 | -0.053 |
+| SEA-AD | 16 | -0.010 | +0.005 | +0.015 | -0.001 |
+| SEA-AD | 32 | -0.009 | -0.011 | -0.002 | +0.006 |
+
+- **Per-fold LR, fix - frozen.**
+  - Plaque at 16 genes: +0.010, +0.015, +0.038.
+  - SEA-AD at 8 genes: -0.045 on fold 0 (two genes changed); 0 on the other two folds.
+- **RF and kNN agree.** On plaque at 16 genes, fix - frozen is +0.015 and +0.016; the fix is still 0.042 and 0.048
+  behind SepSolve.
+
+**Reading (not a verdict).**
+- **F1 would fail on the data that suggested the fix.** On plaque the cap closes about a third of the 16-gene gap to
+  SepSolve (from -0.063 to -0.042) and none of the 8-gene gap, because it changes no 8-gene panel.
+- **F2 would miss on SEA-AD,** at all three sizes.
+- **The 8-gene loss is elsewhere.** Frozen's 8-gene panels sit at its own LP bound (ratio 1.0000), so that loss is not
+  a greedy or second-cut artefact. It is what the coverage objective asks for.
+- **What next is the author's decision,** before any test file is read: run the registered test as it stands, or
+  register a different candidate by amendment.
+
 ## Amendments
 
 None yet.

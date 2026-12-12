@@ -34,6 +34,11 @@
    - R13 (mine) held, R14 (mine) missed.
    After the run: 12-20% of P's type pairs have no gene with D >= 0.7 (2% on C), and frozen spends slots on second
    cuts. Proposals are in the Outcome.
+   Status 2026-12-12: DECISION hold (frozen stays the default; hybrid is an option, select(n, hybrid=True), 0.3.1).
+   My first diagnosis was wrong (frozen does credit unsplit pairs, through its floor); the corrected one (second cuts
+   on classes cut away from all others outbid unsplit pairs) is in the Outcome (e1cb201). The fix is registered as
+   benchmarks/second_cuts/PREREG_2026-12-12_second_cut_cap.md (12f31cb): option (b), the class-size cap, select(n,
+   cap=True) (8eb33c1); its test dataset is chosen by a fixed rule, and SepSolve is the kill.
 
 Do not revisit (killed): adaptive / soft-routing trees, pre-sort hybrids, classifier-stage boost, neuron-panel routers, CellCover hash keys for lookups,
 as a compute saving, contrast-only organizer, qubit readout by raw time-bin selection (H47), double-cover "code" panels (H46).
