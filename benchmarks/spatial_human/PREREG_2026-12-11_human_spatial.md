@@ -305,7 +305,8 @@ after the verdicts were read.
   - They are the smooth-muscle states, the macrophage states, EC_1 / EC_2, and pairs among CD8 T effector,
     "Inflammatory_mixed_cell", EC_1 and Mac_ITGAXhi.
   - On C, only 2 of 105 pairs are unsplit: Endothelial / VLMC, and CN ST18 GABA / Sst Chodl.
-- **Frozen's objective gives such pairs nothing.** A cell is cut only by a knife with D ≥ 0.7.
+- ~~**Frozen's objective gives such pairs nothing.** A cell is cut only by a knife with D ≥ 0.7.~~ **Wrong: see the
+  correction of 12 December below.**
   - At 16 genes on P, frozen's panels reach 89-95% of the unsplit pairs' best sharpness. Hybrid and SepSolve reach
     98-100%.
   - Frozen cuts each split pair 2.26-2.46 times, against 1.90-2.25 for hybrid and SepSolve.
@@ -328,18 +329,57 @@ after the verdicts were read.
 - **Hybrid's cover differs from frozen's in three ways**, and this test does not separate them:
   - it counts type pairs, not cells;
   - it pays nothing for a second cut;
-  - a pair that no gene splits at D ≥ 0.7 counts as covered by its best gene. Frozen gives such pairs nothing.
+  - ~~a pair that no gene splits at D ≥ 0.7 counts as covered by its best gene. Frozen gives such pairs nothing.~~
+    **Wrong: frozen uses the same floor (see the correction below).**
 - **The same family as queue item 18**, where both CD4 clones were picked in every Treg fold of the protein audit.
 - **Label caveat.** P's labels come from clustering the same 314 genes, which may favour methods that spread over graded
   states. On C, whose labels come from an independent reference, frozen beats SepSolve at 16 genes on every fold and
   loses at 8.
 
 **Next (proposals, not run; each would be registered first).**
-- **Let frozen see unsplit pairs.** Give each pair the threshold min(0.7, its best D), the rule hybrid's cover already
-  uses. Or credit second cuts only after first cuts converge, the intent of "converge, then tighten".
+- **Let frozen see unsplit pairs.** ~~Give each pair the threshold min(0.7, its best D), the rule hybrid's cover
+  already uses.~~ **Moot: frozen already does this (see the correction below).** Or credit second cuts only after first
+  cuts converge, the intent of "converge, then tighten".
   - P and C suggested this, so test it on data that did not: the earlier atlases, mouse MERFISH, the Levine cytometry
     and HIPC protein data, and one new human dataset.
 - **Report the share of unsplit pairs** in ProofPanel's output, as a warning that tells the user when knife cuts will
   under-serve graded states.
 - **Queue item 18 (clone groups)**, extended from antibody clones to co-expressed genes.
 - **The default.** Hybrid met the registered rule here and failed it in cytometry. The author's decision.
+
+## Decision and correction (12 December 2026)
+
+**Decision: hold.** The claude.ai session of 12 December, passed on by the author, decided:
+- frozen stays the default in code, and hybrid becomes an option flag;
+- the reason given: the hybrid rule was registered for "the next fresh test", which was cytometry, and cytometry said
+  no. Plaque said yes and SEA-AD (internal) said no. One pass against two fails is not enough, and switching now would
+  mean picking the rule's outcome after seeing both results.
+- So the registered consequence above ("hybrid replaces frozen as the default") is not carried out. The conflict
+  stands as recorded.
+- The plaque loss to SepSolve counts against every claim (see the README).
+
+**Correction to "What the run suggests" (my error).** Three passages above are struck through.
+- **What was wrong.** They say frozen's objective gives a pair with no gene at D ≥ 0.7 nothing. It does not.
+  - ProofPanel has a floor (proofpanel.py: `ok = D >= min(delta, D.max())`, "the bluntest pair keeps its best cuts").
+  - Such a pair is cut by its best gene at full credit: the same rule hybrid's pair cover uses.
+  - I wrote the reading from the module docstring's first lines without reading the constructor.
+  - The same error is in the Outcome commit's message (d22d378) and in the docstring of `human_after_pairs.py`. That
+    script's numbers stand.
+- **What the replay shows instead.** Source: [`human_after_gains.py`](human_after_gains.py) and
+  [`human_after_gains.log`](human_after_gains.log), after the run and not registered. The replay reproduces all six
+  committed 16-gene panels exactly.
+  - **Second cuts bought the duplicates.** On every plaque fold, frozen's second mast-cell gene (TPSB2 on folds 0 and
+    1, KIT on fold 2) and S100A8 earned 86-94% of their gain from second cuts: 3.9-6.0 units at picks 12-15.
+  - **The unsplit pairs do get credit; they lost to second cuts.** At those picks, the best first-cut gain any gene
+    could get from them was 3.2-4.7 units. On fold 1, TRAC (4.59) came one pick after TPSB2 (4.61).
+  - **The weights explain it.** Each ordered pair carries weight 1. A class that is cut away from every other class,
+    such as mast cells, is in 30 ordered pairs (15 on each side), so a second cut on it can earn up to about half of
+    that again. An unsplit pair is 2 ordered pairs, and only its best gene can cut it.
+  - **SEA-AD has the same second cuts.** Second-cut credit is also a large share of many picks there (LAMP5 at pick 3:
+    24 of its 40 units). But its two unsplit pairs offer only 1.5-1.6 units, so second cuts have little to crowd out.
+  - **Phase 2 never started** within 16 genes on any fold. The duplicates come from phase 1's half credit for a second
+    cut.
+- **The corrected reading.** Frozen's slots drift to second cuts on classes already cut away from every other class.
+  That costs accuracy where many pairs are graded (plaque) and little where few are (SEA-AD).
+- **What still stands.** The README and queue item 7 say only that 12-20% of plaque's pairs have no sharply separating
+  gene, which is true.

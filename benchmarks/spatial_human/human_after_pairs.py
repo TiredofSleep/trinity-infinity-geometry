@@ -1,6 +1,10 @@
 """AFTER THE RUN, NOT REGISTERED (written 11 December 2026, after the verdicts of PREREG_2026-12-11_human_spatial.md
 were read). A reading aid for the Outcome, not a test: it decides nothing.
 
+CORRECTION (12 December 2026): reading (a) below is wrong. ProofPanel's floor (ok = D >= min(delta, D.max())) lets each
+unsplit pair's best gene cut it at full credit, so the objective does see those pairs. This script's numbers stand; the
+corrected reading is in the PREREG's "Decision and correction" section and in human_after_gains.py.
+
 Question: on plaque, frozen trailed SepSolve and hybrid at 16 genes. Two readings fit.
   (a) frozen's objective sees no type pair that no gene splits sharply (best knife sharpness D < delta = 0.7), so graded
       states add nothing to it;
