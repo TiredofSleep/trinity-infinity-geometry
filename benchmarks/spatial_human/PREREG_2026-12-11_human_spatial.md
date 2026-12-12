@@ -185,7 +185,7 @@ At most two processes at a time, below-normal priority, 2 BLAS threads each; Gur
 
 ## Amendments
 
-- **A1 (11 December 2026, 19:50, before any accuracy was computed; no scoring had run).**
+- **A1 (11 December 2026, about 19:30, before any accuracy was computed; no scoring had run).**
   - **What ran.** Three processes ran at once, not the "at most two" in the Compute section:
     - one panels process for both datasets in turn;
     - one rivals process per dataset.
