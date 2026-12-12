@@ -1,0 +1,33 @@
+2026-12-12 08:34: dev_graded summary; orthojump 0.3.2; development data
+NR1 cytometry (graded - frozen, LR fold mean; rejected below -0.01 at any budget): 4: +0.000, 6: +0.000, 8: +0.000, 12: +0.000 -> HELD
+  graded - markers: +0.225, +0.215, +0.194, +0.036
+  graded - sepsolve: +0.128, +0.276, +0.380, +0.364
+  graded - mrmr: -0.063, -0.009, +0.043, +0.066
+  graded - phenotype_cover: +0.112, +0.125, +0.169, +0.014
+  graded - hopkins_cellcover: +0.047, +0.073, +0.171, +0.007
+  graded - scmer: +0.105, +0.077, +0.091, +0.115
+  certificate levine32|0|12: 99.7% (per-item LP (no floor pairs, so it equals the coarse bound); coarse 266.930, per-item 266.9297058137267, value 266.044)
+  certificate levine32|0|4: 99.0% (per-item LP (no floor pairs, so it equals the coarse bound); coarse 223.313, per-item 223.31307307067732, value 221.056)
+  certificate levine32|0|6: 98.5% (per-item LP (no floor pairs, so it equals the coarse bound); coarse 248.522, per-item 248.52242762040808, value 244.808)
+  certificate levine32|0|8: 99.5% (per-item LP (no floor pairs, so it equals the coarse bound); coarse 259.669, per-item 259.6691765915458, value 258.268)
+  certificate levine32|1|12: 99.7% (per-item LP (no floor pairs, so it equals the coarse bound); coarse 267.615, per-item 267.614694738343, value 266.741)
+  certificate levine32|1|4: 97.9% (per-item LP (no floor pairs, so it equals the coarse bound); coarse 222.673, per-item 222.67330690497167, value 217.941)
+  certificate levine32|1|6: 99.8% (per-item LP (no floor pairs, so it equals the coarse bound); coarse 247.027, per-item 247.02717149165605, value 246.522)
+  certificate levine32|1|8: 100.0% (per-item LP (no floor pairs, so it equals the coarse bound); coarse 258.581, per-item 258.5813805640159, value 258.581)
+NR2 mouse MERFISH (graded - frozen, LR fold mean; rejected below -0.01 at 8 or 16 genes): 8: +0.000, 16: -0.013 -> REJECTED
+Plaque and SEA-AD (development only; LR fold means, graded minus each):
+  plaque  8: graded 0.413 | - frozen -0.004, - hybrid -0.008, - SepSolve -0.027, - SpaPROS +0.007
+  plaque 16: graded 0.554 | - frozen +0.006, - hybrid -0.038, - SepSolve -0.056, - SpaPROS -0.028
+  plaque 32: graded 0.650 | - frozen +0.000, - hybrid -0.001, - SepSolve -0.022, - SpaPROS -0.026
+  cah  8: graded 0.531 | - frozen +0.000, - hybrid -0.038, - SepSolve -0.026, - SpaPROS -0.008
+  cah 16: graded 0.751 | - frozen -0.006, - hybrid +0.003, - SepSolve +0.009, - SpaPROS -0.015
+  cah 32: graded 0.828 | - frozen -0.013, - hybrid +0.002, - SepSolve -0.015, - SpaPROS -0.017
+  R17 (8-gene plaque panels equal frozen's on >= 2 of 3 folds): 2 of 3 -> HELD
+  R18 (graded still trails SepSolve by more than 0.005 at 16 genes on plaque): -0.056 -> HELD
+  Plaque development shows the kill condition (trails SepSolve by more than 0.005 at 8 or 16): YES (-0.027 at 8, -0.056 at 16) -> the numbers go to the author before the fresh test
+D1 near-duplicate pairs (mean count per panel; same target or r >= 0.8):
+  cyto: frozen 0.00, graded 0.00, hopkins_cellcover 0.00, hybrid 0.00, markers 0.00, mrmr 0.00, phenotype_cover 0.00, random 0.00, scmer 0.00, sepsolve 0.00
+  human: frozen 0.00, graded 0.00, hopkins_cellcover 0.00, hybrid 0.00, markers 0.00, mrmr 0.00, phenotype_cover 0.00, random 0.00, scgenefit 0.00, sepsolve 0.00, spapros 0.00, top_mean 0.00
+  mouse: frozen 0.00, graded 0.00, hybrid 0.00, markers 0.00, random 0.00, scgenefit 0.00, scgenefit_pw 0.00, spapros 0.00, top_mean 0.00
+  protein: markers 0.00, proofpanel 1.54, random 0.06, tube 0.00
+Verdicts: {"NR1": "HELD", "NR2": "REJECTED"}

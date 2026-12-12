@@ -1,0 +1,13 @@
+2026-12-12 08:23: dev_graded cyto; orthojump 0.3.2; development data
+
+levine32|0: 14 populations; 0 floor ordered pairs of 182
+   4 markers: same panel as frozen; LR graded 0.611, frozen 0.611; certificate 99.0% (per-item LP (no floor pairs, so it equals the coarse bound), 121 s)
+   6 markers: same panel as frozen; LR graded 0.767, frozen 0.767; certificate 98.5% (per-item LP (no floor pairs, so it equals the coarse bound), 66 s)
+   8 markers: same panel as frozen; LR graded 0.870, frozen 0.870; certificate 99.5% (per-item LP (no floor pairs, so it equals the coarse bound), 32 s)
+  12 markers: same panel as frozen; LR graded 0.985, frozen 0.985; certificate 99.7% (per-item LP (no floor pairs, so it equals the coarse bound), 2 s)
+
+levine32|1: 14 populations; 0 floor ordered pairs of 182
+   4 markers: same panel as frozen; LR graded 0.699, frozen 0.699; certificate 97.9% (per-item LP (no floor pairs, so it equals the coarse bound), 119 s)
+   6 markers: same panel as frozen; LR graded 0.841, frozen 0.841; certificate 99.8% (per-item LP (no floor pairs, so it equals the coarse bound), 65 s)
+   8 markers: same panel as frozen; LR graded 0.919, frozen 0.919; certificate 100.0% (per-item LP (no floor pairs, so it equals the coarse bound), 34 s)
+  12 markers: same panel as frozen; LR graded 0.980, frozen 0.980; certificate 99.7% (per-item LP (no floor pairs, so it equals the coarse bound), 3 s)

@@ -318,8 +318,8 @@ def summary():
                 say(f"  {data} {n:2d}: graded {g:.3f} | - frozen {g - mean(rows, data, n, 'frozen'):+.3f}, - hybrid "
                     f"{g - mean(rows, data, n, 'hybrid'):+.3f}, - SepSolve {g - mean(rows, data, n, 'sepsolve'):+.3f}, "
                     f"- SpaPROS {g - mean(rows, data, n, 'spapros'):+.3f}")
-        same8 = sum(have["human"]["panels"][f"plaque|{f}|8"]["graded"] == have["human"]["panels"][f"plaque|{f}|8"]["frozen"]
-                    for f in range(3))
+        same8 = sum(set(have["human"]["panels"][f"plaque|{f}|8"]["graded"]) == set(have["human"]["panels"][f"plaque|{f}|8"]["frozen"])
+                    for f in range(3))                       # a panel is a set of genes (corrected 12 December: was ordered)
         gap16 = mean(rows, "plaque", 16, "graded") - mean(rows, "plaque", 16, "sepsolve")
         gap8 = mean(rows, "plaque", 8, "graded") - mean(rows, "plaque", 8, "sepsolve")
         say(f"  R17 (8-gene plaque panels equal frozen's on >= 2 of 3 folds): {same8} of 3 -> "

@@ -1,6 +1,6 @@
 # Preregistration (12 December 2026): graded accumulation for pairs with no sharp gene
 
-**Status: REGISTERED (design) on 12 December 2026.** It replaces the withdrawn second-cut cap
+**Status: REJECTED on 12 December 2026 by NR2 (mouse MERFISH, -0.013 at 16 genes); the fresh test was not run. Registered (design) the same day.** It replaces the withdrawn second-cut cap
 ([`../second_cuts/PREREG_2026-12-12_second_cut_cap.md`](../second_cuts/PREREG_2026-12-12_second_cut_cap.md),
 amendment A1).
 - **No code yet.** No code for the candidate had been written.
@@ -254,6 +254,80 @@ fresh data), and on the committed panels of the protein audit.
   with lower ratios.
 - **One fresh dataset.**
 - **Fixed in advance:** δ = 0.7, 0.005, 0.01, 95%, r ≥ 0.8 and 30 minutes.
+
+## Development results and outcome (12 December 2026)
+
+**Status: REJECTED by NR2.**
+- **Following the registered order,** the fresh test is not run, and the fresh data stays unread for a later
+  candidate.
+- **The plaque development numbers also show the kill condition.** They go to the author regardless.
+- **Frozen stays the default.**
+
+**Provenance.**
+- **Source:** [`dev_graded.py`](dev_graded.py), committed (d7aae34) before any of its numbers were read, after the
+  candidate's code (919628b).
+- **Logs:** `dev_graded_{cyto,mouse,human,protein,summary}.log`, with the matching `.json`.
+- **The default is unchanged.** In every rerun it reproduced the committed frozen panels: cytometry 8, mouse MERFISH 6,
+  plaque and SEA-AD 18.
+
+**NR1, cytometry: HELD, trivially.**
+- Levine_32dim has no floor pairs (0 of 182 ordered pairs), so the candidate's panels equal frozen's at every budget.
+- graded - frozen: +0.000 at 4, 6, 8 and 12 markers.
+- The cytometry lead is unchanged: markers +0.225 to +0.036, SepSolve +0.128 to +0.364, PhenotypeCover, the Johns
+  Hopkins CellCover and SCMER all behind; mRMR ahead at 4 and 6 markers, as before.
+- **Certificates, on the graded objective:** 97.9-100%. With no floor pairs this is frozen's LP. They took 2-121 s.
+
+**NR2, mouse MERFISH: REJECTED.**
+- There are 34 floor ordered pairs of 1,122 per fold.
+- **8 genes:** panels identical to frozen's on all three folds (+0.000).
+- **16 genes:** graded - frozen = -0.016, +0.000 and -0.023 (LR). The fold mean is **-0.013**, below the -0.01
+  tolerance.
+  - RF agrees (-0.016). kNN: -0.002.
+  - The candidate swapped one or two genes per fold.
+  - Its 16-gene panels credit less of the floor items' weight than frozen's panels do on the same graded objective:
+    0.951-0.957 against 0.966-0.969.
+
+**Plaque and SEA-AD (development only).**
+- There are 28-48 floor ordered pairs of 240 on plaque, and 4 of 210 on SEA-AD.
+
+| Data | Genes | graded - frozen | graded - SepSolve | graded - hybrid |
+|---|---|---|---|---|
+| plaque | 8 | -0.004 | -0.027 | -0.008 |
+| plaque | 16 | +0.006 | -0.056 | -0.038 |
+| plaque | 32 | +0.000 | -0.022 | -0.001 |
+| SEA-AD | 8 | +0.000 | -0.026 | -0.038 |
+| SEA-AD | 16 | -0.006 | +0.009 | +0.003 |
+| SEA-AD | 32 | -0.013 | -0.015 | +0.002 |
+
+- **The kill condition shows on plaque.** It trails SepSolve by more than 0.005 at 8 and 16 genes.
+- **Floor credit at 16 genes** (graded panel / frozen's panel): plaque 0.942 / 0.959, 0.943 / 0.947, 0.963 / 0.949.
+  By 32 genes both are about 1.000.
+
+**My rivals.**
+- **R17: HELD.** The 8-gene plaque panels equal frozen's as gene sets on folds 0 and 1. Fold 2 swaps FN1 for COL1A2.
+  - **Correction, made before this was written up:** the first summary compared ordered lists and printed "0 of 3,
+    MISSED". A panel is a set of genes, so the comparison was fixed to sets (dev_graded.py, `summary`). It now prints
+    2 of 3.
+- **R18: HELD** (-0.056).
+
+**D1, near-duplicates (recorded).** Mean pairs per panel, same target or r ≥ 0.8.
+- **Protein audit panels.** ProofPanel 1.54; markers 0; tube 0; random 0.06.
+  - **Treg:** CD4-1 with CD4-2 (same target, r 0.91-0.92) in all 8 folds.
+  - **B cell:** 1-4 pairs among CD22, CD19, CD268 (BAFF-R) and CD72 (r 0.80-0.87).
+  - **DC/mono/NK:** CD31 with CLEC12A (r 0.80-0.81) in 5 of 8.
+- **Every RNA and cytometry panel:** 0 pairs, for every method.
+- **Plaque's known duplicates fall well below the threshold.** On the selection subsample: CPA3 with TPSB2 r
+  0.51-0.63, CPA3 with KIT 0.34-0.48, S100A8 with S100A9 0.57-0.58, TAGLN with ACTA2 0.55-0.60. They are co-markers of
+  one distinct class, not near-copies. So D1 as registered detects the protein clones but not the plaque pattern,
+  though the author traced both to the same weighting.
+
+**Reading (not a verdict).**
+- Graded accumulation changes little: no 8-gene panel on cytometry or mouse, and one 8-gene plaque panel.
+- Where it acts, it costs accuracy (mouse 16, SEA-AD 32) or fails to close the gap (plaque).
+- This is as the registered caveats said.
+  - The second-cut credit on sharp pairs, which bought plaque's duplicates, is untouched.
+  - Floor items fill from many small contributions.
+- What next is the author's decision.
 
 ## Amendments
 

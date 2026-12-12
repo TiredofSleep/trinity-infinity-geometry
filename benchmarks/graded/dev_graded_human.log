@@ -1,0 +1,55 @@
+2026-12-12 08:31: dev_graded human; orthojump 0.3.2; development data
+
+plaque|0: 16 types; 48 floor ordered pairs of 240
+   8 genes: dropped []; added []
+           LR: graded 0.437, frozen 0.437, hybrid 0.431, SepSolve 0.479, SpaPROS 0.400; floor credit 0.748 (frozen's panel 0.748)
+  16 genes: dropped ['SELENOP', 'VIM']; added ['FN1', 'MYH11']
+           LR: graded 0.570, frozen 0.582, hybrid 0.623, SepSolve 0.642, SpaPROS 0.619; floor credit 0.942 (frozen's panel 0.959)
+  32 genes: dropped ['RGS5', 'OMD', 'A2ML1', 'ABCC9']; added ['NPIPB5', 'HMGN2', 'CHEK2', 'CARMN']
+           LR: graded 0.704, frozen 0.696, hybrid 0.702, SepSolve 0.727, SpaPROS 0.724; floor credit 1.000 (frozen's panel 0.998)
+  (19 s)
+
+plaque|1: 16 types; 28 floor ordered pairs of 240
+   8 genes: dropped []; added []
+           LR: graded 0.381, frozen 0.382, hybrid 0.392, SepSolve 0.442, SpaPROS 0.399; floor credit 0.686 (frozen's panel 0.686)
+  16 genes: dropped ['TRAC']; added ['FN1']
+           LR: graded 0.532, frozen 0.521, hybrid 0.553, SepSolve 0.583, SpaPROS 0.537; floor credit 0.943 (frozen's panel 0.947)
+  32 genes: dropped ['TRAC', 'OMD']; added ['DSTN', 'CD2']
+           LR: graded 0.607, frozen 0.622, hybrid 0.602, SepSolve 0.625, SpaPROS 0.635; floor credit 0.998 (frozen's panel 0.998)
+  (20 s)
+
+plaque|2: 16 types; 44 floor ordered pairs of 240
+   8 genes: dropped ['FN1']; added ['COL1A2']
+           LR: graded 0.421, frozen 0.433, hybrid 0.439, SepSolve 0.401, SpaPROS 0.419; floor credit 0.785 (frozen's panel 0.818)
+  16 genes: dropped ['MYH11', 'COL18A1']; added ['VIM', 'PECAM1']
+           LR: graded 0.559, frozen 0.541, hybrid 0.600, SepSolve 0.606, SpaPROS 0.590; floor credit 0.963 (frozen's panel 0.949)
+  32 genes: dropped ['A2ML1', 'ABCC9', 'ABCD4']; added ['HMGN2', 'NPIPB5', 'LPA']
+           LR: graded 0.641, frozen 0.633, hybrid 0.650, SepSolve 0.664, SpaPROS 0.671; floor credit 0.999 (frozen's panel 0.998)
+  (19 s)
+
+cah|0: 15 types; 4 floor ordered pairs of 210
+   8 genes: same panel as frozen
+           LR: graded 0.557, frozen 0.557, hybrid 0.572, SepSolve 0.557, SpaPROS 0.500; floor credit 0.593 (frozen's panel 0.593)
+  16 genes: dropped ['DRD1', 'ETV1', 'SLC27A6']; added ['TAC1', 'ANXA1', 'VCAN']
+           LR: graded 0.760, frozen 0.770, hybrid 0.762, SepSolve 0.752, SpaPROS 0.759; floor credit 0.913 (frozen's panel 0.907)
+  32 genes: dropped ['CLDN5']; added ['CLU']
+           LR: graded 0.837, frozen 0.850, hybrid 0.837, SepSolve 0.853, SpaPROS 0.857; floor credit 0.998 (frozen's panel 1.000)
+  (27 s)
+
+cah|1: 15 types; 4 floor ordered pairs of 210
+   8 genes: same panel as frozen
+           LR: graded 0.521, frozen 0.521, hybrid 0.574, SepSolve 0.567, SpaPROS 0.562; floor credit 0.663 (frozen's panel 0.663)
+  16 genes: dropped ['SLC27A6', 'ETV1']; added ['ANXA1', 'VIP']
+           LR: graded 0.738, frozen 0.739, hybrid 0.737, SepSolve 0.724, SpaPROS 0.762; floor credit 0.924 (frozen's panel 0.896)
+  32 genes: dropped ['SLC27A6', 'ETV1', 'KCNC2', 'PECAM1']; added ['ANXA1', 'RPH3A', 'C1QA', 'NEK5']
+           LR: graded 0.818, frozen 0.828, hybrid 0.814, SepSolve 0.834, SpaPROS 0.839; floor credit 0.999 (frozen's panel 1.000)
+  (28 s)
+
+cah|2: 15 types; 4 floor ordered pairs of 210
+   8 genes: same panel as frozen
+           LR: graded 0.514, frozen 0.514, hybrid 0.563, SepSolve 0.546, SpaPROS 0.556; floor credit 0.711 (frozen's panel 0.711)
+  16 genes: dropped ['NEK5']; added ['ANXA1']
+           LR: graded 0.755, frozen 0.760, hybrid 0.744, SepSolve 0.748, SpaPROS 0.777; floor credit 0.946 (frozen's panel 0.942)
+  32 genes: dropped ['NEK5', 'NOS1', 'CLDN5']; added ['ANXA1', 'ADORA2A', 'FCGR2A']
+           LR: graded 0.830, frozen 0.846, hybrid 0.827, SepSolve 0.842, SpaPROS 0.840; floor credit 0.997 (frozen's panel 1.000)
+  (28 s)
