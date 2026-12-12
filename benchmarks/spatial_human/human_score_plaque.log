@@ -1,0 +1,6 @@
+plaque fold 0 scored: 36 panels; classifiers trained on 23850 of 73628 training cells, tested on 38429; 252 s, peak 1.4 GB
+  8 genes, LR: frozen 0.437, hopkins_cellcover 0.331, hybrid 0.431, markers 0.345, mrmr 0.413, phenotype_cover 0.337, random 0.212, scgenefit 0.402, scgenefit_pw 0.357, sepsolve 0.479, spapros 0.400, top_mean 0.308
+plaque fold 1 scored: 36 panels; classifiers trained on 23832 of 74990 training cells, tested on 37067; 264 s, peak 1.5 GB
+  8 genes, LR: frozen 0.382, hopkins_cellcover 0.272, hybrid 0.392, markers 0.296, mrmr 0.400, phenotype_cover 0.271, random 0.185, scgenefit 0.398, scgenefit_pw 0.339, sepsolve 0.442, spapros 0.399, top_mean 0.266
+plaque fold 2 scored: 36 panels; classifiers trained on 24034 of 75496 training cells, tested on 36561; 262 s, peak 1.5 GB
+  8 genes, LR: frozen 0.433, hopkins_cellcover 0.293, hybrid 0.439, markers 0.311, mrmr 0.408, phenotype_cover 0.325, random 0.197, scgenefit 0.437, scgenefit_pw 0.341, sepsolve 0.401, spapros 0.419, top_mean 0.323

@@ -193,3 +193,153 @@ At most two processes at a time, below-normal priority, 2 BLAS threads each; Gur
     working interpreters, all at below-normal priority; total CPU load was about 52%.
   - **Effect.** It is within the standing limit of about six workers and changes no number: every method is seeded, and
     none depends on what else is running.
+
+## Outcome (11 December 2026)
+
+Run from 19:05 to 20:27 on 11 December, with no interruptions:
+- **Panels.** Both datasets in one process, 19:05-19:48.
+- **Rivals.** One process per dataset: plaque 19:05-19:58, SEA-AD 19:05-20:05.
+- **Scoring.** Plaque 19:58-20:12, SEA-AD 20:05-20:27.
+
+Every key was made:
+- 6 panel folds;
+- 126 rival runs (7 methods, 3 folds, 3 sizes, 2 datasets), all ok on the first attempt;
+- no rival panel was short, so none was completed from markers;
+- 6 score folds.
+
+Logs: [`human_panels.log`](human_panels.log), [`human_outside_plaque.log`](human_outside_plaque.log),
+[`human_outside_cah.log`](human_outside_cah.log), [`human_score_plaque.log`](human_score_plaque.log),
+[`human_score_cah.log`](human_score_cah.log), [`human_summary.log`](human_summary.log).
+
+**Verdicts on P (carotid plaque), as registered.** LR; frozen minus the other method; mean ± s.e. over the 3 held-out
+patient groups, with the per-fold range.
+
+| | P, 8 genes | P, 16 genes | Verdict |
+|---|---|---|---|
+| HS1 frozen ≥ markers | +0.100 ± 0.011 (+0.086 to +0.123) | -0.007 ± 0.013 (-0.031 to +0.014) | **MIXED** |
+| HS2 frozen ≥ top_mean | +0.118 ± 0.005 (+0.111 to +0.128) | +0.136 ± 0.012 (+0.114 to +0.153) | **HELD** |
+| HS3 frozen ≥ SpaPROS | +0.011 ± 0.016 (-0.018 to +0.037) | -0.034 ± 0.010 (-0.049 to -0.016) | **MIXED** |
+| HS4 frozen ≥ scGeneFit | +0.005 ± 0.015 (-0.017 to +0.034) | +0.077 ± 0.011 (+0.061 to +0.097) | **HELD** |
+| HS5 frozen ≥ mRMR | +0.010 ± 0.014 (-0.019 to +0.025) | +0.047 ± 0.011 (+0.027 to +0.065) | **HELD** |
+| HS6 frozen ≥ SepSolve | -0.023 ± 0.028 (-0.060 to +0.033) | -0.063 ± 0.001 (-0.065 to -0.060) | **KILLED** |
+| HS7 frozen ≥ PhenotypeCover | +0.106 ± 0.003 (+0.099 to +0.111) | +0.089 ± 0.028 (+0.054 to +0.145) | **HELD** |
+| HS8 frozen ≥ Johns Hopkins CellCover | +0.119 ± 0.011 (+0.106 to +0.140) | +0.072 ± 0.023 (+0.038 to +0.116) | **HELD** |
+
+- **HS6: SepSolve beats frozen on P.**
+  - It leads at every size under every classifier:
+    - LR: 0.023, 0.063 and 0.022 at 8, 16 and 32 genes;
+    - RF: 0.010, 0.057 and 0.021;
+    - kNN: 0.027, 0.064 and 0.035.
+  - At 16 genes it leads on all 9 fold-and-classifier pairs, by 0.052 to 0.074.
+- **HS4 and HS5 hold at 8 genes by only +0.005 and +0.010**, inside their fold-to-fold spread.
+  - With RF and kNN, scGeneFit is ahead at 8 genes (by 0.002 and 0.010).
+  - mRMR is level (+0.004 and +0.000).
+- **C5 (certificate): HELD.** Every frozen panel is certified ≥ 99.8% of the best possible coverage at 8 and 16 genes
+  on every fold. The lowest is fold 2 at 16 genes; every other panel rounds to 100.0%.
+- **Kill: not triggered, by 0.0004.**
+  - SepSolve is ahead of frozen by 0.023, 0.063 and 0.022 at 8, 16 and 32 genes, so frozen alone would have been
+    killed.
+  - It is ahead of hybrid by 0.0196, 0.0183 and 0.0211: under the 0.02 threshold at 8 and 16 genes.
+  - SpaPROS is ahead of both at 32 genes (by 0.026 and 0.025) but behind hybrid at 8 and 16.
+- **Hybrid rule: MET.**
+  - hybrid - frozen at 16 genes is +0.041, +0.032 and +0.059: at least +0.01 on all 3 folds.
+  - The fold mean is +0.004 at 8 genes and +0.001 at 32, both at least -0.005.
+  - **As registered, hybrid replaces frozen as the default.**
+  - **The registered tests now disagree.** The same rule made hybrid a footnote in the cytometry test (a9a2fa6), and on
+    C it does not fire (below).
+  - The package is unchanged: frozen stays the default in orthojump 0.3.0. Which default ships, and for which data, is
+    the author's decision.
+  - With RF and kNN, hybrid also leads at 16 genes on every fold (by 0.042 and 0.036 on average). At 8 genes it trails
+    by 0.008 under both, which the rule's -0.005 floor would not allow. LR decides, as registered.
+- **R13 (rival, mine): HELD.** frozen - mRMR at 16 genes is +0.047 ± 0.011 (+0.027 to +0.065).
+- **R14 (rival, mine): MISSED.** frozen - SpaPROS at 8 genes is +0.011 ± 0.016, not ≥ +0.05; it was +0.155 on mouse
+  MERFISH. At 16 and 32 genes SpaPROS is ahead, by 0.034 and 0.026.
+
+**Recorded.** Balanced accuracy on held-out donors, LR, mean over 3 folds (RF and kNN in the summary log):
+
+| | frozen | hybrid | SepSolve | SpaPROS | scGeneFit | mRMR | markers | PhenotypeCover | Hopkins | scGeneFit pairwise | top_mean | random |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| P, 8 genes | 0.417 | 0.421 | 0.440 | 0.406 | 0.413 | 0.407 | 0.317 | 0.311 | 0.299 | 0.346 | 0.299 | 0.198 |
+| P, 16 genes | 0.548 | 0.592 | 0.610 | 0.582 | 0.470 | 0.501 | 0.554 | 0.459 | 0.476 | 0.465 | 0.412 | 0.188 |
+| P, 32 genes | 0.650 | 0.651 | 0.672 | 0.676 | 0.596 | 0.575 | 0.640 | 0.595 | 0.577 | 0.557 | 0.518 | 0.263 |
+| C, 8 genes | 0.531 | 0.569 | 0.557 | 0.539 | 0.479 | 0.522 | 0.431 | 0.474 | 0.369 | 0.482 | 0.431 | 0.298 |
+| C, 16 genes | 0.757 | 0.748 | 0.742 | 0.766 | 0.730 | 0.685 | 0.713 | 0.704 | 0.590 | 0.694 | 0.484 | 0.387 |
+| C, 32 genes | 0.841 | 0.826 | 0.843 | 0.845 | 0.823 | 0.811 | 0.815 | 0.813 | 0.743 | 0.802 | 0.561 | 0.581 |
+
+- **Rival notes.**
+  - SepSolve's tuned c: 0.425 to 0.725 on P, 0.375 to 0.65 on C.
+  - PhenotypeCover's coverage: 1 to 6 on P, with up to 8 incomplete pairs at 32 genes; 1 to 9 on C, with none
+    incomplete.
+  - Johns Hopkins CellCover chose thresholds 0.0, 2.0 and 2.5, and no covering reached the 120 s limit. On P every
+    panel left 1 to 3 populations unsolved (fold 0: CD8_Teff-cell and Inflammatory_mixed_cell); on C, one at fold 1,
+    8 genes.
+  - SpaPROS took 332 s per run on average.
+- **Items and certificates.**
+  - P: 102,075 to 107,850 items per fold; cover density 0.008 to 0.011.
+  - C: 94,360 to 95,816 items; density 0.032 to 0.033; certificates 98.2% to 99.5%.
+  - Frozen panels took 161 to 211 s per fold on P and 576 to 714 s on C, with peak memory 1.8 GB.
+- **Separators** (share of type pairs with no single-gene separator in the panel, mean over folds), on P:
+  - at 8 genes: frozen 0.17, hybrid 0.17, SepSolve 0.26;
+  - at 16 genes: frozen 0.05, hybrid 0.01, SepSolve 0.05.
+- **Erratum.** The Data section says P has five smooth-muscle states. It has four, as listed there: VSMC_contr,
+  VSMC_fb-like, VSMC_inflamed and VSMC_modul.
+
+**C (SEA-AD caudate): comparison only, no verdicts.** Its licence is noncommercial, so these numbers stay internal unless
+the licence is cleared.
+- **Frozen is ahead** of markers, top_mean, scGeneFit, mRMR, PhenotypeCover and Johns Hopkins CellCover at 8 and 16
+  genes.
+- **SpaPROS** is ahead by 0.008 and 0.009 at 8 and 16 genes (per-fold ranges -0.041 to +0.058 and -0.022 to +0.012),
+  and level at 32 (SpaPROS ahead by 0.004).
+- **SepSolve** is ahead at 8 genes (by 0.026). At 16 frozen leads on every fold (+0.012 to +0.018); at 32 they are
+  level.
+- **Hybrid** is ahead at 8 genes (by 0.038) but behind at 16 and 32 (by 0.009 and 0.015). The hybrid rule would not fire.
+- **No rival** is ahead of both frozen and hybrid by 0.02 at all three sizes.
+- **R13 and R14 on C:** R13's comparison is +0.071 (it would hold); R14's is -0.008 (it would miss).
+
+**What the run suggests (after the run, not registered).** These are readings to test, not findings. The numbers below
+come from [`human_after_pairs.py`](human_after_pairs.py) and [`human_after_pairs.log`](human_after_pairs.log), written
+after the verdicts were read.
+- **Many plaque pairs have no sharp separator.**
+  - On P, 14 to 24 of the 120 type pairs per fold have no gene with knife sharpness D ≥ 0.7 anywhere in the 314-gene
+    panel (best D 0.37 to 0.70).
+  - They are the smooth-muscle states, the macrophage states, EC_1 / EC_2, and pairs among CD8 T effector,
+    "Inflammatory_mixed_cell", EC_1 and Mac_ITGAXhi.
+  - On C, only 2 of 105 pairs are unsplit: Endothelial / VLMC, and CN ST18 GABA / Sst Chodl.
+- **Frozen's objective gives such pairs nothing.** A cell is cut only by a knife with D ≥ 0.7.
+  - At 16 genes on P, frozen's panels reach 89-95% of the unsplit pairs' best sharpness. Hybrid and SepSolve reach
+    98-100%.
+  - Frozen cuts each split pair 2.26-2.46 times, against 1.90-2.25 for hybrid and SepSolve.
+  - Phase 1 pays half for a second cut, so the slots go to second cuts.
+  - In every P fold, frozen's 16 genes include:
+    - a second mast-cell gene, TPSB2 or KIT next to CPA3 (mast cells are 185 of 120,164 cells);
+    - both calprotectin genes, S100A8 and S100A9;
+    - TAGLN next to ACTA2.
+  - At 16 genes, neither hybrid nor SepSolve picks the mast pair or the calprotectin pair in any fold.
+- **On C the extra cuts cost little.** Frozen re-cuts even more there (3.7-3.9 times per split pair at 16 genes, against
+  2.6-2.8 for hybrid). It also serves the 2 unsplit pairs worse than hybrid: 49-73% of their best sharpness, against
+  100%. Yet it leads hybrid at 16 and 32 genes.
+  - So the cost of second cuts seems to grow with the share of pairs no gene splits: 12-20% on P, 2% on C.
+- **Where hybrid wins, its genes are pure single cover.**
+  - At P 16 genes and C 8 genes, all of hybrid's genes come from its pair cover (16 of 16 and 8 of 8), and it leads
+    frozen by 0.044 and 0.038.
+  - Where the cover finishes and markers fill the rest (C at 16 and 32 genes with 12-13 cover genes, P at 32), frozen
+    ties or leads.
+  - In the mouse MERFISH test, hybrid led at 16 genes on all 3 folds, by 0.010 to 0.015.
+- **Hybrid's cover differs from frozen's in three ways**, and this test does not separate them:
+  - it counts type pairs, not cells;
+  - it pays nothing for a second cut;
+  - a pair that no gene splits at D ≥ 0.7 counts as covered by its best gene. Frozen gives such pairs nothing.
+- **The same family as queue item 18**, where both CD4 clones were picked in every Treg fold of the protein audit.
+- **Label caveat.** P's labels come from clustering the same 314 genes, which may favour methods that spread over graded
+  states. On C, whose labels come from an independent reference, frozen beats SepSolve at 16 genes on every fold and
+  loses at 8.
+
+**Next (proposals, not run; each would be registered first).**
+- **Let frozen see unsplit pairs.** Give each pair the threshold min(0.7, its best D), the rule hybrid's cover already
+  uses. Or credit second cuts only after first cuts converge, the intent of "converge, then tighten".
+  - P and C suggested this, so test it on data that did not: the earlier atlases, mouse MERFISH, the Levine cytometry
+    and HIPC protein data, and one new human dataset.
+- **Report the share of unsplit pairs** in ProofPanel's output, as a warning that tells the user when knife cuts will
+  under-serve graded states.
+- **Queue item 18 (clone groups)**, extended from antibody clones to co-expressed genes.
+- **The default.** Hybrid met the registered rule here and failed it in cytometry. The author's decision.

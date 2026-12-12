@@ -1,0 +1,91 @@
+AFTER THE RUN, NOT REGISTERED: a reading aid for the Outcome of PREREG_2026-12-11_human_spatial.md
+
+plaque|0: 120 type pairs; 24 have no gene with D >= 0.7 (best D 0.37 to 0.70)
+    CD8_Teff-cell / EC_1: best D 0.466
+    CD8_Teff-cell / EC_2: best D 0.680
+    CD8_Teff-cell / Inflammatory_mixed_cell: best D 0.374
+    CD8_Teff-cell / Mac_C1Q: best D 0.584
+    CD8_Teff-cell / Mac_ITGAXhi: best D 0.404
+    CD8_Teff-cell / VSMC_inflamed: best D 0.696
+    EC_1 / EC_2: best D 0.506
+    EC_1 / Inflammatory_mixed_cell: best D 0.458
+    EC_1 / Mac_C1Q: best D 0.686
+    EC_1 / Mac_ITGAXhi: best D 0.494
+    EC_1 / VSMC_fb-like: best D 0.674
+    EC_1 / VSMC_inflamed: best D 0.684
+    EC_2 / Inflammatory_mixed_cell: best D 0.694
+    EC_2 / Mac_ITGAXhi: best D 0.682
+    Inflammatory_mixed_cell / Mac_ITGAXhi: best D 0.542
+    Inflammatory_mixed_cell / VSMC_inflamed: best D 0.698
+    Mac_C1Q / Mac_HMOX1: best D 0.676
+    Mac_C1Q / Mac_ITGAXhi: best D 0.636
+    Mac_C1Q / Mac_S100A8hi: best D 0.698
+    Mac_HMOX1 / Mac_ITGAXhi: best D 0.662
+    Mac_ITGAXhi / Mac_TREM2hi: best D 0.636
+    VSMC_contr / VSMC_fb-like: best D 0.572
+    VSMC_contr / VSMC_inflamed: best D 0.578
+    VSMC_fb-like / VSMC_inflamed: best D 0.582
+   8 genes: frozen 0.835 / 1.36; hybrid 0.837 / 1.27; markers 0.765 / 0.42; spapros 0.715 / 1.18; sepsolve 0.855 / 1.22; mrmr 0.882 / 1.26; scgenefit 0.877 / 1.24   (unsplit pairs served, share of best D / cuts per split pair)
+  16 genes: frozen 0.945 / 2.26; hybrid 0.984 / 1.92; markers 0.962 / 1.36; spapros 0.979 / 1.49; sepsolve 0.982 / 1.90; mrmr 0.946 / 1.84; scgenefit 0.948 / 1.81   (unsplit pairs served, share of best D / cuts per split pair)
+
+plaque|1: 120 type pairs; 14 have no gene with D >= 0.7 (best D 0.50 to 0.70)
+    CD8_Teff-cell / EC_1: best D 0.528
+    CD8_Teff-cell / Inflammatory_mixed_cell: best D 0.526
+    CD8_Teff-cell / Mac_C1Q: best D 0.698
+    CD8_Teff-cell / Mac_ITGAXhi: best D 0.532
+    EC_1 / EC_2: best D 0.562
+    EC_1 / Inflammatory_mixed_cell: best D 0.564
+    EC_1 / Mac_ITGAXhi: best D 0.512
+    Inflammatory_mixed_cell / Mac_ITGAXhi: best D 0.496
+    Mac_C1Q / Mac_HMOX1: best D 0.694
+    Mac_C1Q / Mac_ITGAXhi: best D 0.644
+    Mac_HMOX1 / Mac_ITGAXhi: best D 0.682
+    Mac_ITGAXhi / Mac_TREM2hi: best D 0.614
+    VSMC_contr / VSMC_inflamed: best D 0.586
+    VSMC_fb-like / VSMC_inflamed: best D 0.576
+   8 genes: frozen 0.738 / 1.48; hybrid 0.625 / 1.46; markers 0.819 / 0.75; spapros 0.599 / 1.25; sepsolve 0.723 / 1.18; mrmr 0.832 / 1.38; scgenefit 0.821 / 1.41   (unsplit pairs served, share of best D / cuts per split pair)
+  16 genes: frozen 0.890 / 2.46; hybrid 0.991 / 2.25; markers 0.973 / 1.60; spapros 0.977 / 1.67; sepsolve 0.984 / 2.20; mrmr 0.901 / 2.52; scgenefit 0.834 / 2.11   (unsplit pairs served, share of best D / cuts per split pair)
+
+plaque|2: 120 type pairs; 22 have no gene with D >= 0.7 (best D 0.41 to 0.69)
+    CD8_Teff-cell / EC_1: best D 0.556
+    CD8_Teff-cell / Inflammatory_mixed_cell: best D 0.414
+    CD8_Teff-cell / Mac_C1Q: best D 0.648
+    CD8_Teff-cell / Mac_ITGAXhi: best D 0.460
+    CD8_Teff-cell / VSMC_modul: best D 0.504
+    EC_1 / EC_2: best D 0.564
+    EC_1 / Inflammatory_mixed_cell: best D 0.558
+    EC_1 / Mac_ITGAXhi: best D 0.588
+    EC_1 / VSMC_modul: best D 0.598
+    Inflammatory_mixed_cell / Mac_ITGAXhi: best D 0.578
+    Mac_C1Q / Mac_HMOX1: best D 0.656
+    Mac_C1Q / Mac_ITGAXhi: best D 0.606
+    Mac_C1Q / Mac_S100A8hi: best D 0.646
+    Mac_HMOX1 / Mac_ITGAXhi: best D 0.692
+    Mac_ITGAXhi / Mac_TREM2hi: best D 0.688
+    Mac_ITGAXhi / VSMC_modul: best D 0.620
+    VSMC_contr / VSMC_fb-like: best D 0.692
+    VSMC_contr / VSMC_inflamed: best D 0.560
+    VSMC_contr / VSMC_modul: best D 0.513
+    VSMC_fb-like / VSMC_inflamed: best D 0.578
+    VSMC_fb-like / VSMC_modul: best D 0.555
+    VSMC_inflamed / VSMC_modul: best D 0.518
+   8 genes: frozen 0.851 / 1.42; hybrid 0.852 / 1.42; markers 0.755 / 0.59; spapros 0.737 / 1.23; sepsolve 0.898 / 1.24; mrmr 0.867 / 1.34; scgenefit 0.870 / 1.23   (unsplit pairs served, share of best D / cuts per split pair)
+  16 genes: frozen 0.951 / 2.44; hybrid 1.000 / 2.20; markers 0.945 / 1.45; spapros 0.983 / 1.70; sepsolve 1.000 / 1.99; mrmr 0.954 / 2.39; scgenefit 0.968 / 1.84   (unsplit pairs served, share of best D / cuts per split pair)
+
+cah|0: 105 type pairs; 2 have no gene with D >= 0.7 (best D 0.45 to 0.64)
+    CN ST18 GABA / Sst Chodl: best D 0.640
+    Endothelial / VLMC: best D 0.446
+   8 genes: frozen 0.465 / 2.37; hybrid 0.465 / 2.01; markers 0.886 / 0.66; spapros 0.700 / 1.02; sepsolve 0.650 / 1.36; mrmr 0.751 / 2.22; scgenefit 0.668 / 2.28   (unsplit pairs served, share of best D / cuts per split pair)
+  16 genes: frozen 0.682 / 3.72; hybrid 1.000 / 2.83; markers 0.898 / 1.24; spapros 1.000 / 2.52; sepsolve 0.722 / 2.37; mrmr 0.751 / 4.07; scgenefit 0.724 / 3.85   (unsplit pairs served, share of best D / cuts per split pair)
+
+cah|1: 105 type pairs; 2 have no gene with D >= 0.7 (best D 0.47 to 0.62)
+    CN ST18 GABA / Sst Chodl: best D 0.624
+    Endothelial / VLMC: best D 0.466
+   8 genes: frozen 0.487 / 2.32; hybrid 0.487 / 1.90; markers 0.879 / 0.83; spapros 0.481 / 1.39; sepsolve 0.450 / 1.75; mrmr 0.675 / 2.09; scgenefit 0.666 / 2.09   (unsplit pairs served, share of best D / cuts per split pair)
+  16 genes: frozen 0.730 / 3.72; hybrid 1.000 / 2.63; markers 0.882 / 1.60; spapros 0.914 / 2.32; sepsolve 0.805 / 2.70; mrmr 0.698 / 3.80; scgenefit 0.698 / 3.83   (unsplit pairs served, share of best D / cuts per split pair)
+
+cah|2: 105 type pairs; 2 have no gene with D >= 0.7 (best D 0.46 to 0.60)
+    CN ST18 GABA / Sst Chodl: best D 0.602
+    Endothelial / VLMC: best D 0.456
+   8 genes: frozen 0.488 / 2.30; hybrid 0.488 / 1.83; markers 0.929 / 0.81; spapros 0.346 / 1.56; sepsolve 0.506 / 1.50; mrmr 0.664 / 2.12; scgenefit 0.627 / 2.10   (unsplit pairs served, share of best D / cuts per split pair)
+  16 genes: frozen 0.488 / 3.93; hybrid 1.000 / 2.60; markers 0.929 / 1.32; spapros 0.985 / 2.44; sepsolve 0.745 / 3.38; mrmr 0.745 / 3.76; scgenefit 0.627 / 4.05   (unsplit pairs served, share of best D / cuts per split pair)

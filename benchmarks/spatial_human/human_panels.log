@@ -1,0 +1,29 @@
+2026-12-11 19:05: human_panels plaque cah
+  plaque: {'matrix_cells': 120164, 'labelled': 120164, 'drawn': 112057, 'gene_names': 'symbol', 'samples': 16, 'zero_count_cells_dropped': 0, 'cells': 112057, 'genes': 314, 'types': 16, 'donors': 12}
+plaque: 112057 cells drawn, 314 genes, 16 types, 12 donors, 16 sections; loaded in 6 s, peak 0.7 GB
+  plaque|0 8 genes: frozen greedy, certified >= 100.0% of the best possible; 121 s, peak 0.9 GB
+  plaque|0 16 genes: frozen greedy, certified >= 100.0% of the best possible; 40 s, peak 0.9 GB
+  plaque|0 32 genes: frozen greedy; 0 s, peak 0.9 GB
+plaque|0: 16 types; 314 genes; 107850 items (cover density 0.008); train P1, P12, P2, P3, P5, P6, P8, P9; test P10, P11, P4, P7 (38429 cells); certified >= 100.0% at 8, 100.0% at 16; 161 s, peak 0.9 GB
+  plaque|1 8 genes: frozen greedy, certified >= 100.0% of the best possible; 162 s, peak 0.9 GB
+  plaque|1 16 genes: frozen greedy, certified >= 100.0% of the best possible; 48 s, peak 0.9 GB
+  plaque|1 32 genes: frozen greedy; 0 s, peak 0.9 GB
+plaque|1: 16 types; 314 genes; 107325 items (cover density 0.011); train P1, P10, P11, P3, P4, P5, P6, P7; test P12, P2, P8, P9 (37067 cells); certified >= 100.0% at 8, 100.0% at 16; 211 s, peak 0.9 GB
+  plaque|2 8 genes: frozen greedy, certified >= 100.0% of the best possible; 151 s, peak 0.9 GB
+  plaque|2 16 genes: frozen greedy, certified >= 99.8% of the best possible; 39 s, peak 0.9 GB
+  plaque|2 32 genes: frozen greedy; 0 s, peak 0.9 GB
+plaque|2: 16 types; 314 genes; 102075 items (cover density 0.009); train P10, P11, P12, P2, P4, P7, P8, P9; test P1, P3, P5, P6 (36561 cells); certified >= 100.0% at 8, 99.8% at 16; 191 s, peak 0.9 GB
+  cah: {'matrix_cells': 1541475, 'used_in_analysis': 963299, 'labelled': 963299, 'drawn': 244645, 'gene_names': 'symbol', 'subclass_conf_ge_half': 0.9999460188373496, 'sections': 25, 'zero_count_cells_dropped': 0, 'cells': 244645, 'genes': 464, 'types': 15, 'donors': 9}
+cah: 244645 cells drawn, 464 genes, 15 types, 9 donors, 25 sections; loaded in 12 s, peak 1.6 GB
+  cah|0 8 genes: frozen greedy, certified >= 98.3% of the best possible; 445 s, peak 1.6 GB
+  cah|0 16 genes: frozen greedy, certified >= 99.1% of the best possible; 129 s, peak 1.6 GB
+  cah|0 32 genes: frozen greedy; 0 s, peak 1.6 GB
+cah|0: 15 types; 464 genes; 95144 items (cover density 0.032); train H20.33.001, H20.33.012, H20.33.017, H20.33.031, H21.33.002, H21.33.027; test H19.33.004, H20.33.026, H21.33.004 (82338 cells); certified >= 98.3% at 8, 99.1% at 16; 576 s, peak 1.6 GB
+  cah|1 8 genes: frozen greedy, certified >= 99.1% of the best possible; 522 s, peak 1.6 GB
+  cah|1 16 genes: frozen greedy, certified >= 99.5% of the best possible; 191 s, peak 1.6 GB
+  cah|1 32 genes: frozen greedy; 0 s, peak 1.6 GB
+cah|1: 15 types; 464 genes; 94360 items (cover density 0.033); train H19.33.004, H20.33.012, H20.33.026, H20.33.031, H21.33.002, H21.33.004; test H20.33.001, H20.33.017, H21.33.027 (82346 cells); certified >= 99.1% at 8, 99.5% at 16; 714 s, peak 1.6 GB
+  cah|2 8 genes: frozen greedy, certified >= 98.2% of the best possible; 467 s, peak 1.8 GB
+  cah|2 16 genes: frozen greedy, certified >= 99.1% of the best possible; 189 s, peak 1.8 GB
+  cah|2 32 genes: frozen greedy; 0 s, peak 1.8 GB
+cah|2: 15 types; 464 genes; 95816 items (cover density 0.033); train H19.33.004, H20.33.001, H20.33.017, H20.33.026, H21.33.004, H21.33.027; test H20.33.012, H20.33.031, H21.33.002 (79961 cells); certified >= 98.2% at 8, 99.1% at 16; 657 s, peak 1.8 GB

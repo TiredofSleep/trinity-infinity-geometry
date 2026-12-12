@@ -1,0 +1,6 @@
+cah fold 0 scored: 36 panels; classifiers trained on 25062 of 162307 training cells, tested on 82338; 432 s, peak 2.0 GB
+  8 genes, LR: frozen 0.557, hopkins_cellcover 0.359, hybrid 0.572, markers 0.437, mrmr 0.524, phenotype_cover 0.525, random 0.302, scgenefit 0.459, scgenefit_pw 0.461, sepsolve 0.557, spapros 0.500, top_mean 0.427
+cah fold 1 scored: 36 panels; classifiers trained on 25034 of 162299 training cells, tested on 82346; 415 s, peak 2.0 GB
+  8 genes, LR: frozen 0.521, hopkins_cellcover 0.366, hybrid 0.574, markers 0.432, mrmr 0.538, phenotype_cover 0.447, random 0.302, scgenefit 0.440, scgenefit_pw 0.468, sepsolve 0.567, spapros 0.562, top_mean 0.446
+cah fold 2 scored: 36 panels; classifiers trained on 25276 of 164684 training cells, tested on 79961; 409 s, peak 2.1 GB
+  8 genes, LR: frozen 0.514, hopkins_cellcover 0.381, hybrid 0.563, markers 0.426, mrmr 0.504, phenotype_cover 0.448, random 0.291, scgenefit 0.540, scgenefit_pw 0.517, sepsolve 0.546, spapros 0.556, top_mean 0.418

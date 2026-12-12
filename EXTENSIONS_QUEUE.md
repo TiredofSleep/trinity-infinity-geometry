@@ -22,6 +22,18 @@
    held-out mice), C3 held (>= 99.4%), no product kill; R6 (mine) missed, R7 held.
    Next (2026-12-10, claude.ai session): human spatial data from a different lab, standing in for M, with the same
    hybrid arm as item 14.
+   Status 2026-12-11: human spatial DONE (benchmarks/spatial_human/PREREG_2026-12-11_human_spatial.md; registered
+   f8412c7, amendment A1). P = carotid plaque Xenium (CC BY 4.0, 12 patients, labels from its own clustering) decides;
+   C = SEA-AD caudate Xenium (CC BY-NC) is a comparison only. On P:
+   - held: top_mean, scGeneFit, mRMR, PhenotypeCover, Johns Hopkins CellCover;
+   - mixed: markers, SpaPROS;
+   - KILLED: SepSolve beats frozen, by 0.023 at 8 genes and 0.063 at 16;
+   - C5 held (>= 99.8%); the kill missed by 0.0004 (SepSolve ahead of hybrid by 0.0196 at 8 genes);
+   - hybrid rule MET (+0.032 to +0.059 at 16 genes on all folds). Cytometry said footnote; the default is the author's
+     call; the code is unchanged;
+   - R13 (mine) held, R14 (mine) missed.
+   After the run: 12-20% of P's type pairs have no gene with D >= 0.7 (2% on C), and frozen spends slots on second
+   cuts. Proposals are in the Outcome.
 
 Do not revisit (killed): adaptive / soft-routing trees, pre-sort hybrids, classifier-stage boost, neuron-panel routers, CellCover hash keys for lookups,
 as a compute saving, contrast-only organizer, qubit readout by raw time-bin selection (H47), double-cover "code" panels (H46).

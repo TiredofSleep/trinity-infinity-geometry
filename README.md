@@ -82,6 +82,12 @@ PREREG_2026-12-10_cytometry.md) it beat markers, SepSolve, PhenotypeCover, the J
 Against three classic HIPC flow tubes on CITE-seq antibody counts (8 held-out donors; benchmarks/audits/
 PREREG_2026-12-11_hipc_protein.md), a 7-antibody pick from the same list was ahead on the Treg (+0.017) and B cell
 (+0.015) tubes and behind on DC/mono/NK (-0.010).
+On human imaging data (carotid plaque Xenium, 314-gene panel, 12 patients in 3 held-out groups; benchmarks/
+spatial_human/PREREG_2026-12-11_human_spatial.md) it held against top_mean, scGeneFit, mRMR, PhenotypeCover and the
+Johns Hopkins CellCover at 8 and 16 genes, with every panel certified within 0.2% of the best possible coverage.
+SepSolve beat it (by 0.023 at 8 genes and 0.063 at 16), SpaPROS led at 16 and 32 genes, and the hybrid arm (single-cut
+pair cover, then markers) led it by 0.044 at 16 genes. There, 12-20% of cell-type pairs have no sharply separating gene.
+A comparison on noncommercially licensed SEA-AD data is recorded in that preregistration only.
 Prior art: test cover, scGeneFit, G-PC, SepSolve. Distinct here: per-pair knife cuts, per-sample coverage with
 diminishing returns, exact small-budget ILP, certificate on that objective, audit mode.
 
