@@ -1,7 +1,7 @@
 # Preregistration (12 December 2026): a second fresh cytometry test
 
-**Status (12 December 2026): REGISTERED; dataset picked by the rule (Samusik_all; see The pick). Waiting on the
-author's yes to the download.** The design was written and committed (fbcfe7b) before:
+**Status (12 December 2026): REGISTERED; dataset picked by the rule (Samusik_all; see The pick); A1 adds an mRMR
+kill; the author approved the download.** The design was written and committed (fbcfe7b) before:
 - any licence, label or file page of a candidate dataset was read for this test;
 - any file was fetched;
 - any script for it was written.
@@ -216,4 +216,19 @@ HTTP headers, the Bioconductor package pages, the HDCytoData repository and the 
 
 ## Amendments
 
-None yet.
+**A1 (12 December 2026, before the download): a second kill, against mRMR (the author's decision).**
+- **Why.** On Levine, mRMR led frozen at 4 and 6 markers (by 0.063 and 0.009). Across the budgets frozen's mean
+  margin over mRMR was only +0.009, while SepSolve fell below random at 12 markers (K was +0.287). Claude Code raised
+  this, and the author agreed in chat (the relayed reply of 12 December): "Yes, amend the kill before downloading."
+- **The rule.** K_M is the mean over the budgets 4, 6, 8 and 12 of frozen minus mRMR. Each difference is a fold mean of
+  LR balanced accuracy.
+  - If K_M < 0, the mRMR kill fires.
+  - The cytometry claim then narrows to "beats the published panel-design tools; level with mRMR."
+- **The SepSolve kill is unchanged.** K < 0 still means cytometry stops being a lead claim. The two kills are read
+  independently.
+- **Reported.** Frozen minus mRMR at each budget, as a fold mean and for each fold. Levine was close at 4 and 6 markers.
+- **Licence (the author's note, for the Outcome).** The rule passes as written. For commercial use, the Outcome will say
+  that these are benchmark results on the data and that the data is not redistributed. The author will check this with
+  counsel.
+- **When it was made.** Before any file of Samusik_all was fetched, before any script for this test was written, and
+  before any accuracy. In the same reply the author approved the download of `Samusik_all_SE.rda` into its own folder.
