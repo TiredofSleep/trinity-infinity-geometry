@@ -1,10 +1,11 @@
 # Preregistration (13 December 2026): a size switch for cytometry panels, on a third fresh dataset
 
-**Status (13 December 2026): REGISTERED (a6b2d98).** Steps 2 to 6 are done: `CERT_STORED.md`; the pick, the ALS
-spectral flow set (`CANDIDATES_2026-12-13.md`); the author's yes to amendment A1, with experiments 3 to 5; the
-scripts and smoke test (A2). The download is done (24 files verified). The first label run stopped at A1's count
-check, and the author chose amendment A3: a reader fix and 22 populations. **The labels are next.** This design
-was written and committed before:
+**Status (13 December 2026): DONE (see the Outcome). KILL: SURVIVES (D_F = +0.0083, D_M = +0.0067), so frozen stays
+the default and the author decides whether the switch becomes an option. R18 (mine) HELD; switch - SepSolve MIXED.**
+Earlier: registered (a6b2d98); `CERT_STORED.md`; the pick, the ALS spectral flow set (`CANDIDATES_2026-12-13.md`); the
+author's yes to A1, with experiments 3 to 5; the scripts and smoke test (A2); the download (24 files verified); the
+first label run stopped at A1's count check, and the author chose A3 (a reader fix and 22 populations); A4, a crash
+fix. This design was written and committed before:
 - any licence, label or file page of a candidate dataset was read for this test;
 - any file was fetched;
 - any script for it was written;
@@ -310,3 +311,124 @@ The author's reply: "Go with option 1." What changes:
   time, so its first k markers are the same for any longer request (checked on random data). The fix therefore
   changes no panel the old code could build.
 - Nothing had been saved (the script saves per fold), and no panel had been scored.
+
+## Outcome (13 December 2026)
+
+**KILL: SURVIVES. D_F = +0.0083 and D_M = +0.0067, so the switch beat both frozen and mRMR on average over 4, 6, 8
+and 12 markers. R18 (mine): HELD. By the registered rule, frozen stays the default, and the author decides whether
+the switch becomes an option.**
+
+- **Runs.** One process at a time, at below-normal priority.
+  - Labels: 88d8cb1 (A3). The panels were committed before any scoring (037f523), after the A4 fix (f18b83a).
+  - Scores and verdicts (78dfa0a): `c3_scores.json`, `c3_score.log`, `c3_summary.json`, `c3_summary.log`.
+  - The panels took about 5.5 minutes per fold and the scoring 4.1 hours (peak memory 5.2 GB).
+- **Data.** 4,014,915 labelled cells in 22 populations; 21 antibodies, 24 files, 23 donors.
+- **Folds.** All 22 populations were kept on both. "Per fold" below lists fold 0, then fold 1.
+  - Fold 0 trains on A1's fold 0 (11 donors) and tests on its fold 1 (12 donors): 42,581 classifier training cells,
+    1,933,217 test cells.
+  - Fold 1 is the reverse: 44,000 training cells, 2,081,698 test cells.
+
+**LR balanced accuracy, mean over the two folds**
+
+| Method | 4 | 6 | 8 | 12 |
+|---|---|---|---|---|
+| **switch** (mRMR at 6 or fewer, frozen above) | **0.501** | **0.709** | **0.772** | **0.881** |
+| frozen | 0.468 | 0.709 | 0.772 | 0.881 |
+| mRMR | 0.501 | 0.709 | 0.771 | 0.856 |
+| SepSolve | 0.505 | 0.709 | 0.730 | 0.857 |
+| hybrid (recorded) | 0.439 | 0.652 | 0.772 | 0.883 |
+| hybrid switch (recorded) | 0.439 | 0.652 | 0.772 | 0.881 |
+| markers | 0.330 | 0.483 | 0.634 | 0.702 |
+| random (mean of 5) | 0.289 | 0.327 | 0.456 | 0.588 |
+
+**The kill (LR, fold mean [per fold])**
+- **D_F = +0.0083,** all of it from 4 markers: mRMR minus frozen = +0.033 [+0.026, +0.040].
+  - At 6 markers, mRMR and frozen chose the same six antibodies in a different order (CD3, CD4, CD8, CD45RA, CD56,
+    CCR7); the gap is 0.0001. SepSolve chose the same six too.
+  - At 8 and 12 markers the switch is frozen.
+- **D_M = +0.0067,** from 8 markers (frozen minus mRMR = +0.0015 [+0.001, +0.002]) and 12 (+0.025 [+0.028, +0.023]).
+- **The crossover recurred, on both folds** at every budget where the panels differ: mRMR ahead at 4 markers, frozen
+  at 8 and 12. On Levine it came from different folds.
+- **It is small.** Both D's are under 0.01. At 8 markers frozen and mRMR are level (+0.0015, against +0.043 on Levine
+  and +0.010 on Samusik).
+- **RF agrees** (D_F +0.011, D_M +0.009). **kNN agrees in sign,** with D_M near zero (D_F +0.008, D_M +0.0004).
+- Frozen minus mRMR, beside the two earlier datasets (LR, fold means):
+
+  | Markers | 4 | 6 | 8 | 12 | Mean |
+  |---|---|---|---|---|---|
+  | Levine_32dim | -0.063 | -0.009 | +0.043 | +0.066 | +0.009 |
+  | Samusik_all | -0.035 | -0.040 | +0.010 | +0.030 | -0.009 |
+  | ALS (this test) | -0.033 | -0.000 | +0.002 | +0.025 | -0.002 |
+
+  On all three, mRMR led at 4 markers and frozen at 8 and 12. Neither parent alone leads on average here (-0.002).
+
+**The certificate the switch reports (recorded)**
+- 97.1% at 4 markers (mRMR's panel; 96.7% and 97.4% by fold), and 100.0% at 6, 8 and 12.
+- So at 4 markers the switch gives up 2.9% of the provable coverage and gains 0.033 in accuracy.
+- Frozen's own certificate was 100.0% at every budget on both folds; the LPs were small (627 to 805 merged patterns).
+- mRMR's certificates here (97.1% to 100.0%) are in line with its stored panels on Levine and Samusik (96.1% to
+  99.0%, `CERT_STORED.md`).
+
+| Certificate, mean over folds | 4 | 6 | 8 | 12 |
+|---|---|---|---|---|
+| frozen | 100.0% | 100.0% | 100.0% * | 100.0% * |
+| mRMR | 97.1% * | 100.0% * | 97.6% | 97.4% |
+| SepSolve | 94.1% | 100.0% | 93.3% | 98.9% |
+| hybrid | 97.3% | 99.5% | 100.0% | 99.9% |
+| markers | 74.4% | 82.8% | 88.3% | 91.8% |
+| random (mean of 5) | 57.8% | 54.4% | 70.0% | 79.9% |
+
+\* = the switch's chosen panel.
+
+**Recorded with the Levine rule: switch minus SepSolve, MIXED** (+0.016 on average)
+- By budget, fold mean [per fold]: 4: -0.004 [-0.004, -0.004]; 6: +0.000 (the same six); 8: +0.042 [+0.118, -0.034];
+  12: +0.025 [+0.023, +0.026].
+- SepSolve was ahead at 4 markers on both folds, and also with RF (-0.014) and kNN (-0.017).
+- At 8 markers the folds split.
+  - On fold 1 SepSolve's panel took CCR4 in place of frozen's gdTCR (0.803 against 0.769).
+  - On fold 0 its panel lacked CD3 and CD8 (0.657).
+- **For the standing claim** ("beats the published panel-design tools; level with mRMR"): it rests on Levine and
+  Samusik. On this dataset SepSolve is level with the switch at 4 and 6 markers, frozen alone trails it at 4 (0.468
+  against 0.505), and the lead at 8 rests on one fold.
+
+**Recorded: the rest**
+- **Hybrid** trailed frozen at 4 and 6 markers on fold 0 (-0.059, -0.115) and was level on fold 1. It was level at 8
+  and 12 (+0.000, +0.002).
+  - The hybrid switch lost to both frozen (-0.022) and mRMR (-0.023) on average.
+  - On Samusik the hybrid led at 4 markers; here it trailed. Recorded only.
+- **Near-duplicate count: 0** in every panel of every method, random included. No pair of the 21 antibodies reaches
+  r >= 0.8 on either fold's selection subsample; the highest is CD3 with CD127 (0.52 and 0.53).
+- **SepSolve** returned panels of the right size every time.
+
+**The author's conditions in A3**
+1. **The reader fix.** FlowKit 1.3.2 clips FlowJo's biex at the top of its lookup table, for cells and gate vertices
+   alike (`FLOWKIT_CLIPPING.md`).
+   - `label_als.py` continued it past the top as a logarithm, with the table's slope at the top.
+   - On the CD45+ gate this gave 187,560 cells against FlowJo's 187,751 (-0.10%; experiment 5, donor 3417), and
+     191,270 against 191,736 (-0.24%; experiment 4, donor 2238).
+   - With the fix, all 24 samples passed the 1% check on the 49 gates that the kept populations and the doublet rule
+     rest on (`label_als.log`).
+2. **The side effect.** Through A1's precedence, FlowKit's MAIT and Tregs gates decide which cells leave the kept
+   classes.
+   - FlowKit's MAIT gate ranged from -208 cells (-2.7%, donor 3740) to +2,217 (+30.9%, donor 7182) against FlowJo's.
+   - Its Tregs gate ranged from -120 (-2.3%, donor 4595) to +192 (+3.4%, donor 6807).
+   - So up to about 2,200 cells in a sample that FlowJo's gates would not call MAIT were excluded from the kept
+     T-cell classes.
+3. **Possibly an easier task.** Most of the eight dropped populations are among the panel's finest splits: Tregs,
+   MAIT, antibody-secreting B and the four CCR6+ helper subsets (Other B is a broad lineage).
+   - So the 22 that remain may be an easier task than A1's 30. That applies to every method alike.
+   - This test says nothing about those finer splits.
+   - The drop also removes most of one sample: A3 excluded 30,778 of donor 6941's 42,295 CD45+ cells (mostly B
+     cells), leaving 11,134 labelled.
+4. **A4.** The first panel run crashed at fold 0, 12 markers, in the hybrid. The fix changed no panel: at 4, 6 and 8
+   markers on fold 0, the rerun matches the crashed run in every certificate and SepSolve setting (only the timings
+   differ).
+
+**What this shows and does not show**
+- **Shows:** on a third fresh dataset, picked by a rule fixed beforehand, the size crossover recurred on both folds.
+  The switch beat both of its parts on average with LR and RF; with kNN it is level with mRMR.
+- **Does not show:**
+  - that 6 is the best threshold: 6 was a tie here, so any threshold from 4 to 7 gives the same result on these
+    budgets;
+  - that the margins are large: both are under 0.01;
+  - anything about the finest splits, which A3 dropped.
