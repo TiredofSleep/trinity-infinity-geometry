@@ -298,3 +298,15 @@ The author's reply: "Go with option 1." What changes:
    - On experiment 3's real gate tree, the smoke test checks that 22 populations stay and that exactly the 49 gates
      on a kept or doublet leaf's path are checked. Toy events confirm each case of the exclusion.
 8. **Everything else** as registered and in A1.
+
+### A4 (13 December 2026, before any panel was saved or scored): a crash fix in `c3_panels.py`
+
+- **The crash.** The first panel run stopped at fold 0, 12 markers, while building the hybrid (a recorded-only arm).
+  - The code asks the markers order for n plus the hybrid's knife-edge markers, then keeps the first ones not
+    already taken. With 12 markers and at least 10 knife-edge markers, that asks for more than the panel's 21
+    antibodies (the earlier datasets had 32 and 39).
+  - The same request appears where a SepSolve panel of the wrong size is completed.
+- **The fix.** Both requests are capped at the 21 markers the panel has. The markers order is built one marker at a
+  time, so its first k markers are the same for any longer request (checked on random data). The fix therefore
+  changes no panel the old code could build.
+- Nothing had been saved (the script saves per fold), and no panel had been scored.

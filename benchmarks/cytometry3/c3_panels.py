@@ -95,13 +95,15 @@ def main():
             bound = K.default_lp_merged(pp, n, LP_SECONDS)
             sec_lp = time.time() - t_lp
             edge = [int(g) for g in PairCover(list(range(len(names))), pairs, sep, k=1).greedy(budget=n).chosen]
-            hyb = edge + [g for g in mk(n + len(edge)) if g not in edge][: n - len(edge)]
+            # A4: the request to the markers order is capped at the pool (21 markers); the order is built one marker
+            # at a time, so this changes no panel the uncapped call could build
+            hyb = edge + [g for g in mk(min(n + len(edge), len(names))) if g not in edge][: n - len(edge)]
             t_s = time.time()
             ss, c = K.sepsolve(X, y, n)
             sec_sep = time.time() - t_s
             ss_len = len(ss)
             if ss_len != n:
-                ss = K.fill(ss, n, mk(n + ss_len))
+                ss = K.fill(ss, n, mk(min(n + ss_len, len(names))))   # A4: capped as above
             P = dict(frozen=frozen, hybrid=hyb, markers=[int(g) for g in mk(n)], mrmr=K.mrmr(X, y, n), sepsolve=ss)
             rand = [[int(g) for g in rng.choice(len(names), n, replace=False)] for _ in range(K.N_RANDOM)]
             for m, p in list(P.items()) + [(f"random{i}", q) for i, q in enumerate(rand)]:
