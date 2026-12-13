@@ -1,0 +1,12 @@
+2026-12-12 21:54: c2_panels (orthojump 0.3.4)
+samusik_all: 841644 cells, 514386 gated in 24 populations, 39 type markers, 10 mice
+  samusik_all|0 4 markers: frozen proven >= 98.3% of optimal (LP 1 s); 20 s (SepSolve 18 s, c = 1.000)
+  samusik_all|0 6 markers: frozen proven >= 98.6% of optimal (LP 1 s); 22 s (SepSolve 20 s, c = 0.950)
+  samusik_all|0 8 markers: frozen proven >= 99.2% of optimal (LP 1 s); 19 s (SepSolve 17 s, c = 1.000)
+  samusik_all|0 12 markers: frozen proven >= 99.9% of optimal (LP 0 s); 21 s (SepSolve 19 s, c = 0.975)
+samusik_all|0: train mice ['01', '02', '03', '04', '05'] (265281 cells), test mice ['06', '07', '08', '09', '10'] (249076); 23 populations kept; 10920 selection cells; 240240 items -> 4175 patterns; 83 s
+  samusik_all|1 4 markers: frozen proven >= 97.3% of optimal (LP 1 s); 17 s (SepSolve 15 s, c = 0.925)
+  samusik_all|1 6 markers: frozen proven >= 98.2% of optimal (LP 1 s); 19 s (SepSolve 17 s, c = 0.950)
+  samusik_all|1 8 markers: frozen proven >= 99.0% of optimal (LP 1 s); 20 s (SepSolve 18 s, c = 1.000)
+  samusik_all|1 12 markers: frozen proven >= 99.7% of optimal (LP 0 s); 21 s (SepSolve 19 s, c = 0.975)
+samusik_all|1: train mice ['06', '07', '08', '09', '10'] (249095 cells), test mice ['01', '02', '03', '04', '05'] (265291); 24 populations kept; 10913 selection cells; 250999 items -> 4374 patterns; 78 s
