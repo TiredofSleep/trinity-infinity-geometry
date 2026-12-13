@@ -1,5 +1,5 @@
 """Diagnostic patch (not used by the registered scripts): FlowKit 1.3.2's FlowJo biex (WSPBiexTransform) sets every
-outside its lookup table to the table's end, for events and for gate vertices alike. This continues it instead:
+value outside its lookup table to the table's end, for events and for gate vertices alike. This continues it instead:
   top     as a logarithm with the table's slope at its top;
   bottom  by BIEX_BOTTOM: clip (as FlowKit), odd (mirrored, y(-x) = 2 y0 - y(x), when the table starts at 0; else a
           logarithm in |x| with the table's slope at its bottom) or linear (the table's slope at its bottom).
