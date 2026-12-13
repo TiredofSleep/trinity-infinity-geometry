@@ -645,3 +645,48 @@ Deviation: calibration landed at 0.98 0/1 fidelity (target 0.95-0.97); not retun
 - P3 FAIL: -0.023 vs SFS-LDA.
 Why: single time bins are each mostly noise; the information is spread evenly across the record and has to be summed. Picking raw samples is the wrong unit. Boxcar integration (2 numbers per channel) beat every 16-bin panel by ~0.2-0.4 and edged the matched filter under drift (0.830 vs 0.798 in B).
 Verdict: qubit readout dropped. Do not revisit with raw-sample selection. (Selecting among integration windows would be a new, post-hoc hypothesis, and boxcar/matched filter already sit near the ceiling.)
+
+## Addendum 39 (2026-12-12, before any accuracy): H48, non-biology fields: gas-sensor array and wearable motion sensors
+Data (GitHub mirrors of the public UCI sets): Gas Sensor Array Drift (16 sensors x 8 features = 128, 6 gases, 10 batches over 36 months); UCI HAR (561 features, 6 activities, 30 subjects).
+Splits: gas, train on early batches and score on later ones: 1-3 -> 4-6, 1-5 -> 6-10, 1-7 -> 8-10 (classes with < 20 samples on either side dropped). HAR: 3 folds, each holding out every third subject (10 subjects). Training capped at 300 per class (seeded).
+Methods at budgets 4, 8, 16: ProofPanel (CellCover greedy, defaults), random (mean of 10), ANOVA F, mutual information, mRMR, SFS-LDA (3-fold inner CV). Classifier SVM RBF on standardized features (C=100, gamma=scale) primary, RF secondary. Metric: balanced accuracy on the held-out side.
+- P1 (pass/kill): ProofPanel beats the best filter (random, F, MI, mRMR; picked per cell after the fact) by >= 0.01 averaged over 2 datasets x 3 budgets, winning >= 4 of 6 cells. Kill: below the best filter on average.
+- P2: within 0.01 of SFS-LDA on average.
+- P3 (the "why" hypothesis, registered with numbers computed before accuracy): sharp share S = fraction of class pairs whose best single feature has KS D >= 0.7 on training data. Seen so far: qubit S = 0.00 (lost), hyperspectral S = 0.83-0.99 (narrow wins). Gas S = 1.00/0.93/0.93 and HAR S = 1.00/1.00/0.93 (benchmarks/fields/sharpness.json). Prediction: ProofPanel's margin over the best filter at 8 features is > 0 on both gas and HAR. Caveat written now: S is near 1 for every winning dataset, so it can predict loss versus no-loss but not the size of a win.
+
+### Addendum 39 results (2026-12-12): H48 P1 PASS (carried by HAR), P2 FAIL, P3 FAIL (benchmarks/fields/)
+SVM, ProofPanel minus best filter (picked per cell) at 4/8/16: gas -0.031/-0.027/+0.006; HAR +0.071/+0.054/+0.052.
+- P1 PASS: mean +0.021, 4 of 6 cells. Random forest agrees more strongly (+0.039, 6 of 6). But gas, against the best filter in each run, lost at 8 features in all 3 runs.
+- P2 FAIL: -0.022 vs SFS-LDA (gas -0.068/-0.053/+0.012; HAR -0.013/-0.009/-0.002).
+- P3 FAIL: gas margin at 8 features was -0.027 despite sharp share S >= 0.93. Sharpness on training data does not predict a win when the data drift between training and test (gas batches span 36 months; even all 128 features reach only 0.67).
+Post hoc reading (not registered): sharp cuts found in early batches do not hold in later ones; see the cut-survival analysis (benchmarks/fields/survival.json).
+
+## Addendum 40 (2026-12-12, before running): H49, does the stable-cut mode fix drift?
+Idea: H48 lost on gas because training cuts decayed in later batches (mean held-out gap 0.38-0.55). The existing groups= mode keeps a cut only if it is sharp within each group. Give it the training batches (gas) or training subjects (HAR) as groups.
+Same splits, caps, classifiers and budgets as H48; per-run training sample now keeps group ids (seeded, 300 per class). Arms: frozen (default, rerun on the same sample) and stable (groups=, min_group_cells=5, otherwise defaults).
+- P1 (pass/kill): on gas, stable minus frozen >= +0.02 averaged over 4 and 8 features (SVM). Kill: stable <= frozen on that average; then the stable-cut mode does not fix drift.
+- P2: on gas, stable beats the best filter from H48 on average over 4/8/16 (margin > 0).
+- P3: stable panels' mean held-out gap (cut-survival measure from H48) exceeds frozen's on gas, all 3 runs.
+- P4 (non-regression): on HAR, stable is not more than 0.01 below frozen on average over 4/8/16.
+
+### Addendum 40 results (2026-12-12): H49 P1-P3 PASS, P4 FAIL by 0.0002 (benchmarks/fields/stable.json)
+Frozen reproduced H48 exactly (gas 0.430/0.524/0.601), so the comparisons share one training sample.
+- P1 PASS: gas, stable minus frozen +0.041 at 4 and +0.024 at 8 (mean +0.032); +0.039 at 16. RF agrees (+0.036/+0.024/+0.023).
+- P2 PASS: stable minus H48's best filter on gas +0.011/-0.003/+0.044 (mean +0.017). Still behind SFS-LDA at 4 and 8 (0.471 vs 0.497, 0.548 vs 0.577), ahead at 16 (0.640 vs 0.590).
+- P3 PASS, small: held-out gap higher in all 3 runs (0.557 vs 0.549, 0.385 vs 0.376, 0.453 vs 0.403); cuts still decay heavily.
+- P4 FAIL: HAR stable minus frozen -0.0102 on average (bound -0.010): -0.022/+0.006/-0.014. Subjects as groups cost accuracy where there is no drift.
+Verdict: the stable-cut mode partly fixes drift and should be used when drift between batches is known; it is not a default.
+
+## Addendum 41 (2026-12-12, before running): H50, ProofPanel inside a larger system: split-then-pick at larger budgets
+Author's framing: ProofPanel is a module; an outer algorithm divides the problem and ProofPanel solves the small pieces. Cloud stand-in for draft M1 (which stays for Claude Code on whole-brain MERFISH with the real taxonomy).
+Outer system (fixed now, uses training data only): standardize features; class centroids; Ward hierarchical clustering of centroids into G = round(sqrt(C)) groups. Level 1: ProofPanel on group labels with b1 = max(4, round(B/4)) features. Level 2: for each group with >= 2 classes, ProofPanel on that group's samples with class labels; the remaining B - b1 features split across groups in proportion to (classes - 1), at least 2 each (largest remainders). Union; if duplicates or rounding leave the panel short, fill with flat ProofPanel's order. Final classifier is flat (same as baselines).
+Data: hyperspectral (the 18 H45 runs, SVM, test cap 500 per class) and human pancreas (4 held-out donors, logistic regression as in H46).
+Budgets: 16 and 32. Rivals: flat ProofPanel (frozen default, same budget), mRMR, ANOVA F, random (mean of 5); pancreas also standard markers.
+- P1 (pass/kill): split minus flat >= +0.01 at 32, averaged over the 4 datasets. Kill: split <= flat averaged over 16 and 32 (then splitting adds nothing).
+- P2: split beats the best of the other rivals at 32 on >= 3 of 4 datasets.
+- P3: the gain from splitting is larger at 32 than at 16.
+
+### Addendum 41 results (2026-12-12): H50 KILLED (benchmarks/module/split.json)
+Split minus flat ProofPanel, mean over pancreas + 3 hyperspectral: -0.0055 at 16, -0.0013 at 32 (kill rule: <= 0 averaged over both). Per dataset at 32: pancreas -0.007, Indian Pines +0.002, Salinas 0.000, Pavia 0.000.
+- P1 FAIL, kill fired. P2 PASS but moot: split beat the other rivals at 32 on 3 of 4 (because flat ProofPanel already does). P3 technically holds (-0.001 vs -0.006), both non-positive.
+Post hoc reading: ProofPanel's objective is already split by class pair, so an outer split into groups re-does what the objective does and only adds rounding in the budget. With 9-16 classes there is nothing for the outer system to add. Open caveat: whole-brain MERFISH has ~34 classes and hundreds of subclasses, a different scale; draft M1 stays queued for Claude Code but at lower priority, with this result as its prior.

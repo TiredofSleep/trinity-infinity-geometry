@@ -1,0 +1,6 @@
+gas 0 [('frozen', 4, 0.452), ('stable', 4, 0.54), ('frozen', 8, 0.678), ('stable', 8, 0.666), ('frozen', 16, 0.72), ('stable', 16, 0.748)]
+gas 1 [('frozen', 4, 0.459), ('stable', 4, 0.446), ('frozen', 8, 0.464), ('stable', 8, 0.495), ('frozen', 16, 0.473), ('stable', 16, 0.533)]
+gas 2 [('frozen', 4, 0.378), ('stable', 4, 0.426), ('frozen', 8, 0.431), ('stable', 8, 0.482), ('frozen', 16, 0.611), ('stable', 16, 0.639)]
+har 0 [('frozen', 4, 0.733), ('stable', 4, 0.788), ('frozen', 8, 0.818), ('stable', 8, 0.874), ('frozen', 16, 0.868), ('stable', 16, 0.871)]
+har 1 [('frozen', 4, 0.793), ('stable', 4, 0.74), ('frozen', 8, 0.893), ('stable', 8, 0.853), ('frozen', 16, 0.882), ('stable', 16, 0.855)]
+har 2 [('frozen', 4, 0.869), ('stable', 4, 0.799), ('frozen', 8, 0.894), ('stable', 8, 0.895), ('frozen', 16, 0.909), ('stable', 16, 0.891)]
