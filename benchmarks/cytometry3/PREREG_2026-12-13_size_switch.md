@@ -1,6 +1,7 @@
 # Preregistration (13 December 2026): a size switch for cytometry panels, on a third fresh dataset
 
-**Status (13 December 2026): REGISTERED.** This design was written and committed before:
+**Status (13 December 2026): REGISTERED (a6b2d98). Step 2 is done (`CERT_STORED.md`); the search is next.** This
+design was written and committed before:
 - any licence, label or file page of a candidate dataset was read for this test;
 - any file was fetched;
 - any script for it was written;

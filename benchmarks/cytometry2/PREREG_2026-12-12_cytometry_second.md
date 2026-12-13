@@ -393,3 +393,4 @@ took 57 minutes (peak 2.9 GB).
   third fresh cytometry dataset against frozen, mRMR and SepSolve, and killed if it does not beat both frozen and mRMR
   on average across 4, 6, 8 and 12 markers. See `../cytometry3/PREREG_2026-12-13_size_switch.md`.
 - **Also requested:** the certificate ratio of mRMR's own stored panels on Levine and Samusik, with no new runs.
+  Done the same day: `../cytometry3/CERT_STORED.md` (mRMR's panels certify at 96.1% to 99.0%).
