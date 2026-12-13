@@ -263,3 +263,30 @@ HTTP headers, the Bioconductor package pages, the HDCytoData repository and the 
     by the rule above. On Levine it came back short twice (5 of 6, 10 of 12) and never empty.
   - **Timing.** SCMER took 7-8 minutes per budget on 5,800 selection cells; the published-method step took 61 minutes.
     Samusik's selection subsample will be about twice as large.
+
+**A3 (12 December 2026, after the download and conversion, before any panel or accuracy): the file, and the marker
+names.**
+- **The file checked.** `Samusik_all_SE.rda`: 192,164,364 bytes, MD5 6403bd4b17cfcfd4bb49d0f8376592d6, as fixed at the
+  pick.
+  - The shape check passed: a matrix of 841,644 cells x 51 channels; 514,386 gated cells in 24 populations; 39 type
+    markers; 10 samples.
+  - The sample ids are "01" to "10", so the folds are mice 01-05 against 06-10, as registered.
+- **The marker names (a change to `c2_lib.load`).** The converter, mirroring the Levine reader, put Samusik's channel
+  names in its `markers` key. These are metal tags only, such as "(In113)Di", with no antibody name.
+  - With them, the same-target rule would cut every name to an empty string and count every pair as a near-duplicate,
+    and every panel would be listed by metal.
+  - The antibody names are the assay's column names (the `channels` key). They were also the clean names on Levine.
+  - `c2_lib.load` now takes the names from there.
+  - Names are labels in our code: frozen, mRMR, SepSolve, the markers order and random all choose by column. The three
+    published packages receive them as gene names, as any user of those packages would pass them.
+- **The 39 type markers are all antibodies:** Ter119, CD45.2, Ly6G, IgD, CD11c, F480, CD3, NKp46, CD23, CD34, CD115,
+  CD19, 120g8, CD8, Ly6C, CD4, CD11b, CD27, CD16_32, SiglecF, Foxp3, B220, CD5, FceR1a, TCRgd, CCR7, Sca1, CD49b,
+  cKit, CD150, CD25, TCRb, CD43, CD64, CD138, CD103, IgM, CD44, MHCII.
+  - Foxp3 is the 39th beyond the paper's 38 surface antibodies; 120g8 is the pDC antibody clone 120G8.
+  - No non-antibody channel is among them. Their 39 targets are distinct, so the same-target rule finds no pair here;
+    near-duplicates can come only from r >= 0.8.
+- **The smallest populations.** HSC has 29 gated cells in all 10 mice. Gamma-delta T cells have 387, CLP 480.
+  - HSC has 10 training cells in fold 0 and 19 in fold 1.
+  - By the registered rule (at least 15 training cells), fold 0 decides on 23 populations and fold 1 on 24.
+- **What was read to write this:** the file's channel names, the population and mouse counts, and the training counts
+  of the three smallest populations. No panel had been computed and no accuracy read.

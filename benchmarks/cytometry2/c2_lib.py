@@ -54,8 +54,10 @@ def load(data_dir=None, say=print):
     pop = z["population"].astype(str)
     lab = pop != UNASSIGNED
     X = np.arcsinh(z["X"][lab][:, keep_cols].astype(np.float64) / COFACTOR).astype(np.float32)
+    # A3: the names are the assay's column names (the "channels" key: Ter119, CD45.2, ...); the converter's "markers"
+    # key holds Samusik's metal tags only ("(In113)Di"), which carry no antibody name.
     d = dict(X=np.ascontiguousarray(X), y=pop[lab], donor=z["donor"].astype(str)[lab],
-             markers=[str(m) for m in z["markers"].astype(str)[keep_cols]])
+             markers=[str(m) for m in z["channels"].astype(str)[keep_cols]])
     mice = sorted({str(x) for x in d["donor"]}, key=mouse_number)
     info = dict(file=FILE, cells=int(len(pop)), labelled=int(lab.sum()), markers=len(keep_cols),
                 populations=int(len(set(d["y"]))), mice=mice,
