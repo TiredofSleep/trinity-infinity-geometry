@@ -1,0 +1,12 @@
+2026-12-13 02:07: c2_score
+samusik_all: 841644 cells, 514386 gated in 24 populations, 39 type markers, 10 mice
+  samusik_all|0 4 markers, LR: frozen 0.519, hopkins_cellcover 0.351, hybrid 0.553, markers 0.286, mrmr 0.546, phenotype_cover 0.470, random 0.278, scmer 0.298, sepsolve 0.420
+  samusik_all|0 6 markers, LR: frozen 0.668, hopkins_cellcover 0.501, hybrid 0.697, markers 0.435, mrmr 0.717, phenotype_cover 0.636, random 0.397, scmer 0.571, sepsolve 0.672
+  samusik_all|0 8 markers, LR: frozen 0.798, hopkins_cellcover 0.617, hybrid 0.811, markers 0.575, mrmr 0.803, phenotype_cover 0.728, random 0.497, scmer 0.758, sepsolve 0.802
+  samusik_all|0 12 markers, LR: frozen 0.927, hopkins_cellcover 0.835, hybrid 0.913, markers 0.730, mrmr 0.888, phenotype_cover 0.839, random 0.720, scmer 0.866, sepsolve 0.727
+samusik_all|0: 36940 training cells, 249076 test cells; 1676 s; peak 2.9 GB
+  samusik_all|1 4 markers, LR: frozen 0.471, hopkins_cellcover 0.325, hybrid 0.521, markers 0.276, mrmr 0.513, phenotype_cover 0.441, random 0.267, scmer 0.410, sepsolve 0.490
+  samusik_all|1 6 markers, LR: frozen 0.653, hopkins_cellcover 0.437, hybrid 0.658, markers 0.424, mrmr 0.684, phenotype_cover 0.590, random 0.390, scmer 0.584, sepsolve 0.594
+  samusik_all|1 8 markers, LR: frozen 0.777, hopkins_cellcover 0.617, hybrid 0.760, markers 0.556, mrmr 0.752, phenotype_cover 0.729, random 0.476, scmer 0.647, sepsolve 0.773
+  samusik_all|1 12 markers, LR: frozen 0.895, hopkins_cellcover 0.819, hybrid 0.872, markers 0.704, mrmr 0.876, phenotype_cover 0.804, random 0.690, scmer 0.852, sepsolve 0.757
+samusik_all|1: 36205 training cells, 265291 test cells; 1722 s; peak 2.9 GB

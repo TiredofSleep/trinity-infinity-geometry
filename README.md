@@ -84,7 +84,8 @@ Hopkins CellCover in every test that ran them. Ahead of SpaPROS on single-cell a
 brightness ceiling) and on mouse MERFISH, but not on human Xenium (carotid plaque: ahead at 8 genes, behind at 16
 and 32). Behind SepSolve on carotid plaque, tissue with graded cell states (by 0.023 at 8 genes and 0.063 at 16),
 and narrowly on fresh human skin MERFISH (by 0.009 at 8 genes, 0.002 at 16 and 0.011 at 32); ahead of it on the
-single-cell head-to-heads and in mass cytometry. The details follow.
+single-cell head-to-heads and, on average, in mass cytometry (level at 8 markers on the second dataset). Level with
+mRMR in mass cytometry: on both datasets mRMR led at 4 and 6 markers and ProofPanel at 8 and 12. The details follow.
 Single-cell head-to-heads (benchmarks/headtohead/RESULTS.md): ahead of markers, SpaPROS, SepSolve and scGeneFit on
 held-out donors and fresh data (of tuned SepSolve, by 0.018 on average). On low-dimensional dense tables (KEEL) it is
 top-tier, not best.
@@ -97,6 +98,12 @@ within 0.6% of the best possible coverage; SpaPROS was level by 32 genes.
 On mass cytometry (Levine_32dim, select on one donor, score on the other; benchmarks/cytometry/
 PREREG_2026-12-10_cytometry.md) it beat markers, SepSolve, PhenotypeCover, the Johns Hopkins CellCover and SCMER at 4,
 6, 8 and 12 markers; mRMR led at 4 and 6 markers (by 0.063 and 0.009), and ProofPanel led at 8 and 12.
+On a second mass cytometry dataset (Samusik_all: mouse bone marrow, 39 markers, 24 expert-gated populations; select
+on 5 mice, score on the other 5, both ways; benchmarks/cytometry2/PREREG_2026-12-12_cytometry_second.md) it beat
+markers, PhenotypeCover, the Johns Hopkins CellCover and SCMER at 4, 6, 8 and 12 markers, and SepSolve on average (by
+0.059; level at 8 markers). mRMR led at 4 and 6 markers (by 0.035 and 0.040) and ProofPanel at 8 and 12 (by 0.010 and
+0.030), so over the four sizes the two are level (mRMR ahead by 0.009). Every panel was certified within 2.7% of the
+best possible coverage.
 Against three classic HIPC flow tubes on CITE-seq antibody counts (8 held-out donors; benchmarks/audits/
 PREREG_2026-12-11_hipc_protein.md), a 7-antibody pick from the same list was ahead on the Treg (+0.017) and B cell
 (+0.015) tubes and behind on DC/mono/NK (-0.010).

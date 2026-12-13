@@ -107,6 +107,9 @@ as a compute saving, contrast-only organizer, qubit readout by raw time-bin sele
     data by a rule fixed first (Samusik_all first), the Levine protocol and rivals, budgets 4/6/8/12; kill = frozen
     below SepSolve on average across the budgets (then cytometry stops being a lead claim); near-duplicate count
     recorded.
+    DONE 2026-12-13 on Samusik_all (Outcome in that file): the SepSolve kill HELD (K = +0.059, mostly from 12 markers);
+    the mRMR kill the author added (A1) FIRED (K_M = -0.009: mRMR ahead at 4 and 6 markers, frozen at 12), so the
+    claim narrows to "beats the published panel-design tools; level with mRMR". C4 held (>= 97.36%).
     Lower priority, after it: module draft M1 on whole-brain MERFISH (benchmarks/module/PREREG_DRAFT_module.md, a draft).
     Its cloud stand-in H50 was KILLED on 9-16-class data (Addendum 41), so expect little.
 

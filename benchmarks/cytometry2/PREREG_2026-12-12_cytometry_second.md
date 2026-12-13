@@ -1,7 +1,11 @@
 # Preregistration (12 December 2026): a second fresh cytometry test
 
-**Status (12 December 2026): REGISTERED; dataset picked by the rule (Samusik_all; see The pick); A1 adds an mRMR
-kill; the author approved the download; A2 records the scripts and their smoke test, committed before the download.** The design was written and committed (fbcfe7b) before:
+**Status (13 December 2026): DONE (see the Outcome). The SepSolve kill HELD (K = +0.059); the mRMR kill (A1) FIRED
+(K_M = -0.009), so the cytometry claim narrows to "beats the published panel-design tools; level with mRMR".** Earlier:
+registered; dataset picked by the rule (Samusik_all; see The pick); A1 added the mRMR kill and the author approved the
+download; A2 recorded the scripts and their smoke test before the download; A3 the file and the marker names.
+
+The design was written and committed (fbcfe7b) before:
 - any licence, label or file page of a candidate dataset was read for this test;
 - any file was fetched;
 - any script for it was written.
@@ -290,3 +294,92 @@ names.**
   - By the registered rule (at least 15 training cells), fold 0 decides on 23 populations and fold 1 on 24.
 - **What was read to write this:** the file's channel names, the population and mouse counts, and the training counts
   of the three smallest populations. No panel had been computed and no accuracy read.
+
+## Outcome (13 December 2026)
+
+**The SepSolve kill HELD (K = +0.059). The mRMR kill (A1) FIRED (K_M = -0.009). By the author's rule, the cytometry
+claim narrows to "beats the published panel-design tools; level with mRMR".**
+
+- **Runs.** One process at a time, at below-normal priority.
+  - The panels were committed before any scoring (316bd9f), and so were the published methods' panels (1aa21c9).
+  - Scores and verdicts: `c2_scores.json`, `c2_score.log`, `c2_summary.json`, `c2_summary.log`.
+- **Folds.**
+  - Mice 01-05 to 06-10: 23 populations, 36,940 classifier training cells, 249,076 test cells.
+  - Mice 06-10 to 01-05: 24 populations, 36,205 training cells, 265,291 test cells.
+
+**LR balanced accuracy, mean over the two folds**
+
+| Method | 4 | 6 | 8 | 12 |
+|---|---|---|---|---|
+| frozen | 0.495 | 0.660 | 0.787 | 0.911 |
+| hybrid (recorded) | 0.537 | 0.677 | 0.786 | 0.892 |
+| mRMR | 0.529 | 0.700 | 0.778 | 0.882 |
+| SepSolve | 0.455 | 0.633 | 0.788 | 0.742 |
+| PhenotypeCover | 0.456 | 0.613 | 0.729 | 0.822 |
+| Hopkins CellCover | 0.338 | 0.469 | 0.617 | 0.827 |
+| SCMER | 0.354 | 0.577 | 0.703 | 0.859 |
+| markers | 0.281 | 0.430 | 0.565 | 0.717 |
+| random (mean of 5) | 0.272 | 0.393 | 0.486 | 0.705 |
+
+**The kills (frozen minus the other method, LR, fold means)**
+- **SepSolve: HELD.** K = +0.059 (by budget: +0.040, +0.027, -0.000, +0.169 at 4, 6, 8, 12 markers).
+  - Most of K comes from 12 markers, where SepSolve fell from 0.788 at 8 markers to 0.742. On Levine it fell below
+    random at 12.
+  - Over 4-8 markers alone the mean is +0.022. SepSolve was ahead on one fold at each of 4, 6 and 8 markers (by 0.020,
+    0.005 and 0.004).
+- **mRMR (A1): FIRED.** K_M = -0.009.
+  - By budget, fold mean [per fold]: 4: -0.035 [-0.027, -0.042]; 6: -0.040 [-0.050, -0.031]; 8: +0.010 [-0.005,
+    +0.024]; 12: +0.030 [+0.040, +0.019].
+  - mRMR led at 4 and 6 markers on both folds; frozen led at 12 on both folds; 8 split.
+  - RF and kNN agree. Frozen minus mRMR was -0.036, -0.033, +0.012, +0.028 with RF and -0.037, -0.043, +0.009,
+    +0.033 with kNN.
+  - **Consequence (the author's rule, A1):** the cytometry claim narrows to "beats the published panel-design tools;
+    level with mRMR".
+
+**Recorded with the Levine rule**
+- K1 markers: HELD (+0.194 to +0.230).
+- K2 SepSolve: MIXED (level at 8 markers, -0.0001).
+- K3 mRMR: MIXED (above).
+- K4 PhenotypeCover: HELD (+0.039 to +0.090).
+- K5 Hopkins CellCover: HELD (+0.084 to +0.191). It left 7 to 18 populations unsolved per fold and budget (recorded,
+  Levine's A3b).
+- K6 SCMER: HELD (+0.052 to +0.141). SCMER came back short twice (2 of 4 markers on fold 0, 7 of 8 on fold 1); those
+  panels were completed by the markers order.
+- C4: HELD. Every LP finished, in about a second; the lowest certificate was 97.36% (fold 1, 4 markers).
+- R16 (mine): HELD. mRMR was ahead at 4 markers (by 0.035).
+- R17 (mine): MISSED. K = +0.059, not +0.10 or more.
+
+**Recorded: the rest**
+- **Hybrid minus frozen:** +0.043, +0.017, -0.002, -0.019 at 4, 6, 8, 12 markers.
+  - At 4 markers the hybrid (0.537) was ahead of mRMR (0.529); at 6 mRMR still led it (0.700 against 0.677).
+  - On Levine the hybrid trailed mRMR at 4 markers. Recorded only.
+- **Near-duplicate count: 0 in every panel of every method, random included.**
+  - No pair in the 39-marker pool reaches r >= 0.8 on the selection subsample. The highest are F4/80 with CD64 (0.78
+    to 0.79), CD3 with CD5 (0.75) and CD3 with TCRb (0.70).
+  - The 39 targets are distinct.
+  - So on this panel the metric cannot tell the methods apart.
+
+**Across the two cytometry tests (Levine, then Samusik; LR fold means)**
+- **Frozen minus mRMR.**
+  - Levine: -0.063, -0.009, +0.043, +0.066 (mean +0.009).
+  - Samusik: -0.035, -0.040, +0.010, +0.030 (mean -0.009).
+  - Level overall. mRMR was ahead at 4 and 6 markers on both datasets, and frozen at 8 and 12 on both (narrowly at 8
+    on Samusik, split by fold).
+- **Frozen minus SepSolve:** mean +0.287 on Levine and +0.059 on Samusik.
+- **The other published tools:** frozen was ahead of PhenotypeCover, the Hopkins CellCover and SCMER at every budget
+  on both datasets.
+
+**What it means.**
+- Cytometry stays a lead claim against the published panel-design tools, but not against mRMR. The claim is now
+  "beats the published panel-design tools; level with mRMR".
+- Against SepSolve, ProofPanel is ahead on average and level at 8 markers on Samusik.
+- For the smallest panels (4 to 6 markers), mRMR was the better pick on both datasets.
+
+**Licence (the author's note, 12 December 2026).**
+- We report benchmark results on the data; we do not redistribute it.
+- Samusik_all comes from HDCytoData (MIT + file LICENSE). The data's own authors state no licence.
+- The author will check commercial use with counsel.
+- This repository holds only the file's names and counts (`samusik_all_contents.json`), no cells.
+
+**Compute.** Panels took 3 minutes. The published methods took 4.1 hours (SCMER 20-34 minutes per budget). Scoring
+took 57 minutes (peak 2.9 GB).
