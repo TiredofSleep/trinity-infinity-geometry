@@ -383,3 +383,13 @@ claim narrows to "beats the published panel-design tools; level with mRMR".**
 
 **Compute.** Panels took 3 minutes. The published methods took 4.1 hours (SCMER 20-34 minutes per budget). Scoring
 took 57 minutes (peak 2.9 GB).
+
+## The author's decision (13 December 2026, after the results)
+
+- **The narrowed claim is accepted as registered:** "beats the published panel-design tools; level with mRMR".
+- **The module draft M1 is on hold.**
+- **Next: a size switch,** registered before any new data is touched: mRMR at 6 markers or fewer, frozen above 6,
+  with the certificate reported for whichever panel is chosen, and hybrid recorded as a second arm. It is tested on a
+  third fresh cytometry dataset against frozen, mRMR and SepSolve, and killed if it does not beat both frozen and mRMR
+  on average across 4, 6, 8 and 12 markers. See `../cytometry3/PREREG_2026-12-13_size_switch.md`.
+- **Also requested:** the certificate ratio of mRMR's own stored panels on Levine and Samusik, with no new runs.

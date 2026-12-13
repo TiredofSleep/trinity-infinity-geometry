@@ -1,0 +1,167 @@
+# Preregistration (13 December 2026): a size switch for cytometry panels, on a third fresh dataset
+
+**Status (13 December 2026): REGISTERED.** This design was written and committed before:
+- any licence, label or file page of a candidate dataset was read for this test;
+- any file was fetched;
+- any script for it was written;
+- the certificate ratios of the stored mRMR panels (the author's other request of 13 December) were computed.
+
+What is already on record: the two finished cytometry tests (`../cytometry/PREREG_2026-12-10_cytometry.md`,
+Levine_32dim; `../cytometry2/PREREG_2026-12-12_cytometry_second.md`, Samusik_all) and the facts of 10 December in
+`../cytometry/CANDIDATES_2026-12-10.md`, which name no dataset beyond those two.
+
+Any later change is an amendment: dated, explained here, and made before any accuracy is read. Stay-private hold
+applies.
+
+## Why this test
+
+- **The author's reply of 13 December** (relayed from the claude.ai session), after the second cytometry test: accept
+  the narrowed claim ("beats the published panel-design tools; level with mRMR"); hold the module draft M1; register a
+  size switch before touching any new data, and test it on a third fresh cytometry dataset.
+- **The pattern it uses.** Frozen minus mRMR, LR balanced accuracy, fold means:
+
+  | Markers | 4 | 6 | 8 | 12 | Mean |
+  |---|---|---|---|---|---|
+  | Levine_32dim | -0.063 | -0.009 | +0.043 | +0.066 | +0.009 |
+  | Samusik_all | -0.035 | -0.040 | +0.010 | +0.030 | -0.009 |
+
+  mRMR led at 4 and 6 markers on both datasets, and frozen at 8 and 12. The switch takes each where it led.
+- **Why fresh data.** The threshold (6) was read off these two datasets, so they cannot test it.
+
+## The switch (the candidate)
+
+- **At a budget of 6 markers or fewer:** mRMR's panel (`../cytometry/cyto_lib.py`: `mrmr`, the Levine code, unchanged).
+- **Above 6:** the frozen ProofPanel (0.3.4 default, `select(n, exact_up_to=0)`).
+- **The certificate is reported for whichever panel is chosen.**
+  - It is the panel's objective value divided by the LP bound at that size: `ProofPanel._value` over the merged LP of
+    `../cytometry2/c2_lib.py`, which equals the package's own LP.
+  - The package's `audit` reports the same ratio for any panel.
+- **Where it lives.** A benchmark arm only. Nothing in the package changes, and frozen stays the default. If the switch
+  survives, the author decides whether it becomes an option.
+
+**Second arm (recorded only): hybrid.** Knife-edge pair cover (PairCover, k = 1), then the markers order, as in the
+earlier tests (the package's `select(n, hybrid=True)`). The summary also reports a hybrid switch (hybrid at 6 markers or
+fewer, frozen above), derived from the same panels. Neither decides anything.
+
+**Rivals:** frozen, mRMR, SepSolve. **Reference rows (recorded):** the markers order and random panels (5 draws).
+
+## The data rule (fixed now)
+
+A dataset qualifies only if all six hold:
+1. **Public cytometry.** Mass or flow cytometry, downloadable without a login or a form.
+2. **Expert labels.** Per-cell population labels from manual gating by experts: the data's authors or gaters they name.
+   - Clustering or automated labels fail.
+   - Labels given as the experts' own gates (for example a FlowJo workspace or a Gating-ML file) qualify if a published
+     reader can apply them unchanged. Per-cell labels are preferred (below).
+3. **At least 10 labelled populations,** counted as the source documents them, without "unassigned" or ungated cells.
+4. **An open licence,** as in the second test:
+   - The data's authors, or the distribution that hosts the file, state a licence that allows reuse, redistribution and
+     commercial use (for example CC0, CC BY, MIT, BSD, Apache or Artistic-2.0, on the data or on its distribution).
+   - Non-commercial and no-derivatives licences fail, and so does no stated licence.
+   - The author's note on the second test applies: we report benchmark results on the data and do not redistribute it;
+     the author checks commercial use with counsel.
+5. **Fresh.**
+   - It is not from the Levine 2015 study (Levine_32dim, Levine_13dim) or the Samusik 2016 study (Samusik_01,
+     Samusik_all).
+   - No cell of it was read in this repository before the pick.
+6. **The protocol can run.**
+   - At least two donors or animals with labelled cells, so that selection and testing use different individuals.
+   - At least 20 antibody markers (the type markers, if the source classes them), so that 12 markers is a real choice.
+   - Files that can be read without running code from the download.
+
+**Search order (metadata only):**
+1. HDCytoData's other datasets, from its package documentation.
+2. FlowRepository's public experiments. Its TLS certificate had expired on 10 December; that is checked again.
+3. Zenodo and figshare, searched for cytometry data with manually gated per-cell labels.
+
+**The pick.** Candidates are listed with their facts: licence and where it is stated, label source, populations,
+individuals, markers, file sizes. Among those that pass, the pick goes by, in order:
+1. per-cell labels over gates that must be applied;
+2. the most individuals;
+3. the most labelled populations;
+4. the smallest download.
+
+The pick and its facts are committed before the author is asked to approve the download. **If none passes, the test
+stops and the author decides; the rule is not relaxed after looking.** Few public datasets may meet all six items.
+
+## Protocol (the Levine and Samusik tests', except where stated)
+
+- **Values.** arcsinh(x / 5) for mass cytometry and arcsinh(x / 150) for flow cytometry (the usual cofactors), of the
+  antibody markers only.
+  - The type markers, if the source classes its markers.
+  - No scatter, DNA, viability, barcode, bead, time or event-length channel.
+  - Ungated cells dropped.
+- **Folds.** Two, by individuals; both decide.
+  - With two individuals, one on each side, as on Levine.
+  - With more, halves in sorted order of sample id, as on Samusik (with an odd number, the first half is the smaller).
+- **Populations.** A population is kept if it has at least 15 training cells; test cells are limited to kept
+  populations.
+- **Selection subsample.** At most 500 cells per population from the training side (seed 20261213), the same for every
+  method.
+- **Classifiers.**
+  - The Levine code, unchanged (`../cytometry/cyto_lib.py`: `classifier`, `score`), trained on at most 2,000 cells per
+    population from the training side (seed 20261213).
+  - Tested on every kept-population cell of the test individuals.
+  - LR decides; RF and kNN are recorded. The score is balanced accuracy.
+- **Budgets.** 4, 6, 8 and 12 markers.
+
+## Verdicts
+
+**KILL: the switch does not beat both frozen and mRMR on average across 4, 6, 8 and 12 markers.**
+- D_F = the mean over the four budgets of (switch - frozen), and D_M = the same for (switch - mRMR). Both use LR
+  balanced accuracy, fold means.
+- **Killed if D_F <= 0 or D_M <= 0.** "Beat" means a mean difference above zero, with no margin, as the author wrote.
+- **What it tests.** The switch is mRMR's panel at 4 and 6 markers and frozen's at 8 and 12.
+  - So D_F is a quarter of the sum, at 4 and 6, of (mRMR - frozen).
+  - D_M is a quarter of the sum, at 8 and 12, of (frozen - mRMR).
+  - The test asks whether the crossover seen on Levine and Samusik recurs on fresh data.
+- **If it survives:** the author decides whether the switch becomes an option; frozen stays the default until then.
+- **If it is killed:** the switch is not adopted, and the claim stays "beats the published panel-design tools; level
+  with mRMR".
+
+**Recorded (decides nothing):**
+- switch - SepSolve at every budget and on average, with the Levine rule (HELD: >= 0 at every budget; KILLED: SepSolve
+  ahead by >= 0.02 at every budget; MIXED otherwise);
+- per-fold numbers for every comparison;
+- RF and kNN;
+- the certificate of every arm at every budget (frozen, mRMR, SepSolve, hybrid, markers, random), with the switch's
+  chosen panel marked;
+- the hybrid arm, hybrid - frozen, and the hybrid switch;
+- the near-duplicate count, as in the second test (pairs at r >= 0.8 on the selection subsample, or with the same
+  target).
+
+**Rival (Claude Code; recorded):**
+- **R18. The switch survives the kill.** My prior is about 55%.
+  - For: the crossover held in fold means on both datasets. On Samusik it held on both folds at 4, 6 and 12 markers.
+  - Against: on Levine it came from different folds. mRMR's lead at 4 and 6 markers is all fold 0 (-0.127, -0.033;
+    fold 1: +0.000, +0.014), and frozen's lead at 8 and 12 is all fold 1 (+0.085, +0.132; fold 0: -0.000, +0.000).
+  - Against: its size varied. At 8 markers frozen's lead was 0.043 on Levine and 0.010 on Samusik.
+
+## What this will and will not show
+
+- **Will:** whether the size crossover recurs on a third fresh dataset, and whether the switch beats both of its parts
+  on average there.
+- **Will not:**
+  - whether 6 is the best threshold (it is fixed, not tuned);
+  - anything about budgets outside 4 to 12;
+  - anything about spatial or single-cell data (the switch is for cytometry panels).
+
+## Order of work
+
+1. This registration, committed.
+2. The certificate ratios of the stored panels on Levine and Samusik (old data only; the author's other request).
+3. The search, by the rule (metadata only), recorded in a candidates file.
+4. The pick and its facts, committed.
+5. The author's yes to the download (file, source, size).
+6. The scripts and a smoke test, committed.
+7. The download, then the panels (committed before any scoring), the scores and the summary.
+8. The Outcome, here.
+
+## Compute
+
+One process at a time, at below-normal priority, with 2 BLAS threads. PhenotypeCover, the Hopkins CellCover and SCMER
+are not in this test, so a run should take one to two hours.
+
+## Amendments
+
+None yet.
