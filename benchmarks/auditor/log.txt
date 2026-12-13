@@ -1,0 +1,25 @@
+gas 0 [('frozen', 4, 0.452), ('stable', 4, 0.54), ('frozen', 8, 0.678), ('stable', 8, 0.666), ('frozen', 16, 0.72), ('stable', 16, 0.748)]
+gas 1 [('frozen', 4, 0.459), ('stable', 4, 0.446), ('frozen', 8, 0.464), ('stable', 8, 0.495), ('frozen', 16, 0.473), ('stable', 16, 0.533)]
+gas 2 [('frozen', 4, 0.378), ('stable', 4, 0.426), ('frozen', 8, 0.431), ('stable', 8, 0.482), ('frozen', 16, 0.611), ('stable', 16, 0.639)]
+har 0 [('frozen', 4, 0.733), ('stable', 4, 0.788), ('frozen', 8, 0.818), ('stable', 8, 0.874), ('frozen', 16, 0.868), ('stable', 16, 0.871)]
+har 1 [('frozen', 4, 0.793), ('stable', 4, 0.74), ('frozen', 8, 0.893), ('stable', 8, 0.853), ('frozen', 16, 0.882), ('stable', 16, 0.855)]
+har 2 [('frozen', 4, 0.869), ('stable', 4, 0.799), ('frozen', 8, 0.894), ('stable', 8, 0.895), ('frozen', 16, 0.909), ('stable', 16, 0.891)]
+gas 0 {'unpruned': 0.616, 'auditor': 0.616, 'tau': 0, 'ccp': 0.551, 'min_leaf': 0.616}
+gas 1 {'unpruned': 0.361, 'auditor': 0.361, 'tau': 0, 'ccp': 0.361, 'min_leaf': 0.361}
+gas 2 {'unpruned': 0.447, 'auditor': 0.447, 'tau': 0, 'ccp': 0.447, 'min_leaf': 0.447}
+har 0 {'unpruned': 0.828, 'auditor': 0.828, 'tau': 0, 'ccp': 0.849, 'min_leaf': 0.837}
+har 1 {'unpruned': 0.845, 'auditor': 0.845, 'tau': 0, 'ccp': 0.85, 'min_leaf': 0.846}
+har 2 {'unpruned': 0.862, 'auditor': 0.862, 'tau': 0, 'ccp': 0.861, 'min_leaf': 0.852}
+tep 0 {'unpruned': 0.653, 'auditor': 0.653, 'tau': 0, 'ccp': 0.67, 'min_leaf': 0.653}
+tep 1 {'unpruned': 0.647, 'auditor': 0.647, 'tau': 0, 'ccp': 0.661, 'min_leaf': 0.647}
+tep 2 {'unpruned': 0.653, 'auditor': 0.654, 'tau': 0, 'ccp': 0.653, 'min_leaf': 0.653}
+pancreas human1 {'unpruned': 0.896, 'auditor': 0.896, 'tau': 0, 'ccp': 0.901, 'min_leaf': 0.899}
+pancreas human2 {'unpruned': 0.77, 'auditor': 0.77, 'tau': 0, 'ccp': 0.771, 'min_leaf': 0.755}
+pancreas human3 {'unpruned': 0.757, 'auditor': 0.757, 'tau': 0, 'ccp': 0.774, 'min_leaf': 0.757}
+pancreas human4 {'unpruned': 0.78, 'auditor': 0.78, 'tau': 0, 'ccp': 0.78, 'min_leaf': 0.78}
+indian_pines 00 {'unpruned': 0.579, 'auditor': 0.579, 'tau': 0, 'ccp': 0.565, 'min_leaf': 0.579}
+indian_pines 01 {'unpruned': 0.592, 'auditor': 0.592, 'tau': 0, 'ccp': 0.595, 'min_leaf': 0.592}
+indian_pines 10 {'unpruned': 0.598, 'auditor': 0.598, 'tau': 0, 'ccp': 0.599, 'min_leaf': 0.598}
+indian_pines 11 {'unpruned': 0.636, 'auditor': 0.636, 'tau': 0, 'ccp': 0.631, 'min_leaf': 0.636}
+indian_pines 20 {'unpruned': 0.621, 'auditor': 0.621, 'tau': 0, 'ccp': 0.621, 'min_leaf': 0.621}
+indian_pines 21 {'unpruned': 0.644, 'auditor': 0.644, 'tau': 0, 'ccp': 0.65, 'min_leaf': 0.644}

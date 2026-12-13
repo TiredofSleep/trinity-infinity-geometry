@@ -690,3 +690,47 @@ Budgets: 16 and 32. Rivals: flat ProofPanel (frozen default, same budget), mRMR,
 Split minus flat ProofPanel, mean over pancreas + 3 hyperspectral: -0.0055 at 16, -0.0013 at 32 (kill rule: <= 0 averaged over both). Per dataset at 32: pancreas -0.007, Indian Pines +0.002, Salinas 0.000, Pavia 0.000.
 - P1 FAIL, kill fired. P2 PASS but moot: split beat the other rivals at 32 on 3 of 4 (because flat ProofPanel already does). P3 technically holds (-0.001 vs -0.006), both non-positive.
 Post hoc reading: ProofPanel's objective is already split by class pair, so an outer split into groups re-does what the objective does and only adds rounding in the budget. With 9-16 classes there is nothing for the outer system to add. Open caveat: whole-brain MERFISH has ~34 classes and hundreds of subclasses, a different scale; draft M1 stays queued for Claude Code but at lower priority, with this result as its prior.
+
+## Addendum 42 (2026-12-13, before running): H51, industrial fault diagnosis: which few sensors identify the fault (Tennessee Eastman)
+Data: Braatz TEP set (GitHub mirror RamanHacks/Fault-Diagnosis): 52 variables; training runs d00-d21 (d00 stored transposed), independent test runs dXX_te (fault active from sample 161; test uses samples 161-960; normal test uses all 960). Faults 3, 9 and 15 are excluded as is standard (they are known to be indistinguishable from normal); a secondary score with all 22 classes is recorded only. So 19 classes (normal + 18 faults).
+Selection and training on the training runs (capped at 300 per class, seeded; 3 seeds), scoring on the test runs (capped at 500 per class, seeded). Methods at 4, 6, 8, 12 sensors: ProofPanel (frozen), mRMR, ANOVA F, mutual information, random (mean of 10), SFS-LDA. Classifiers: random forest (primary; standard for TEP) and SVM. Metric: balanced accuracy.
+- P1 (pass/kill): ProofPanel minus the best filter (random, F, MI, mRMR; per budget after the fact) >= +0.01 averaged over budgets, winning >= 3 of 4. Kill: below mRMR on average (mRMR is now the bar to beat).
+- P2: within 0.01 of SFS-LDA on average.
+- P3: sharp-share S and cut survival (H48 measures) computed and reported; prediction: survival on the test runs >= 0.7 for most pairs (simulated, no drift), so ProofPanel should not lose to drift here.
+
+## Addendum 43 (2026-12-13, before running): H52, deep-split auditor for decision trees
+Idea (author): ProofPanel's cut-survival idea as an input to a larger tree. A CART tree is grown in full; the auditor scores each internal split by how consistently it helps across groups of training data, and collapses splits that do not hold.
+Survival score of a split: for each group with >= 5 training samples at the node, the Gini decrease the split gives on that group's samples, divided by its Gini decrease on all samples at the node, clipped to [0, 1]; score = minimum over qualifying groups (1 if fewer than 2 groups qualify). Groups: gas = training batch, HAR = subject, pancreas = donor, Indian Pines = spatial block (3x3 grid of the training side), TEP = 4 contiguous time blocks per run.
+Auditor: prediction stops at the first split whose score < tau (that node becomes a leaf with its training majority). tau chosen by 3-fold inner CV on training data from {0, 0.1, 0.25, 0.5} (0 = unpruned).
+Comparators: unpruned CART; cost-complexity pruning (alpha by 3-fold inner CV over 10 quantiles of the pruning path); min_samples_leaf by 3-fold inner CV over {1, 5, 20}. Same data splits as H48/H45/H46/H51 (gas 3 rolling splits; HAR 3 subject folds; pancreas 4 held-out donors; Indian Pines 6 runs; TEP 3 seeds), training capped at 300 per class. Metric: balanced accuracy on held-out data; all features available to the tree.
+- P1 (pass/kill): auditor minus cost-complexity pruning >= +0.01 averaged over the 5 datasets, positive on >= 3. Kill: <= 0 on average.
+- P2: auditor beats unpruned CART on >= 4 of 5 datasets.
+- P3: the auditor's gain over cost-complexity pruning is largest on the drift dataset (gas).
+
+### Addendum 43 results (2026-12-13): H52 KILLED (benchmarks/auditor/results.json)
+Inner cross-validation chose tau = 0 (no pruning) in all 19 runs, so the auditor was identical to the unpruned tree everywhere.
+Auditor minus cost-complexity pruning, mean per dataset: gas +0.022, Indian Pines +0.002, pancreas -0.006, HAR -0.008, TEP -0.010; mean -0.000 (kill rule <= 0 fired); positive on 2 of 5.
+- P1 KILLED. P2 FAIL (tied unpruned everywhere). P3 technically holds (gas largest) but reflects cost-complexity pruning doing badly on one gas split, not anything the auditor did.
+Reading: within training data, collapsing splits that do not help every group never improved cross-validated accuracy; deep splits that fail the group check still carry enough signal on average. Trees join the do-not-revisit list for a third time (builder, split-then-pick, auditor).
+Housekeeping: run_auditor.py imported run_stable.py, which has no main guard, so H49 re-ran inside this process; its outputs were rewritten with identical numbers (deterministic seeds).
+
+### Addendum 42 results (2026-12-13): H51 PASS on P1 and P2, P3 FAIL (benchmarks/tep/results.json)
+19 classes, random forest (primary), 3 seeds, ProofPanel minus best filter at 4/6/8/12 sensors: +0.180/+0.260/+0.250/+0.238 (mean +0.232, 4 of 4). Minus mRMR: +0.277/+0.338/+0.332/+0.238 (mean +0.296; mRMR fell below random at 4-8). SVM agrees (+0.194 mean over best filter).
+- P1 PASS by a wide margin; kill (below mRMR) not fired.
+- P2 PASS on the primary classifier: minus SFS-LDA +0.006 (RF; behind at 4, ahead at 6-12). SVM -0.034.
+- P3 FAIL: cut survival on test runs mean 0.65, only 49% of pairs >= 0.7 (sharp share S 0.64 on training). It won without the survival I predicted.
+Secondary (all 22 classes, 1 seed so far): same pattern (+0.20 over best filter, RF).
+Caveats: single time samples, no dynamics; forward search over 52 sensors is cheap and ties ProofPanel here; TEP sensor-selection prior art not yet reviewed.
+
+## Addendum 44 (2026-12-13, before running): H53, second industrial dataset: steel plate defect inspection
+Data: UCI Steel Plates Faults (GitHub mirror SamLsam/Steel-Plates-Faults-Classification, steel.csv): 1,941 plates, 27 inspection measurements (V1-V27), 7 defect classes (six one-hot columns V28-V33, the rest Other_Faults). No groups or time order, so 5 seeded stratified 50/50 splits (select and train on one half, score on the other). Training capped at 300 per class.
+Budgets 3, 4, 6, 8. Same methods and classifiers as H51 (ProofPanel frozen, mRMR, ANOVA F, MI, random mean of 10, SFS-LDA; RF primary, SVM secondary). Metric: balanced accuracy.
+- P1 (pass/kill): ProofPanel minus best filter >= +0.01 averaged over budgets, winning >= 3 of 4. Kill: below mRMR on average.
+- P2: within 0.01 of SFS-LDA on average (RF).
+Prior-art note recorded before running: model-based sensor placement for fault isolability is already posed as minimal set cover over fault pairs (Rosich; Krysander and Frisk; Daigle et al.). ProofPanel differs by being data-driven (learned thresholds on recorded data) with an instance certificate; the disclosure must cite these.
+
+### Addendum 44 results (2026-12-13): H53 KILLED (benchmarks/steel/results.json)
+RF, ProofPanel minus mRMR (the best filter at every budget) at 3/4/6/8: -0.167/-0.113/-0.081/-0.050 (mean -0.103); SVM mean -0.136. Behind SFS-LDA too (-0.036 RF). Kill fired.
+The sharpness diagnostic does not explain it: steel S = 0.71, median best-pair gap 0.83, sharper than TEP (S 0.64, 0.78), where ProofPanel won by 0.23.
+Post hoc candidates (not tested): the Other_Faults class is a heterogeneous catch-all (35% of plates), so no single cut separates it; and two small, distinct classes (Dirtiness 55, Stains 72) may draw early picks through the pair-weighting effect Claude Code diagnosed on plaque.
+Verdict: industrial results are one strong win (TEP) and one clear loss (steel). The industrial claim must be "process fault diagnosis on the TEP benchmark", not "industrial fault diagnosis" generally.
