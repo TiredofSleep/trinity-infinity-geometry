@@ -1,6 +1,6 @@
 # Preregistration (12 December 2026): first cuts first
 
-**Status (12 December 2026): done. On the fresh skin test G1 KILLED the candidate (candidate - SepSolve -0.0105 at 8 genes); G2 and C6 HELD. The candidate is dropped; frozen stays the default.** Before that: NR1 and NR2 HELD; plaque showed the development kill condition; the author approved the fresh test (A1); A2 and the skin code were committed (32cc80b) before any skin expression value was read. Registered (design) the same day. It is the third candidate for the plaque loss to SepSolve.
+**Status (12 December 2026): done. On the fresh skin test G1 KILLED the candidate (candidate - SepSolve -0.0105 at 8 genes); G2 and C6 HELD. The candidate is dropped; frozen stays the default. Removed from the package in 0.3.4 (tag first-cuts-tested).** Before that: NR1 and NR2 HELD; plaque showed the development kill condition; the author approved the fresh test (A1); A2 and the skin code were committed (32cc80b) before any skin expression value was read. Registered (design) the same day. It is the third candidate for the plaque loss to SepSolve.
 - **The earlier candidates.** The second-cut cap was withdrawn before its test. Graded accumulation was rejected by its
   mouse MERFISH non-regression check (16c5b0c).
 - **No code yet.** No code for this candidate had been written.
@@ -337,6 +337,16 @@ the classifiers train on about 85,000.
 
 **Next (as registered):** the candidate is dropped and frozen stays the default. `first_cuts=True` stays in 0.3.3 as
 the tested code, marked as killed in the README and the docstring; whether to remove it is the author's call.
+
+**The author's decision (12 December 2026, after the results):** remove it, as graded was removed. Done in 0.3.4: the
+library code is line-for-line 0.3.1's again, and the tested code is the git tag `first-cuts-tested` (the commit
+before the removal; its library differs from 32cc80b, where the skin test ran, only in docstrings and comments).
+The scripts here that call the option (dev_firstcuts.py, lp_feasibility.py, skin_panels.py, and skin_lib.py's
+default_lp_merged) run at that tag.
+- **Not a claim: the development gain in cytometry.** On the development rerun (NR1, Levine_32dim) the candidate led
+  frozen by +0.031, +0.039 and +0.075 at 4, 6 and 8 markers (0.000 at 12). That is development data and cannot be
+  claimed. If first cuts are ever revisited, it is as a new registration on fresh cytometry data, not by reviving this
+  one.
 
 ## Amendments
 

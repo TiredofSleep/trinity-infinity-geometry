@@ -1,7 +1,8 @@
 """Feasibility check, not registered, no verdict (12 December 2026): does the first-cut LP bound finish within its
 registered 60 minutes at the mouse MERFISH scale (Zhuang fold 0, about 530,000 items)? The fresh skin data has about
 990,000 items before merging, and the online bound alone gave 89-93% on mouse, below C6's 95%. So whether C6 can pass
-on the fresh data depends on the LP. No accuracy is computed.
+on the fresh data depends on the LP. No accuracy is computed. It runs at a29da3a through the tag first-cuts-tested:
+the option was removed from the package in 0.3.4 (note added 12 December 2026, after the results).
 
   python -I lp_feasibility.py        (writes lp_feasibility.log here)
 """

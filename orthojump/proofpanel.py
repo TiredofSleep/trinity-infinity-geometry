@@ -20,19 +20,10 @@ budget from the markers order (classes in turn, each class's genes by standardiz
 arm of the benchmarks; it led frozen at 16 genes on mouse MERFISH and carotid plaque and trailed it in cytometry and
 on SEA-AD (benchmarks/spatial_human/PREREG_2026-12-11_human_spatial.md). It ignores groups=.
 
-First cuts first (0.3.3; KILLED on its fresh test, 12 December 2026, so not recommended; the default is unchanged):
-select(n, first_cuts=True). Before the
-default's phase 1 it runs a stage that credits first cuts only (an item cut for the first time earns its weight; a second
-cut earns nothing) while that stage's best gain is at least conv_frac of the total weight; phase 1 and phase 2 then run
-exactly as in the default, on the default's items, weights, knives and floor. Its certificate is on first-cut coverage
-(the weight of items at least one panel measurement cuts): the smaller of an LP bound (identical items merged, 60-minute
-limit) and the online bound (coverage plus the n largest single-measurement gains, valid because coverage is monotone
-and submodular); the result says which. Registered before any code in
-benchmarks/firstcuts/PREREG_2026-12-12_first_cuts_first.md, with its test, kill and non-regression rules. No exact step.
-On the fresh skin MERFISH test it trailed SepSolve by 0.0105 at 8 genes (the kill line was 0.005) while staying within
-0.002 of the default; the option is kept as the tested code.
-Two earlier candidates are in history, not in the package: the second-cut cap (withdrawn before its test; 8eb33c1) and
-graded accumulation (rejected by its mouse MERFISH non-regression check; 101ef35).
+Three candidates for a new default are in history, not in the package: the second-cut cap (withdrawn before its test;
+8eb33c1), graded accumulation (0.3.2; rejected by its mouse MERFISH non-regression check; 101ef35) and first cuts first
+(0.3.3; killed on its fresh skin MERFISH test, 12 December 2026: it trailed SepSolve by 0.0105 at 8 genes, past the
+0.005 line; removed in 0.3.4; tag first-cuts-tested; benchmarks/firstcuts/PREREG_2026-12-12_first_cuts_first.md).
 
 Certificate: the LP relaxation bounds the best phase-1 value any panel of that size can reach, over all
 candidate measurements. value / bound is the certified share of the best possible value. By default (certify="auto") it is skipped above
@@ -51,9 +42,6 @@ import scipy.sparse as sps
 
 from .cover import PairCover
 
-FIRST_CUTS_LP_SECONDS = 3600        # select(first_cuts=True): the merged LP's registered time limit (12 December 2026)
-_GENE_BLOCK = 64                    # measurements per block when first-cut gains are summed in float64
-
 
 @dataclass
 class ProofPanelResult:
@@ -64,7 +52,6 @@ class ProofPanelResult:
     bound: float | None = None    # LP upper bound on the best phase-1 value at this size
     method: str = ""
     notes: list = field(default_factory=list)
-    bound_kind: str = "LP bound"  # first_cuts=True: "LP bound" or "online bound"
 
     @property
     def ratio(self) -> float | None:
@@ -73,7 +60,7 @@ class ProofPanelResult:
     def report(self) -> str:
         s = f"[{self.method}] {len(self.chosen)} chosen; coverage {self.coverage:.3f}; value {self.value:.2f}/{self.max_value:.2f}"
         if self.bound is not None:
-            s += (f"; {self.bound_kind} {self.bound:.2f} -> certified within {100 * (1 - self.ratio):.1f}% of the best possible "
+            s += (f"; LP bound {self.bound:.2f} -> certified within {100 * (1 - self.ratio):.1f}% of the best possible "
                   f"coverage")
         return s
 
@@ -180,95 +167,6 @@ class ProofPanel:
             g = int(gain.argmax()); ch.append(g); cnt += self.C[g]
         return ch
 
-    # --- first cuts first (killed on its fresh test; benchmarks/firstcuts/PREREG_2026-12-12_first_cuts_first.md)
-    def first_cuts_trace(self, n: int, conv_frac: float = 0.01) -> tuple[list[int], list[str]]:
-        """the candidate's picks and the stage of each: "A" (first cuts only: an item cut for the first time earns its
-        weight, a second cut nothing) while A's best gain is at least conv_frac x total weight, then the default's
-        phase "1" (first cut 1, second 0.5) and phase "2" (0.5 ** count), unchanged"""
-        Cf = self.C.astype(np.float32); W = self.w.sum()
-        ch: list[int] = []; stages: list[str] = []; cnt = np.zeros(self.C.shape[1]); stage = "A"
-        for _ in range(min(n, self.C.shape[0])):
-            if stage == "A":
-                gain = Cf @ (self.w * (cnt == 0)).astype(np.float32); gain[ch] = -1
-                if gain.max() < conv_frac * W:
-                    stage = "1"
-            if stage == "1":
-                gain = Cf @ (self.w * np.where(cnt == 0, 1.0, np.where(cnt == 1, 0.5, 0.0))).astype(np.float32)
-                gain[ch] = -1
-                if gain.max() < conv_frac * W:
-                    stage = "2"
-            if stage == "2":
-                gain = Cf @ (self.w * 0.5 ** cnt).astype(np.float32); gain[ch] = -1
-            g = int(gain.argmax()); ch.append(g); stages.append(stage); cnt += self.C[g]
-        return ch, stages
-
-    def greedy_first_cuts(self, n: int, conv_frac: float = 0.01) -> list[int]:
-        return self.first_cuts_trace(n, conv_frac)[0]
-
-    def first_cut_value(self, idx) -> float:
-        """first-cut coverage F(P): the weight of the items that at least one measurement of the panel cuts"""
-        idx = list(idx)
-        return float((self.w * self.C[idx].any(0)).sum()) if idx else 0.0
-
-    def _first_cut_gains(self, idx) -> np.ndarray:
-        """each measurement's first-cut gain over the panel (weight of the items it cuts that the panel does not cut),
-        summed in float64 so that the bound built on it holds to rounding"""
-        idx = list(idx)
-        v = self.w * ~(self.C[idx].any(0) if idx else np.zeros(self.C.shape[1], bool))
-        out = np.empty(self.C.shape[0])
-        for a in range(0, self.C.shape[0], _GENE_BLOCK):
-            out[a:a + _GENE_BLOCK] = self.C[a:a + _GENE_BLOCK].astype(np.float64) @ v
-        return out
-
-    def first_cut_online_bound(self, idx, n: int) -> float:
-        """F(P) plus the n largest single-measurement first-cut gains over P. First-cut coverage is monotone and
-        submodular, so this bounds the best coverage of any n-measurement panel (Nemhauser, Wolsey and Fisher 1978;
-        the online bound of Leskovec et al. 2007)"""
-        return self.first_cut_value(idx) + float(np.sort(self._first_cut_gains(idx))[::-1][:n].sum())
-
-    def _merged_items(self):
-        """the distinct cut patterns (columns of C; items no measurement cuts are dropped) as a sparse patterns x
-        measurements matrix, with each pattern's summed item weight. Identical items give identical LP constraints,
-        so merging them leaves the LP optimum unchanged."""
-        kept = np.where(self.C.any(0))[0]
-        if not len(kept):
-            return sps.csr_matrix((0, self.C.shape[0])), np.zeros(0)
-        rows = np.ascontiguousarray(np.packbits(self.C[:, kept], axis=0).T)
-        _, first, inv = np.unique(rows.view(np.dtype((np.void, rows.shape[1]))).ravel(), return_index=True,
-                                  return_inverse=True)
-        wu = np.bincount(inv.ravel(), weights=self.w[kept], minlength=len(first))
-        g, u = np.nonzero(self.C[:, kept[first]])
-        return sps.csr_matrix((np.ones(len(g)), (u, g)), shape=(len(first), self.C.shape[0])), wu
-
-    def first_cut_lp_bound(self, n: int, time_limit: float = FIRST_CUTS_LP_SECONDS, merge: bool = True):
-        """LP bound on the best first-cut coverage of any n-measurement panel: max sum w z subject to z <= 1,
-        z <= the sum of x over the measurements that cut the item, sum x <= n, 0 <= x <= 1. merge=False solves it item
-        by item (for checks). None if the solver stops without an optimum (the time limit)."""
-        from scipy.optimize import linprog
-        G = self.C.shape[0]
-        if merge:
-            P, wz = self._merged_items()
-        else:
-            g, i = np.nonzero(self.C)
-            P, wz = sps.csr_matrix((np.ones(len(g)), (i, g)), shape=(self.C.shape[1], G)), self.w
-        U = P.shape[0]
-        if U == 0:
-            return 0.0
-        A = sps.vstack([sps.hstack([-P, sps.eye(U)]),                                      # z <= the item's cuts
-                        sps.hstack([sps.csr_matrix(np.ones((1, G))), sps.csr_matrix((1, U))])]).tocsr()
-        b = np.concatenate([np.zeros(U), [n]])
-        c = -np.concatenate([np.zeros(G), wz])
-        r = linprog(c, A_ub=A, b_ub=b, bounds=(0, 1), method="highs", options={"time_limit": float(time_limit)})
-        return -r.fun if r.status == 0 else None
-
-    def first_cut_certificate(self, idx, lp_bound=None) -> dict:
-        """the registered certificate: F(P) over the smaller of the LP bound (passed in, since it depends only on the
-        panel size; None if not computed or not finished) and the online bound (always computed); says which"""
-        idx = list(idx)
-        F, online = self.first_cut_value(idx), self.first_cut_online_bound(idx, len(idx))
-        bound, kind = (lp_bound, "LP bound") if lp_bound is not None and lp_bound <= online else (online, "online bound")
-        return dict(value=F, bound=bound, ratio=F / bound if bound > 0 else 1.0, kind=kind, lp=lp_bound, online=online)
-
     def _continue(self, start: list[int], n: int) -> list[int]:
         """Extend a partial panel to n picks with geometric gains (each extra correct cut halves the cloud)."""
         Cf = self.C.astype(np.float32); ch = list(start)
@@ -356,28 +254,8 @@ class ProofPanel:
                     notes=[_skip_note(self.C.shape[1])] if n and certify == "auto" and not self._certify(certify) else [])
 
     def select(self, n: int, exact_up_to: int = 8, certify="auto", time_limit: float = 60.0,
-               hybrid: bool = False, first_cuts: bool = False) -> ProofPanelResult:
-        """hybrid=True: the hybrid recipe (pair cover, then markers) instead of the default cover; no exact step.
-        first_cuts=True: first cuts first (killed); no exact step; value, maximum, coverage and certificate are on
-        first-cut coverage. Its online bound is always computed unless certify=False; its LP bound follows certify
-        (certify="auto": only up to MAX_CERT_ITEMS items)."""
-        if hybrid and first_cuts:
-            raise ValueError("choose hybrid or first_cuts, not both")
-        if first_cuts:
-            idx, stages = self.first_cuts_trace(n)
-            W, F = float(self.w.sum()), self.first_cut_value(idx)
-            cert = None
-            if certify is not False:
-                cert = self.first_cut_certificate(idx, self.first_cut_lp_bound(len(idx)) if self._certify(certify) else None)
-            res = ProofPanelResult([self.names[i] for i in idx], F, W, F / W, None if cert is None else cert["bound"],
-                                   "first-cuts", bound_kind="LP bound" if cert is None else cert["kind"])
-            res.notes.append(f"first cuts first: stage A (first cuts only) for {stages.count('A')} pick(s), then the "
-                             f"default's phase 1 for {stages.count('1')} and phase 2 for {stages.count('2')}"
-                             + (f"; certificate on first-cut coverage: {cert['kind']}" if cert else ""))
-            if cert is not None and certify == "auto" and not self._certify(certify):
-                res.notes.append(f"LP bound skipped: {self.C.shape[1]:,} items > {MAX_CERT_ITEMS:,}; the online bound "
-                                 f"is used; pass certify=True to try the LP")
-            return res
+               hybrid: bool = False) -> ProofPanelResult:
+        """hybrid=True: the hybrid recipe (pair cover, then markers) instead of the default cover; no exact step."""
         if hybrid:
             idx, n_edge = self._hybrid(n)
             do = self._certify(certify)

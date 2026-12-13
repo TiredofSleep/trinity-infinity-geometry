@@ -1,5 +1,6 @@
 """Panels made in this repository for the fresh skin test of "first cuts first" (PREREG_2026-12-12_first_cuts_first.md),
-adapted from ../spatial_human/human_panels.py.
+adapted from ../spatial_human/human_panels.py. It runs at 32cc80b through the tag first-cuts-tested: the first_cuts
+option was removed from the package in 0.3.4 (note added 12 December 2026, after the results).
 
 For each held-out-donor fold (skin_lib.folds):
   - kept types (>= 15 training cells) and the shared <= 500-per-type selection subsample (atlas_lib.subsample);

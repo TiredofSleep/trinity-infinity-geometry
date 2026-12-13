@@ -63,7 +63,6 @@ r = pp.select(16)          # panel, certified within X% of the best possible cov
 print(r.report())
 a = pp.audit(lab_panel)    # existing panel: certified share, worst class pairs, best single swaps
 h = pp.select(16, hybrid=True)   # option (0.3.1): cover every class pair once, then fill from the markers order
-f = pp.select(16, first_cuts=True)   # killed on its fresh test (0.3.3): kept as the tested code; not recommended
 ```
 
 `hybrid=True` (0.3.1) is the hybrid arm of the benchmarks, and it reproduces all 18 of their human spatial hybrid
@@ -71,11 +70,10 @@ panels exactly (benchmarks/spatial_human/check_hybrid_flag.log). It led the defa
 carotid plaque and trailed it in cytometry, so the default is unchanged (see the Decision in
 benchmarks/spatial_human/PREREG_2026-12-11_human_spatial.md).
 
-`first_cuts=True` (0.3.3) was a candidate, registered before its code in
-benchmarks/firstcuts/PREREG_2026-12-12_first_cuts_first.md. It credits only first cuts until they converge, then runs
-the default's phases, and its certificate is on first-cut coverage. It held its development checks (a gain in
-cytometry) but was killed on the fresh skin MERFISH test: it trailed SepSolve by 0.0105 at 8 genes (the kill line was
-0.005) while staying within 0.002 of the default. The default is unchanged.
+Three candidates for a new default were tested and are not in the package: the second-cut cap (withdrawn before its
+test), graded accumulation (0.3.2; rejected by its mouse MERFISH check) and first cuts first (0.3.3; killed on its
+fresh skin MERFISH test, where it trailed SepSolve by 0.0105 at 8 genes, past the 0.005 line; removed in 0.3.4, and
+the tested code is the git tag first-cuts-tested). See benchmarks/firstcuts/PREREG_2026-12-12_first_cuts_first.md.
 
 Renamed from CellCover in 0.3.0; that name belongs to a published Johns Hopkins method (eLife 2025). The old names
 (`CellCover`, `CellCoverResult`, the module `orthojump.cellcover`, and the report's `"cellcover"` key) still work in
@@ -84,8 +82,9 @@ Renamed from CellCover in 0.3.0; that name belongs to a published Johns Hopkins 
 Evidence in short (held-out donors, mice or patients throughout): ahead of scGeneFit, PhenotypeCover and the Johns
 Hopkins CellCover in every test that ran them. Ahead of SpaPROS on single-cell atlases (one exception, under a
 brightness ceiling) and on mouse MERFISH, but not on human Xenium (carotid plaque: ahead at 8 genes, behind at 16
-and 32). Behind SepSolve on carotid plaque, tissue with graded cell states (by 0.023 at 8 genes and 0.063 at 16);
-ahead of it on the single-cell head-to-heads and in mass cytometry. The details follow.
+and 32). Behind SepSolve on carotid plaque, tissue with graded cell states (by 0.023 at 8 genes and 0.063 at 16),
+and narrowly on fresh human skin MERFISH (by 0.009 at 8 genes, 0.002 at 16 and 0.011 at 32); ahead of it on the
+single-cell head-to-heads and in mass cytometry. The details follow.
 Single-cell head-to-heads (benchmarks/headtohead/RESULTS.md): ahead of markers, SpaPROS, SepSolve and scGeneFit on
 held-out donors and fresh data (of tuned SepSolve, by 0.018 on average). On low-dimensional dense tables (KEEL) it is
 top-tier, not best.
@@ -107,6 +106,10 @@ Johns Hopkins CellCover at 8 and 16 genes, with every panel certified within 0.2
 SepSolve beat it (by 0.023 at 8 genes and 0.063 at 16), SpaPROS led at 16 and 32 genes, and the hybrid arm (single-cut
 pair cover, then markers) led it by 0.044 at 16 genes. There, 12-20% of cell-type pairs have no sharply separating gene.
 A comparison on noncommercially licensed SEA-AD data is recorded in that preregistration only.
+On fresh human skin MERFISH (434 genes shared by the atlas's two panels, 45 cell types, 22 donors in 3 held-out groups;
+benchmarks/firstcuts/PREREG_2026-12-12_first_cuts_first.md) it was ahead of SpaPROS and mRMR at 8 and 16 genes,
+level with scGeneFit at 8 and ahead of it at 16; SepSolve led it at every size (above), and SpaPROS and the hybrid
+arm led it by 0.011 and 0.010 at 32 genes.
 Prior art: test cover, scGeneFit, G-PC, SepSolve. Distinct here: per-pair knife cuts, per-sample coverage with
 diminishing returns, exact small-budget ILP, certificate on that objective, audit mode.
 

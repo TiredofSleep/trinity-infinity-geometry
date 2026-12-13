@@ -1,5 +1,7 @@
 """Shared code for the fresh skin test of "first cuts first" (PREREG_2026-12-12_first_cuts_first.md; the protocol is
-the human spatial test's except where stated).
+the human spatial test's except where stated). default_lp_merged uses ProofPanel._merged_items, which left the
+package with first_cuts in 0.3.4: it runs at 32cc80b through the tag first-cuts-tested (note added 12 December
+2026, after the results).
 
 Reuses ../spatial_human/human_lib.py and, through it, ../spatial/spatial_lib.py and ../atlas/atlas_lib.py: the one-time
 draw, kept types, merged outputs, the selection subsample, the markers order, pair sharpness, scoring, the guard and the

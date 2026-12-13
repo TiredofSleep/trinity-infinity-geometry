@@ -1,5 +1,6 @@
 """Development reruns for "first cuts first" (PREREG_2026-12-12_first_cuts_first.md), run after the candidate's code
-was committed (a29da3a). No fresh data is read here.
+was committed (a29da3a). No fresh data is read here. It runs at a29da3a through the tag first-cuts-tested: the option
+was removed from the package in 0.3.4 (note added 12 December 2026, after the results).
 
   NR1 (decisive)  cytometry, Levine_32dim, budgets 4/6/8/12: rejected if candidate - frozen < -0.01 at any budget
   NR2 (decisive)  mouse MERFISH (Zhuang), 8 and 16 genes: rejected if candidate - frozen < -0.01 at 8 or 16 genes

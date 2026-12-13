@@ -44,6 +44,11 @@
    registered non-regression check on mouse MERFISH (-0.013 at 16 genes; 16c5b0c), so the fresh test was not run and
    the fresh data stays unread. Both candidates kept the second-cut credit on sharp pairs; SepSolve gives every pair
    nothing past its threshold.
+   Third candidate 12-12: first cuts first (benchmarks/firstcuts/, registered 399c90c; 0.3.3). NR1 and NR2 held on
+   development; KILLED on fresh human skin MERFISH (3ac826b): -0.0105 vs SepSolve at 8 genes, within 0.002 of frozen,
+   whose own gap to SepSolve there is -0.009, -0.002 and -0.011 at 8, 16 and 32 genes. Removed in 0.3.4 by the author's
+   decision; the tested code is the tag first-cuts-tested. Its development gain in cytometry (+0.031 to +0.075 at 4-8
+   markers on Levine) cannot be claimed; any revisit is a new registration on fresh cytometry data.
 
 Do not revisit (killed): adaptive / soft-routing trees, pre-sort hybrids, classifier-stage boost, neuron-panel routers, CellCover hash keys for lookups,
 as a compute saving, contrast-only organizer, qubit readout by raw time-bin selection (H47), double-cover "code" panels (H46).
