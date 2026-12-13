@@ -1,6 +1,7 @@
 # Preregistration (12 December 2026): a second fresh cytometry test
 
-**Status: REGISTERED (design) on 12 December 2026.** Written and committed before:
+**Status (12 December 2026): REGISTERED; dataset picked by the rule (Samusik_all; see The pick). Waiting on the
+author's yes to the download.** The design was written and committed (fbcfe7b) before:
 - any licence, label or file page of a candidate dataset was read for this test;
 - any file was fetched;
 - any script for it was written.
@@ -181,6 +182,37 @@ It is reported per method and budget as a mean over folds, and each fold's pairs
 - Expected: panels and certificates under an hour, the published packages 1-3 hours (SCMER is the slowest), and scoring
   about an hour.
 - The test sides hold about half the gated cells each.
+
+## The pick (12 December 2026, from metadata only; recorded before the author is asked about the download)
+
+**Samusik_all passes all six items, so the FlowRepository search is not needed.** Facts were read on 12 December from
+HTTP headers, the Bioconductor package pages, the HDCytoData repository and the source paper. No data file was opened.
+
+| Item | Finding | Where |
+|---|---|---|
+| 1 Public | ExperimentHub fetch/2246 redirects to Bioconductor's storage (mghp.osn.xsede.org) and serves the file with no login: `Samusik_all_SE.rda`, 192,164,364 bytes, ETag `6403bd4b17cfcfd4bb49d0f8376592d6` (the storage's MD5; Levine's ETag matched its MD5) | HTTP headers |
+| 2 Expert labels | The 24 reference populations were "independently hand-gated by 3 cytometry experts"; the consensus is the reference. The gaters are authors of the paper. HDCytoData's labels (`population_id`) come from the authors' gating annotation file; "unassigned" means not assigned by manual gating | Samusik et al. 2016 (Nat Methods 13:493; PMC4896314); HDCytoData `inst/scripts/make-data-Samusik.R` |
+| 3 Populations | 24 | both |
+| 4 Licence | HDCytoData 1.34.0 (Bioconductor 3.24): License "MIT + file LICENSE", copyright 2019 Lukas M. Weber and Charlotte Soneson; Bioconductor's copy of the file and GitHub's are identical | Bioconductor package page and licence file |
+| 5 Fresh | Not from the Levine study. No Samusik file or result in this repository, in the claude.ai bundles, or under ~/orthojump_data | search, 12 December |
+| 6 Protocol | 10 mice ("10 total replicate mice"), one sample each (`sample_id`); the .rda is read with the rdata parser, as Levine's was, so no R code runs | paper; HDCytoData script |
+
+**Caveat on item 4, for the author.**
+- The MIT licence is the repackagers' (Weber and Soneson), and its text speaks of "software and associated
+  documentation files".
+- The data's own authors state no licence. The paper's "Code and data availability" gives a Stanford URL and no terms.
+  The article is an author manuscript under Nature's terms for academic use.
+- The rule counts a licence stated on the distribution, so the dataset qualifies as registered. Whether that is enough
+  for a commercial claim is the author's call.
+
+**Other facts:**
+- The paper counts 38 antibodies against surface markers, while HDCytoData marks 39 channels (9-47) as "type". The
+  likely 39th is Foxp3, which is intracellular. The conversion lists the 39 names. If any is not an antibody marker,
+  the author is told before any accuracy is read.
+- Labelled cells: 514,386, per the HDCytoData script after it drops one malformed line of the annotation file. The
+  documents read give no total cell count; the conversion records it.
+- **Shape check for the fetch script:** 514,386 labelled cells in 24 populations, 39 type markers, 10 samples.
+- **Folds:** mice 01-05 against 06-10, by the sample number in `sample_id`.
 
 ## Amendments
 
