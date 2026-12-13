@@ -102,6 +102,13 @@ as a compute saving, contrast-only organizer, qubit readout by raw time-bin sele
     every budget (K1, K2, K4-K6 HELD); mRMR leads at 4 and 6 markers (K3 MIXED: -0.063, -0.009; frozen +0.043 at 8,
     +0.066 at 12). C4 held (>= 97.9%); no kill; hybrid a footnote; R9 held, R10 missed (SepSolve below random at 12).
     MiniMarS and RECOMBINE skipped (need R; the author's call). Outcome in benchmarks/cytometry/PREREG_2026-12-10_cytometry.md.
+    Next (2026-12-12, the author's reply; TOP PRIORITY): a second fresh cytometry test, since cytometry is now the lead
+    product claim and rests on one dataset. Registered as benchmarks/cytometry2/PREREG_2026-12-12_cytometry_second.md:
+    data by a rule fixed first (Samusik_all first), the Levine protocol and rivals, budgets 4/6/8/12; kill = frozen
+    below SepSolve on average across the budgets (then cytometry stops being a lead claim); near-duplicate count
+    recorded.
+    Lower priority, after it: module draft M1 on whole-brain MERFISH (benchmarks/module/PREREG_DRAFT_module.md, a draft).
+    Its cloud stand-in H50 was KILLED on 9-16-class data (Addendum 41), so expect little.
 
 15. Loss-map product feature (from H43; fix tested in H44: workflow works, gene choice ~ pair contrast): report per pair = inner-CV confusion (flags trouble) + loss-map explanation
     (missing sharp cut) + best single add/swap to fix it; test whether the suggested fix reduces held-out confusion
