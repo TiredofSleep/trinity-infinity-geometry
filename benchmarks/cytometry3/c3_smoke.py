@@ -2,10 +2,12 @@
   1. checks of the new pieces:
      - the A1 label rule (als_labels) on the real label tree of experiment 3's workspace (gates only): 30 populations,
        and a toy event per case: precedence MAIT > gd T > Tregs, doublets dropped, two leaves dropped, no leaf dropped;
+     - A3 on the same tree: 22 populations kept; the checked gates are exactly those on a kept or doublet leaf's path;
+       a toy event per case of the exclusion (a cell labelled with a dropped population gets no label, never another);
      - A1's fold deal (c3_lib.deal) on the 24 files read from the workspaces reproduces the lists fixed in A1;
      - the merged LP equals ProofPanel._lp on toys; the switch takes mRMR at <= 6 markers and frozen above;
   2. the whole chain on synthetic data shaped like the labelled ALS set: the 24 real files (experiment, donor,
-     diagnosis), 30 populations with on/off patterns over the 21 antibodies, raw values on the flow scale
+     diagnosis), A3's 22 populations with on/off patterns over the 21 antibodies, raw values on the flow scale
      (arcsinh(x / 150) recovers the pattern), small donor shifts and uneven population sizes. Writes
      DIR/als_labelled.npz, then runs c3_panels, c3_score and c3_summary on it.
 
@@ -76,8 +78,43 @@ def check_rule(wdir):
           "designed")
 
 
+def check_a3(wdir):
+    tree, leaves = A.label_tree(list(W.samples(os.path.join(wdir, "n3_Spectral.wsp"))[0][1]))
+    keep = A.kept(A.populations(leaves))
+    assert len(keep) == 22 and set(A.A3_DROPPED) < set(WANT) and not set(keep) & set(A.A3_DROPPED), keep
+    chk = set(A.checked(tree, leaves))
+    un = [q for q in tree if q not in chk]
+    for q in un:   # an unchecked gate leads only to dropped populations
+        below = [x for x in leaves if x[:len(q)] == q]
+        assert below and all(W.label_of(x) in A.A3_DROPPED for x in below), q
+    for x in leaves:   # a kept or doublet leaf has its whole path checked
+        if W.label_of(x) not in A.A3_DROPPED:
+            assert all(x[:i] in chk for i in range(1, len(x) + 1)), x
+    pick = {lab: [q for q in leaves if W.label_of(q) == lab] for lab in WANT}
+    cases = [  # (leaves the event is in, expected label after A1's rule and A3's exclusion)
+        ([pick["MAIT"][0], pick["CD8 Tem"][0]], ""),             # MAIT by precedence, then excluded: not CD8 Tem
+        ([pick["Tregs"][0], pick["gd T"][0]], "gd T"),           # gd T outranks Tregs, so the cell stays
+        ([pick["Tregs"][0]], ""),
+        ([pick["Other B"][0]], ""),
+        ([pick["CD4+,CCR6+ / Th17"][0]], ""),
+        ([pick["Tn"][0]], "Tn"),
+        ([pick["Ab Secreting"][0], pick["NK CD56 int"][0]], ""),  # in two populations: dropped by A1 already
+    ]
+    members = {q: np.zeros(len(cases), bool) for q in leaves}
+    for i, (qs, _) in enumerate(cases):
+        for q in qs:
+            members[q][i] = True
+    lab, _ = A.assign(members)
+    lab, ex = A.exclude(lab, members)
+    assert list(lab) == [c[1] for c in cases], list(lab)
+    assert ex == dict(excluded=4, excluded_in_kept_leaf=1), ex
+    print(f"A3: 22 populations kept; {len(chk)} of {len(tree)} gates checked; not checked: "
+          + "; ".join(q[-1].strip() for q in un) + "; exclusion as designed")
+
+
 def check_pieces(wdir):
     check_rule(wdir)
+    check_a3(wdir)
     files = file_table(wdir)
     f = K.deal(files)
     got = {k: sorted((files[i][0], files[i][1]) for i in range(len(f)) if f[i] == k) for k in (0, 1)}
@@ -101,7 +138,8 @@ def check_pieces(wdir):
 
 def make(path, files, seed=13):
     rng = np.random.default_rng(seed)
-    k, m = len(WANT), len(W.PANEL)
+    pops = A.kept(WANT)
+    k, m = len(pops), len(W.PANEL)
     on = rng.random((k, m)) < 0.25
     for j in range(k):
         on[j, j % m] = True
@@ -119,7 +157,7 @@ def make(path, files, seed=13):
             fc += [i] * s
     X = np.vstack(X).astype(np.float32)
     np.savez(path, X=X, population=np.array(pop, dtype=np.int8), file_code=np.array(fc, dtype=np.int8),
-             populations=np.array(WANT), files=np.array([f"A{i} {f[1]} {f[2]}.fcs" for i, f in enumerate(files)]),
+             populations=np.array(pops), files=np.array([f"A{i} {f[1]} {f[2]}.fcs" for i, f in enumerate(files)]),
              experiment=np.array([f[0] for f in files], dtype=np.int8), donor=np.array([f[1] for f in files]),
              dx=np.array([f[2] for f in files]), channels=np.array(list(W.PANEL)),
              markers=np.array(list(W.PANEL.values())))

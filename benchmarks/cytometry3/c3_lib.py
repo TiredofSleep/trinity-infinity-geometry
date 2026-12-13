@@ -31,7 +31,7 @@ SEED = 20261213
 CAP_SEL, CAP_CLF, N_RANDOM = CL.CAP_SEL, CL.CAP_CLF, CL.N_RANDOM   # 500, 2000, 5
 LP_SECONDS = K2.LP_SECONDS                                  # 3600 per certificate LP
 SWITCH_AT = 6                                               # mRMR at <= 6 markers, frozen above
-EXPECT = dict(files=24, donors=23, markers=21, populations=30)
+EXPECT = dict(files=24, donors=23, markers=21, populations=22)   # 30 under A1; 8 dropped by A3
 # A1's folds (workspaces.log, committed 01ed5bb before any cell file was fetched): (experiment, donor) per file
 A1_FOLDS = {0: [(3, "6936"), (3, "6944"), (3, "3545"), (3, "4660"), (4, "7182"), (4, "7184"), (4, "2008"), (4, "3551"),
                 (5, "6936"), (5, "8710"), (5, "3417"), (5, "4595")],

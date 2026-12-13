@@ -2,7 +2,9 @@
 
 **Status (13 December 2026): REGISTERED (a6b2d98).** Steps 2 to 6 are done: `CERT_STORED.md`; the pick, the ALS
 spectral flow set (`CANDIDATES_2026-12-13.md`); the author's yes to amendment A1, with experiments 3 to 5; the
-scripts and smoke test (A2). **The download is next.** This design was written and committed before:
+scripts and smoke test (A2). The download is done (24 files verified). The first label run stopped at A1's count
+check, and the author chose amendment A3: a reader fix and 22 populations. **The labels are next.** This design
+was written and committed before:
 - any licence, label or file page of a candidate dataset was read for this test;
 - any file was fetched;
 - any script for it was written;
@@ -255,3 +257,44 @@ Step 6 of the order of work.
   - The whole chain ran on synthetic data shaped like the labelled set (29,689 cells). Its verdicts mean nothing.
 - **Compute.** The held-out sets hold about 2.5 million labelled cells per fold, so scoring should take four to six
   hours, not the one to two registered for a smaller set. Scoring is resumable per fold and budget.
+
+### A3 (13 December 2026, before any labels were made or used): the reader fix and 22 populations
+
+The first label run stopped at A1's count check (`label_als_run1.log`). The diagnosis is in `FLOWKIT_CLIPPING.md`.
+The author's reply: "Go with option 1." What changes:
+1. **The reader.** FlowKit's FlowJo biex sets every value above the top of its lookup table to the top, for cells and
+   gate vertices alike.
+   - `label_als.py` now continues it past the top as a logarithm, with the table's slope at the top, as tested
+     (`diag/biexfix.py`). The bottom of the table stays as FlowKit has it.
+   - Checked on the CD45+ gate: 187,560 cells against FlowJo's 187,751 (-0.10%; experiment 5, donor 3417), and
+     191,270 against 191,736 (-0.24%; experiment 4, donor 2238).
+2. **The check is unchanged:** within max(20 events, 1%) of FlowJo's stored count, in all 24 samples.
+   - It covers the 49 gates that the kept populations and the doublet rule rest on. Any miss among them still stops
+     the test.
+   - The other 12 lead only to dropped populations and are recorded, not checked: Tregs; MAIT and its parent gate
+     (CD3+, TCRgd-); the B-cell branch (CD19+ CD14- CD56-, B Cells, antibody-secreting, Other B); and the CCR6+
+     helper gate with its four subsets.
+3. **Eight populations are dropped:** Tregs, MAIT, both B-cell groups (antibody-secreting and other B), and the four
+   CCR6+ helper subsets.
+   - These are the populations with a gate on their path that missed the check in some sample, with the reader fixed.
+   - A1's rule still runs over all 30 populations. A cell whose label is a dropped population then gets no label, and
+     is excluded from selection, training and scoring.
+   - It is not merged into a parent gate, because that would change what the remaining classes mean. 22 populations
+     remain.
+4. **A side effect, to be reported.** Through A1's precedence, FlowKit's MAIT and Tregs gates still decide which cells
+   leave the kept classes.
+   - With the reader fixed, FlowKit's MAIT gate holds up to 31% more cells than FlowJo's in experiment 4 (donor 7182:
+     9,390 against 7,173). So up to about 2,200 cells per sample that FlowJo's gates would not call MAIT are excluded;
+     most would otherwise sit in kept T-cell classes.
+   - FlowKit's Tregs gate differs from FlowJo's by 1 to 4%, either way.
+   - The label run records these numbers, and the Outcome reports them.
+5. **Possibly an easier task.** Most of the dropped populations are among the panel's finest splits: Tregs, MAIT,
+   antibody-secreting B and the CCR6+ helper subsets (Other B is a broad lineage). So the 22 that remain may be an
+   easier task than the 30. That applies equally to every method, but the Outcome must say it.
+6. **The Outcome reports** the reader fix and its two CD45+ checks (-0.10%, -0.24%).
+7. **Scripts.** The smoke test passed again (`smoke_test.log`).
+   - `als_labels.py` gains the list of dropped populations, the exclusion and the check's scope.
+   - `label_als.py` applies the reader fix and A3.
+   - On experiment 3's real gate tree, the smoke test checks that 22 populations stay and that exactly the 49 gates
+     on a kept or doublet leaf's path are checked. Toy events confirm each case of the exclusion.
+8. **Everything else** as registered and in A1.

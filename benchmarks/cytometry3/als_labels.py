@@ -6,6 +6,10 @@ numpy only, so that the FlowKit environment (label_als.py) and the smoke test sh
   - the six leaves under TCRgd+ form one population, "gd T";
   - where splits cross, precedence goes to MAIT, then gd T, then Tregs;
   - cells in no leaf, or in two of the remaining populations, are dropped.
+Amendment A3 (after the count check, FLOWKIT_CLIPPING.md): eight populations are dropped. A1's rule still runs over all
+30 populations first; a cell whose label is a dropped population then gets no label, so that the 22 remaining classes
+mean what they meant under A1 (nothing is merged into a parent gate). The count check covers the gates on the paths of
+the kept populations and of the doublet leaves.
 Gate paths are tuples of gate names as FlowJo stores them (no "root"); label names come from workspaces.label_of.
 """
 import numpy as np
@@ -13,6 +17,8 @@ import numpy as np
 from workspaces import label_of
 
 PRECEDENCE = ("MAIT", "gd T", "Tregs")
+A3_DROPPED = ("Ab Secreting", "CD4+,CCR6+ / CCR4+,CXCR3+", "CD4+,CCR6+ / CCR4-, CXCR3-", "CD4+,CCR6+ / Th1*",
+              "CD4+,CCR6+ / Th17", "MAIT", "Other B", "Tregs")
 
 
 def label_tree(paths):
@@ -60,3 +66,31 @@ def assign(members, within=None):
     if within is not None:
         out["none_within"] = int((free & (cnt == 0) & within).sum())
     return lab, out
+
+
+def kept(pops):
+    """A3: the populations that stay, in the order given."""
+    return [p for p in pops if p not in A3_DROPPED]
+
+
+def checked(tree, leaves):
+    """A3: the gates the count check covers, every gate on the path of a doublet leaf or of a kept population's leaf
+    (the others lead only to dropped populations)."""
+    on = set()
+    for q in leaves:
+        if label_of(q) not in A3_DROPPED:
+            on.update(q[:i] for i in range(1, len(q) + 1))
+    return [q for q in tree if q in on]
+
+
+def exclude(lab, members):
+    """A3: cells whose A1 label is a dropped population get no label; they are not given another class. Returns the
+    labels and two counts: cells excluded, and how many of those were also in a kept population's leaf."""
+    gone = np.isin(lab.astype(str), A3_DROPPED)
+    out = lab.copy()
+    out[gone] = ""
+    in_kept = np.zeros(len(lab), bool)
+    for q, m in members.items():
+        if label_of(q) is not None and label_of(q) not in A3_DROPPED:
+            in_kept |= m
+    return out, dict(excluded=int(gone.sum()), excluded_in_kept_leaf=int((gone & in_kept).sum()))
