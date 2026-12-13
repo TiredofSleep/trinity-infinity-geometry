@@ -1,0 +1,26 @@
+2026-12-13 11:17: fetch_als: 24 files, 824.9 MB, record 16749283
+  A3 6944 ALS.fcs: 21971360 bytes, md5 4fe6f31c8ebc01be6e5132cf4c6658bc OK; 30 s
+  A4 7195 ALS.fcs: 26293280 bytes, md5 0604da2ff35cb7dfd3334b633bd49b1d OK; 25 s
+  A5 6807 HC.fcs: 46776800 bytes, md5 750a7059b83516bb087ce85bee09c59d OK; 20 s
+  A6 3553 HC.fcs: 40303520 bytes, md5 80a51c9a553fb6f817237ef43e80204e OK; 100 s
+  A7 3545 HC.fcs: 34743200 bytes, md5 82345d070554388b4110f3934cbb3874 OK; 43 s
+  A8 4660 HC.fcs: 49772000 bytes, md5 c7244594038fb23a90b3ebc7a44cfb44 OK; 112 s
+  A1 6941 ALS.fcs: 7584800 bytes, md5 0594f8b9d9e0f6ebf44a345a65d715e3 OK; 10 s
+  A2 6936 ALS.fcs: 9751520 bytes, md5 0baf47fada0cdb3eb690bb2048b043d5 OK; 11 s
+  A2 7184 ALS.fcs: 26719516 bytes, md5 fefcb3b9fb0b05c9693901ba7c8c4f55 OK; 36 s
+  A3 7183 ALS.fcs: 27164956 bytes, md5 015f5ef44d2bd629a23d79242d48aace OK; 37 s
+  A4 7207 ALS.fcs: 50324956 bytes, md5 1dc3cbc681cffe94d35aeb1a60d40c48 OK; 98 s
+  A5 2238 HC.fcs: 30837916 bytes, md5 c273eb3304e43fbf46171126afaae0f7 OK; 30 s
+  A6 4191 HC.fcs: 34662556 bytes, md5 48b1a9b321c98a2a433815171b8d860e OK; 33 s
+  A7 2008 HC.fcs: 48653596 bytes, md5 6315b26e0dd85474ae4c89cd944d7f4e OK; 43 s
+  A8 3551 HC.fcs: 21730396 bytes, md5 ceb46ad1711d3ae8639bfffa909e0248 OK; 16 s
+  A1 7182 ALS.fcs: 64707676 bytes, md5 703b8b251b34f355df0a9834073babec OK; 48 s
+  A3 8830 ALS.fcs: 21852316 bytes, md5 2b2d88bb02ff528f465d0f7351dbf7d8 OK; 35 s
+  A4 8710 ALS.fcs: 45641116 bytes, md5 ac3fad1f6c976ef87507377a6b2e4781 OK; 65 s
+  A5 6934 HC.fcs: 31241116 bytes, md5 aed9c83740ac7929ba560b39617b22d0 OK; 29 s
+  A6 4595 HC.fcs: 34355356 bytes, md5 cd5c09e42ec8a0ca17f416d01c790698 OK; 40 s
+  A7 3740 HC.fcs: 45803356 bytes, md5 812fb39bd93a3e6110a1734f430fde6e OK; 48 s
+  A8 3417 HC.fcs: 32595676 bytes, md5 3f1844bac283fe8202a3382451ca62f8 OK; 47 s
+  A1 6936 ALS.fcs: 46125916 bytes, md5 a7fd27c3f1180ebc079464c3f90f1e9d OK; 43 s
+  A2 7181 ALS.fcs: 25306396 bytes, md5 1f17b24f4a84860f7dff61f10e0bb23a OK; 22 s
+done: 24 of 24 files verified
