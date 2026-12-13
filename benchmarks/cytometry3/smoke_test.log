@@ -1,0 +1,90 @@
+rule: 61 gates, 39 leaves -> the 30 populations of A1; precedence, doublets, two leaves, no leaf as designed
+folds: the deal of 24 files reproduces A1's lists (12 + 12 files, 11 + 12 donors)
+pieces: merged LP = ProofPanel._lp on toys; the switch is mRMR at 4 and 6, frozen at 8 and 12
+synthetic als_labelled.npz: (29689, 21)
+2026-12-13 11:04: c3_panels (orthojump 0.3.4)
+als_spectral: 29689 labelled cells in 30 populations, 21 antibodies, 24 files, 23 donors
+  als_spectral|0 4 markers: certificates (proven share of the best, rounded down) frozen 95.4%, hybrid 95.4%, markers 83.0%, mrmr 93.3%, sepsolve 84.4%, random 87.4%; LP 6 s; SepSolve 29 s (c = 0.825); 36 s
+  als_spectral|0 6 markers: certificates (proven share of the best, rounded down) frozen 97.0%, hybrid 96.4%, markers 89.0%, mrmr 95.6%, sepsolve 86.2%, random 91.4%; LP 2 s; SepSolve 33 s (c = 0.600); 37 s
+  als_spectral|0 8 markers: certificates (proven share of the best, rounded down) frozen 99.2%, hybrid 98.3%, markers 94.7%, mrmr 97.6%, sepsolve 92.8%, random 96.0%; LP 1 s; SepSolve 29 s (c = 0.825); 31 s
+  als_spectral|0 12 markers: certificates (proven share of the best, rounded down) frozen 99.8%, hybrid 99.6%, markers 99.0%, mrmr 99.7%, sepsolve 99.2%, random 99.3%; LP 0 s; SepSolve 20 s (c = 0.700); 22 s
+als_spectral|0: train donors ['2008', '3417', '3545', '3551', '4595', '4660', '6936', '6944', '7182', '7184', '8710'] (14855 cells), test donors ['2238', '3553', '3740', '4191', '6807', '6934', '6941', '7181', '7183', '7195', '7207', '8830'] (14834); 30 populations kept; 12345 selection cells; 358005 items -> 8504 patterns; 126 s
+  als_spectral|1 4 markers: certificates (proven share of the best, rounded down) frozen 95.3%, hybrid 95.3%, markers 80.4%, mrmr 93.4%, sepsolve 75.1%, random 87.4%; LP 6 s; SepSolve 26 s (c = 0.575); 33 s
+  als_spectral|1 6 markers: certificates (proven share of the best, rounded down) frozen 97.0%, hybrid 96.5%, markers 88.2%, mrmr 95.4%, sepsolve 91.0%, random 91.5%; LP 2 s; SepSolve 31 s (c = 0.750); 34 s
+  als_spectral|1 8 markers: certificates (proven share of the best, rounded down) frozen 99.2%, hybrid 98.3%, markers 94.0%, mrmr 97.7%, sepsolve 96.6%, random 96.0%; LP 1 s; SepSolve 33 s (c = 0.825); 35 s
+  als_spectral|1 12 markers: certificates (proven share of the best, rounded down) frozen 99.8%, hybrid 99.7%, markers 99.1%, mrmr 99.7%, sepsolve 99.3%, random 99.3%; LP 0 s; SepSolve 21 s (c = 0.550); 23 s
+als_spectral|1: train donors ['2238', '3553', '3740', '4191', '6807', '6934', '6941', '7181', '7183', '7195', '7207', '8830'] (14834 cells), test donors ['2008', '3417', '3545', '3551', '4595', '4660', '6936', '6944', '7182', '7184', '8710'] (14855); 30 populations kept; 12392 selection cells; 359368 items -> 8381 patterns; 125 s
+c3_panels.py: exit 0
+2026-12-13 11:08: c3_score
+als_spectral: 29689 labelled cells in 30 populations, 21 antibodies, 24 files, 23 donors
+  als_spectral|0 4 markers, LR: frozen 0.402, hybrid 0.402, markers 0.318, mrmr 0.407, random 0.327, sepsolve 0.317; 60 s; peak 1.1 GB
+  als_spectral|0 6 markers, LR: frozen 0.803, hybrid 0.770, markers 0.510, mrmr 0.727, random 0.586, sepsolve 0.473; 52 s; peak 1.1 GB
+  als_spectral|0 8 markers, LR: frozen 0.966, hybrid 0.954, markers 0.760, mrmr 0.876, random 0.834, sepsolve 0.721; 48 s; peak 1.1 GB
+  als_spectral|0 12 markers, LR: frozen 0.993, hybrid 0.989, markers 0.921, mrmr 0.991, random 0.965, sepsolve 0.922; 59 s; peak 1.1 GB
+als_spectral|0: 14855 training cells, 14834 test cells; 219 s
+  als_spectral|1 4 markers, LR: frozen 0.406, hybrid 0.406, markers 0.311, mrmr 0.402, random 0.329, sepsolve 0.304; 58 s; peak 1.1 GB
+  als_spectral|1 6 markers, LR: frozen 0.803, hybrid 0.770, markers 0.493, mrmr 0.720, random 0.586, sepsolve 0.600; 52 s; peak 1.1 GB
+  als_spectral|1 8 markers, LR: frozen 0.967, hybrid 0.957, markers 0.689, mrmr 0.874, random 0.831, sepsolve 0.792; 47 s; peak 1.1 GB
+  als_spectral|1 12 markers, LR: frozen 0.995, hybrid 0.991, markers 0.974, mrmr 0.993, random 0.964, sepsolve 0.951; 58 s; peak 1.1 GB
+als_spectral|1: 14834 training cells, 14855 test cells; 215 s
+c3_score.py: exit 0
+als_spectral: folds als_spectral|0: train ['2008', '3417', '3545', '3551', '4595', '4660', '6936', '6944', '7182', '7184', '8710'] -> test ['2238', '3553', '3740', '4191', '6807', '6934', '6941', '7181', '7183', '7195', '7207', '8830']; als_spectral|1: train ['2238', '3553', '3740', '4191', '6807', '6934', '6941', '7181', '7183', '7195', '7207', '8830'] -> test ['2008', '3417', '3545', '3551', '4595', '4660', '6936', '6944', '7182', '7184', '8710']
+cells: als_spectral|0 14855 training, 14834 test; als_spectral|1 14834 training, 14855 test
+
+LR balanced accuracy, mean over folds [per fold]; the switch takes mRMR's panel at <= 6 markers, frozen's above
+arm                                   4                       6                       8                      12
+switch              0.405 [0.407 0.402]     0.724 [0.727 0.720]     0.966 [0.966 0.967]     0.994 [0.993 0.995]
+frozen              0.404 [0.402 0.406]     0.803 [0.803 0.803]     0.966 [0.966 0.967]     0.994 [0.993 0.995]
+mrmr                0.405 [0.407 0.402]     0.724 [0.727 0.720]     0.875 [0.876 0.874]     0.992 [0.991 0.993]
+sepsolve            0.310 [0.317 0.304]     0.536 [0.473 0.600]     0.757 [0.721 0.792]     0.937 [0.922 0.951]
+hybrid              0.404 [0.402 0.406]     0.770 [0.770 0.770]     0.955 [0.954 0.957]     0.990 [0.989 0.991]
+markers             0.315 [0.318 0.311]     0.502 [0.510 0.493]     0.725 [0.760 0.689]     0.948 [0.921 0.974]
+random              0.328 [0.327 0.329]     0.586 [0.586 0.586]     0.832 [0.834 0.831]     0.964 [0.965 0.964]
+hybrid_switch       0.404 [0.402 0.406]     0.770 [0.770 0.770]     0.966 [0.966 0.967]     0.994 [0.993 0.995]
+
+The crossover: frozen - mRMR (LR), fold mean [per fold], beside the two earlier datasets
+  ALS (this test): 4: -0.0007 [-0.006 +0.004]; 6: +0.0796 [+0.076 +0.083]; 8: +0.0917 [+0.090 +0.093]; 12: +0.0019 [+0.002 +0.002]
+  Levine_32dim: 4: -0.063; 6: -0.009; 8: +0.043; 12: +0.066
+  Samusik_all: 4: -0.035; 6: -0.040; 8: +0.010; 12: +0.030
+
+KILL: the switch must beat both frozen and mRMR on average over 4, 6, 8 and 12 markers (LR, fold means)
+  D_F = mean(switch - frozen) = -0.0197   per budget: 4: +0.0007 [+0.006 -0.004]; 6: -0.0796 [-0.076 -0.083]; 8: +0.0000 [+0.000 +0.000]; 12: +0.0000 [+0.000 +0.000]
+  D_M = mean(switch - mRMR)   = +0.0234   per budget: 4: +0.0000 [+0.000 +0.000]; 6: +0.0000 [+0.000 +0.000]; 8: +0.0917 [+0.090 +0.093]; 12: +0.0019 [+0.002 +0.002]
+  -> KILLED (D_F <= 0)
+  R18 (mine) the switch survives: MISSED
+
+Recorded: switch - SepSolve with the Levine rule (LR, fold mean [per fold])
+  HELD; mean +0.1372; 4: +0.0944 [+0.091 +0.098]; 6: +0.1873 [+0.254 +0.120]; 8: +0.2099 [+0.245 +0.175]; 12: +0.0572 [+0.071 +0.044]
+
+Recorded: RF and kNN (fold means)
+  rf: D_F -0.0182, D_M +0.0239; frozen - mRMR 4: -0.007, 6: +0.079, 8: +0.093, 12: +0.002; switch - SepSolve 4: +0.093, 6: +0.187, 8: +0.208, 12: +0.055
+  knn: D_F -0.0182, D_M +0.0229; frozen - mRMR 4: -0.002, 6: +0.075, 8: +0.090, 12: +0.001; switch - SepSolve 4: +0.092, 6: +0.191, 8: +0.210, 12: +0.058
+
+Recorded: certificate of every arm (proven share of the best possible coverage at that size, rounded down), mean over folds [per fold]; * = the switch's chosen panel
+arm                                 4                     6                     8                    12
+frozen              95.4% [95.4 95.3]     97.0% [97.0 97.0]    *99.2% [99.2 99.2]    *99.8% [99.8 99.8]
+mrmr               *93.4% [93.3 93.4]    *95.5% [95.6 95.4]     97.7% [97.6 97.7]     99.7% [99.7 99.7]
+sepsolve            79.7% [84.4 75.1]     88.6% [86.2 91.0]     94.7% [92.8 96.6]     99.2% [99.2 99.3]
+hybrid              95.4% [95.4 95.3]     96.5% [96.4 96.5]     98.3% [98.3 98.3]     99.6% [99.6 99.7]
+markers             81.7% [83.0 80.4]     88.6% [89.0 88.2]     94.3% [94.7 94.0]     99.0% [99.0 99.1]
+random              87.4% [87.4 87.4]     91.5% [91.4 91.5]     96.0% [96.0 96.0]     99.3% [99.3 99.3]
+  the switch's chosen panel: 4: 93.4%; 6: 95.5%; 8: 99.2%; 12: 99.8%
+
+Recorded: hybrid and the hybrid switch (hybrid at <= 6 markers, frozen above), LR, fold mean [per fold]
+  hybrid - frozen: 4: -0.0001 [-0.000 -0.000]; 6: -0.0331 [-0.033 -0.033]; 8: -0.0111 [-0.012 -0.010]; 12: -0.0037 [-0.004 -0.004]
+  hybrid switch: mean - frozen -0.0083, mean - mRMR +0.0348
+
+Recorded: near-duplicate count per panel (pairs at r >= 0.8 or with the same target), mean over folds
+  frozen     4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  mrmr       4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  sepsolve   4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  hybrid     4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  markers    4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  random     4: 0.0  6: 0.0  8: 0.0  12: 0.0
+
+Recorded: SepSolve panels of the wrong size (completed by the markers order or cut): none
+
+Verdicts: {"KILL": "KILLED", "R18": "MISSED", "switch_vs_sepsolve": "HELD"}
+c3_summary.py: exit 0
+chain: verdicts computed on synthetic data ({'KILL': 'KILLED', 'R18': 'MISSED', 'switch_vs_sepsolve': 'HELD'}); these mean nothing
+exit 0

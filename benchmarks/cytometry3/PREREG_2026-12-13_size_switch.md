@@ -1,8 +1,8 @@
 # Preregistration (13 December 2026): a size switch for cytometry panels, on a third fresh dataset
 
-**Status (13 December 2026): REGISTERED (a6b2d98).** Steps 2 to 4 are done: `CERT_STORED.md`, and the pick, the ALS
-spectral flow set (`CANDIDATES_2026-12-13.md`). **Amendment A1 (below) is approved, with experiments 3 to 5.** This
-design was written and committed before:
+**Status (13 December 2026): REGISTERED (a6b2d98).** Steps 2 to 6 are done: `CERT_STORED.md`; the pick, the ALS
+spectral flow set (`CANDIDATES_2026-12-13.md`); the author's yes to amendment A1, with experiments 3 to 5; the
+scripts and smoke test (A2). **The download is next.** This design was written and committed before:
 - any licence, label or file page of a candidate dataset was read for this test;
 - any file was fetched;
 - any script for it was written;
@@ -228,3 +228,30 @@ changes a registered one, for this dataset only. It is written from the workspac
      - Fold 0: 20 files, 20 donors (9 ALS, 11 controls).
      - Fold 1: 19 files, 18 donors (9 ALS, 9 controls).
 7. **Everything else** as registered.
+
+### A2 (13 December 2026, before the download): scripts and smoke test
+
+Step 6 of the order of work.
+- **Scripts.**
+  - `fetch_als.py`: the 24 FCS files of experiments 3 to 5, each kept only if its size and MD5 match the record
+    (`als_zenodo_files.json`).
+  - `label_als.py`: runs in FlowKit's own environment (`flowkit_env.txt`).
+    - It applies each sample's gates and runs A1's count check.
+    - It gives one label per cell by A1's rule (`als_labels.py`) and keeps the compensated values of the 21 antibodies.
+    - If FlowKit cannot apply a workspace, or any gate misses the check, it writes no labels and stops.
+  - `c3_lib.py`, `c3_panels.py`, `c3_score.py`, `c3_summary.py`: the registered protocol, reusing the Levine and
+    Samusik code unchanged (`cyto_lib`, `c2_lib`).
+- **Two clarifications** (neither changes a registered rule):
+  1. A SepSolve panel of the wrong size is completed by the markers order or cut (`cyto_lib.fill`), and that is
+     recorded, as for the published packages in the second test.
+  2. On top of A1's count check, each gate's membership array must sum to FlowKit's own count for that gate.
+- **Environment.** FlowKit 1.3.2 needs flowio 1.4.0, which PyPI ships only as source (19.6 KB, pure Python, BSD
+  3-Clause, by FlowKit's author). It was built from source; every other package was installed as a wheel.
+- **Smoke test** (`c3_smoke.py`; its output is `smoke_test.log`): passed.
+  - On experiment 3's real gate tree, the label rule gives A1's 30 populations. Toy events confirm each case:
+    precedence, doublets, two leaves, no leaf.
+  - The fold deal on the 24 files reproduces A1's lists, and the merged LP equals the package's LP. The switch takes
+    mRMR at 4 and 6 markers and frozen at 8 and 12.
+  - The whole chain ran on synthetic data shaped like the labelled set (29,689 cells). Its verdicts mean nothing.
+- **Compute.** The held-out sets hold about 2.5 million labelled cells per fold, so scoring should take four to six
+  hours, not the one to two registered for a smaller set. Scoring is resumable per fold and budget.
