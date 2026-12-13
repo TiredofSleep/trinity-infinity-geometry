@@ -1,7 +1,7 @@
 # Preregistration (13 December 2026): a size switch for cytometry panels, on a third fresh dataset
 
 **Status (13 December 2026): REGISTERED (a6b2d98).** Steps 2 to 4 are done: `CERT_STORED.md`, and the pick, the ALS
-spectral flow set (`CANDIDATES_2026-12-13.md`). **Amendment A1 (below) is proposed and awaits the author's yes.** This
+spectral flow set (`CANDIDATES_2026-12-13.md`). **Amendment A1 (below) is approved, with experiments 3 to 5.** This
 design was written and committed before:
 - any licence, label or file page of a candidate dataset was read for this test;
 - any file was fetched;
@@ -166,7 +166,14 @@ are not in this test, so a run should take one to two hours.
 
 ## Amendments
 
-### A1 (13 December 2026, proposed; before any cell file was downloaded): running the protocol on the ALS set
+### A1 (13 December 2026, approved the same day, before any cell file was downloaded): the protocol on the ALS set
+
+**The author's yes (13 December 2026, before any cell file was fetched):** "yes to all four, experiments 3–5 only".
+That covers:
+- this amendment as written;
+- experiments 3 to 5 only (item 1): 24 files, 23 donors, 824.9 MB;
+- installing FlowKit from PyPI in an environment of its own;
+- downloading those 24 FCS files from Zenodo.
 
 The pick, Zenodo 16749283, holds the experts' gates rather than per-cell labels. Its donor ids also run roughly by
 diagnosis. The registered protocol does not say how gates become labels, so this amendment fills that gap. Its fold rule
