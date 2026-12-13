@@ -111,3 +111,9 @@ the malaria set passes (it would rank first on individuals, 44 against 38).
    - **Folds:** the registered "halves in sorted order of sample id" would put mostly ALS patients on one side and
      controls on the other, and would split the five experiments unevenly. Proposed instead: folds balanced by
      diagnosis and experiment, fixed from the file names before any cell is read.
+
+## The author's rulings (13 December 2026, before any workspace was read)
+
+- **Imaging mass cytometry does not count** as mass cytometry for this test. The IMMUcan extended-gating set is out.
+- **The gate files may be downloaded:** the five ALS workspaces and the three malaria workspaces, which hold no cell
+  measurements. They are read to count the end-point gates and the antibodies, and to settle the pick.
