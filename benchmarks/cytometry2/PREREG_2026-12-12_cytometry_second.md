@@ -1,7 +1,7 @@
 # Preregistration (12 December 2026): a second fresh cytometry test
 
 **Status (12 December 2026): REGISTERED; dataset picked by the rule (Samusik_all; see The pick); A1 adds an mRMR
-kill; the author approved the download.** The design was written and committed (fbcfe7b) before:
+kill; the author approved the download; A2 records the scripts and their smoke test, committed before the download.** The design was written and committed (fbcfe7b) before:
 - any licence, label or file page of a candidate dataset was read for this test;
 - any file was fetched;
 - any script for it was written.
@@ -232,3 +232,34 @@ HTTP headers, the Bioconductor package pages, the HDCytoData repository and the 
   counsel.
 - **When it was made.** Before any file of Samusik_all was fetched, before any script for this test was written, and
   before any accuracy. In the same reply the author approved the download of `Samusik_all_SE.rda` into its own folder.
+
+**A2 (12 December 2026, before any cell of Samusik_all was read): the scripts, and two clarifications.**
+- **Scripts in this folder.**
+  - `fetch_samusik.py`, `c2_lib.py`, `c2_panels.py`, `c2_outside.py`, `c2_score.py`, `c2_summary.py`, `c2_smoke.py`.
+  - They import the Levine test's code unchanged: `cyto_lib` (fold_data, draw, mrmr, sepsolve, fill, classifier,
+    score), `cyto_outside` (the three published methods, with A2-A4), and `fetch_levine` (the reader of R's
+    serialization).
+  - New code: the loader, the folds, the merged LP and the near-duplicate count.
+- **Clarification 1: panels of the wrong length.** The Levine code (`cyto_lib.fill`) completes a short panel by the
+  markers order. It cuts a long one to its first n markers in the method's own order.
+  - The registration's "completed or cut by the markers order" copied the Levine registration's wording. The code is
+    what runs, as it did on Levine.
+  - No method can return a long panel here: PhenotypeCover and the Hopkins round-robin return at most n, and SCMER
+    cuts itself.
+- **Clarification 2: one seed, 20261212.** It is used for the selection subsample, the classifiers' training draw and
+  the random panels, as Levine used one seed for all three.
+- **The certificate's copy is checked.** The merged LP equals `ProofPanel._lp` on the smoke test's toys (3 toys x 4
+  sizes).
+- **The summary also lists every published-method panel that came back short or failed** (recorded only; it decides
+  nothing).
+- **Smoke test** (`c2_smoke.py`, 12 December 2026, on synthetic data shaped like Samusik_all: 24 populations, 39 type
+  and 12 other channels, 10 mice, ungated cells): passed. Every step exited 0, and every kill, K line, C4, R16, R17 and
+  recorded table printed.
+  - **The first run stopped on a check of mine.** The same-target rule kept a metal tag such as "(Nd142)Di", so a
+    marker and its tagged name did not match. Fixed: a name is cut at its first bracket.
+  - **A display fix.** The panels log printed a proven bound of 94.997% as "proven >= 95.0%", while C4 correctly read
+    it as below 95%. A lower bound is now rounded down, in the log and in the summary.
+  - **SCMER returned no markers on fold 0 of the synthetic data at every budget.** Those panels were the markers order,
+    by the rule above. On Levine it came back short twice (5 of 6, 10 of 12) and never empty.
+  - **Timing.** SCMER took 7-8 minutes per budget on 5,800 selection cells; the published-method step took 61 minutes.
+    Samusik's selection subsample will be about twice as large.

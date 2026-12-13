@@ -1,0 +1,223 @@
+Smoke test of the second cytometry test's scripts (c2_smoke.py), 12 December 2026, on synthetic data shaped like
+Samusik_all. No file of Samusik_all had been fetched.
+
+Run 1 stopped in check_pieces with: AssertionError: {'count': 0, 'pairs': []}
+  (the same-target rule kept the metal tag of 'CD19(Nd142)Di'; fixed: a name is cut at its first bracket)
+
+Run 2 (below): every step exit 0. Afterwards two display changes were made and checked: proven bounds are rounded
+down (the panels log of run 2 printed 94.997% as 95.0%; a rerun of c2_panels printed 94.9% and gave identical
+panels), and the summary lists short or failed published-method panels (rerun on run 2's results; shown at the end).
+
+================ run 2: c2_smoke.py output ================
+2026-12-12 20:40: c2_panels (orthojump 0.3.4)
+samusik_all: 13173 cells, 11673 gated in 24 populations, 39 type markers, 10 mice
+  samusik_all|0 4 markers: frozen proven >= 95.1% of optimal (LP 12 s); 23 s (SepSolve 11 s, c = 1.000)
+  samusik_all|0 6 markers: frozen proven >= 96.9% of optimal (LP 4 s); 11 s (SepSolve 6 s, c = 1.000)
+  samusik_all|0 8 markers: frozen proven >= 98.9% of optimal (LP 1 s); 8 s (SepSolve 6 s, c = 0.900)
+  samusik_all|0 12 markers: frozen proven >= 100.0% of optimal (LP 0 s); 6 s (SepSolve 5 s, c = 0.475)
+samusik_all|0: train mice ['BM2_cct_normalized_01_non-Neutrophils', 'BM2_cct_normalized_02_non-Neutrophils', 'BM2_cct_normalized_03_non-Neutrophils', 'BM2_cct_normalized_04_non-Neutrophils', 'BM2_cct_normalized_05_non-Neutrophils'] (5800 cells), test mice ['BM2_cct_normalized_06_non-Neutrophils', 'BM2_cct_normalized_07_non-Neutrophils', 'BM2_cct_normalized_08_non-Neutrophils', 'BM2_cct_normalized_09_non-Neutrophils', 'BM2_cct_normalized_10_non-Neutrophils'] (5873); 24 populations kept; 5800 selection cells; 133400 items -> 10421 patterns; 48 s
+  samusik_all|1 4 markers: frozen proven >= 95.0% of optimal (LP 11 s); 18 s (SepSolve 6 s, c = 1.000)
+  samusik_all|1 6 markers: frozen proven >= 96.8% of optimal (LP 4 s); 12 s (SepSolve 8 s, c = 0.875)
+  samusik_all|1 8 markers: frozen proven >= 98.8% of optimal (LP 1 s); 10 s (SepSolve 8 s, c = 0.875)
+  samusik_all|1 12 markers: frozen proven >= 99.9% of optimal (LP 0 s); 8 s (SepSolve 7 s, c = 0.875)
+samusik_all|1: train mice ['BM2_cct_normalized_06_non-Neutrophils', 'BM2_cct_normalized_07_non-Neutrophils', 'BM2_cct_normalized_08_non-Neutrophils', 'BM2_cct_normalized_09_non-Neutrophils', 'BM2_cct_normalized_10_non-Neutrophils'] (5873 cells), test mice ['BM2_cct_normalized_01_non-Neutrophils', 'BM2_cct_normalized_02_non-Neutrophils', 'BM2_cct_normalized_03_non-Neutrophils', 'BM2_cct_normalized_04_non-Neutrophils', 'BM2_cct_normalized_05_non-Neutrophils'] (5800); 24 populations kept; 5873 selection cells; 135079 items -> 10228 patterns; 49 s
+pieces: merged LP = ProofPanel._lp on 3 toys x 4 sizes; near-duplicates and folds as designed
+synthetic samusik_all.npz: (13173, 51)
+c2_panels.py: exit 0
+2026-12-12 20:42: c2_outside; installed: {'phenotype_cover': True, 'hopkins_cellcover': True, 'scmer': True}
+samusik_all: 13173 cells, 11673 gated in 24 populations, 39 type markers, 10 mice
+INFO: Selected 14 multisets.
+INFO: Selected 4 multisets.
+  samusik_all|0 phenotype_cover 4 markers: 2 s
+INFO: Selected 14 multisets.
+INFO: Selected 6 multisets.
+  samusik_all|0 phenotype_cover 6 markers: 0 s
+INFO: Selected 14 multisets.
+INFO: Selected 8 multisets.
+  samusik_all|0 phenotype_cover 8 markers: 0 s
+INFO: Selected 14 multisets.
+INFO: Selected 12 multisets.
+  samusik_all|0 phenotype_cover 12 markers: 0 s
+Restricted license - for non-production use only - expires 2028-11-29
+Set parameter Threads to value 2
+  samusik_all|0 hopkins_cellcover 4 markers: 5 s
+  samusik_all|0 hopkins_cellcover 6 markers: 4 s
+  samusik_all|0 hopkins_cellcover 8 markers: 5 s
+  samusik_all|0 hopkins_cellcover 12 markers: 4 s
+  samusik_all|0 scmer 4 markers: 428 s (returned 0, completed by markers)
+  samusik_all|0 scmer 6 markers: 416 s (returned 0, completed by markers)
+  samusik_all|0 scmer 8 markers: 458 s (returned 0, completed by markers)
+  samusik_all|0 scmer 12 markers: 419 s (returned 0, completed by markers)
+INFO: Selected 14 multisets.
+INFO: Selected 4 multisets.
+  samusik_all|1 phenotype_cover 4 markers: 0 s
+INFO: Selected 14 multisets.
+INFO: Selected 6 multisets.
+  samusik_all|1 phenotype_cover 6 markers: 0 s
+INFO: Selected 14 multisets.
+INFO: Selected 8 multisets.
+  samusik_all|1 phenotype_cover 8 markers: 0 s
+INFO: Selected 14 multisets.
+INFO: Selected 12 multisets.
+  samusik_all|1 phenotype_cover 12 markers: 0 s
+  samusik_all|1 hopkins_cellcover 4 markers: 5 s
+  samusik_all|1 hopkins_cellcover 6 markers: 5 s
+  samusik_all|1 hopkins_cellcover 8 markers: 5 s
+  samusik_all|1 hopkins_cellcover 12 markers: 6 s
+  samusik_all|1 scmer 4 markers: 459 s
+  samusik_all|1 scmer 6 markers: 493 s
+  samusik_all|1 scmer 8 markers: 503 s
+  samusik_all|1 scmer 12 markers: 486 s
+c2_outside.py: exit 0
+2026-12-12 21:43: c2_score
+samusik_all: 13173 cells, 11673 gated in 24 populations, 39 type markers, 10 mice
+  samusik_all|0 4 markers, LR: frozen 0.456, hopkins_cellcover 0.269, hybrid 0.455, markers 0.242, mrmr 0.394, phenotype_cover 0.375, random 0.307, scmer 0.242, sepsolve 0.251
+  samusik_all|0 6 markers, LR: frozen 0.759, hopkins_cellcover 0.449, hybrid 0.798, markers 0.458, mrmr 0.720, phenotype_cover 0.703, random 0.564, scmer 0.458, sepsolve 0.535
+  samusik_all|0 8 markers, LR: frozen 0.931, hopkins_cellcover 0.611, hybrid 0.911, markers 0.654, mrmr 0.917, phenotype_cover 0.861, random 0.676, scmer 0.654, sepsolve 0.642
+  samusik_all|0 12 markers, LR: frozen 0.983, hopkins_cellcover 0.860, hybrid 0.959, markers 0.877, mrmr 0.965, phenotype_cover 0.968, random 0.867, scmer 0.877, sepsolve 0.743
+samusik_all|0: 5800 training cells, 5873 test cells; 95 s; peak 0.6 GB
+  samusik_all|1 4 markers, LR: frozen 0.460, hopkins_cellcover 0.283, hybrid 0.460, markers 0.255, mrmr 0.394, phenotype_cover 0.428, random 0.307, scmer 0.431, sepsolve 0.311
+  samusik_all|1 6 markers, LR: frozen 0.768, hopkins_cellcover 0.434, hybrid 0.793, markers 0.405, mrmr 0.619, phenotype_cover 0.691, random 0.553, scmer 0.672, sepsolve 0.412
+  samusik_all|1 8 markers, LR: frozen 0.911, hopkins_cellcover 0.614, hybrid 0.871, markers 0.579, mrmr 0.827, phenotype_cover 0.868, random 0.668, scmer 0.831, sepsolve 0.648
+  samusik_all|1 12 markers, LR: frozen 0.970, hopkins_cellcover 0.826, hybrid 0.923, markers 0.833, mrmr 0.962, phenotype_cover 0.947, random 0.837, scmer 0.954, sepsolve 0.852
+samusik_all|1: 5873 training cells, 5800 test cells; 93 s; peak 0.6 GB
+c2_score.py: exit 0
+samusik_all: folds ['samusik_all|0', 'samusik_all|1'] (train mice -> test mice: ['BM2_cct_normalized_01_non-Neutrophils', 'BM2_cct_normalized_02_non-Neutrophils', 'BM2_cct_normalized_03_non-Neutrophils', 'BM2_cct_normalized_04_non-Neutrophils', 'BM2_cct_normalized_05_non-Neutrophils'] -> ['BM2_cct_normalized_06_non-Neutrophils', 'BM2_cct_normalized_07_non-Neutrophils', 'BM2_cct_normalized_08_non-Neutrophils', 'BM2_cct_normalized_09_non-Neutrophils', 'BM2_cct_normalized_10_non-Neutrophils']; ['BM2_cct_normalized_06_non-Neutrophils', 'BM2_cct_normalized_07_non-Neutrophils', 'BM2_cct_normalized_08_non-Neutrophils', 'BM2_cct_normalized_09_non-Neutrophils', 'BM2_cct_normalized_10_non-Neutrophils'] -> ['BM2_cct_normalized_01_non-Neutrophils', 'BM2_cct_normalized_02_non-Neutrophils', 'BM2_cct_normalized_03_non-Neutrophils', 'BM2_cct_normalized_04_non-Neutrophils', 'BM2_cct_normalized_05_non-Neutrophils'])
+
+LR balanced accuracy, mean over folds (per fold in brackets)
+method                                   4                     6                     8                    12
+frozen                 0.458 [0.456 0.460]   0.764 [0.759 0.768]   0.921 [0.931 0.911]   0.976 [0.983 0.970]
+hybrid                 0.457 [0.455 0.460]   0.796 [0.798 0.793]   0.891 [0.911 0.871]   0.941 [0.959 0.923]
+markers                0.248 [0.242 0.255]   0.432 [0.458 0.405]   0.617 [0.654 0.579]   0.855 [0.877 0.833]
+sepsolve               0.281 [0.251 0.311]   0.474 [0.535 0.412]   0.645 [0.642 0.648]   0.798 [0.743 0.852]
+mrmr                   0.394 [0.394 0.394]   0.669 [0.720 0.619]   0.872 [0.917 0.827]   0.964 [0.965 0.962]
+phenotype_cover        0.401 [0.375 0.428]   0.697 [0.703 0.691]   0.864 [0.861 0.868]   0.958 [0.968 0.947]
+hopkins_cellcover      0.276 [0.269 0.283]   0.442 [0.449 0.434]   0.612 [0.611 0.614]   0.843 [0.860 0.826]
+scmer                  0.337 [0.242 0.431]   0.565 [0.458 0.672]   0.742 [0.654 0.831]   0.916 [0.877 0.954]
+random                 0.307 [0.307 0.307]   0.558 [0.564 0.553]   0.672 [0.676 0.668]   0.852 [0.867 0.837]
+
+The kills (LR, fold means, averaged over the budgets)
+  KILL_S frozen - sepsolve: +0.2303 -> HELD (not fired)
+    per budget (fold mean [per fold]): 4: +0.1770 [+0.205 +0.149]; 6: +0.2900 [+0.224 +0.356]; 8: +0.2757 [+0.289 +0.263]; 12: +0.1786 [+0.239 +0.118]
+  KILL_M frozen - mrmr: +0.0549 -> HELD (not fired)
+    per budget (fold mean [per fold]): 4: +0.0634 [+0.062 +0.065]; 6: +0.0946 [+0.040 +0.150]; 8: +0.0489 [+0.014 +0.084]; 12: +0.0127 [+0.018 +0.008]
+
+Recorded with the Levine rule (frozen minus the other method, LR, fold mean)
+  K1 frozen >= markers: HELD  (4: +0.209, 6: +0.332, 8: +0.304, 12: +0.121)
+  K2 frozen >= sepsolve: HELD  (4: +0.177, 6: +0.290, 8: +0.276, 12: +0.179)
+  K3 frozen >= mrmr: HELD  (4: +0.063, 6: +0.095, 8: +0.049, 12: +0.013)
+  K4 frozen >= phenotype_cover: HELD  (4: +0.056, 6: +0.067, 8: +0.057, 12: +0.019)
+  K5 frozen >= hopkins_cellcover: HELD  (4: +0.182, 6: +0.322, 8: +0.309, 12: +0.133)
+  K6 frozen >= scmer: HELD  (4: +0.121, 6: +0.199, 8: +0.179, 12: +0.061)
+  C4 certificate >= 95% everywhere: MISSED (lowest 95.0% at samusik_all|1, 4 markers)
+  R16 (mine) mRMR ahead of frozen at 4 markers: MISSED (frozen - mRMR +0.063)
+  R17 (mine) K >= +0.10: HELD (K = +0.230)
+
+Recorded: hybrid - frozen (LR, fold mean [per fold])
+  4: -0.000 [-0.000 -0.000]; 6: +0.032 [+0.039 +0.025]; 8: -0.030 [-0.020 -0.040]; 12: -0.035 [-0.024 -0.047]
+
+Recorded: near-duplicate count per panel (pairs at r >= 0.8 or with the same target), mean over folds
+  frozen             4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  hybrid             4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  markers            4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  sepsolve           4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  mrmr               4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  phenotype_cover    4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  hopkins_cellcover  4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  scmer              4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  random             4: 0.0  6: 0.0  8: 0.0  12: 0.0
+
+Recorded: RF and kNN (frozen minus each method, fold mean)
+  rf vs markers: 4: +0.214, 6: +0.331, 8: +0.299, 12: +0.106
+  rf vs sepsolve: 4: +0.185, 6: +0.289, 8: +0.276, 12: +0.169
+  rf vs mrmr: 4: +0.066, 6: +0.097, 8: +0.043, 12: -0.000
+  rf vs phenotype_cover: 4: +0.061, 6: +0.057, 8: +0.054, 12: +0.010
+  rf vs hopkins_cellcover: 4: +0.191, 6: +0.323, 8: +0.298, 12: +0.125
+  rf vs scmer: 4: +0.131, 6: +0.199, 8: +0.172, 12: +0.041
+  knn vs markers: 4: +0.210, 6: +0.331, 8: +0.308, 12: +0.132
+  knn vs sepsolve: 4: +0.183, 6: +0.297, 8: +0.275, 12: +0.192
+  knn vs mrmr: 4: +0.066, 6: +0.097, 8: +0.045, 12: +0.010
+  knn vs phenotype_cover: 4: +0.066, 6: +0.071, 8: +0.045, 12: +0.022
+  knn vs hopkins_cellcover: 4: +0.182, 6: +0.317, 8: +0.311, 12: +0.147
+  knn vs scmer: 4: +0.129, 6: +0.200, 8: +0.176, 12: +0.068
+
+Verdicts: {"KILL_S": "HELD", "KILL_M": "HELD", "K1": "HELD", "K2": "HELD", "K3": "HELD", "K4": "HELD", "K5": "HELD", "K6": "HELD", "C4": "MISSED", "R16": "MISSED", "R17": "HELD"}
+c2_summary.py: exit 0
+
+================ c2_panels.py rerun after the rounding change: certificate lines ================
+  samusik_all|0 4 markers: frozen proven >= 95.0% of optimal (LP 12 s); 18 s (SepSolve 6 s, c = 1.000)
+  samusik_all|0 6 markers: frozen proven >= 96.8% of optimal (LP 4 s); 11 s (SepSolve 6 s, c = 1.000)
+  samusik_all|0 8 markers: frozen proven >= 98.8% of optimal (LP 1 s); 8 s (SepSolve 6 s, c = 0.900)
+  samusik_all|0 12 markers: frozen proven >= 99.9% of optimal (LP 0 s); 6 s (SepSolve 5 s, c = 0.475)
+  samusik_all|1 4 markers: frozen proven >= 94.9% of optimal (LP 11 s); 18 s (SepSolve 6 s, c = 1.000)
+  samusik_all|1 6 markers: frozen proven >= 96.8% of optimal (LP 4 s); 12 s (SepSolve 8 s, c = 0.875)
+  samusik_all|1 8 markers: frozen proven >= 98.8% of optimal (LP 1 s); 10 s (SepSolve 8 s, c = 0.875)
+  samusik_all|1 12 markers: frozen proven >= 99.9% of optimal (LP 0 s); 8 s (SepSolve 7 s, c = 0.875)
+
+================ c2_summary.py rerun on run 2's results (with the short-panel list) ================
+samusik_all: folds ['samusik_all|0', 'samusik_all|1'] (train mice -> test mice: ['BM2_cct_normalized_01_non-Neutrophils', 'BM2_cct_normalized_02_non-Neutrophils', 'BM2_cct_normalized_03_non-Neutrophils', 'BM2_cct_normalized_04_non-Neutrophils', 'BM2_cct_normalized_05_non-Neutrophils'] -> ['BM2_cct_normalized_06_non-Neutrophils', 'BM2_cct_normalized_07_non-Neutrophils', 'BM2_cct_normalized_08_non-Neutrophils', 'BM2_cct_normalized_09_non-Neutrophils', 'BM2_cct_normalized_10_non-Neutrophils']; ['BM2_cct_normalized_06_non-Neutrophils', 'BM2_cct_normalized_07_non-Neutrophils', 'BM2_cct_normalized_08_non-Neutrophils', 'BM2_cct_normalized_09_non-Neutrophils', 'BM2_cct_normalized_10_non-Neutrophils'] -> ['BM2_cct_normalized_01_non-Neutrophils', 'BM2_cct_normalized_02_non-Neutrophils', 'BM2_cct_normalized_03_non-Neutrophils', 'BM2_cct_normalized_04_non-Neutrophils', 'BM2_cct_normalized_05_non-Neutrophils'])
+
+LR balanced accuracy, mean over folds (per fold in brackets)
+method                                   4                     6                     8                    12
+frozen                 0.458 [0.456 0.460]   0.764 [0.759 0.768]   0.921 [0.931 0.911]   0.976 [0.983 0.970]
+hybrid                 0.457 [0.455 0.460]   0.796 [0.798 0.793]   0.891 [0.911 0.871]   0.941 [0.959 0.923]
+markers                0.248 [0.242 0.255]   0.432 [0.458 0.405]   0.617 [0.654 0.579]   0.855 [0.877 0.833]
+sepsolve               0.281 [0.251 0.311]   0.474 [0.535 0.412]   0.645 [0.642 0.648]   0.798 [0.743 0.852]
+mrmr                   0.394 [0.394 0.394]   0.669 [0.720 0.619]   0.872 [0.917 0.827]   0.964 [0.965 0.962]
+phenotype_cover        0.401 [0.375 0.428]   0.697 [0.703 0.691]   0.864 [0.861 0.868]   0.958 [0.968 0.947]
+hopkins_cellcover      0.276 [0.269 0.283]   0.442 [0.449 0.434]   0.612 [0.611 0.614]   0.843 [0.860 0.826]
+scmer                  0.337 [0.242 0.431]   0.565 [0.458 0.672]   0.742 [0.654 0.831]   0.916 [0.877 0.954]
+random                 0.307 [0.307 0.307]   0.558 [0.564 0.553]   0.672 [0.676 0.668]   0.852 [0.867 0.837]
+
+The kills (LR, fold means, averaged over the budgets)
+  KILL_S frozen - sepsolve: +0.2303 -> HELD (not fired)
+    per budget (fold mean [per fold]): 4: +0.1770 [+0.205 +0.149]; 6: +0.2900 [+0.224 +0.356]; 8: +0.2757 [+0.289 +0.263]; 12: +0.1786 [+0.239 +0.118]
+  KILL_M frozen - mrmr: +0.0549 -> HELD (not fired)
+    per budget (fold mean [per fold]): 4: +0.0634 [+0.062 +0.065]; 6: +0.0946 [+0.040 +0.150]; 8: +0.0489 [+0.014 +0.084]; 12: +0.0127 [+0.018 +0.008]
+
+Recorded with the Levine rule (frozen minus the other method, LR, fold mean)
+  K1 frozen >= markers: HELD  (4: +0.209, 6: +0.332, 8: +0.304, 12: +0.121)
+  K2 frozen >= sepsolve: HELD  (4: +0.177, 6: +0.290, 8: +0.276, 12: +0.179)
+  K3 frozen >= mrmr: HELD  (4: +0.063, 6: +0.095, 8: +0.049, 12: +0.013)
+  K4 frozen >= phenotype_cover: HELD  (4: +0.056, 6: +0.067, 8: +0.057, 12: +0.019)
+  K5 frozen >= hopkins_cellcover: HELD  (4: +0.182, 6: +0.322, 8: +0.309, 12: +0.133)
+  K6 frozen >= scmer: HELD  (4: +0.121, 6: +0.199, 8: +0.179, 12: +0.061)
+  C4 certificate >= 95% everywhere: MISSED (lowest 94.99% at samusik_all|1, 4 markers)
+  R16 (mine) mRMR ahead of frozen at 4 markers: MISSED (frozen - mRMR +0.063)
+  R17 (mine) K >= +0.10: HELD (K = +0.230)
+
+Recorded: hybrid - frozen (LR, fold mean [per fold])
+  4: -0.000 [-0.000 -0.000]; 6: +0.032 [+0.039 +0.025]; 8: -0.030 [-0.020 -0.040]; 12: -0.035 [-0.024 -0.047]
+
+Recorded: near-duplicate count per panel (pairs at r >= 0.8 or with the same target), mean over folds
+  frozen             4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  hybrid             4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  markers            4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  sepsolve           4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  mrmr               4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  phenotype_cover    4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  hopkins_cellcover  4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  scmer              4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  random             4: 0.0  6: 0.0  8: 0.0  12: 0.0
+
+Recorded: published-method panels that came back short (completed by the markers order) or failed
+  samusik_all|0 scmer at 4 markers: returned 0, completed by the markers order
+  samusik_all|0 scmer at 6 markers: returned 0, completed by the markers order
+  samusik_all|0 scmer at 8 markers: returned 0, completed by the markers order
+  samusik_all|0 scmer at 12 markers: returned 0, completed by the markers order
+
+Recorded: RF and kNN (frozen minus each method, fold mean)
+  rf vs markers: 4: +0.214, 6: +0.331, 8: +0.299, 12: +0.106
+  rf vs sepsolve: 4: +0.185, 6: +0.289, 8: +0.276, 12: +0.169
+  rf vs mrmr: 4: +0.066, 6: +0.097, 8: +0.043, 12: -0.000
+  rf vs phenotype_cover: 4: +0.061, 6: +0.057, 8: +0.054, 12: +0.010
+  rf vs hopkins_cellcover: 4: +0.191, 6: +0.323, 8: +0.298, 12: +0.125
+  rf vs scmer: 4: +0.131, 6: +0.199, 8: +0.172, 12: +0.041
+  knn vs markers: 4: +0.210, 6: +0.331, 8: +0.308, 12: +0.132
+  knn vs sepsolve: 4: +0.183, 6: +0.297, 8: +0.275, 12: +0.192
+  knn vs mrmr: 4: +0.066, 6: +0.097, 8: +0.045, 12: +0.010
+  knn vs phenotype_cover: 4: +0.066, 6: +0.071, 8: +0.045, 12: +0.022
+  knn vs hopkins_cellcover: 4: +0.182, 6: +0.317, 8: +0.311, 12: +0.147
+  knn vs scmer: 4: +0.129, 6: +0.200, 8: +0.176, 12: +0.068
+
+Verdicts: {"KILL_S": "HELD", "KILL_M": "HELD", "K1": "HELD", "K2": "HELD", "K3": "HELD", "K4": "HELD", "K5": "HELD", "K6": "HELD", "C4": "MISSED", "R16": "MISSED", "R17": "HELD"}
