@@ -1,6 +1,7 @@
 # Preregistration (13 December 2026): a size switch for cytometry panels, on a third fresh dataset
 
-**Status (13 December 2026): REGISTERED (a6b2d98). Step 2 is done (`CERT_STORED.md`); the search is next.** This
+**Status (13 December 2026): REGISTERED (a6b2d98).** Steps 2 to 4 are done: `CERT_STORED.md`, and the pick, the ALS
+spectral flow set (`CANDIDATES_2026-12-13.md`). **Amendment A1 (below) is proposed and awaits the author's yes.** This
 design was written and committed before:
 - any licence, label or file page of a candidate dataset was read for this test;
 - any file was fetched;
@@ -165,4 +166,58 @@ are not in this test, so a run should take one to two hours.
 
 ## Amendments
 
-None yet.
+### A1 (13 December 2026, proposed; before any cell file was downloaded): running the protocol on the ALS set
+
+The pick, Zenodo 16749283, holds the experts' gates rather than per-cell labels. Its donor ids also run roughly by
+diagnosis. The registered protocol does not say how gates become labels, so this amendment fills that gap. Its fold rule
+changes a registered one, for this dataset only. It is written from the workspaces and Zenodo's file names alone
+(`workspaces.py`, `workspaces.log`), and no cell file has been fetched.
+
+1. **Files: the author decides.** The recommendation is experiments 3 to 5: 24 files, 23 donors, 824.9 MB.
+   - In experiments 1 and 2, the CD4 memory gates hold almost no naive or central-memory cells
+     (`CANDIDATES_2026-12-13.md`).
+   - The alternative is all five experiments: 39 files, 38 donors, 1,626.0 MB.
+2. **Reader.** FlowKit, pinned at install, in an environment of its own.
+   - It applies each sample's own gates with the workspace's compensation and transforms.
+   - **Check, before any label is used:** for every sample and every gate of the label tree, FlowKit's count must be
+     within 1% or 20 events (whichever is larger) of the count FlowJo stored.
+   - If FlowKit cannot apply a workspace, or any gate fails the check, the test stops and the author decides.
+3. **Label tree.** The 61 gates that all five workspaces share. The "Memory" branch of experiments 3 to 5 repeats the
+   helper split under a gate that overlaps Tcm and Tem, so it is not used.
+4. **One label per cell.**
+   - A cell's label is the end-point gate that holds it.
+   - **Doublet gates** are not labels, and their cells are dropped: the CD3+ CD19+ quadrant, and the gates named B:NK,
+     M:B and T:M.
+   - **The six end-points under TCRgd+** come from two crossing splits, by CD56 and by CD4/CD8. They become one
+     population, γδ T cells.
+   - **Where splits cross, precedence is MAIT, then γδ T cells, then Tregs.** MAIT and γδ T cells also fall in the
+     leaves of the CD3/CD56 split; Tregs also fall in the CD4 memory leaves.
+   - **The same-named helper quadrants** are kept apart by their CCR6 parent.
+   - **Cells left in no leaf, or in two,** are dropped, like Samusik's unassigned cells.
+   - **Result: 30 populations.**
+     - B cells: antibody-secreting, other.
+     - Monocytes: classical, intermediate, non-classical, and the experts' "Monocyte Negative".
+     - NK cells: CD56 high, CD56 intermediate.
+     - Unconventional T cells: MAIT, γδ T, NKT CD3 high, NKT CD3 intermediate.
+     - CD4 T cells: Tregs, Tn, Tcm, TEMRA, and the eight helper quadrants under Tem (CCR6+ and CCR6−, each split by CCR4
+       and CXCR3).
+     - CD8 T cells: Tn, Tcm, Tem, TEMRA.
+     - Other T cells: CD4+ CD8+, and CD4− CD8−.
+5. **Markers.** The 21 antibodies of the paper's panel, named as in `CANDIDATES_2026-12-13.md`; CD45 is one of them.
+   - Not markers: viability, autofluorescence, scatter and time.
+   - Values: compensated with the workspace's matrix (the values the gates used), then arcsinh(x / 150), as registered.
+6. **Folds** (in place of "halves in sorted order of sample id", for this dataset only).
+   - **Why.** 15 of the 20 controls have ids from 2008 to 4660, and every patient's id is 6910 or more. Sorted halves
+     would put the patients on one side and the controls on the other. The experiments are also separate runs.
+   - **Rule.**
+     - Take the experiments in order. Within each, sort the files by diagnosis (ALS first), then by donor id.
+     - Deal the files alternately to fold 0 and fold 1, starting with fold 0. The deal carries on across experiments.
+     - A donor already dealt keeps its fold (6936).
+   - **Result, experiments 3 to 5:**
+     - Fold 0: 12 files, 11 donors (5 ALS, 6 controls).
+     - Fold 1: 12 files, 12 donors (6 ALS, 6 controls).
+     - The lists are in `workspaces.log`.
+   - **Result, all five:**
+     - Fold 0: 20 files, 20 donors (9 ALS, 11 controls).
+     - Fold 1: 19 files, 18 donors (9 ALS, 9 controls).
+7. **Everything else** as registered.

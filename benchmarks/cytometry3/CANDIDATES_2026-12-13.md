@@ -117,3 +117,57 @@ the malaria set passes (it would rank first on individuals, 44 against 38).
 - **Imaging mass cytometry does not count** as mass cytometry for this test. The IMMUcan extended-gating set is out.
 - **The gate files may be downloaded:** the five ALS workspaces and the three malaria workspaces, which hold no cell
   measurements. They are read to count the end-point gates and the antibodies, and to settle the pick.
+
+## What the workspaces show (13 December 2026: gates and FlowJo's stored counts, no cell file)
+
+- **Downloads.** All eight workspaces matched Zenodo's MD5s. They are in their own folders outside the repository.
+- **The facts.** `workspaces.py` reproduces every fact below, and its output is kept in `workspaces.log`. Zenodo's file
+  list for the ALS record, with MD5s, is in `als_zenodo_files.json`.
+
+**The malaria set fails at every workspace.**
+- **Ex vivo, spectral (25 samples):** seven gates with one end-point, non-naive CD4 T cells. Fails item 3. Its panel has
+  19 antibody channels, one of them a CD14/CD19 dump, so it also fails item 6.
+- **Stimulation, spectral (40 samples: 20 people, unstimulated and PMA):**
+  - 47 end-points, all on CD4 T cells: cytokine gates, chemokine-receptor gates and 32 Boolean combinations of them,
+    many empty.
+  - These are functional readouts that overlap by design, not ten populations. Fails item 3.
+  - It has 19 antibody channels, so it also fails item 6.
+- **Tfreg, conventional (44 samples, Gallios):** ten fluorescence channels. Fails item 6.
+
+**The ALS set passes all six items.**
+- **Gates.** Five experiments, each with one gating tree that every sample in it shares.
+  - Experiments 1 and 2: 61 gates, 39 end-points.
+  - Experiments 3 to 5: 72 gates. The extra 11 are a "Memory" branch under CD4 T cells that repeats the helper split.
+- **Donors.** 39 samples from 38 donors. Every Zenodo file name gives the diagnosis: 18 ALS donors (19 files; 6936 is in
+  experiments 3 and 5) and 20 controls. (The names inside the workspaces of experiments 1 and 2 omit it.)
+- **Markers.** The files carry no stain names. The paper's methods list the panel, one antibody per channel, and it
+  matches the files' 21 antibody channels exactly:
+  - CCR6, CD8, CD20, CD3, γδ TCR, CD14, CD45RA, CD19, CD161, CD25, CCR7, CD26, CD38, CXCR3, CD45, CD16, CD127, CCR4,
+    CD56, HLA-DR and CD4.
+  - Besides those: a viability dye (eFluor 506) and an autofluorescence channel. The paper writes CD20-BV563; the files'
+    channel is BUV563.
+- **Populations.** 30 under the label rule proposed in A1 of the registration. Each has at least 799 cells per fold by
+  FlowJo's counts, against the 15 that the protocol needs.
+
+**A problem in experiments 1 and 2.**
+- **What the counts show.** In all 15 of their samples the CD4 memory gates put 0–7% of CD4 T cells in the naive gate
+  and 0–1% in the central-memory gate. In experiments 3 to 5 the same gates hold 25–81% and 11–41%. One sample there
+  (control 3551) also has 0% central memory, and its CD8 central and effector memory gates are empty.
+- **Why it matters.** Adult blood never has close to no naive and central-memory CD4 T cells. So in experiments 1 and
+  2, these gates and the eight helper gates under effector memory mean something other than in experiments 3 to 5, and
+  a label learned in one would be wrong in the other. A likely cause is weak CCR7 staining with the gates left in place,
+  but that is a guess.
+- **My recommendation.** Use experiments 3 to 5 only: 24 files and 23 donors (11 ALS, 12 controls), 824.9 MB. The
+  author decides. Control 3551 stays in, because dropping single samples by eye would invite cherry-picking.
+
+## The pick (final by the rule, 13 December 2026)
+
+**The ALS spectral flow set** (Zenodo 16749283, CC BY 4.0). Only it passes all six items. Amendment A1 in the
+registration proposes:
+- the files to use;
+- a check that the reader reproduces FlowJo's counts;
+- the label rule;
+- the marker list;
+- folds balanced by diagnosis and experiment.
+
+It needs the author's yes, as do the reader's installation and the download.
