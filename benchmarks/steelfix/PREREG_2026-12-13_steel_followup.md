@@ -185,6 +185,34 @@ hold:
   - anything about other fixes;
   - whether the thresholds are best (0.25, k up to 4, 15 and 30 samples): they are fixed, not tuned.
 
+## Amendment 1 (14 December 2026): implementation choices, before any data was read
+
+Written with the scripts (`sf_lib.py`, `sf_tabular.py`, `sf_levine.py`, `sf_spatial.py`, `sf_summary.py`) and their
+smoke test on synthetic data (`sf_smoke.py`, `sf_smoke.log`). The data were downloaded (105c18f), but no file had been
+read.
+- **"The split's seed"** (A's k-means and silhouette sample) is the seed that draws the split's selection data:
+  - steel and RT-IoT2022: the split number, as H53's generator;
+  - TEP: the seed, as H51's;
+  - Mice Protein: the fold number;
+  - Levine: cyto_lib.SEED;
+  - plaque and skin: atlas_lib.SEED, which draws their selection subsamples.
+- **Two guards for measurements that are constant on the selection data,** found by the smoke test. Where nothing is
+  constant, each equals H53's function (checked in the smoke test, and on steel against H53's results).
+  - mRMR: H53's function picks a constant measurement whenever one is present, because a NaN score wins `argmax`. Its
+    correlations now count as 0, as in the package's and cyto_lib's mRMR.
+  - SFS-LDA: H53's function stops with an error when LDA cannot be fit on a candidate in any fold (a constant
+    measurement alone). That candidate now scores NaN and is skipped, as scikit-learn already scores a candidate that
+    fails in only some folds.
+- **The size switch** is called as the package ships it, `select(n, small="mrmr")`, so its exact step is on at 8
+  measurements.
+- **Mice Protein** is read from UCI's CSV copy. The original spreadsheet would need a package not installed here.
+- **On Levine, plaque and skin only the deciding classifier (LR) is run.** Each run stops unless frozen reproduces the
+  stored test exactly: the same panels, and the same LR scores to within 1e-9.
+- **The steel rerun includes H53's arms,** to check whether H53's numbers reproduce on UCI's copy of the data. This
+  decides nothing.
+- **Running order.** The read checks of steel, Mice Protein and RT-IoT2022 run first (`--check=1`), then the runs in
+  the order below, one process at a time. The chain stops at any failure.
+
 ## Order of work
 
 1. This registration, committed.
