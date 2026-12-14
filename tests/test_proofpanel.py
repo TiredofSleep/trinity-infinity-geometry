@@ -204,3 +204,60 @@ def test_first_cuts_option_is_gone():
         assert False, "should refuse"
     except TypeError:
         pass
+
+# --- the size switch (0.3.5): select(n, small="mrmr", cutoff=6), an option; the default is unchanged
+def _cyto_lib():
+    # the benchmarks' mRMR (benchmarks/cytometry/cyto_lib.mrmr), which the size-switch test used
+    import os, sys
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "benchmarks", "cytometry"))
+    import cyto_lib
+    return cyto_lib
+
+def test_size_switch_takes_the_benchmarks_mrmr_then_the_default():
+    CL = _cyto_lib()
+    for X, y in [toy(5), coded_toy(21), floor_toy()]:
+        pp = ProofPanel(X, y)
+        for n in (2, 4, 6):
+            r = pp.select(n, small="mrmr")
+            assert r.chosen == [pp.names[i] for i in CL.mrmr(X, y, n)] and r.method == "mrmr"
+        for n in (7, 8, 12):
+            r = pp.select(n, small="mrmr", exact_up_to=0)
+            assert r.chosen == pp.select(n, exact_up_to=0, certify=False).chosen and r.method == "greedy"
+        assert pp.select(8, small="mrmr").chosen == pp.select(8, certify=False).chosen      # exact_up_to applies
+        assert pp.select(5, small="mrmr", cutoff=4).chosen == pp.select(5, certify=False).chosen
+
+def test_size_switch_always_reports_the_certificate():
+    X, y = coded_toy(22); pp = ProofPanel(X, y)
+    for n in (3, 6, 8):
+        r = pp.select(n, small="mrmr")
+        raw = pp._lp(len(r.chosen), False, 0)[0]                  # the package's own LP, unmerged
+        assert r.bound is not None and abs(r.bound - raw) <= 1e-6 * max(1.0, raw)
+        assert r.ratio <= 1 + 1e-9 and "certified within" in r.report()
+        assert any("size switch" in s for s in r.notes)
+
+def test_size_switch_certifies_above_the_skip_threshold():
+    import orthojump.proofpanel as PPm
+    X, y = toy(8); pp = ProofPanel(X, y); old = PPm.MAX_CERT_ITEMS
+    try:
+        PPm.MAX_CERT_ITEMS = 10
+        assert pp.select(4).bound is None                          # the default skips, and says so
+        assert pp.select(4, small="mrmr").bound is not None and pp.select(8, small="mrmr").bound is not None
+    finally:
+        PPm.MAX_CERT_ITEMS = old
+
+def test_size_switch_refuses_what_was_not_tested():
+    X, y = toy(9); pp = ProofPanel(X, y)
+    for kw in (dict(small="sepsolve"), dict(small="mrmr", hybrid=True), dict(small="mrmr", certify=False)):
+        try:
+            pp.select(4, **kw)
+            assert False, kw
+        except ValueError:
+            pass
+    assert pp.select(4).chosen == pp.select(4, small=None).chosen   # the default is unchanged
+
+def test_hybrid_fills_a_budget_up_to_the_pool_size():
+    # 0.3.5: the hybrid asked the markers order for n + the cover's picks, which crashed past the pool (A4)
+    X, y = floor_toy(G=8); pp = ProofPanel(X, y)
+    for n in range(1, 9):
+        r = pp.select(n, hybrid=True, certify=False)
+        assert len(r.chosen) == n == len(set(r.chosen))

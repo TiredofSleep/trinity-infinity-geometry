@@ -63,7 +63,16 @@ r = pp.select(16)          # panel, certified within X% of the best possible cov
 print(r.report())
 a = pp.audit(lab_panel)    # existing panel: certified share, worst class pairs, best single swaps
 h = pp.select(16, hybrid=True)   # option (0.3.1): cover every class pair once, then fill from the markers order
+s = pp.select(4, small="mrmr")   # option (0.3.5): mRMR's panel at 6 markers or fewer, the default above; certified
 ```
+
+`small="mrmr"` (0.3.5) is the size switch: at a budget of `cutoff` (6 unless given) or fewer it returns mRMR's panel,
+computed on the reference data, and above it the default. Registered test survived, margins under 0.01; the cut-off of
+6 isn't pinned down by the data (any value from 4 to 7 gave the same result). The certificate is always reported for
+whichever panel is returned, at any size. It reproduces all 24 switch panels of the three cytometry tests, with their
+certificates (benchmarks/cytometry3/check_switch_flag.log). It was tested on cytometry panels, and the default is
+unchanged. 0.3.5 also fixes a crash in `hybrid=True` when the budget plus the pair cover's picks exceeded the number of
+measurements; no panel changes.
 
 `hybrid=True` (0.3.1) is the hybrid arm of the benchmarks, and it reproduces all 18 of their human spatial hybrid
 panels exactly (benchmarks/spatial_human/check_hybrid_flag.log). It led the default at 16 genes on mouse MERFISH and
@@ -84,8 +93,9 @@ Hopkins CellCover in every test that ran them. Ahead of SpaPROS on single-cell a
 brightness ceiling) and on mouse MERFISH, but not on human Xenium (carotid plaque: ahead at 8 genes, behind at 16
 and 32). Behind SepSolve on carotid plaque, tissue with graded cell states (by 0.023 at 8 genes and 0.063 at 16),
 and narrowly on fresh human skin MERFISH (by 0.009 at 8 genes, 0.002 at 16 and 0.011 at 32); ahead of it on the
-single-cell head-to-heads and, on average, in mass cytometry (level at 8 markers on the second dataset). Level with
-mRMR in mass cytometry: on both datasets mRMR led at 4 and 6 markers and ProofPanel at 8 and 12. The details follow.
+single-cell head-to-heads. Across three cytometry datasets: consistently ahead of the Johns Hopkins CellCover,
+PhenotypeCover and SCMER (on the two that ran them); ahead of or level with SepSolve (level on the third); level with
+mRMR. A size rule combining mRMR at small budgets with ProofPanel above it edged both on fresh data. The details follow.
 Single-cell head-to-heads (benchmarks/headtohead/RESULTS.md): ahead of markers, SpaPROS, SepSolve and scGeneFit on
 held-out donors and fresh data (of tuned SepSolve, by 0.018 on average). On low-dimensional dense tables (KEEL) it is
 top-tier, not best.
@@ -104,6 +114,14 @@ markers, PhenotypeCover, the Johns Hopkins CellCover and SCMER at 4, 6, 8 and 12
 0.059; level at 8 markers). mRMR led at 4 and 6 markers (by 0.035 and 0.040) and ProofPanel at 8 and 12 (by 0.010 and
 0.030), so over the four sizes the two are level (mRMR ahead by 0.009). Every panel was certified within 2.7% of the
 best possible coverage.
+On a third cytometry dataset (spectral flow cytometry of ALS patients and controls: 21 antibodies, 22 expert-gated
+populations, 23 donors in two halves, select on one and score on the other, both ways; benchmarks/cytometry3/
+PREREG_2026-12-13_size_switch.md) mRMR led at 4 markers (by 0.033), the two picked the same six at 6, and ProofPanel
+led at 8 (by 0.0015) and 12 (by 0.025). The size rule beat ProofPanel alone by 0.008 and mRMR alone by 0.007 on
+average. SepSolve was level with it (ahead by 0.004 at 4 markers; the folds split at 8) and ahead of ProofPanel alone
+at 4 markers (0.505 against 0.468). The labels come from the experts' FlowJo gates, applied with a fix to FlowKit's
+reader; 8 of the 30 populations were dropped because FlowKit could not reproduce their gates within 1%, so the task
+may be easier than the full gating.
 Against three classic HIPC flow tubes on CITE-seq antibody counts (8 held-out donors; benchmarks/audits/
 PREREG_2026-12-11_hipc_protein.md), a 7-antibody pick from the same list was ahead on the Treg (+0.017) and B cell
 (+0.015) tubes and behind on DC/mono/NK (-0.010).

@@ -20,6 +20,12 @@ budget from the markers order (classes in turn, each class's genes by standardiz
 arm of the benchmarks; it led frozen at 16 genes on mouse MERFISH and carotid plaque and trailed it in cytometry and
 on SEA-AD (benchmarks/spatial_human/PREREG_2026-12-11_human_spatial.md). It ignores groups=.
 
+Size switch (0.3.5, an option; the default is unchanged): select(n, small="mrmr", cutoff=6) returns mRMR's panel at a
+budget of `cutoff` or fewer and the default cover above it. Registered test survived, margins under 0.01; the cut-off of
+6 isn't pinned down by the data (any value from 4 to 7 gave the same result). The certificate is always reported for
+whichever panel is returned (benchmarks/cytometry3/PREREG_2026-12-13_size_switch.md: on fresh spectral flow data it beat
+the default by 0.008 and mRMR by 0.007 on average over 4, 6, 8 and 12 markers). It was tested on cytometry panels.
+
 Three candidates for a new default are in history, not in the package: the second-cut cap (withdrawn before its test;
 8eb33c1), graded accumulation (0.3.2; rejected by its mouse MERFISH non-regression check; 101ef35) and first cuts first
 (0.3.3; killed on its fresh skin MERFISH test, 12 December 2026: it trailed SepSolve by 0.0105 at 8 genes, past the
@@ -91,6 +97,22 @@ def _marker_order(X, y, classes):
                     break
         return out
     return take
+
+
+def _mrmr(X, y, n):
+    """mRMR: relevance = mutual information with the label (scaled to max 1), redundancy = mean absolute correlation
+    with the measurements already chosen. Identical to benchmarks/cytometry/cyto_lib.mrmr, which the size-switch test
+    used; it runs on the reference data given to ProofPanel."""
+    from sklearn.feature_selection import mutual_info_classif
+    rel = mutual_info_classif(X, y, random_state=0)
+    rel = rel / (rel.max() + 1e-12)
+    R = np.abs(np.nan_to_num(np.corrcoef(X.T)))
+    ch = [int(rel.argmax())]
+    while len(ch) < min(n, X.shape[1]):
+        s = rel - R[:, ch].mean(1)
+        s[ch] = -np.inf
+        ch.append(int(s.argmax()))
+    return ch[:n]
 
 
 class ProofPanel:
@@ -213,8 +235,44 @@ class ProofPanel:
         D = np.stack([self.sharp[(self.classes[a], self.classes[b])] for a, b in pairs], 1)
         sep = D >= np.minimum(self.delta, D.max(0))
         edge = [int(g) for g in PairCover(list(range(self.C.shape[0])), pairs, sep, k=1).greedy(budget=n).chosen]
-        rest = [int(g) for g in _marker_order(self._X, self._y, self.classes)(n + len(edge)) if g not in edge]
+        # 0.3.5: the request is capped at the pool; the markers order is built one pick at a time, so its first k picks
+        # are the same for any longer request, and no panel changes (the uncapped call crashed when n + the cover's
+        # picks exceeded the pool: benchmarks/cytometry3, amendment A4)
+        want = min(n + len(edge), self.C.shape[0])
+        rest = [int(g) for g in _marker_order(self._X, self._y, self.classes)(want) if g not in edge]
         return edge + rest[: n - len(edge)], len(edge)
+
+    def _merged_items(self):
+        """the distinct cut patterns (items no measurement cuts are dropped) as a sparse patterns x measurements
+        matrix, with each pattern's summed item weight. Identical items give identical LP constraints, so merging them
+        leaves the LP optimum unchanged. (0.3.3's helper; benchmarks/cytometry2/c2_lib.merged_items.)"""
+        C = self.C
+        kept = np.where(C.any(0))[0]
+        if not len(kept):
+            return sps.csr_matrix((0, C.shape[0])), np.zeros(0)
+        rows = np.ascontiguousarray(np.packbits(C[:, kept], axis=0).T)
+        _, first, inv = np.unique(rows.view(np.dtype((np.void, rows.shape[1]))).ravel(), return_index=True,
+                                  return_inverse=True)
+        wu = np.bincount(inv.ravel(), weights=self.w[kept], minlength=len(first))
+        g, u = np.nonzero(C[:, kept[first]])
+        return sps.csr_matrix((np.ones(len(g)), (u, g)), shape=(len(first), C.shape[0])), wu
+
+    def _bound_merged(self, n: int) -> float | None:
+        """the LP bound of _lp(n, integral=False), solved over the merged patterns: the same optimum, and fast when
+        few patterns are distinct (cytometry: a few hundred). None if the solver stops without an optimum."""
+        from scipy.optimize import linprog
+        P, wu = self._merged_items()
+        G, U = self.C.shape[0], P.shape[0]
+        if U == 0:
+            return 0.0
+        eye = sps.eye(U)
+        A = sps.vstack([sps.hstack([-P, eye, eye]),                                       # z1 + z2 <= the item's cuts
+                        sps.hstack([sps.csr_matrix((U, G)), -eye, eye]),                    # z2 <= z1
+                        sps.hstack([sps.csr_matrix(np.ones((1, G))), sps.csr_matrix((1, 2 * U))])]).tocsr()
+        b = np.concatenate([np.zeros(2 * U), [n]])
+        c = -np.concatenate([np.zeros(G), wu, 0.5 * wu])
+        r = linprog(c, A_ub=A, b_ub=b, bounds=(0, 1), method="highs")
+        return -r.fun if r.status == 0 else None
 
     def _certify(self, certify) -> bool:
         """certify = True / False, or "auto": only up to MAX_CERT_ITEMS items."""
@@ -254,8 +312,17 @@ class ProofPanel:
                     notes=[_skip_note(self.C.shape[1])] if n and certify == "auto" and not self._certify(certify) else [])
 
     def select(self, n: int, exact_up_to: int = 8, certify="auto", time_limit: float = 60.0,
-               hybrid: bool = False) -> ProofPanelResult:
-        """hybrid=True: the hybrid recipe (pair cover, then markers) instead of the default cover; no exact step."""
+               hybrid: bool = False, small: str | None = None, cutoff: int = 6) -> ProofPanelResult:
+        """hybrid=True: the hybrid recipe (pair cover, then markers) instead of the default cover; no exact step.
+
+        small="mrmr" (0.3.5, the size switch; an option, the default is unchanged): mRMR's panel, computed on the
+        reference data, at a budget of `cutoff` or fewer; the default cover above it (exact_up_to and time_limit apply
+        there; the registered test used exact_up_to=0, as every benchmark's default arm did). Registered test survived,
+        margins under 0.01; the cut-off of 6 isn't pinned down by the data (any value from 4 to 7 gave the same
+        result). The certificate is always reported for whichever panel is returned: it is computed at any size (by
+        the LP over merged patterns, the same bound), so certify=False is refused. Tested on cytometry panels."""
+        if small is not None:
+            return self._switch(n, small, cutoff, exact_up_to, certify, time_limit, hybrid)
         if hybrid:
             idx, n_edge = self._hybrid(n)
             do = self._certify(certify)
@@ -264,6 +331,28 @@ class ProofPanel:
             if certify == "auto" and not do:
                 res.notes.append(_skip_note(self.C.shape[1]))
             return res
+        return self._default(n, exact_up_to, certify, time_limit)
+
+    def _switch(self, n, small, cutoff, exact_up_to, certify, time_limit, hybrid) -> ProofPanelResult:
+        if small != "mrmr":
+            raise ValueError(f'small must be None or "mrmr", not {small!r}')
+        if hybrid:
+            raise ValueError("the size switch takes the default cover above the cut-off; it was not tested with "
+                             "hybrid=True")
+        if certify is False:
+            raise ValueError("the size switch always reports the certificate of the panel it returns")
+        if n <= cutoff:
+            res = self._result(_mrmr(self._X, self._y, n), "mrmr")
+            res.notes.append(f"size switch: {n} markers <= cut-off {cutoff}, so mRMR's panel")
+        else:
+            res = self._default(n, exact_up_to, False, time_limit)
+            res.notes.append(f"size switch: {n} markers > cut-off {cutoff}, so the default cover")
+        res.bound = self._bound_merged(len(res.chosen))
+        if res.bound is None:
+            res.notes.append("certificate: the LP solver stopped without an optimum")
+        return res
+
+    def _default(self, n, exact_up_to, certify, time_limit) -> ProofPanelResult:
         idx, method = self.greedy(n), "greedy"
         if n <= exact_up_to:
             _, ex = self._lp(n, True, time_limit)

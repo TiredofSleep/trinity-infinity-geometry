@@ -432,3 +432,21 @@ the switch becomes an option.**
     budgets;
   - that the margins are large: both are under 0.01;
   - anything about the finest splits, which A3 dropped.
+
+## The author's decision (13 December 2026, after the results)
+
+- **The switch becomes an option:** `select(n, small="mrmr", cutoff=6)`, in 0.3.5. Frozen stays the default.
+  - Its docs say, as the author asked: "registered test survived, margins under 0.01; the cut-off of 6 isn't pinned down
+    by the data (any value from 4 to 7 gave the same result)."
+  - The certificate is always reported for whichever panel is returned, at any size (the LP over merged patterns, the
+    same bound), and `certify=False` is refused.
+  - `check_switch_flag.py` (log beside it): the option reproduces all 24 switch panels of the three cytometry tests,
+    with their certificates.
+- **The claim, corrected** (the author's words): "Across three cytometry datasets: consistently ahead of the Hopkins
+  CellCover, PhenotypeCover and SCMER; ahead of or level with SepSolve (level on the third); level with mRMR. A size
+  rule combining mRMR at small budgets with ProofPanel above it edged both on fresh data."
+  - In the repository the first clause reads "(on the two that ran them)": those three tools were run on Levine and
+    Samusik, not on this dataset.
+- **Next:** finalize and run the steel follow-up (`../steelfix/`), with its fresh datasets picked by a rule fixed
+  before anything is read.
+- **The zip of 13 December** was imported after this test, as its own commit (20f634f).

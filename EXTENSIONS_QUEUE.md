@@ -117,6 +117,16 @@ as a compute saving, contrast-only organizer, qubit readout by raw time-bin sele
     panels on Levine and Samusik.
     HOLD (author 2026-12-13): module draft M1 on whole-brain MERFISH (benchmarks/module/PREREG_DRAFT_module.md, a
     draft). Its cloud stand-in H50 was KILLED on 9-16-class data (Addendum 41), so expect little.
+    DONE 2026-12-13 on the ALS spectral flow set (Outcome in benchmarks/cytometry3/PREREG_2026-12-13_size_switch.md):
+    the size switch SURVIVED (D_F = +0.0083, D_M = +0.0067; both margins under 0.01; any cut-off from 4 to 7 gives the
+    same result there). Recorded: switch - SepSolve MIXED (+0.016 on average, level). Labels from the experts' FlowJo
+    gates via FlowKit with a biex reader fix; 8 of 30 populations dropped (A3), so possibly an easier task.
+    Author 2026-12-13: the switch becomes an option, select(n, small="mrmr", cutoff=6) (0.3.5; the certificate is
+    always reported; benchmarks/cytometry3/check_switch_flag.log reproduces all 24 switch panels of the three tests).
+    Frozen stays the default. The claim becomes: "Across three cytometry datasets: consistently ahead of the Hopkins
+    CellCover, PhenotypeCover and SCMER (on the two that ran them); ahead of or level with SepSolve (level on the
+    third); level with mRMR. A size rule combining mRMR at small budgets with ProofPanel above it edged both on fresh
+    data." Next: the steel follow-up (benchmarks/steelfix), finalized and run.
 
 15. Loss-map product feature (from H43; fix tested in H44: workflow works, gene choice ~ pair contrast): report per pair = inner-CV confusion (flags trouble) + loss-map explanation
     (missing sharp cut) + best single add/swap to fix it; test whether the suggested fix reduces held-out confusion

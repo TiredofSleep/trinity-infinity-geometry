@@ -5,4 +5,4 @@ from .proofpanel import CellCover, CellCoverResult  # old names, kept for 0.3.x 
 
 __all__ = ["Measurement", "Problem", "Selection", "Step", "PairCover", "CoverResult", "ProofPanel", "ProofPanelResult",
            "CellCover", "CellCoverResult"]
-__version__ = "0.3.4"
+__version__ = "0.3.5"
