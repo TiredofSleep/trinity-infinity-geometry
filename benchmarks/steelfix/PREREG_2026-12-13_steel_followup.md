@@ -1,8 +1,9 @@
 # Preregistration (13 December 2026): why ProofPanel lost on steel plates, two candidate fixes on fresh tabular data
 
-**Status (13 December 2026): REGISTERED.** Finalized from the claude.ai session's draft (`PREREG_DRAFT_steel_followup.md`,
-imported 20f634f) after the author's reply of 13 December: "Yes, finalize and commit the steel follow-up registration,
-then run it. Pick the fresh datasets by the rule before reading anything." It was committed before:
+**Status (13 December 2026): REGISTERED.** Finalized from the claude.ai session's draft
+(`PREREG_DRAFT_steel_followup.md`, imported 20f634f) after the author's reply of 13 December: "Yes, finalize and commit
+the steel follow-up registration, then run it. Pick the fresh datasets by the rule before reading anything." It was
+committed before:
 - any code for this test;
 - any search for its fresh datasets, even of metadata, and any file of them;
 - any local copy of the steel or Tennessee Eastman data (H51 and H53 ran in the claude.ai session's sandbox).
@@ -153,8 +154,8 @@ hold:
 ## Verdicts
 
 **KILL, per candidate.**
-- **Fresh data.** Δ = candidate minus frozen, RF balanced accuracy, averaged over budgets and splits within each dataset,
-  then over the two datasets. **Killed if Δ < +0.01.**
+- **Fresh data.** Δ = candidate minus frozen, RF balanced accuracy, averaged over budgets and splits within each
+  dataset, then over the two datasets. **Killed if Δ < +0.01.**
 - **Non-regression.** **Killed if** candidate minus frozen, averaged over budgets, folds and seeds, is below -0.01 on
   Levine (LR) or on TEP (RF).
 - **If a candidate survives,** the author decides whether it becomes an option, and frozen stays the default until

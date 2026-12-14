@@ -1,0 +1,2210 @@
+{
+ "3": {
+  "name": "Annealing",
+  "url": "https://archive.ics.uci.edu/dataset/3/annealing",
+  "rows": 798,
+  "features": 38,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Categorical",
+   "Integer",
+   "Real"
+  ],
+  "missing": "yes",
+  "area": "Physics and Chemistry",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "class",
+    ""
+   ]
+  ],
+  "n_vars": 39,
+  "summary": "Attribute Listing:\n    1. family:          --,GB,GK,GS,TN,ZA,ZF,ZH,ZM,ZS\n    2. product-type:    C, H, G\n    3. steel:           -,R,A,U,K,M,S,W,V\n    4. carbon:          continuous\n    5. hardness:        continuous\n    6. temper_rolling:  -,T\n    7. condition:       -,S,A,X\n    8. formability:     -,1,2,3,4,5\n    9. strength:        continuous\n   10. non-ageing:      -,N\n   11. surface-finish:  P,M,-\n   12. surface-quality: -,D,E,F,G\n   13. enamelability:   -,1,2,3,4,5\n   14. bc:              Y,-\n   15. bf:              Y,-\n   16. bt:              Y,-\n   17. bw/me:           B,M,-\n   18. bl:              Y,-\n   19. m:               Y,-\n   20. chrom:           C,-\n   21. phos:            P,-\n   22. cbond:           Y,-\n   23. marvi:           Y,-\n   24. exptl:           Y,-\n   25. ferro:           Y,-\n   26. corr:            Y,-\n   27. blue/bright/varn/clean:          B,R,V,C,-\n   28. lustre:          Y,-\n   29. jurofm:          Y,-\n   30. s:               Y,-\n   31. p:               Y,-\n   32. shape:           COIL, SHEET\n   33. thick:           continuous\n   34. width:           continuous\n   35. len:             continuous\n   36. oil:             -,Y,N\n   37. bore:            0000,0500,0600,0760\n   38. packing: -,1,2,3\n   classes:        1,2,3,4,5,U\n\n   -- The '-' values are actually 'not_applicable' values rather than 'missing_values' (and so can be treated as legal discrete values rather than as showing the absence of a discrete value)."
+ },
+ "5": {
+  "name": "Arrhythmia",
+  "url": "https://archive.ics.uci.edu/dataset/5/arrhythmia",
+  "rows": 452,
+  "features": 279,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Categorical",
+   "Integer",
+   "Real"
+  ],
+  "missing": "yes",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "Variable 280",
+    ""
+   ]
+  ],
+  "n_vars": 280,
+  "summary": "This database contains 279 attributes, 206 of which are linear valued and the rest are nominal. \r\n\r\nConcerning the study of H. Altay Guvenir: \"The aim is to distinguish between the presence and absence of cardiac arrhythmia and to classify it in one of the 16 groups. Class 01 refers to 'normal' ECG classes 02 to 15 refers to different classes of arrhythmia and class 16 refers to the rest of unclassified ones. For the time being, there exists a computer program that makes such a classification. However there are differences between the cardiolog's and the programs classification. Taking the cardiolog's as a gold standard we aim to minimise this difference by means of machine learning tools.\"\r\n\r\nThe names and id numbers of the patients were recently removed from the database.\r\n\r\n"
+ },
+ "8": {
+  "name": "Audiology (Standardized)",
+  "url": "https://archive.ics.uci.edu/dataset/8/audiology+standardized",
+  "rows": 226,
+  "features": 70,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Categorical"
+  ],
+  "missing": "yes",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "class",
+    ""
+   ]
+  ],
+  "n_vars": 71,
+  "summary": "This database is a standardized version of the original audiology database (see audiology.* in this directory).  The non-standard set of attributes have been converted to a standard set of attributes according to the rules that follow.\r\n\r\n* Each property that appears anywhere in the original .data or .test file has been represented as a separate attribute in this file.\r\n\r\n* A property such as age_gt_60 is represented as a boolean attribute with values f and t.\r\n\r\n* In most cases, a property of the form x(y) is represented as a discrete attribute x() whose possible values are the various y's; air() is an example.  There are two exceptions:\r\n** when only one value of y appears anywhere, e.g. static(normal). In this case, x_y appears as a boolean attribute.\r\n** when one case can have two or more values of x, e.g. history(..). All possible values of history are treated as separate boolean attributes.\r\n\r\n* Since boolean attributes only appear as positive conditions, each boolean attribute is assumed to be false unless noted as true.  The value of multi-value discrete attributes taken as unknown (\"?\") unless a value is specified.\r\n\r\n* The original case identifications, p1 to p200 in the .data file and t1 to t26 in the .test file, have been added as a unique identifier attribute. \r\n\r\n[Note: in the original .data file, p165 has a repeated specification of o_ar_c(normal); p166 has repeated specification of speech(normal) and conflicting values air(moderate) and air(mild).  No other pr"
+ },
+ "16": {
+  "name": "Breast Cancer Wisconsin (Prognostic)",
+  "url": "https://archive.ics.uci.edu/dataset/16/breast+cancer+wisconsin+prognostic",
+  "rows": 198,
+  "features": 33,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "yes",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [
+   "ID"
+  ],
+  "groupish": [
+   "Time"
+  ],
+  "targets": [
+   [
+    "Outcome",
+    ""
+   ]
+  ],
+  "n_vars": 35,
+  "summary": "Each record represents follow-up data for one breast cancer case.  These are consecutive patients seen by Dr. Wolberg since 1984, and include only those cases exhibiting invasive breast cancer and no evidence of distant metastases at the time of diagnosis. \r\n\r\nThe first 30 features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass.  They describe characteristics of the cell nuclei present in the image. A few of the images can be found at http://www.cs.wisc.edu/~street/images/\r\n\r\nThe separation described above was obtained using Multisurface Method-Tree (MSM-T) [K. P. Bennett, \"Decision Tree Construction Via Linear Programming.\" Proceedings of the 4th Midwest Artificial Intelligence and Cognitive Science Society, pp. 97-101, 1992], a classification method which uses linear programming to construct a decision tree.  Relevant features were selected using an exhaustive search in the space of 1-4 features and 1-3 separating planes.\r\n\r\nThe actual linear program used to obtain the separating plane in the 3-dimensional space is that described in: \r\n[K. P. Bennett and O. L. Mangasarian: \"Robust Linear Programming Discrimination of Two Linearly Inseparable Sets\", Optimization Methods and Software 1, 1992, 23-34].\r\n\r\nThe Recurrence Surface Approximation (RSA) method is a linear programming model which predicts Time To Recur using both recurrent and nonrecurrent cases.  See references (i) and (ii) above for details of the RSA method. \r\n\r\nThis database i"
+ },
+ "17": {
+  "name": "Breast Cancer Wisconsin (Diagnostic)",
+  "url": "https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic",
+  "rows": 569,
+  "features": 30,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [
+   "ID"
+  ],
+  "groupish": [],
+  "targets": [
+   [
+    "Diagnosis",
+    ""
+   ]
+  ],
+  "n_vars": 32,
+  "summary": "Features are computed from a digitized image of a fine needle aspirate (FNA) of a breast mass.  They describe characteristics of the cell nuclei present in the image. A few of the images can be found at http://www.cs.wisc.edu/~street/images/\r\n\r\nSeparating plane described above was obtained using Multisurface Method-Tree (MSM-T) [K. P. Bennett, \"Decision Tree Construction Via Linear Programming.\" Proceedings of the 4th Midwest Artificial Intelligence and Cognitive Science Society, pp. 97-101, 1992], a classification method which uses linear programming to construct a decision tree.  Relevant features were selected using an exhaustive search in the space of 1-4 features and 1-3 separating planes.\r\n\r\nThe actual linear program used to obtain the separating plane in the 3-dimensional space is that described in: [K. P. Bennett and O. L. Mangasarian: \"Robust Linear Programming Discrimination of Two Linearly Inseparable Sets\", Optimization Methods and Software 1, 1992, 23-34].\r\n\r\nThis database is also available through the UW CS ftp server:\r\nftp ftp.cs.wisc.edu\r\ncd math-prog/cpo-dataset/machine-learn/WDBC/"
+ },
+ "22": {
+  "name": "Chess (King-Rook vs. King-Pawn)",
+  "url": "https://archive.ics.uci.edu/dataset/22/chess+king+rook+vs+king+pawn",
+  "rows": 3196,
+  "features": 35,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Categorical"
+  ],
+  "missing": "no",
+  "area": "Games",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "wtoeg",
+    ""
+   ]
+  ],
+  "n_vars": 36,
+  "summary": "The dataset format is described below.  Note: the format of this database was modified on 2/26/90 to conform with the format of all the other databases in the UCI repository of machine learning databases."
+ },
+ "26": {
+  "name": "Connect-4",
+  "url": "https://archive.ics.uci.edu/dataset/26/connect+4",
+  "rows": 67557,
+  "features": 42,
+  "characteristics": [
+   "Multivariate",
+   "Spatial"
+  ],
+  "feature_types": [
+   "Categorical"
+  ],
+  "missing": "no",
+  "area": "Games",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "class",
+    ""
+   ]
+  ],
+  "n_vars": 43,
+  "summary": "This database contains all legal 8-ply positions in the game of connect-4 in which neither player has won yet, and in which the next move is not forced.\r\n\r\nx is the first player; o the second.\r\n\r\nThe outcome class is the game theoretical value for the first player."
+ },
+ "32": {
+  "name": "Cylinder Bands",
+  "url": "https://archive.ics.uci.edu/dataset/32/cylinder+bands",
+  "rows": 512,
+  "features": 39,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Categorical",
+   "Integer",
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Physics and Chemistry",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [
+   "timestamp",
+   "unit number"
+  ],
+  "targets": [
+   [
+    "band type",
+    ""
+   ]
+  ],
+  "n_vars": 40,
+  "summary": "Here's the abstract from the above reference:\r\n\r\nABSTRACT: Machine learning tools show significant promise for knowledge acquisition, particularly when human expertise is inadequate. Recently, process delays known as cylinder banding in rotogravure printing were substantially mitigated using control rules discovered by decision tree induction. Our work exemplifies a more general methodology which transforms the knowledge acquisition task from one in which rules are directly elicited from an expert, to one in which a learning system is responsible for rule generation. The primary responsibilities of the human expert are to evaluate the merits of generated rules, and to guide the acquisition and classification of data necessary for machine induction. These responsibilities require the expert to do what an expert does best: to exercise his or her expertise. This seems a more natural fit to an expert's capabilities than the requirements of traditional methodologies that experts explicitly enumerate the rules that they employ."
+ },
+ "33": {
+  "name": "Dermatology",
+  "url": "https://archive.ics.uci.edu/dataset/33/dermatology",
+  "rows": 366,
+  "features": 34,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Categorical",
+   "Integer"
+  ],
+  "missing": "yes",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "class",
+    ""
+   ]
+  ],
+  "n_vars": 35,
+  "summary": "This database contains 34 attributes, 33 of which are linear valued and one of them is nominal. \r\n\r\nThe differential diagnosis of erythemato-squamous diseases is a real problem in dermatology. They all share the clinical features of erythema and scaling, with very little differences. The diseases in this group are psoriasis, seboreic dermatitis, lichen planus, pityriasis rosea, cronic dermatitis, and pityriasis rubra pilaris. Usually a biopsy is necessary for the diagnosis but unfortunately these diseases share many histopathological features as well. Another difficulty for the differential diagnosis is that a disease may show the features of another disease at the beginning stage and may have the characteristic features at the following stages. Patients were first evaluated clinically with 12 features. Afterwards, skin samples were taken for the evaluation of 22 histopathological features. The values of the histopathological features are determined by an analysis of the samples under a microscope. \r\n\r\nIn the dataset constructed for this domain, the family history feature has the value 1 if any of these diseases has been observed in the family, and 0 otherwise. The age feature simply represents the age of the patient. Every other feature (clinical and histopathological) was given a degree in the range of 0 to 3. Here, 0 indicates that the feature was not present, 3 indicates the largest amount possible, and 1, 2 indicate the relative intermediate values.\r\n\r\nThe names and id n"
+ },
+ "40": {
+  "name": "Flags",
+  "url": "https://archive.ics.uci.edu/dataset/40/flags",
+  "rows": 194,
+  "features": 30,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Categorical",
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Other",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 30,
+  "summary": "This data file contains details of various nations and their flags. In this file the fields are separated by spaces (not commas).  With this data you can try things like predicting the religion of a country from its size and the colours in its flag.  \r\n\r\n10 attributes are numeric-valued.  The remainder are either Boolean- or nominal-valued."
+ },
+ "47": {
+  "name": "Horse Colic",
+  "url": "https://archive.ics.uci.edu/dataset/47/horse+colic",
+  "rows": 368,
+  "features": 27,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Categorical",
+   "Integer",
+   "Real"
+  ],
+  "missing": "yes",
+  "area": "Biology",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [
+   "capillary_refill_time",
+   "lesion_site"
+  ],
+  "targets": [
+   [
+    "surgical_lesion",
+    ""
+   ]
+  ],
+  "n_vars": 28,
+  "summary": "2 data files: \r\n      -- horse-colic.data: 300 training instances\r\n      -- horse-colic.test: 68 test instances\r\n\r\nPossible class attributes: 24 (whether lesion is surgical)\r\n     -- others include: 23, 25, 26, and 27\r\n\r\nMany Data types: (continuous, discrete, and nominal)"
+ },
+ "52": {
+  "name": "Ionosphere",
+  "url": "https://archive.ics.uci.edu/dataset/52/ionosphere",
+  "rows": 351,
+  "features": 34,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer",
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Physics and Chemistry",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "Class",
+    ""
+   ]
+  ],
+  "n_vars": 35,
+  "summary": "This radar data was collected by a system in Goose Bay, Labrador.  This system consists of a phased array of 16 high-frequency antennas with a total transmitted power on the order of 6.4 kilowatts.  See the paper for more details.  The targets were free electrons in the ionosphere. \"Good\" radar returns are those showing evidence of some type of structure in the ionosphere.  \"Bad\" returns are those that do not; their signals pass through the ionosphere.  \r\n\r\nReceived signals were processed using an autocorrelation function whose arguments are the time of a pulse and the pulse number.  There were 17 pulse numbers for the Goose Bay system.  Instances in this databse are described by 2 attributes per pulse number, corresponding to the complex values returned by the function resulting from the complex electromagnetic signal."
+ },
+ "73": {
+  "name": "Mushroom",
+  "url": "https://archive.ics.uci.edu/dataset/73/mushroom",
+  "rows": 8124,
+  "features": 22,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Categorical"
+  ],
+  "missing": "yes",
+  "area": "Biology",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "poisonous",
+    ""
+   ]
+  ],
+  "n_vars": 23,
+  "summary": "This data set includes descriptions of hypothetical samples corresponding to 23 species of gilled mushrooms in the Agaricus and Lepiota Family (pp. 500-525).  Each species is identified as definitely edible, definitely poisonous, or of unknown edibility and not recommended.  This latter class was combined with the poisonous one.  The Guide clearly states that there is no simple rule for determining the edibility of a mushroom; no rule like ``leaflets three, let it be'' for Poisonous Oak and Ivy."
+ },
+ "74": {
+  "name": "Musk (Version 1)",
+  "url": "https://archive.ics.uci.edu/dataset/74/musk+version+1",
+  "rows": 476,
+  "features": 168,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Physics and Chemistry",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "class",
+    ""
+   ]
+  ],
+  "n_vars": 169,
+  "summary": "This dataset describes a set of 92 molecules of which 47 are judged by human experts to be musks and the remaining 45 molecules are judged to be non-musks.  The goal is to learn to predict whether new molecules will be musks or non-musks.  However, the 166 features that describe these molecules depend upon the exact shape, or conformation, of the molecule.  Because bonds can rotate, a single molecule can adopt many different shapes.  To generate this data set, the low-energy conformations of the molecules were generated and then filtered to remove highly similar conformations. This left 476 conformations.  Then, a feature vector was extracted that describes each conformation.\r\n\r\nThis many-to-one relationship between feature vectors and molecules is called the \"multiple instance problem\".  When learning a classifier for this data, the classifier should classify a molecule as \"musk\" if ANY of its conformations is classified as a musk.  A molecule should be classified as \"non-musk\" if NONE of its conformations is classified as a musk."
+ },
+ "75": {
+  "name": "Musk (Version 2)",
+  "url": "https://archive.ics.uci.edu/dataset/75/musk+version+2",
+  "rows": 6598,
+  "features": 166,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Physics and Chemistry",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [
+   "molecule_name",
+   "conformation_name"
+  ],
+  "groupish": [],
+  "targets": [
+   [
+    "class",
+    "0 => non-musk, 1 => musk"
+   ]
+  ],
+  "n_vars": 169,
+  "summary": "This dataset describes a set of 102 molecules of which 39 are judged by human experts to be musks and the remaining 63 molecules are judged to be non-musks.  The goal is to learn to predict whether new molecules will be musks or non-musks.  However, the 166 features that describe these molecules depend upon the exact shape, or conformation, of the molecule.  Because bonds can rotate, a single molecule can adopt many different shapes.  To generate this data set, all the low-energy conformations of the molecules were generated to produce 6,598 conformations.  Then, a feature vector was extracted that describes each conformation. \r\n\r\nThis many-to-one relationship between feature vectors and molecules is called the \"multiple instance problem\".  When learning a classifier for this data, the classifier should classify a molecule as \"musk\" if ANY of its conformations is classified as a musk.  A molecule should be classified as \"non-musk\" if NONE of its conformations is classified as a musk."
+ },
+ "90": {
+  "name": "Soybean (Large)",
+  "url": "https://archive.ics.uci.edu/dataset/90/soybean+large",
+  "rows": 307,
+  "features": 35,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Categorical"
+  ],
+  "missing": "yes",
+  "area": "Biology",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [
+   "date",
+   "plant-stand",
+   "plant-growth"
+  ],
+  "targets": [
+   [
+    "class",
+    "diaporthe-stem-canker, charcoal-rot, rhizoctonia-root-rot,\n     phytophthora-rot, brown-stem-rot, powdery-mildew,\n     downy-mildew, brown-spot, bacterial-blight,\n     bacterial-pustule, purple-seed-stain, anthracnose,\n     phyllosticta-leaf-spot, alternarialeaf-spot,\n     frog-eye-leaf-spot, diapor"
+   ]
+  ],
+  "n_vars": 36,
+  "summary": "There are 19 classes, only the first 15 of which have been used in prior work. The folklore seems to be that the last four classes are unjustified by the data since they have so few examples. There are 35 categorical attributes, some nominal and some ordered.  The value \"dna'' means does not apply.  The values for attributes are encoded numerically, with the first value encoded as \"0,'' the second as \"1,'' and so forth.  An unknown values is encoded as \"?''."
+ },
+ "93": {
+  "name": "Low Resolution Spectrometer",
+  "url": "https://archive.ics.uci.edu/dataset/93/low+resolution+spectrometer",
+  "rows": 531,
+  "features": 102,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer",
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Physics and Chemistry",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "The Infra-Red Astronomy Satellite (IRAS) was the first attempt to map the full sky at infra-red wavelengths.  This could not be done from ground observatories because large portions of the infra-red spectrum is absorbed by the atmosphere.  The primary observing program was the full high resolution sky mapping performed by scanning at 4 frequencies. The Low Resolution Observation (IRAS-LRS) program observed high intensity sources over two continuous spectral bands.  This database derives from a subset of the higher quality LRS observations taken between 12h and 24h right ascension. \r\n\r\nThis database contains 531 high quality spectra derived from the IRAS-LRS database.  The original data contained 100 spectral measurements in each of two overlapping bands.  Of these, 44 blue band and 49 red band channels contain usable flux measurements.  Only these are included here.  The original spectral intensities values are compressed to 4-digits, and each spectrum includes 5 rescaling parameters.  We have used the LRS specified algorithm to rescale these to units of spectral intensity (Janskys).  Total intensity differences have been eliminated by normalizing each spectrum to a mean value of 5000.\r\n\t\r\nThis database was originally obtained for use in development and testing of our AutoClass system for Bayesian classification.  We have not retained any results from this development, having concentrated our efforts of a 5425 element version of the same data.  Our classifications were based "
+ },
+ "94": {
+  "name": "Spambase",
+  "url": "https://archive.ics.uci.edu/dataset/94/spambase",
+  "rows": 4601,
+  "features": 57,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer",
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Computer Science",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "Class",
+    "spam (1) or not spam (0)"
+   ]
+  ],
+  "n_vars": 58,
+  "summary": "The \"spam\" concept is diverse: advertisements for products/web sites, make money fast schemes, chain letters, pornography...\n\nThe classification task for this dataset is to determine whether a given email is spam or not.\n\t\nOur collection of spam e-mails came from our postmaster and individuals who had filed spam.  Our collection of non-spam e-mails came from filed work and personal e-mails, and hence the word 'george' and the area code '650' are indicators of non-spam.  These are useful when constructing a personalized spam filter.  One would either have to blind such non-spam indicators or get a very wide collection of non-spam to generate a general purpose spam filter.\n\nFor background on spam: Cranor, Lorrie F., LaMacchia, Brian A.  Spam!, Communications of the ACM, 41(8):74-83, 1998.\n\nTypical performance is around ~7% misclassification error. False positives (marking good mail as spam) are very undesirable.If we insist on zero false positives in the training/testing set, 20-25% of the spam passed through the filter. See also Hewlett-Packard Internal-only Technical Report. External version forthcoming. "
+ },
+ "95": {
+  "name": "SPECT Heart",
+  "url": "https://archive.ics.uci.edu/dataset/95/spect+heart",
+  "rows": 267,
+  "features": 22,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Categorical"
+  ],
+  "missing": "no",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "OVERALL_DIAGNOSIS",
+    ""
+   ]
+  ],
+  "n_vars": 23,
+  "summary": "The dataset describes diagnosing of cardiac Single Proton Emission Computed Tomography (SPECT) images. Each of the patients is classified into two categories: normal and abnormal. The database of 267 SPECT image sets (patients) was processed to extract features that summarize the original SPECT images. As a result, 44 continuous feature pattern was created for each patient. The pattern was further processed to obtain 22 binary feature patterns. The CLIP3 algorithm was used to generate classification rules from these patterns. The CLIP3 algorithm generated rules that were 84.0% accurate (as compared with cardilogists' diagnoses).\r\n\r\nSPECT is a good data set for testing ML algorithms; it has 267 instances that are descibed by 23 binary attributes"
+ },
+ "96": {
+  "name": "SPECTF Heart",
+  "url": "https://archive.ics.uci.edu/dataset/96/spectf+heart",
+  "rows": 267,
+  "features": 44,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "diagnosis",
+    ""
+   ]
+  ],
+  "n_vars": 45,
+  "summary": "The dataset describes diagnosing of cardiac Single Proton Emission Computed Tomography (SPECT) images. Each of the patients is classified into two categories: normal and abnormal. The database of 267 SPECT image sets (patients) was processed to extract features that summarize the original SPECT images. As a result, 44 continuous feature pattern was created for each patient. The CLIP3 algorithm was used to generate classification rules from these patterns. The CLIP3 algorithm generated rules that were 77.0% accurate (as compared with cardilogists' diagnoses). \r\n\r\nSPECTF is a good data set for testing ML algorithms; it has 267 instances that are descibed by 45 attributes.\r\n\t \r\nPredicted attribute: OVERALL_DIAGNOSIS (binary) \r\n\r\nNOTE: See the SPECT heart data for binary data for the same classification task."
+ },
+ "107": {
+  "name": "Waveform Database Generator (Version 1)",
+  "url": "https://archive.ics.uci.edu/dataset/107/waveform+database+generator+version+1",
+  "rows": 5000,
+  "features": 21,
+  "characteristics": [
+   "Multivariate",
+   "Data-Generator"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Physics and Chemistry",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "class",
+    ""
+   ]
+  ],
+  "n_vars": 22,
+  "summary": "Notes:\r\n     -- 3 classes of waves\r\n     -- 21 attributes, all of which include noise\r\n     -- See the book for details (49-55, 169)\r\n     -- waveform.data.Z contains 5000 instances"
+ },
+ "138": {
+  "name": "Robot Execution Failures",
+  "url": "https://archive.ics.uci.edu/dataset/138/robot+execution+failures",
+  "rows": 463,
+  "features": 90,
+  "characteristics": [
+   "Multivariate",
+   "Time-Series"
+  ],
+  "feature_types": [
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Physics and Chemistry",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "The donation includes 5 datasets, each of them defining a different learning problem:\r\n\r\n    * LP1: failures in approach to grasp position\r\n    * LP2: failures in transfer of a part\r\n    * LP3: position of part after a transfer failure\r\n    * LP4: failures in approach to ungrasp position\r\n    * LP5: failures in motion with part\r\n\r\nIn order to improve classification accuracy, a set of five feature transformation strategies (based on statistical summary features, discrete Fourier transform, etc.) was defined and evaluated. This enabled an average improvement of 20% in accuracy. The most accessible reference is [Seabra Lopes and Camarinha-Matos, 1998]."
+ },
+ "144": {
+  "name": "Statlog (German Credit Data)",
+  "url": "https://archive.ics.uci.edu/dataset/144/statlog+german+credit+data",
+  "rows": 1000,
+  "features": 20,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Categorical",
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Social Science",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "class",
+    "1 = Good, 2 = Bad"
+   ]
+  ],
+  "n_vars": 21,
+  "summary": "Two datasets are provided.  the original dataset, in the form provided by Prof. Hofmann, contains categorical/symbolic attributes and is in the file \"german.data\".   \r\n \r\nFor algorithms that need numerical attributes, Strathclyde University produced the file \"german.data-numeric\".  This file has been edited and several indicator variables added to make it suitable for algorithms which cannot cope with categorical variables.   Several attributes that are ordered categorical (such as attribute 17) have been coded as integer.    This was the form used by StatLog.\r\n\r\nThis dataset requires use of a cost matrix (see below)\r\n\r\n ..... 1        2\r\n----------------------------\r\n  1   0        1\r\n-----------------------\r\n  2   5        0\r\n\r\n(1 = Good,  2 = Bad)\r\n\r\nThe rows represent the actual classification and the columns the predicted classification.\r\n\r\nIt is worse to class a customer as good when they are bad (5), than it is to class a customer as bad when they are good (1).\r\n"
+ },
+ "151": {
+  "name": "Connectionist Bench (Sonar, Mines vs. Rocks)",
+  "url": "https://archive.ics.uci.edu/dataset/151/connectionist+bench+sonar+mines+vs+rocks",
+  "rows": 208,
+  "features": 60,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Physics and Chemistry",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "class",
+    ""
+   ]
+  ],
+  "n_vars": 61,
+  "summary": "The file \"sonar.mines\" contains 111 patterns obtained by bouncing sonar signals off a metal cylinder at various angles and under various conditions.  The file \"sonar.rocks\" contains 97 patterns obtained from rocks under similar conditions.  The transmitted sonar signal is a frequency-modulated chirp, rising in frequency.  The data set contains signals obtained from a variety of different aspect angles, spanning 90 degrees for the cylinder and 180 degrees for the rock.\r\n\r\nEach pattern is a set of 60 numbers in the range 0.0 to 1.0.  Each number represents the energy within a particular frequency band, integrated over a certain period of time.  The integration aperture for higher frequencies occur later in time, since these frequencies are transmitted later during the chirp.\r\n\r\nThe label associated with each record contains the letter \"R\" if the object is a rock and \"M\" if it is a mine (metal cylinder).  The numbers in the labels are in increasing order of aspect angle, but they do not encode the angle directly."
+ },
+ "172": {
+  "name": "Ozone Level Detection",
+  "url": "https://archive.ics.uci.edu/dataset/172/ozone+level+detection",
+  "rows": 2536,
+  "features": 72,
+  "characteristics": [
+   "Multivariate",
+   "Sequential",
+   "Time-Series"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "yes",
+  "area": "Climate and Environment",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [
+   "Dataset",
+   "Date"
+  ],
+  "groupish": [
+   "Date"
+  ],
+  "targets": [
+   [
+    "Class",
+    ""
+   ]
+  ],
+  "n_vars": 75,
+  "summary": "For a list of attributes, please refer to those two .names files.  They use the following naming convention:\r\n\r\nAll the attribute start with T means the temperature measured at different time throughout the day; and those starts with WS indicate the wind speed at various time.\r\n\r\nWSR_PK:     continuous. peek wind speed -- resultant (meaning average of wind vector)\r\n\r\nWSR_AV:     continuous. average wind speed\r\n\r\nT_PK:     continuous. Peak T\r\nT_AV:     continuous. Average T\r\nT85:     continuous. T at 850 hpa level (or about 1500 m height)\r\nRH85:     continuous. Relative Humidity at 850 hpa\r\nU85:     continuous. (U wind - east-west direction wind at 850 hpa)\r\nV85:     continuous. V wind - N-S direction wind at 850\r\nHT85:     continuous. Geopotential height at 850 hpa, it is about the same as height at low altitude\r\nT70:     continuous. T at 700 hpa level (roughly 3100 m height)\r\n\r\nRH70:     continuous.\r\nU70:     continuous.\r\nV70:     continuous.\r\nHT70:     continuous.\r\n\r\nT50:     continuous. T at 500 hpa level (roughly at 5500 m height)\r\n\r\nRH50:     continuous.\r\nU50:     continuous.\r\nV50:     continuous.\r\nHT50:     continuous.\r\n\r\nKI:     continuous. K-Index http://www.weather.gov/glossary/index.php?letter=k\r\nTT:     continuous. T-Totals http://www.theweatherprediction.com/habyhints/302/\r\nSLP:     continuous. Sea level pressure\r\nSLP_:     continuous. SLP change from previous day\r\n\r\nPrecp:    continuous. -- precipitation"
+ },
+ "174": {
+  "name": "Parkinsons",
+  "url": "https://archive.ics.uci.edu/dataset/174/parkinsons",
+  "rows": 197,
+  "features": 22,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [
+   "name"
+  ],
+  "groupish": [],
+  "targets": [
+   [
+    "status",
+    ""
+   ]
+  ],
+  "n_vars": 24,
+  "summary": "This dataset is composed of a range of biomedical voice measurements from 31 people, 23 with Parkinson's disease (PD). Each column in the table is a particular voice measure, and each row corresponds one of 195 voice recording from these individuals (\"name\" column). The main aim of the data is to discriminate healthy people from those with PD, according to \"status\" column which is set to 0 for healthy and 1 for PD. \r\n\r\nThe data is in ASCII CSV format. The rows of the CSV file contain an instance corresponding to one voice recording. There are around six recordings per patient, the name of the patient is identified in the first column.For further information or to pass on comments, please contact Max Little (littlem '@' robots.ox.ac.uk).\r\n\r\nFurther details are contained in the following reference -- if you use this dataset, please cite:\r\nMax A. Little, Patrick E. McSharry, Eric J. Hunter, Lorraine O. Ramig (2008), 'Suitability of dysphonia measurements for telemonitoring of Parkinson's disease', IEEE Transactions on Biomedical Engineering (to appear)."
+ },
+ "193": {
+  "name": "Cardiotocography",
+  "url": "https://archive.ics.uci.edu/dataset/193/cardiotocography",
+  "rows": 2126,
+  "features": 21,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "CLASS",
+    ""
+   ],
+   [
+    "NSP",
+    ""
+   ]
+  ],
+  "n_vars": 23,
+  "summary": "2126 fetal cardiotocograms (CTGs) were automatically processed and the respective diagnostic features measured. The CTGs were also classified by three expert obstetricians and a consensus classification label assigned to each of them. Classification was both with respect to a morphologic pattern (A, B, C. ...) and to a fetal state (N, S, P). Therefore the dataset can be used either for 10-class or 3-class experiments."
+ },
+ "296": {
+  "name": "Diabetes 130-US Hospitals for Years 1999-2008",
+  "url": "https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008",
+  "rows": 101766,
+  "features": 47,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Categorical",
+   "Integer"
+  ],
+  "missing": "yes",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [
+   "encounter_id",
+   "patient_nbr"
+  ],
+  "groupish": [
+   "patient_nbr",
+   "time_in_hospital",
+   "number_outpatient",
+   "number_inpatient"
+  ],
+  "targets": [
+   [
+    "readmitted",
+    "Days to inpatient readmission. Values: <30 if the patient was readmitted in less than 30 days, >30 if the patient was readmitted in more than 30 days, and No for no record of readmission."
+   ]
+  ],
+  "n_vars": 50,
+  "summary": "The dataset represents ten years (1999-2008) of clinical care at 130 US hospitals and integrated delivery networks. It includes over 50 features representing patient and hospital outcomes. Information was extracted from the database for encounters that satisfied the following criteria.\n(1)\tIt is an inpatient encounter (a hospital admission).\n(2)\tIt is a diabetic encounter, that is, one during which any kind of diabetes was entered into the system as a diagnosis.\n(3)\tThe length of stay was at least 1 day and at most 14 days.\n(4)\tLaboratory tests were performed during the encounter.\n(5)\tMedications were administered during the encounter.\n\nThe data contains such attributes as patient number, race, gender, age, admission type, time in hospital, medical specialty of admitting physician, number of lab tests performed, HbA1c test result, diagnosis, number of medications, diabetic medications, number of outpatient, inpatient, and emergency visits in the year before the hospitalization, etc."
+ },
+ "315": {
+  "name": "Geographical Origin of Music",
+  "url": "https://archive.ics.uci.edu/dataset/315/geographical+original+of+music",
+  "rows": 1059,
+  "features": 68,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Other",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": " The dataset was built from a personal collection of 1059 tracks covering 33 countries/area. The music used is traditional, ethnic or `world' only, as classified by the publishers of the product on which it appears. Any Western music is not included because its influence is global - what we seek are the aspects of music that most influence location. Thus, being able to specify a location with strong influence on the music is central. \r\n\r\nThe geographical location of origin was manually collected the information from the CD sleeve notes, and when this information was inadequate we searched other information sources. The location data is limited in precision to the country of origin.  \r\n\r\nThe country of origin was determined by the artist's or artists' main country/area of residence.  Any track that had ambiguous origin is not included.  We have taken the position of each country's capital city (or the province of the area) by latitude and longitude as the absolute point of origin.\r\n\r\nThe program MARSYAS[1] was used to extract audio features from the wave files. We used the default MARSYAS settings in single vector format (68 features) to estimate the performance with basic timbal information covering the entire length of each track. No feature weighting or pre-filtering was applied. All features were transformed to have a mean of 0, and a standard deviation of 1. We also investigated the utility of adding chromatic attributes. These describe the notes of the scale being used. "
+ },
+ "318": {
+  "name": "NoisyOffice",
+  "url": "https://archive.ics.uci.edu/dataset/318/noisyoffice",
+  "rows": 216,
+  "features": 216,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Computer Science",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "AIMS AND PURPOSES\r\n\r\nThis corpus is intended to do cleaning (or binarization) and enhancement of noisy grayscale printed text images using supervised learning methods. To this end, noisy images and their corresponding cleaned or binarized ground truth are provided. Double resolution ground truth images are also provided in order to test superresolution methods.\r\n\r\nCORPUS DIRECTORIES STRUCTURE\r\n\r\nSimulatedNoisyOffice folder has been prepared for training, validation and test of supervised methods. RealNoisyOffice folder is provided for subjective evaluation.\r\n\r\n.\r\n|-- RealNoisyOffice\r\n|   |-- real_noisy_images_grayscale\r\n|   `-- real_noisy_images_grayscale_doubleresolution\r\n`-- SimulatedNoisyOffice\r\n    |-- clean_images_binaryscale\r\n    |-- clean_images_grayscale\r\n    |-- clean_images_grayscale_doubleresolution\r\n    `-- simulated_noisy_images_grayscale\r\n\r\nRealNoisyOffice\r\n- real_noisy_images_grayscale: 72 grayscale images of scanned 'noisy' images.\r\n- real_noisy_images_grayscale_doubleresolution: idem, double resolution.\r\n\r\nSimulatedNoisyOffice\r\n- simulated_noisy_images_grayscale: 72 grayscale images of scanned 'simulated noisy' images for training, validation and test.\r\n- clean_images_grayscale_doubleresolution: Grayscale ground truth of the images with double resolution.\r\n- clean_images_grayscale: Grayscale ground truth of the images with smoothing on the borders (normal resolution).\r\n- clean_images_binary: Binary ground truth of the images (normal resolution).\r\n\r\nDESCRIPTIO"
+ },
+ "320": {
+  "name": "Student Performance",
+  "url": "https://archive.ics.uci.edu/dataset/320/student+performance",
+  "rows": 649,
+  "features": 30,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Social Science",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [
+   "traveltime",
+   "studytime",
+   "freetime"
+  ],
+  "targets": [
+   [
+    "G1",
+    "first period grade (numeric: from 0 to 20)"
+   ],
+   [
+    "G2",
+    "second period grade (numeric: from 0 to 20)"
+   ],
+   [
+    "G3",
+    "final grade (numeric: from 0 to 20, output target)"
+   ]
+  ],
+  "n_vars": 33,
+  "summary": "This data approach student achievement in secondary education of two Portuguese schools. The data attributes include student grades, demographic, social and school related features) and it was collected by using school reports and questionnaires. Two datasets are provided regarding the performance in two distinct subjects: Mathematics (mat) and Portuguese language (por). In [Cortez and Silva, 2008], the two datasets were modeled under binary/five-level classification and regression tasks. Important note: the target attribute G3 has a strong correlation with attributes G2 and G1. This occurs because G3 is the final year grade (issued at the 3rd period), while G1 and G2 correspond to the 1st and 2nd period grades. It is more difficult to predict G3 without G2 and G1, but such prediction is much more useful (see paper source for more details)."
+ },
+ "324": {
+  "name": "Firm-Teacher_Clave-Direction_Classification",
+  "url": "https://archive.ics.uci.edu/dataset/324/firm+teacher+clave+direction+classification",
+  "rows": 10800,
+  "features": 20,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [],
+  "missing": "no",
+  "area": "Other",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "The data consist of 16 binary inputs and one 'four-bit' one-hot classification output. The 16-bit inputs are binary-valued attack-point vectors. 1 indicates the substantial presence (0, absence) of an onset (note start) in a certain time window during one bar of 4/4 time music (not limited to percussion, hence *onset* vectors without duration) quantized to 16th-note subdivisions. Each vector has 16 positions in which there may be or not be an onset. The output classes (left to right: neutral, reverse clave, forward clave, and incoherent) were determined through the music-theoretic/ethnomusicological portion of the my dissertation studies, based on both double-blind listening tests and informal interviews with with four professional master-musicians, as well as decades of studying the music. Future uploads (subject only to formatting) can include an additional column of fuzzy descriptors (of the degree of match to the output class)."
+ },
+ "327": {
+  "name": "Phishing Websites",
+  "url": "https://archive.ics.uci.edu/dataset/327/phishing+websites",
+  "rows": 11055,
+  "features": 30,
+  "characteristics": [
+   "Tabular"
+  ],
+  "feature_types": [
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Computer Science",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [
+   "on_mouseover",
+   "dnsrecord"
+  ],
+  "targets": [
+   [
+    "result",
+    ""
+   ]
+  ],
+  "n_vars": 31,
+  "summary": "One of the challenges faced by our research was the unavailability of reliable training datasets. In fact this challenge faces any researcher in the field. However, although plenty of articles about predicting phishing websites have been disseminated these days, no reliable training dataset has been published publically, may be because there is no agreement in literature on the definitive features that characterize phishing webpages, hence it is difficult to shape a dataset that covers all possible features. \r\nIn this dataset, we shed light on the important features that have proved to be sound and effective in predicting phishing websites. In addition, we propose some new features."
+ },
+ "332": {
+  "name": "Online News Popularity",
+  "url": "https://archive.ics.uci.edu/dataset/332/online+news+popularity",
+  "rows": 39797,
+  "features": 58,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer",
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Business",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [
+   "url",
+   " timedelta"
+  ],
+  "groupish": [
+   " timedelta",
+   " weekday_is_monday",
+   " weekday_is_tuesday",
+   " weekday_is_wednesday",
+   " weekday_is_thursday",
+   " weekday_is_friday",
+   " weekday_is_saturday",
+   " weekday_is_sunday",
+   " is_weekend",
+   " global_subjectivity",
+   " global_sentiment_polarity",
+   " title_subjectivity",
+   " title_sentiment_polarity",
+   " abs_title_subjectivity",
+   " abs_title_sentiment_polarity"
+  ],
+  "targets": [
+   [
+    " shares",
+    ""
+   ]
+  ],
+  "n_vars": 61,
+  "summary": "* The articles were published by Mashable (www.mashable.com) and their content as the rights to reproduce it belongs to them. Hence, this dataset does not share the original content but some statistics associated with it. The original content be publicly accessed and retrieved using the provided urls.\r\n* Acquisition date: January 8, 2015\r\n* The estimated relative performance values were estimated by the authors using a Random Forest classifier and a rolling windows as assessment method.  See their article for more details on how the relative performance values were set."
+ },
+ "333": {
+  "name": "Forest type mapping",
+  "url": "https://archive.ics.uci.edu/dataset/333/forest+type+mapping",
+  "rows": 326,
+  "features": 27,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [],
+  "missing": "no",
+  "area": "Biology",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "This data set contains training and testing data from a remote sensing study which mapped different forest types based on their spectral characteristics at visible-to-near infrared wavelengths, using ASTER satellite imagery. The output (forest type map) can be used to identify and/or quantify the ecosystem services (e.g. carbon storage, erosion protection) provided by the forest."
+ },
+ "336": {
+  "name": "Chronic Kidney Disease",
+  "url": "https://archive.ics.uci.edu/dataset/336/chronic+kidney+disease",
+  "rows": 400,
+  "features": 24,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "yes",
+  "area": "Other",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "class",
+    "ckd or not ckd"
+   ]
+  ],
+  "n_vars": 25,
+  "summary": "We use the following representation to collect the dataset\r\n                        age\t\t-\tage\t\r\n\t\t\tbp\t\t-\tblood pressure\r\n\t\t\tsg\t\t-\tspecific gravity\r\n\t\t\tal\t\t-   \talbumin\r\n\t\t\tsu\t\t-\tsugar\r\n\t\t\trbc\t\t-\tred blood cells\r\n\t\t\tpc\t\t-\tpus cell\r\n\t\t\tpcc\t\t-\tpus cell clumps\r\n\t\t\tba\t\t-\tbacteria\r\n\t\t\tbgr\t\t-\tblood glucose random\r\n\t\t\tbu\t\t-\tblood urea\r\n\t\t\tsc\t\t-\tserum creatinine\r\n\t\t\tsod\t\t-\tsodium\r\n\t\t\tpot\t\t-\tpotassium\r\n\t\t\themo\t\t-\themoglobin\r\n\t\t\tpcv\t\t-\tpacked cell volume\r\n\t\t\twc\t\t-\twhite blood cell count\r\n\t\t\trc\t\t-\tred blood cell count\r\n\t\t\thtn\t\t-\thypertension\r\n\t\t\tdm\t\t-\tdiabetes mellitus\r\n\t\t\tcad\t\t-\tcoronary artery disease\r\n\t\t\tappet\t\t-\tappetite\r\n\t\t\tpe\t\t-\tpedal edema\r\n\t\t\tane\t\t-\tanemia\r\n\t\t\tclass\t\t-\tclass\t"
+ },
+ "338": {
+  "name": "Folio",
+  "url": "https://archive.ics.uci.edu/dataset/338/folio",
+  "rows": 637,
+  "features": 20,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [],
+  "missing": "no",
+  "area": "Other",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "- The leaves were placed on a white background and then photographed. \r\n- The pictures were taken in broad daylight to ensure optimum light intensity."
+ },
+ "342": {
+  "name": "Mice Protein Expression",
+  "url": "https://archive.ics.uci.edu/dataset/342/mice+protein+expression",
+  "rows": 1080,
+  "features": 80,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "yes",
+  "area": "Biology",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [
+   "MouseID"
+  ],
+  "groupish": [
+   "MouseID"
+  ],
+  "targets": [
+   [
+    "class",
+    ""
+   ]
+  ],
+  "n_vars": 82,
+  "summary": "The data set consists of the expression levels of 77 proteins/protein modifications that produced detectable signals in the nuclear fraction of cortex. There are 38 control mice and 34 trisomic mice (Down syndrome), for a total of 72 mice. In the experiments, 15 measurements were registered of each protein per sample/mouse. Therefore, for control mice, there are 38x15, or 570 measurements, and for trisomic mice, there are 34x15, or 510 measurements. The dataset contains a total of 1080 measurements per protein. Each measurement can be considered as an independent sample/mouse.\r\n\r\nThe eight classes of mice are described based on features such as genotype, behavior and treatment. According to genotype, mice can be control or trisomic. According to behavior, some mice have been stimulated to learn (context-shock) and others have not (shock-context) and in order to assess the effect of the drug memantine in recovering the ability to learn in trisomic mice, some mice have been injected with the drug and others have not.\r\n\r\nClasses:\r\nc-CS-s: control mice, stimulated to learn, injected with saline (9 mice)\r\nc-CS-m: control mice, stimulated to learn, injected with memantine (10 mice)\r\nc-SC-s: control mice, not stimulated to learn, injected with saline (9 mice)\r\nc-SC-m: control mice, not stimulated to learn, injected with memantine (10 mice)\r\n\r\nt-CS-s: trisomy mice, stimulated to learn, injected with saline (7 mice)\r\nt-CS-m: trisomy mice, stimulated to learn, injected with memantine ("
+ },
+ "350": {
+  "name": "Default of Credit Card Clients",
+  "url": "https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients",
+  "rows": 30000,
+  "features": 23,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer",
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Business",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [
+   "ID"
+  ],
+  "groupish": [],
+  "targets": [
+   [
+    "Y",
+    "default payment next month"
+   ]
+  ],
+  "n_vars": 25,
+  "summary": "This research aimed at the case of customers' default payments in Taiwan and compares the predictive accuracy of probability of default among six data mining methods. From the perspective of risk management, the result of predictive accuracy of the estimated probability of default will be more valuable than the binary result of classification - credible or not credible clients. Because the real probability of default is unknown, this study presented the novel Sorting Smoothing Method to estimate the real probability of default. With the real probability of default as the response variable (Y), and the predictive probability of default as the independent variable (X), the simple linear regression result (Y = A + BX) shows that the forecasting model produced by artificial neural network has the highest coefficient of determination; its regression intercept (A) is close to zero, and regression coefficient (B) to one. Therefore, among the six data mining techniques, artificial neural network is the only one that can accurately estimate the real probability of default."
+ },
+ "365": {
+  "name": "Polish Companies Bankruptcy",
+  "url": "https://archive.ics.uci.edu/dataset/365/polish+companies+bankruptcy+data",
+  "rows": 10503,
+  "features": 65,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "yes",
+  "area": "Business",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [
+   "year"
+  ],
+  "targets": [
+   [
+    "class",
+    ""
+   ]
+  ],
+  "n_vars": 66,
+  "summary": "The dataset is about bankruptcy prediction of Polish companies. The data was collected from Emerging Markets Information Service (EMIS, http://www.securities.com), which is a database containing information on emerging markets around the world. The bankrupt companies were analyzed in the period 2000-2012, while the still operating companies were evaluated from 2007 to 2013.\r\nBasing on the collected data five classification cases were distinguished, that depends on the forecasting period:\r\n- 1stYear \u00e2\u20ac\u201c the data contains financial rates from 1st year of the forecasting period and corresponding class label that indicates bankruptcy status after 5 years. The data contains 7027 instances (financial statements), 271 represents bankrupted companies, 6756 firms that did not bankrupt in the forecasting period.\r\n- 2ndYear \u00e2\u20ac\u201c the data contains financial rates from 2nd year of the forecasting period and corresponding class label that indicates bankruptcy status after 4 years. The data contains 10173 instances (financial statements), 400 represents bankrupted companies, 9773 firms that did not bankrupt in the forecasting period.\r\n- 3rdYear \u00e2\u20ac\u201c the data contains financial rates from 3rd year of the forecasting period and corresponding class label that indicates bankruptcy status after 3 years. The data contains 10503 instances (financial statements), 495 represents bankrupted companies, 10008 firms that did not bankrupt in the forecasting period.\r\n- 4thYear \u00e2\u20ac\u201c the data contains financia"
+ },
+ "367": {
+  "name": "Dota2 Games Results",
+  "url": "https://archive.ics.uci.edu/dataset/367/dota2+games+results",
+  "rows": 102944,
+  "features": 115,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [],
+  "missing": "no",
+  "area": "Games",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [
+   "clusterid"
+  ],
+  "groupish": [],
+  "targets": [
+   [
+    "win",
+    ""
+   ]
+  ],
+  "n_vars": 117,
+  "summary": "Dota 2 is a popular computer game with two teams of 5 players. At the start of the game each player chooses a unique hero with different strengths and weaknesses. The dataset is reasonably sparse as only 10 of 113 possible heroes are chosen in a given game. All games were played in a space of 2 hours on the 13th of August, 2016\n\nThe data was collected using: https://gist.github.com/da-steve101/1a7ae319448db431715bd75391a66e1b"
+ },
+ "377": {
+  "name": "Geo-Magnetic field and WLAN dataset for indoor localisation from wristband and smartphone",
+  "url": "https://archive.ics.uci.edu/dataset/377/geo+magnetic+field+and+wlan+dataset+for+indoor+localisation+from+wristband+and+smartphone",
+  "rows": 153540,
+  "features": 25,
+  "characteristics": [
+   "Multivariate",
+   "Sequential",
+   "Time-Series"
+  ],
+  "feature_types": [
+   "Integer",
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Computer Science",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "Indoor localisation is a key topic for the Ambient Intelligence (AmI) research community. \r\n\r\nIn this scenarios, recent advancements in wearable technologies, particularly smartwatches with built-in sensors, and personal devices, such as smartphones, are being seen as the breakthrough for making concrete the envisioned Smart Environment (SE) paradigm. \r\n\r\nIn particular, scenarios devoted to indoor localization represent a key challenge to be addressed. Many works try to solve the indoor localization issue, but the lack of a common dataset or frameworks to compare and evaluate solutions represent a big barrier to be overcome in the \u00ef\u00ac\u0081eld. The unavailability and uncertainty of public datasets hinders the  possibility to compare different indoor localization algorithms. This constitutes the main motivation of the proposed dataset described herein. \r\n\r\nWe collected Wi-Fi and geo-magnetic \u00ef\u00ac\u0081eld \u00ef\u00ac\u0081ngerprints, together with inertial sensor data during two campaigns performed in the same environment. Retrieving syncronized data from a smartwatch and a smartphone worn by users at the purpose of create and present a public available dataset is the goal of this work. "
+ },
+ "382": {
+  "name": "Cargo 2000 Freight Tracking and Tracing",
+  "url": "https://archive.ics.uci.edu/dataset/382/cargo+2000+freight+tracking+and+tracing",
+  "rows": 3942,
+  "features": 98,
+  "characteristics": [
+   "Multivariate",
+   "Sequential"
+  ],
+  "feature_types": [
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Business",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "A description of the underlying Cargo 2000 standard and the processes reflected in the data set can be found at http://s-cube-network.eu/c2k."
+ },
+ "383": {
+  "name": "Cervical Cancer (Risk Factors)",
+  "url": "https://archive.ics.uci.edu/dataset/383/cervical+cancer+risk+factors",
+  "rows": 858,
+  "features": 36,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer",
+   "Real"
+  ],
+  "missing": "yes",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [
+   "Smokes (years)",
+   "Smokes (packs/year)",
+   "Hormonal Contraceptives (years)",
+   "IUD (years)",
+   "STDs: Time since first diagnosis",
+   "STDs: Time since last diagnosis"
+  ],
+  "targets": [],
+  "n_vars": 36,
+  "summary": "The dataset was collected at 'Hospital Universitario de Caracas' in Caracas, Venezuela. The dataset comprises demographic information, habits, and historic medical records of 858 patients. Several patients decided not to answer some of the questions because of privacy concerns (missing values)."
+ },
+ "400": {
+  "name": "Crowdsourced Mapping",
+  "url": "https://archive.ics.uci.edu/dataset/400/crowdsourced+mapping",
+  "rows": 10546,
+  "features": 29,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [],
+  "missing": "no",
+  "area": "Climate and Environment",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "This dataset was derived from geospatial data from two sources: 1) Landsat time-series satellite imagery from the years 2014-2015, and 2) crowdsourced georeferenced polygons with land cover labels obtained from OpenStreetMap. The crowdsourced polygons cover only a small part of the image area, and are used used to extract training data from the image for classifying the rest of the image. The main challenge with the dataset is that both the imagery and the crowdsourced data contain noise (due to cloud cover in the images and innaccurate labeling/digitizing of polygons). \r\n\r\nFiles in zip folder\r\n-The 'training.csv' file contains the training data for classification. Do not use this file to evaluate classification accuracy because it contains noise (many class labeling errors).\r\n-The 'testing.csv' file contains testing data to evaluate the classification accuracy. This file does not contain any class labeling errors.\r\n"
+ },
+ "413": {
+  "name": "Dynamic Features of VirusShare Executables",
+  "url": "https://archive.ics.uci.edu/dataset/413/dynamic+features+of+virusshare+executables",
+  "rows": 107888,
+  "features": 482,
+  "characteristics": [
+   "Multivariate",
+   "Time-Series"
+  ],
+  "feature_types": [
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Computer Science",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "This dataset contains the dynamic features of 107,888 executables, collected by VirusShare from Nov/2010 to Jul/2014. The features were extracted from the artifacts generated by the executables in the Cukoo Sandbox. Please refer to the paper for more details regarding data collection and feature extraction."
+ },
+ "419": {
+  "name": "Autistic Spectrum Disorder Screening Data for Children  ",
+  "url": "https://archive.ics.uci.edu/dataset/419/autistic+spectrum+disorder+screening+data+for+children",
+  "rows": 292,
+  "features": 20,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer"
+  ],
+  "missing": "yes",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "class",
+    ""
+   ]
+  ],
+  "n_vars": 21,
+  "summary": "see attached file for variables' description "
+ },
+ "421": {
+  "name": "APS Failure at Scania Trucks",
+  "url": "https://archive.ics.uci.edu/dataset/421/aps+failure+at+scania+trucks",
+  "rows": 60000,
+  "features": 171,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer",
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Computer Science",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "This file is part of APS Failure and Operational Data for Scania Trucks.\r\n\r\nCopyright (c) <2016> <Scania CV AB>\r\n\r\nThis program (APS Failure and Operational Data for Scania Trucks) is \r\nfree software: you can redistribute it and/or modify\r\nit under the terms of the GNU General Public License as published by\r\nthe Free Software Foundation, either version 3 of the License, or\r\n(at your option) any later version.\r\n\r\nThis program is distributed in the hope that it will be useful,\r\nbut WITHOUT ANY WARRANTY; without even the implied warranty of\r\nMERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\r\nGNU General Public License for more details.\r\n\r\nYou should have received a copy of the GNU General Public License\r\nalong with this program.  If not, see <http://www.gnu.org/licenses/>.\r\n\r\n------------------------------------------------------------------------\r\n\r\n1. Title: APS Failure at Scania Trucks\r\n\r\n2. Source Information\r\n   -- Creator: Scania CV AB\r\n               Vagnmakarv\u00c3\u00a4gen 1 \r\n               151 32 S\u00c3\u00b6dert\u00c3\u00a4lje \r\n               Stockholm\r\n               Sweden \r\n   -- Donor:   Tony Lindgren (tony@dsv.su.se) and Jonas Biteus (jonas.biteus@scania.com)\r\n   -- Date:    September, 2016\r\n \r\n3. Past Usage:\r\n   Industrial Challenge 2016 at The 15th International Symposium on Intelligent Data Analysis (IDA) \r\n   -- Results:         \r\n     The top three contestants                                                | Score | Number of Type 1 faults | Number of Type 2 faults\r\n     "
+ },
+ "467": {
+  "name": "Student Academics Performance",
+  "url": "https://archive.ics.uci.edu/dataset/467/student+academics+performance",
+  "rows": 300,
+  "features": 22,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [],
+  "missing": "no",
+  "area": "Computer Science",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 22,
+  "summary": "Student Academic Performance Dataset"
+ },
+ "485": {
+  "name": "Travel Review Ratings",
+  "url": "https://archive.ics.uci.edu/dataset/485/tarvel+review+ratings",
+  "rows": 5456,
+  "features": 24,
+  "characteristics": [
+   "Multivariate",
+   "Text"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Other",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [
+   "userid"
+  ],
+  "groupish": [
+   "userid"
+  ],
+  "targets": [],
+  "n_vars": 25,
+  "summary": "This data set is populated by capturing user ratings from Google reviews. Reviews on attractions from 24 categories across Europe are considered. Google user rating ranges from 1 to 5 and average user rating per category is calculated. "
+ },
+ "503": {
+  "name": "Hepatitis C Virus (HCV) for Egyptian patients",
+  "url": "https://archive.ics.uci.edu/dataset/503/hepatitis+c+virus+hcv+for+egyptian+patients",
+  "rows": 1385,
+  "features": 28,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "Baselinehistological staging",
+    ""
+   ]
+  ],
+  "n_vars": 29,
+  "summary": ""
+ },
+ "522": {
+  "name": "South German Credit",
+  "url": "https://archive.ics.uci.edu/dataset/522/south+german+credit",
+  "rows": 1000,
+  "features": 21,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer",
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Business",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "The widely used Statlog German credit data (https://archive.ics.uci.edu/ml/datasets/Statlog+%28German+Credit+Data%29), as of November 2019, suffers from severe errors in the coding information and does not come with any background information. The 'South German Credit' data provide a correction and some background information, based on the Open Data LMU (2010) representation of the same data and several other German language resources."
+ },
+ "528": {
+  "name": "Amphibians",
+  "url": "https://archive.ics.uci.edu/dataset/528/amphibians",
+  "rows": 189,
+  "features": 23,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer",
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Biology",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "The data used was derived from GIS and satellite information, as well as from information gathered from the natural inventories that were prepared for the environmental impact assessment (EIA) reports for two planned road projects (Road A and Road B) in Poland. These reports were mostly used to gather information on the size of the amphibian population in each of the 189 occurrence sites.\r\nRoad A project concerned part of the planned A1 motorway section in Pyrzowice; the section is located along the northern border of the Silesian Voivodship and is about 75 km long. The field research involved a strip of land with a width of 500 m on both sides of the proposed project area. The field inventory was carried out in 2010 [1] and 2011 [2,3]. The results of these inventories were complemented by Marek So\u00c5\u201atysiak observations, which were conducted between 2014 and 2016 [4]. Finally, the first project included 80 amphibian breeding sites.\r\nRoad B inventory was prepared in the vicinity of two variants of the planned Beskidy Integration Way on the Bielsko Bia\u00c5\u201aa-Wadowice-G\u00c5\u201aogocz\u00c3\u00b3w section of the S52 motorway. The length of this section of road is approximately 60 km. During the inventory, which was taken in 2010, 125 real and potential amphibian occurrence sites were described in [5]. The methodology of the herpetological inventory included map analysis, literature and archive data analysis, and, then, field observations. As in the first case, the inventory was made in the spring tim"
+ },
+ "533": {
+  "name": "Detect Malware Types",
+  "url": "https://archive.ics.uci.edu/dataset/533/detect+malware+types",
+  "rows": 7107,
+  "features": 280,
+  "characteristics": [
+   "Multivariate",
+   "Time-Series",
+   "Text"
+  ],
+  "feature_types": [],
+  "missing": "no",
+  "area": "Computer Science",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "This study seeks to obtain data which will help to address machine learning based malware research gaps. The specific objective of this study is to build a benchmark dataset for Windows operating system API calls of various malware. This is the first study to undertake metamorphic malware to build sequential API calls. It is hoped that this research will contribute to a deeper understanding of how metamorphic malware change their behavior (i.e. API calls) by adding meaningless opcodes with their own dissembler/assembler parts. In our research, we have translated the families produced by each of the software into 8 main malware families: Trojan, Backdoor, Downloader, Worms, Spyware Adware, Dropper, Virus. Table 1 shows the number of malware belonging to malware families in our data set. As you can see in the table, the number of samples of other malware families except AdWare is quite close to each other. There is such a difference because we don't find too much of malware from the adware malware family."
+ },
+ "555": {
+  "name": "Apartment for Rent Classified",
+  "url": "https://archive.ics.uci.edu/dataset/555/apartment+for+rent+classified",
+  "rows": 10000,
+  "features": 21,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Categorical",
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Business",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [
+   "id"
+  ],
+  "groupish": [
+   "time"
+  ],
+  "targets": [],
+  "n_vars": 22,
+  "summary": "The dataset contains of 10'000 or 100'000 rows and of 22 columns The data has been cleaned in the way that \r\ncolumn price and square_feet never is empty but the dataset is saved as it was created.\r\n\r\nCan be used for different machine learning tasks such as clustering, classification and also regression for the squares feet column"
+ },
+ "564": {
+  "name": "Unmanned Aerial Vehicle (UAV) Intrusion Detection",
+  "url": "https://archive.ics.uci.edu/dataset/564/unmanned+aerial+vehicle+uav+intrusion+detection",
+  "rows": 17256,
+  "features": 55,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Computer Science",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "Beyond traditional classification task, this dataset also contains other meta-information that help enable additional machine learning tasks. For example, this dataset contains the computational generation time for each statistical attributes, which is recorded in the diagonal values of the matrix D. It also contains the computational dependency among different attributes, which is denoted by the incidence matrix H. For example, the computation of standard deviation contains the computation of mean. Detailed information on D and H are as follows:\r\nD: k\u00c3\u2014 1. The generation runtime for each feature.\r\nH: k'\u00c3\u2014k. The incident matrix of the feature computational hypergraph (see the above paper for details). k' is the number of feature computational components and k is the numbe of features.\r\nMore information is included in the source paper."
+ },
+ "565": {
+  "name": "Bone marrow transplant: children",
+  "url": "https://archive.ics.uci.edu/dataset/565/bone+marrow+transplant+children",
+  "rows": 187,
+  "features": 36,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer",
+   "Real"
+  ],
+  "missing": "yes",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [
+   "Donorage",
+   "Donorage35",
+   "DonorABO",
+   "DonorCMV",
+   "time_to_aGvHD_III_IV",
+   "survival_time"
+  ],
+  "targets": [
+   [
+    "survival_status",
+    "Survival status (0 - alive, 1 - dead)"
+   ]
+  ],
+  "n_vars": 37,
+  "summary": "The data set describes pediatric patients with several hematologic diseases: malignant disorders (i.a. acute lymphoblastic leukemia, acute myelogenous leukemia, chronic myelogenous leukemia, myelodysplastic syndrome) and nonmalignant cases (i.a. severe aplastic anemia, Fanconi anemia, with X-linked adrenoleukodystrophy). All patients were subject to the unmanipulated allogeneic unrelated donor hematopoietic stem cell transplantation. \r\n \r\nThe motivation of the study was to identify the most important factors influencing the success or failure of the transplantation procedure. In particular, the aim was to verify the hypothesis that increased dosage of CD34+ cells / kg extends overall survival time without simultaneous occurrence of undesirable events affecting patients' quality of life (Kaw\u00c5\u201aak et al., 2010).\r\n\r\nThe data set has been used in our work concerning survival rules (Wr\u00c3\u00b3bel et al., 2017) and user-guided rule induction (Sikora et al., 2019). The authors of the research on stem cell transplantation (Kaw\u00c5\u201aak et al., 2010) who inspired our study also contributed to the set."
+ },
+ "568": {
+  "name": "Refractive errors",
+  "url": "https://archive.ics.uci.edu/dataset/568/refractive+errors",
+  "rows": 467,
+  "features": 79,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "The aim of this dataset is to study the impact of personal lifestyle and genetic on eye refractive errors. This dataset is gathered from forms filled by 467 individual. First sheet contains information of 210 people suffering from eye refractive errors and the second sheet contains the information of the remaining 257 participants, who had a healthy eye condition. For being more precise, we asked participants, who had refractive errors, to fill information about their lifestyle before being affected by eye refractive errors."
+ },
+ "572": {
+  "name": "Taiwanese Bankruptcy Prediction",
+  "url": "https://archive.ics.uci.edu/dataset/572/taiwanese+bankruptcy+prediction",
+  "rows": 6819,
+  "features": 95,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Business",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [
+   " Average Collection Days",
+   " Inventory Turnover Rate (times)",
+   " Net Worth Turnover Rate (times)",
+   " Revenue per person",
+   " Operating profit per person",
+   " Allocation rate per person"
+  ],
+  "targets": [
+   [
+    "Bankrupt?",
+    ""
+   ]
+  ],
+  "n_vars": 96,
+  "summary": ""
+ },
+ "573": {
+  "name": "South German Credit",
+  "url": "https://archive.ics.uci.edu/dataset/573/south+german+credit+update",
+  "rows": 1000,
+  "features": 21,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer",
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Business",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "The widely used Statlog German credit data ([https://archive.ics.uci.edu/ml/datasets/statlog+(german+credit+data)]), as of November 2019, suffers from severe errors in the coding information and does not come with any background information. The 'South German Credit' data provide a correction and some background information, based on the Open Data LMU (2010) representation of the same data and several other German language resources."
+ },
+ "577": {
+  "name": "Codon usage",
+  "url": "https://archive.ics.uci.edu/dataset/577/codon+usage",
+  "rows": 13028,
+  "features": 69,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [],
+  "missing": "no",
+  "area": "Biology",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [],
+  "n_vars": 0,
+  "summary": "We examined codon usage frequencies in the genomic coding DNA of a large sample of diverse organisms from different taxa tabulated in the CUTG database, where we further manually curated and harmonized these existing entries by re-classifying CUTG's bacteria (bct) class into archaea (arc), plasmids (plm), and bacteria proper (keeping with the original label `bct').  The reclassification in the original `bct' domain was simplified by extracting from files `qbxxx.spsum.txt' (where xxx = bct (bacteria), inv (invertebrates), mam (mammals), pln (plants), pri (primates), rod (rodents), vrt (vertebrates)) the different genus names of the entries, and making the classification by genus. There were 514 different genus names.  The different genus categories were checked and relabeled as `arc' where appropriate. In the eubacterial entries, the distinction was made of the bacterial genomes proper (keeping with the original label `bct'), and bacterial plasmids (now labeled `plm').  \r\n\r\nFollowing these preprocessing steps, the final dataset file comprises all entries of the CUTG databases qbxxx.spsum.txt in one text file. As detailed above, the qbbct.spsum.txt entries were separated as `bct' (that is, eubacteria), `plm' (plasmids), and `arc' (archaea), a distinction not originally made in the CUTG database."
+ },
+ "579": {
+  "name": "Myocardial infarction complications",
+  "url": "https://archive.ics.uci.edu/dataset/579/myocardial+infarction+complications",
+  "rows": 1700,
+  "features": 111,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "yes",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [
+   "ID"
+  ],
+  "groupish": [
+   "TIME_B_S"
+  ],
+  "targets": [
+   [
+    "FIBR_PREDS",
+    "Atrial fibrillation"
+   ],
+   [
+    "PREDS_TAH",
+    "Supraventricular tachycardia"
+   ],
+   [
+    "JELUD_TAH",
+    "Ventricular tachycardia"
+   ],
+   [
+    "FIBR_JELUD",
+    "Ventricular fibrillation"
+   ],
+   [
+    "A_V_BLOK",
+    "Third-degree AV block"
+   ],
+   [
+    "OTEK_LANC",
+    "Pulmonary edema"
+   ],
+   [
+    "RAZRIV",
+    "Myocardial rupture "
+   ],
+   [
+    "DRESSLER",
+    "Dressler syndrome"
+   ],
+   [
+    "ZSN",
+    "Chronic heart failure"
+   ],
+   [
+    "REC_IM",
+    "Relapse of the myocardial infarction"
+   ],
+   [
+    "P_IM_STEN",
+    "Post-infarction angina"
+   ],
+   [
+    "LET_IS",
+    "Lethal outcome (cause)\n\n0: unknown (alive)\n\n1: cardiogenic shock\n\n2: pulmonary edema\n\n3: myocardial rupture\n\n4: progress of congestive heart failure\n\n5: thromboembolism\n\n6: asystole\n\n7: ventricular fibrillation"
+   ]
+  ],
+  "n_vars": 124,
+  "summary": "Problems of real-life complexity are needed to test and compare various data mining and pattern recognition methods. The proposed database can be used to solve two practically important problems: predicting complications of Myocardial Infarction (MI) based on information about the patient (i) at the time of admission and (ii) on the third day of the hospital period. Another important group of tasks is phenotyping of disease (cluster analysis), dynamic phenotyping (filament extraction and identification of disease trajectories) and visualisation (disease mapping). \r\nMI is one of the most challenging problems of modern medicine. Acute myocardial infarction is associated with high mortality in the first year after it. The incidence of MI remains high in all countries. This is especially true for the urban population of highly developed countries, which is exposed to chronic stress factors, irregular and not always balanced nutrition. In the United States, for example, more than a million people suffer from MI every year, and 200-300 thousand of them die from acute MI before arriving at the hospital. \r\nThe course of the disease in patients with MI is different. MI can occur without complications or with complications that do not worsen the long-term prognosis. At the same time, about half of patients in the acute and subacute periods have complications that lead to worsening of the disease and even death. Even an experienced specialist can not always foresee the development of th"
+ },
+ "603": {
+  "name": "In-Vehicle Coupon Recommendation",
+  "url": "https://archive.ics.uci.edu/dataset/603/in+vehicle+coupon+recommendation",
+  "rows": 12684,
+  "features": 25,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Categorical",
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Business",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [
+   "time"
+  ],
+  "targets": [
+   [
+    "Y",
+    ""
+   ]
+  ],
+  "n_vars": 26,
+  "summary": "This data was collected via a survey on Amazon Mechanical Turk. The survey describes different driving scenarios including the destination, current time, weather, passenger, etc., and then ask the person whether they will accept the coupon if they are the driver. For more information about the dataset, please refer to the paper:\nWang, Tong, Cynthia Rudin, Finale Doshi-Velez, Yimin Liu, Erica Klampfl, and Perry MacNeille. 'A Bayesian framework for learning rule sets for interpretable classification.' The Journal of Machine Learning Research 18, no. 1 (2017): 2357-2393."
+ },
+ "697": {
+  "name": "Predict Students' Dropout and Academic Success",
+  "url": "https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success",
+  "rows": 4424,
+  "features": 36,
+  "characteristics": [
+   "Tabular"
+  ],
+  "feature_types": [
+   "Real",
+   "Categorical",
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Social Science",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [
+   "Daytime/evening attendance",
+   "Tuition fees up to date",
+   "Curricular units 1st sem (credited)",
+   "Curricular units 1st sem (enrolled)",
+   "Curricular units 1st sem (evaluations)",
+   "Curricular units 1st sem (approved)",
+   "Curricular units 1st sem (grade)",
+   "Curricular units 1st sem (without evaluations)",
+   "Curricular units 2nd sem (credited)",
+   "Curricular units 2nd sem (enrolled)",
+   "Curricular units 2nd sem (evaluations)",
+   "Curricular units 2nd sem (approved)",
+   "Curricular units 2nd sem (grade)",
+   "Curricular units 2nd sem (without evaluations)"
+  ],
+  "targets": [
+   [
+    "Target",
+    "Target. The problem is formulated as a three category classification task (dropout, enrolled, and graduate) at the end of the normal duration of the course"
+   ]
+  ],
+  "n_vars": 37,
+  "summary": ""
+ },
+ "722": {
+  "name": "NATICUSdroid (Android Permissions)",
+  "url": "https://archive.ics.uci.edu/dataset/722/naticusdroid+android+permissions+dataset",
+  "rows": 29333,
+  "features": 86,
+  "characteristics": [
+   "Tabular"
+  ],
+  "feature_types": [],
+  "missing": "no",
+  "area": "Computer Science",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [
+   "android.permission.RECORD_AUDIO",
+   "com.majeur.launcher.permission.UPDATE_BADGE",
+   "com.anddoes.launcher.permission.UPDATE_COUNT",
+   "com.amazon.device.messaging.permission.RECEIVE",
+   "android.permission.RECEIVE_USER_PRESENT",
+   "com.htc.launcher.permission.UPDATE_SHORTCUT"
+  ],
+  "targets": [
+   [
+    "Result",
+    ""
+   ]
+  ],
+  "n_vars": 87,
+  "summary": ""
+ },
+ "759": {
+  "name": "Glioma Grading Clinical and Mutation Features",
+  "url": "https://archive.ics.uci.edu/dataset/759/glioma+grading+clinical+and+mutation+features+dataset",
+  "rows": 839,
+  "features": 23,
+  "characteristics": [
+   "Tabular",
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real",
+   "Categorical",
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "Grade",
+    "Glioma grade class information (0 = \"LGG\"; 1 = \"GBM\") "
+   ]
+  ],
+  "n_vars": 24,
+  "summary": ""
+ },
+ "813": {
+  "name": "TUNADROMD",
+  "url": "https://archive.ics.uci.edu/dataset/813/tunadromd",
+  "rows": 4465,
+  "features": 242,
+  "characteristics": [
+   "Tabular"
+  ],
+  "feature_types": [
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Computer Science",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [
+   "ACCESS_COARSE_UPDATES",
+   "ACCESS_SUPERUSER",
+   "AUTORUN_MANAGER_LICENSE_SERVICE(.autorun)",
+   "BIND_DEVICE_ADMIN",
+   "CLEAR_APP_USER_DATA",
+   "CONTROL_LOCATION_UPDATES",
+   "DEVICE_POWER",
+   "INTERACT_ACROSS_USERS",
+   "READ_USER_DICTIONARY",
+   "RECEIVE_USER_PRESENT",
+   "RECORD_AUDIO",
+   "SET_TIME",
+   "SET_TIME_ZONE",
+   "UPDATE_DEVICE_STATS",
+   "WRITE_USER_DICTIONARY",
+   "Ljava/lang/Runtime;->exec",
+   "Landroid/media/AudioRecord;->startRecording",
+   "Landroid/telephony/TelephonyManager;->getDeviceId"
+  ],
+  "targets": [],
+  "n_vars": 242,
+  "summary": ""
+ },
+ "848": {
+  "name": "Secondary Mushroom",
+  "url": "https://archive.ics.uci.edu/dataset/848/secondary+mushroom+dataset",
+  "rows": 61068,
+  "features": 20,
+  "characteristics": [
+   "Tabular"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "yes",
+  "area": "Biology",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "class",
+    ""
+   ]
+  ],
+  "n_vars": 21,
+  "summary": "The given information is about the Secondary Mushroom Dataset, the Primary Mushroom Dataset used for the simulation and the respective metadata can be found in the zip.\n\nThis dataset includes 61069 hypothetical mushrooms with caps based on 173 species (353 mushrooms\nper species). Each mushroom is identified as definitely edible, definitely poisonous, or of\nunknown edibility and not recommended (the latter class was combined with the poisonous class).\n\nThe related Python project contains a Python module secondary_data_generation.py\nused to generate this data based on primary_data_edited.csv also found in the repository.\nBoth nominal and metrical variables are a result of randomization.\nThe simulated and ordered by species version is found in secondary_data_generated.csv.\nThe randomly shuffled version is found in secondary_data_shuffled.csv."
+ },
+ "855": {
+  "name": "TUANDROMD (Tezpur University Android Malware Dataset)",
+  "url": "https://archive.ics.uci.edu/dataset/855/tuandromd+(tezpur+university+android+malware+dataset)",
+  "rows": 4464,
+  "features": 241,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Computer Science",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [
+   "ACCESS_COARSE_UPDATES",
+   "ACCESS_SUPERUSER",
+   "AUTORUN_MANAGER_LICENSE_SERVICE(.autorun)",
+   "BIND_DEVICE_ADMIN",
+   "CLEAR_APP_USER_DATA",
+   "CONTROL_LOCATION_UPDATES",
+   "DEVICE_POWER",
+   "INTERACT_ACROSS_USERS",
+   "READ_USER_DICTIONARY",
+   "RECEIVE_USER_PRESENT",
+   "RECORD_AUDIO",
+   "SET_TIME",
+   "SET_TIME_ZONE",
+   "UPDATE_DEVICE_STATS",
+   "WRITE_USER_DICTIONARY",
+   "Ljava/lang/Runtime;->exec",
+   "Landroid/media/AudioRecord;->startRecording",
+   "Landroid/telephony/TelephonyManager;->getDeviceId"
+  ],
+  "targets": [
+   [
+    "Label",
+    "1=Malware, 2=Goodware"
+   ]
+  ],
+  "n_vars": 242,
+  "summary": ""
+ },
+ "857": {
+  "name": "Risk Factor Prediction of Chronic Kidney Disease",
+  "url": "https://archive.ics.uci.edu/dataset/857/risk+factor+prediction+of+chronic+kidney+disease",
+  "rows": 200,
+  "features": 28,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "class",
+    ""
+   ]
+  ],
+  "n_vars": 29,
+  "summary": "This dataset is real Bangladeshi patient data. The dataset is collected from Enam Medical College, Savar, Dhaka, Bangladesh.\n"
+ },
+ "862": {
+  "name": "Turkish Music Emotion",
+  "url": "https://archive.ics.uci.edu/dataset/862/turkish+music+emotion",
+  "rows": 400,
+  "features": 50,
+  "characteristics": [
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real",
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Other",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [
+   "_AttackTime_Mean",
+   "_AttackTime_Slope"
+  ],
+  "targets": [
+   [
+    "Class",
+    ""
+   ]
+  ],
+  "n_vars": 51,
+  "summary": "The dataset is designed as a discrete model, and there are four classes in the dataset: happy, sad, angry, relax. To prepare the dataset, verbal and non-verbal music are selected from different genres of Turkish music. A total of 100 music pieces are determined for each class in the database to have an equal number of samples in each class. There are 400 samples in the original dataset as 30 seconds from each sample.\n\nNumber of Data in Each class\nRelax 100\nHappy 100\nSad 100\nAngry 100"
+ },
+ "880": {
+  "name": "SUPPORT2",
+  "url": "https://archive.ics.uci.edu/dataset/880/support2",
+  "rows": 9105,
+  "features": 42,
+  "characteristics": [
+   "Tabular",
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real",
+   "Categorical",
+   "Integer"
+  ],
+  "missing": "yes",
+  "area": "Health and Medicine",
+  "licence": null,
+  "id_other": [
+   "id",
+   "slos",
+   "d.time"
+  ],
+  "groupish": [
+   "d.time",
+   "hday",
+   "dnrday"
+  ],
+  "targets": [
+   [
+    "death",
+    "Death at any time up to National Death Index (NDI) data on 31 of December of 1994. Some patients are discharged before the end of the study and are not followed up. The authors looked up the information about death."
+   ],
+   [
+    "hospdead",
+    "Death in hospital"
+   ],
+   [
+    "sfdm2",
+    "Level of functional disability of the patient in a 1-5 scale, with 5 being the highest severity. The values were obtained via questionairres to the patient and/or surrogates to determine the Sickness Profile Impact (SIP). Values are correlated with ADLS, ADLP columns. Listed values are: {1: \"no(Mont"
+   ]
+  ],
+  "n_vars": 48,
+  "summary": "Data sources are medical records, personal interviews, and the National Death Index (NDI). For each patient administrative records data, clinical data and survey data were collected.\nThe objective of the SUPPORT project was to improve decision-making in order to address the growing national concern over the loss of control that patients have near the end of life and to reduce the frequency of a mechanical, painful, and prolonged process of dying. SUPPORT comprised a two-year prospective observational study (Phase I) followed by a two-year controlled clinical trial (Phase II). Phase I of SUPPORT collected data from patients accessioned during 1989-1991 to characterize the care, treatment preferences, and patterns of decision-making among critically ill patients. It also served as a preliminary step for devising an intervention strategy for improving critically-ill patients' care and for the construction of statistical models for predicting patient prognosis and functional status. An intervention was implemented in Phase II of SUPPORT, which accessioned patients during 1992-1994. The Phase II intervention provided physicians with accurate predictive information on future functional ability, survival probability to six months, and patients' preferences for end-of-life care. Additionally, a skilled nurse was provided as part of the intervention to elicit patient preferences, provide prognoses, enhance understanding, enable palliative care, and facilitate advance planning. The int"
+ },
+ "890": {
+  "name": "AIDS Clinical Trials Group Study 175",
+  "url": "https://archive.ics.uci.edu/dataset/890/aids+clinical+trials+group+study+175",
+  "rows": 2139,
+  "features": 23,
+  "characteristics": [
+   "Tabular",
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Categorical",
+   "Integer"
+  ],
+  "missing": "no",
+  "area": "Health and Medicine",
+  "licence": null,
+  "id_other": [
+   "pidnum"
+  ],
+  "groupish": [
+   "time"
+  ],
+  "targets": [
+   [
+    "cid",
+    "censoring indicator (1 = failure, 0 = censoring)"
+   ]
+  ],
+  "n_vars": 25,
+  "summary": ""
+ },
+ "938": {
+  "name": "Regensburg Pediatric Appendicitis",
+  "url": "https://archive.ics.uci.edu/dataset/938/regensburg+pediatric+appendicitis",
+  "rows": 782,
+  "features": 53,
+  "characteristics": [
+   "Tabular",
+   "Image"
+  ],
+  "feature_types": [
+   "Real",
+   "Categorical",
+   "Integer"
+  ],
+  "missing": "yes",
+  "area": "Health and Medicine",
+  "licence": null,
+  "id_other": [
+   "Diagnosis_Presumptive",
+   "US_Number"
+  ],
+  "groupish": [],
+  "targets": [
+   [
+    "Management",
+    "(conservative, primary surgical, secondary surgical, simultaneous appendectomy) Management of the patient assigned by a senior pediatric surgeon: operative (appendectomy: laparoscopic, open or conversion) or conservative (without antibiotics). In case of the secondary surgery after prior stay, the p"
+   ],
+   [
+    "Severity",
+    "(uncomplicated, complicated) Severity of appendicitis: uncomplicated: subacute/ catharral, fibrosis; phlegmonous or complicated: gangrenous, perforated, abscessed"
+   ],
+   [
+    "Diagnosis",
+    "Patient's diagnosis, histologically confirmed for operated patients. Conservatively managed patients were labelled as having appendicitis if they had an AS or PAS of \u2265 4 and an appendix diameter of \u2265 6 mm"
+   ]
+  ],
+  "n_vars": 58,
+  "summary": "This dataset was acquired in a retrospective study from a cohort of pediatric patients admitted with abdominal pain to Children\u2019s Hospital St. Hedwig in Regensburg, Germany. Multiple abdominal B-mode ultrasound images were acquired for most patients, with the number of views varying from 1 to 15. The images depict various regions of interest, such as the abdomen\u2019s right lower quadrant, appendix, intestines, lymph nodes and reproductive organs. Alongside multiple US images for each subject, the dataset includes information encompassing laboratory tests, physical examination results, clinical scores, such as Alvarado and pediatric appendicitis scores, and expert-produced ultrasonographic findings. Lastly, the subjects were labeled w.r.t. three target variables: diagnosis (appendicitis vs. no appendicitis), management (surgical vs. conservative) and severity (complicated vs. uncomplicated or no appendicitis). The study was approved by the Ethics Committee of the University of Regensburg (no. 18-1063-101, 18-1063_1-101 and 18-1063_2-101) and was performed following applicable guidelines and regulations."
+ },
+ "942": {
+  "name": "RT-IoT2022 ",
+  "url": "https://archive.ics.uci.edu/dataset/942/rt-iot2022",
+  "rows": 123117,
+  "features": 83,
+  "characteristics": [
+   "Tabular",
+   "Sequential",
+   "Multivariate"
+  ],
+  "feature_types": [
+   "Real",
+   "Categorical"
+  ],
+  "missing": "no",
+  "area": "Engineering",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [
+   "id"
+  ],
+  "groupish": [],
+  "targets": [
+   [
+    "Attack_type",
+    ""
+   ]
+  ],
+  "n_vars": 85,
+  "summary": ""
+ },
+ "963": {
+  "name": "UR3 CobotOps",
+  "url": "https://archive.ics.uci.edu/dataset/963/ur3+cobotops",
+  "rows": 7409,
+  "features": 20,
+  "characteristics": [
+   "Multivariate",
+   "Time-Series"
+  ],
+  "feature_types": [
+   "Real",
+   "Categorical",
+   "Integer"
+  ],
+  "missing": "yes",
+  "area": "Engineering",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "Robot_ProtectiveStop",
+    ""
+   ],
+   [
+    "grip_lost",
+    ""
+   ]
+  ],
+  "n_vars": 22,
+  "summary": ""
+ },
+ "1101": {
+  "name": "PIRvision_FoG_presence_detection",
+  "url": "https://archive.ics.uci.edu/dataset/1101/pirvision_fog_presence_detection",
+  "rows": 15302,
+  "features": 59,
+  "characteristics": [
+   "Tabular",
+   "Sequential",
+   "Multivariate",
+   "Time-Series",
+   "Text"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Climate and Environment",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [
+   "Date",
+   "Time"
+  ],
+  "targets": [],
+  "n_vars": 59,
+  "summary": ""
+ },
+ "1104": {
+  "name": "Drug Induced Autoimmunity Prediction ",
+  "url": "https://archive.ics.uci.edu/dataset/1104/drug_induced_autoimmunity_prediction",
+  "rows": 477,
+  "features": 195,
+  "characteristics": [
+   "Tabular"
+  ],
+  "feature_types": [
+   "Categorical"
+  ],
+  "missing": "yes",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [
+   "SMILES"
+  ],
+  "groupish": [
+   "NumHDonors"
+  ],
+  "targets": [
+   [
+    "Label",
+    ""
+   ]
+  ],
+  "n_vars": 197,
+  "summary": ""
+ },
+ "1150": {
+  "name": "Gallstone",
+  "url": "https://archive.ics.uci.edu/dataset/1150/gallstone-1",
+  "rows": 320,
+  "features": 38,
+  "characteristics": [
+   "Tabular"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "no",
+  "area": "Computer Science",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "Gallstone Status",
+    "Target variable, Gallstones present(0), and absent(1)"
+   ]
+  ],
+  "n_vars": 39,
+  "summary": ""
+ },
+ "1162": {
+  "name": "Neurofibromatosis Type 1; Clinical Symptoms of Familial and Sporadic Cases",
+  "url": "https://archive.ics.uci.edu/dataset/1162/neurofibromatosis+type+1+clinical+symptoms+of+familial+and+sporadic+cases",
+  "rows": 331,
+  "features": 20,
+  "characteristics": [
+   "Tabular"
+  ],
+  "feature_types": [
+   "Real"
+  ],
+  "missing": "yes",
+  "area": "Health and Medicine",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [],
+  "targets": [
+   [
+    "With Tumors",
+    ""
+   ]
+  ],
+  "n_vars": 21,
+  "summary": ""
+ },
+ "1186": {
+  "name": "Paddy Dataset",
+  "url": "https://archive.ics.uci.edu/dataset/1186/paddy+dataset",
+  "rows": 2790,
+  "features": 45,
+  "characteristics": [
+   "Tabular"
+  ],
+  "feature_types": [
+   "Categorical"
+  ],
+  "missing": "no",
+  "area": "Computer Science",
+  "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "id_other": [],
+  "groupish": [
+   "DAP_20days",
+   "Urea_40Days",
+   "Potassh_50Days",
+   "Micronutrients_70Days",
+   "Pest_60Day(in ml)"
+  ],
+  "targets": [],
+  "n_vars": 45,
+  "summary": ""
+ }
+}
