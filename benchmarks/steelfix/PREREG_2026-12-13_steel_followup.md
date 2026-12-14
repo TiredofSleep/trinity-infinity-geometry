@@ -1,6 +1,12 @@
 # Preregistration (13 December 2026): why ProofPanel lost on steel plates, two candidate fixes on fresh tabular data
 
-**Status (13 December 2026): REGISTERED.** Finalized from the claude.ai session's draft
+**Status (14 December 2026): DONE (see the Outcome). Both candidates KILLED: A on the fresh data (Δ = -0.0059) and on
+Levine (-0.020), B on the fresh data (Δ = -0.0035). Frozen stays the default, and the package does not change. R19 and
+R20 (mine) did not happen; R21 (mine) HELD.**
+Earlier: the search and pick (b02c74c); the author's yes to the downloads (105c18f); the scripts, smoke test and
+Amendment 1 (8d0a446).
+
+**Registered (13 December 2026, ab10afe).** Finalized from the claude.ai session's draft
 (`PREREG_DRAFT_steel_followup.md`, imported 20f634f) after the author's reply of 13 December: "Yes, finalize and commit
 the steel follow-up registration, then run it. Pick the fresh datasets by the rule before reading anything." It was
 committed before:
@@ -229,3 +235,113 @@ read.
 
 One process at a time, at below-normal priority, with 2 BLAS threads (the random forests with 2 jobs). Everything but
 plaque and skin should take under an hour; plaque and skin, a few hours.
+
+## Outcome (14 December 2026)
+
+**Both candidates KILLED. A: fresh Δ = -0.0059 (it needed +0.01), and -0.020 on Levine (the floor is -0.01). B: fresh
+Δ = -0.0035. Frozen stays the default, and the package does not change. R19 and R20 (mine) did not happen; R21 (mine)
+HELD.**
+
+- **Runs.** One chain in Amendment 1's order, one process at a time, at below-normal priority: 14 December, 08:23 to
+  08:52 (peak memory 3.7 GB, on skin).
+  - Files: `sf_<name>.json` and `sf_<name>.log` for steel, plaque, skin, levine, tep, mice and rtiot.
+  - Verdicts: `sf_summary.json`, `sf_summary.log`. Post hoc checks: `sf_posthoc.py`, `sf_posthoc.log`.
+- **Read checks: all three pass.**
+  - Steel: 1,941 plates, 27 measurements, 7 classes.
+  - Mice Protein:
+    - 5 measurements missing in more than 10% of rows were dropped (BAD_N, BCL2_N, H3AcK18_N, EGR1_N, H3MeK4_N), then
+      108 rows with any missing value. That leaves 972 rows, 72 measurements, 8 classes and 65 mice (12 to 15 rows
+      each).
+    - The folds test 22, 22 and 21 mice. Fold 1's test mice include no t-CS-s mouse (mice are dealt by id, not by
+      class), so its balanced accuracy is over 7 classes.
+  - RT-IoT2022: NMAP_FIN_SCAN (28 rows) was dropped, leaving 123,089 rows, 79 measurements and 11 classes.
+- **Reproduction.**
+  - Steel: every H53 arm reproduces exactly on UCI's copy of the data. The largest difference over splits, budgets,
+    RF and SVM is 0.0000.
+  - Levine, plaque and skin: frozen reproduced the stored panels and LR scores, as Amendment 1 requires.
+- **The guards were needed** (`sf_posthoc.py`). On RT-IoT2022 one measurement (bwd_URG_flag_count) is constant on the
+  selection data in all five splits, and H53's own mRMR would have picked it. H53's SFS-LDA would have stopped at its
+  first step, as in the smoke test. Both are rivals, so this decides nothing.
+
+**The kill (RF; Levine LR)**
+
+| | Mice Protein | RT-IoT2022 | Fresh Δ (needs >= +0.01) | Levine, LR (>= -0.01) | TEP, RF (>= -0.01) | Verdict |
+|---|---|---|---|---|---|---|
+| A - frozen | -0.0059 | -0.0058 | -0.0059 | **-0.0200** | +0.0025 | **KILLED** (fresh, Levine) |
+| B - frozen | -0.0022 | -0.0049 | -0.0035 | -0.0030 | 0.0000 | **KILLED** (fresh) |
+
+- **By budget** (RF; 4, 6 and 8 measurements):
+  - A: Mice Protein -0.033, -0.017, +0.032; RT-IoT2022 -0.001, -0.016, -0.001.
+  - B: Mice Protein 0.000, 0.000, -0.007; RT-IoT2022 +0.001, -0.016, 0.000.
+  - RT-IoT2022's -0.016 at 6, for both, is one split: on split 0, frozen 0.951, A and B 0.872. On the other four
+    splits both are within 0.002 of frozen at 6. Neither candidate gains anywhere near +0.01.
+- **SVM** (recorded) differs in places: A -0.027 on Mice Protein and +0.008 on RT-IoT2022; B +0.007 and +0.028.
+- **Levine.**
+  - On fold 1, A split Basophils (234 and 27 cells) and Pre_B_cells (448 and 52). There it lost 0.07 at 8 markers
+    (0.919 to 0.848) and at 12 (0.980 to 0.906).
+  - On fold 0, A split nothing.
+- **TEP.** B is frozen on every seed: every class fills the cap, as worked out before the run. A split 4 or 5 of the
+  19 faults in two; by budget it moved -0.009 to +0.012.
+
+**Rivals (mine)**
+- **R19, A survives (prior 25%):** did not happen.
+- **R20, B survives (prior 10%):** did not happen.
+- **R21, on steel neither candidate closes half the gap to mRMR (prior 60%): HELD.** A gained +0.035 and B +0.000,
+  against the 0.052 needed. This rerun's gap is 0.1028 (H53's: 0.103).
+
+**Development data (recorded)**
+- **Steel** (RF, mean over 3, 4, 6 and 8): A 0.673, B 0.639, frozen 0.638, mRMR 0.741. A gained at every budget
+  (+0.023 to +0.044).
+- **Plaque** (LR): A split no type, so A is frozen. B: -0.001.
+- **Skin** (LR): A split one type once (Plasma, fold 0) and lost 0.001. B is frozen: every type fills the cap of 500.
+
+**What the diagnostics show**
+- **On steel, A did not split the catch-all.**
+  - Other_Faults' best silhouette was 0.14 to 0.15 in every split, under the 0.25 threshold. By A's measure it is
+    diffuse, not a few clusters.
+  - A's gain came from splitting K_Scatch (best silhouette 0.51 to 0.89) and Z_Scratch (0.25 to 0.29).
+  - So, in the form A tests it, the run neither supports nor rules out explanation 1, except to show that
+    Other_Faults is not clustered.
+  - Dirtiness (about 27 selection plates) was never tried.
+- **On Mice Protein, A split classes by mouse** (post hoc; decides nothing).
+  - It split 5 to 7 of the 8 classes in every fold.
+  - 89% of a split class's rows sit in their own mouse's most common part; with the parts shuffled, 59%.
+  - The folds test unseen mice, so these parts are not the task.
+- **A also reweights.** Splitting a class into k parts gives every pair involving that class k times its weight,
+  because each part carries a full block against every other class. So A changes the objective, not only the labels.
+  This is a property of the design as registered; the run does not separate its effect from the relabelling.
+- **B moved 5% to 23% of the objective's weight** where classes were unbalanced: steel 0.230, RT-IoT2022 0.116, Mice
+  Protein 0.048 to 0.065, plaque 0.083 to 0.113, Levine 0.076 and 0.126. It moved none on TEP and skin.
+
+**Rivals and recorded arms (RF, mean over budgets and splits)**
+
+| Method | Mice Protein | RT-IoT2022 | Steel (development) |
+|---|---|---|---|
+| SFS-LDA | **0.555** | **0.947** | 0.674 |
+| frozen | 0.513 | 0.930 | 0.638 |
+| B | 0.510 | 0.925 | 0.639 |
+| A | 0.507 | 0.924 | 0.673 |
+| mutual information | 0.489 | 0.822 | 0.715 |
+| size switch (0.3.5) | 0.469 | 0.900 | 0.722 |
+| ANOVA F | 0.466 | 0.847 | 0.525 |
+| mRMR | 0.445 | 0.872 | **0.741** |
+| random (mean of 10) | 0.342 | 0.783 | 0.588 |
+
+Recorded; this decides nothing:
+- **Frozen and the rivals.**
+  - On both fresh datasets frozen led mRMR (+0.068 and +0.058) and every other filter.
+  - It trailed SFS-LDA (-0.042 and -0.017), the only rival that fits a classifier while it selects. SFS-LDA was also
+    ahead of frozen on steel (+0.036).
+  - SVM gives the same order at the top. Mice Protein: SFS-LDA 0.583, B 0.522, frozen 0.515. RT-IoT2022: SFS-LDA
+    0.880, B 0.853, frozen 0.825.
+- **The size switch** trailed frozen on both fresh datasets (-0.044 and -0.029), because mRMR was weak there at 4 and 6
+  measurements. On steel it led frozen by 0.083. It was registered and tested on cytometry only.
+
+**What this shows**
+- Neither drafted fix improves frozen on fresh tabular data, and A costs 0.02 on Levine. Frozen stays the default;
+  nothing in the package changes.
+- Steel's gap to mRMR is still unexplained.
+  - Explanation 1 was not tested in the form A could test it, because Other_Faults never formed clusters.
+  - B, as worked out before the run, does not address explanation 2.
+- The recorded arms set the scope for any claim beyond cytometry. On these tabular datasets, frozen beat the filters on
+  the two fresh sets (not on steel) and trailed the one wrapper on all three.

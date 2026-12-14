@@ -1,0 +1,19 @@
+2026-12-14 08:29: sf_tabular tep
+tep: training (9140, 52), test (15360, 52), classes [0, 1, 2, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21]
+budgets (4, 6, 8, 12); arms ('frozen', 'A', 'B')
+  split 0, 4: RF frozen 0.503, A 0.479, B 0.503
+  split 0, 6: RF frozen 0.604, A 0.591, B 0.604
+  split 0, 8: RF frozen 0.639, A 0.636, B 0.639
+  split 0, 12: RF frozen 0.684, A 0.697, B 0.684
+  split 0: A split [('14', 2, [160, 140]), ('17', 2, [209, 91]), ('18', 2, [145, 155]), ('2', 2, [83, 217]), ('6', 2, [74, 226])]; B: size ratio 1.00, moved 0.000 (B = frozen); selection 2 s, all 35 s
+  split 1, 4: RF frozen 0.482, A 0.486, B 0.482
+  split 1, 6: RF frozen 0.593, A 0.595, B 0.593
+  split 1, 8: RF frozen 0.649, A 0.635, B 0.649
+  split 1, 12: RF frozen 0.677, A 0.692, B 0.677
+  split 1: A split [('14', 2, [147, 153]), ('18', 2, [150, 150]), ('2', 2, [83, 217]), ('6', 2, [70, 230])]; B: size ratio 1.00, moved 0.000 (B = frozen); selection 1 s, all 34 s
+  split 2, 4: RF frozen 0.502, A 0.557, B 0.502
+  split 2, 6: RF frozen 0.609, A 0.606, B 0.609
+  split 2, 8: RF frozen 0.654, A 0.645, B 0.654
+  split 2, 12: RF frozen 0.699, A 0.708, B 0.699
+  split 2: A split [('14', 2, [148, 152]), ('17', 2, [199, 101]), ('18', 2, [159, 141]), ('2', 2, [83, 217]), ('6', 2, [72, 228])]; B: size ratio 1.00, moved 0.000 (B = frozen); selection 1 s, all 33 s
+2026-12-14 08:31: done, peak 0.3 GB

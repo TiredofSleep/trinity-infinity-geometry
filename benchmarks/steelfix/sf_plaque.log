@@ -1,0 +1,15 @@
+2026-12-14 08:25: sf_spatial plaque
+  plaque: {'matrix_cells': 120164, 'labelled': 120164, 'drawn': 112057, 'gene_names': 'symbol', 'samples': 16, 'zero_count_cells_dropped': 0, 'cells': 112057, 'genes': 314, 'types': 16, 'donors': 12}
+  fold 0, 8 genes, LR: frozen 0.4367, A 0.4367, B 0.4368
+  fold 0, 16 genes, LR: frozen 0.5820, A 0.5820, B 0.5817
+  fold 0, 32 genes, LR: frozen 0.6961, A 0.6961, B 0.6944
+  fold 0: frozen reproduces the stored panels and LR scores; A split 0 of 16 types [] (A = frozen); B: size ratio 10.87, moved 0.083; selection 6 s, all 10 s, peak 0.7 GB
+  fold 1, 8 genes, LR: frozen 0.3816, A 0.3816, B 0.3816
+  fold 1, 16 genes, LR: frozen 0.5206, A 0.5206, B 0.5206
+  fold 1, 32 genes, LR: frozen 0.6216, A 0.6216, B 0.6151
+  fold 1: frozen reproduces the stored panels and LR scores; A split 0 of 16 types [] (A = frozen); B: size ratio 6.49, moved 0.085; selection 5 s, all 11 s, peak 0.7 GB
+  fold 2, 8 genes, LR: frozen 0.4334, A 0.4334, B 0.4334
+  fold 2, 16 genes, LR: frozen 0.5409, A 0.5409, B 0.5409
+  fold 2, 32 genes, LR: frozen 0.6329, A 0.6329, B 0.6326
+  fold 2: frozen reproduces the stored panels and LR scores; A split 0 of 16 types [] (A = frozen); B: size ratio 9.26, moved 0.113; selection 5 s, all 10 s, peak 0.7 GB
+2026-12-14 08:25: done, peak 0.7 GB

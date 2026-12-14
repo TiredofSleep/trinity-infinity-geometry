@@ -1,0 +1,33 @@
+2026-12-14 08:23: sf_tabular rtiot
+rtiot: 123117 rows; not counted: identifiers ['Unnamed: 0', 'id.orig_p', 'id.resp_p'], categories ['proto', 'service'], the label; 79 numeric measurement columns
+  missing values: 0 cells; measurement columns missing in more than 10% of rows dropped: [] (0); then rows with any missing value dropped: 0 of 123117
+  classes under 30 samples dropped with their samples: {'NMAP_FIN_SCAN': 28}
+  read check rtiot: 123089 samples, 79 measurements, 11 classes {'ARP_poisioning': 7750, 'DDOS_Slowloris': 534, 'DOS_SYN_Hping': 94659, 'MQTT_Publish': 4146, 'Metasploit_Brute_Force_SSH': 37, 'NMAP_OS_DETECTION': 2000, 'NMAP_TCP_scan': 1002, 'NMAP_UDP_SCAN': 2590, 'NMAP_XMAS_TREE_SCAN': 2010, 'Thing_Speak': 8108, 'Wipro_bulb': 253}: PASSES (>= 20 measurements and >= 6 classes of 30)
+read check only: passes
+2026-12-14 08:32: sf_tabular rtiot
+rtiot: 123117 rows; not counted: identifiers ['Unnamed: 0', 'id.orig_p', 'id.resp_p'], categories ['proto', 'service'], the label; 79 numeric measurement columns
+  missing values: 0 cells; measurement columns missing in more than 10% of rows dropped: [] (0); then rows with any missing value dropped: 0 of 123117
+  classes under 30 samples dropped with their samples: {'NMAP_FIN_SCAN': 28}
+  read check rtiot: 123089 samples, 79 measurements, 11 classes {'ARP_poisioning': 7750, 'DDOS_Slowloris': 534, 'DOS_SYN_Hping': 94659, 'MQTT_Publish': 4146, 'Metasploit_Brute_Force_SSH': 37, 'NMAP_OS_DETECTION': 2000, 'NMAP_TCP_scan': 1002, 'NMAP_UDP_SCAN': 2590, 'NMAP_XMAS_TREE_SCAN': 2010, 'Thing_Speak': 8108, 'Wipro_bulb': 253}: PASSES (>= 20 measurements and >= 6 classes of 30)
+budgets (4, 6, 8); arms ('frozen', 'A', 'B', 'mrmr', 'sfs_lda', 'anova_f', 'mutual_info', 'random', 'switch')
+  split 0, 4: RF frozen 0.866, A 0.866, B 0.871, mrmr 0.867, sfs_lda 0.957, anova_f 0.789, mutual_info 0.707, random 0.723, switch 0.867
+  split 0, 6: RF frozen 0.951, A 0.872, B 0.872, mrmr 0.864, sfs_lda 0.961, anova_f 0.868, mutual_info 0.708, random 0.801, switch 0.864
+  split 0, 8: RF frozen 0.956, A 0.955, B 0.957, mrmr 0.870, sfs_lda 0.955, anova_f 0.946, mutual_info 0.859, random 0.805, switch 0.954
+  split 0: A split [('ARP_poisioning', 2, [237, 63]), ('DDOS_Slowloris', 4, [75, 75, 53, 64]), ('DOS_SYN_Hping', 3, [190, 74, 36]), ('NMAP_OS_DETECTION', 2, [284, 16]), ('NMAP_TCP_scan', 2, [237, 63]), ('NMAP_UDP_SCAN', 3, [109, 167, 24]), ('NMAP_XMAS_TREE_SCAN', 2, [281, 19]), ('Thing_Speak', 2, [134, 166])]; B: size ratio 15.79, moved 0.116; selection 12 s, all 235 s
+  split 1, 4: RF frozen 0.877, A 0.876, B 0.879, mrmr 0.877, sfs_lda 0.969, anova_f 0.662, mutual_info 0.870, random 0.652, switch 0.877
+  split 1, 6: RF frozen 0.963, A 0.964, B 0.965, mrmr 0.879, sfs_lda 0.972, anova_f 0.809, mutual_info 0.870, random 0.809, switch 0.877
+  split 1, 8: RF frozen 0.963, A 0.965, B 0.964, mrmr 0.879, sfs_lda 0.973, anova_f 0.936, mutual_info 0.869, random 0.857, switch 0.963
+  split 1: A split [('ARP_poisioning', 2, [224, 76]), ('DDOS_Slowloris', 4, [71, 71, 55, 70]), ('DOS_SYN_Hping', 3, [22, 185, 93]), ('NMAP_OS_DETECTION', 2, [34, 266]), ('NMAP_TCP_scan', 2, [252, 48]), ('NMAP_UDP_SCAN', 2, [192, 108]), ('NMAP_XMAS_TREE_SCAN', 2, [274, 26]), ('Thing_Speak', 2, [257, 43])]; B: size ratio 15.79, moved 0.116; selection 12 s, all 230 s
+  split 2, 4: RF frozen 0.873, A 0.871, B 0.873, mrmr 0.871, sfs_lda 0.943, anova_f 0.847, mutual_info 0.706, random 0.785, switch 0.871
+  split 2, 6: RF frozen 0.959, A 0.959, B 0.959, mrmr 0.874, sfs_lda 0.952, anova_f 0.874, mutual_info 0.858, random 0.785, switch 0.874
+  split 2, 8: RF frozen 0.961, A 0.960, B 0.961, mrmr 0.875, sfs_lda 0.956, anova_f 0.938, mutual_info 0.859, random 0.819, switch 0.961
+  split 2: A split [('DDOS_Slowloris', 4, [60, 65, 74, 68]), ('DOS_SYN_Hping', 3, [180, 93, 27]), ('MQTT_Publish', 3, [103, 143, 54]), ('NMAP_OS_DETECTION', 2, [268, 32]), ('NMAP_TCP_scan', 2, [251, 49]), ('NMAP_UDP_SCAN', 2, [198, 102]), ('NMAP_XMAS_TREE_SCAN', 2, [23, 277]), ('Thing_Speak', 3, [50, 144, 106])]; B: size ratio 15.79, moved 0.116 (B = frozen); selection 13 s, all 230 s
+  split 3, 4: RF frozen 0.882, A 0.884, B 0.882, mrmr 0.885, sfs_lda 0.970, anova_f 0.784, mutual_info 0.877, random 0.766, switch 0.885
+  split 3, 6: RF frozen 0.972, A 0.971, B 0.972, mrmr 0.883, sfs_lda 0.974, anova_f 0.879, mutual_info 0.876, random 0.779, switch 0.883
+  split 3, 8: RF frozen 0.974, A 0.971, B 0.974, mrmr 0.882, sfs_lda 0.974, anova_f 0.881, mutual_info 0.880, random 0.833, switch 0.976
+  split 3: A split [('DDOS_Slowloris', 4, [47, 74, 71, 75]), ('DOS_SYN_Hping', 3, [191, 77, 32]), ('NMAP_OS_DETECTION', 2, [37, 263]), ('NMAP_TCP_scan', 2, [251, 49]), ('NMAP_XMAS_TREE_SCAN', 2, [282, 18]), ('Thing_Speak', 3, [89, 166, 45])]; B: size ratio 15.79, moved 0.116 (B = frozen); selection 12 s, all 242 s
+  split 4, 4: RF frozen 0.857, A 0.857, B 0.854, mrmr 0.854, sfs_lda 0.814, anova_f 0.793, mutual_info 0.699, random 0.727, switch 0.855
+  split 4, 6: RF frozen 0.943, A 0.941, B 0.943, mrmr 0.856, sfs_lda 0.910, anova_f 0.804, mutual_info 0.846, random 0.761, switch 0.857
+  split 4, 8: RF frozen 0.944, A 0.944, B 0.944, mrmr 0.858, sfs_lda 0.918, anova_f 0.889, mutual_info 0.846, random 0.846, switch 0.944
+  split 4: A split [('DDOS_Slowloris', 4, [53, 69, 73, 72]), ('DOS_SYN_Hping', 3, [95, 170, 35]), ('MQTT_Publish', 3, [133, 146, 21]), ('NMAP_OS_DETECTION', 2, [32, 268]), ('NMAP_TCP_scan', 2, [52, 248]), ('NMAP_UDP_SCAN', 2, [199, 101]), ('NMAP_XMAS_TREE_SCAN', 2, [284, 16]), ('Thing_Speak', 2, [131, 169])]; B: size ratio 15.79, moved 0.116; selection 12 s, all 231 s
+2026-12-14 08:51: done, peak 0.8 GB

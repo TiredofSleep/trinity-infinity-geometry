@@ -1,0 +1,28 @@
+Post hoc (after the verdicts; decides nothing): does A split Mice Protein's classes by mouse?
+  fold 0, c-CS-m: 6 mice, 90 rows -> 3 parts [30, 29, 31]; mouse purity 0.811 (chance 0.450)
+  fold 0, c-CS-s: 5 mice, 75 rows -> 3 parts [26, 28, 21]; mouse purity 0.680 (chance 0.459)
+  fold 0, c-SC-s: 6 mice, 90 rows -> 2 parts [66, 24]; mouse purity 0.911 (chance 0.735)
+  fold 0, t-CS-m: 6 mice, 90 rows -> 2 parts [60, 30]; mouse purity 1.000 (chance 0.674)
+  fold 0, t-CS-s: 3 mice, 45 rows -> 2 parts [27, 18]; mouse purity 0.800 (chance 0.620)
+  fold 0, t-SC-m: 6 mice, 90 rows -> 3 parts [60, 15, 15]; mouse purity 1.000 (chance 0.667)
+  fold 0, t-SC-s: 5 mice, 72 rows -> 3 parts [34, 15, 23]; mouse purity 0.903 (chance 0.503)
+  fold 1, c-CS-m: 5 mice, 75 rows -> 2 parts [33, 42]; mouse purity 0.760 (chance 0.607)
+  fold 1, c-CS-s: 5 mice, 75 rows -> 2 parts [17, 58]; mouse purity 0.973 (chance 0.774)
+  fold 1, t-CS-m: 5 mice, 75 rows -> 2 parts [37, 38]; mouse purity 0.907 (chance 0.595)
+  fold 1, t-SC-m: 6 mice, 90 rows -> 2 parts [15, 75]; mouse purity 1.000 (chance 0.833)
+  fold 1, t-SC-s: 5 mice, 75 rows -> 2 parts [42, 33]; mouse purity 0.960 (chance 0.603)
+  fold 2, c-CS-m: 5 mice, 75 rows -> 2 parts [45, 30]; mouse purity 0.800 (chance 0.624)
+  fold 2, c-CS-s: 6 mice, 90 rows -> 4 parts [15, 30, 30, 15]; mouse purity 0.867 (chance 0.416)
+  fold 2, c-SC-s: 6 mice, 90 rows -> 2 parts [29, 61]; mouse purity 0.878 (chance 0.685)
+  fold 2, t-CS-m: 5 mice, 75 rows -> 4 parts [19, 15, 26, 15]; mouse purity 0.867 (chance 0.392)
+  fold 2, t-CS-s: 3 mice, 45 rows -> 3 parts [15, 15, 15]; mouse purity 1.000 (chance 0.429)
+  fold 2, t-SC-m: 6 mice, 90 rows -> 3 parts [32, 15, 43]; mouse purity 0.978 (chance 0.517)
+  fold 2, t-SC-s: 6 mice, 87 rows -> 2 parts [35, 52]; mouse purity 0.874 (chance 0.626)
+mean over the 19 split classes: mouse purity 0.893, chance 0.590
+
+Were Amendment 1's guards exercised? RT-IoT2022's selection data, redrawn as in the run
+  split 0: 1 of 79 measurements constant (['bwd_URG_flag_count']); H53's mRMR would pick ['bwd_URG_flag_count'] of them in its first 8
+  split 1: 1 of 79 measurements constant (['bwd_URG_flag_count']); H53's mRMR would pick ['bwd_URG_flag_count'] of them in its first 8
+  split 2: 1 of 79 measurements constant (['bwd_URG_flag_count']); H53's mRMR would pick ['bwd_URG_flag_count'] of them in its first 8
+  split 3: 1 of 79 measurements constant (['bwd_URG_flag_count']); H53's mRMR would pick ['bwd_URG_flag_count'] of them in its first 8
+  split 4: 1 of 79 measurements constant (['bwd_URG_flag_count']); H53's mRMR would pick ['bwd_URG_flag_count'] of them in its first 8

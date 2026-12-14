@@ -1,0 +1,15 @@
+2026-12-14 08:25: sf_spatial skin
+  skin: {'matrix_cells': 1201886, 'labelled_kept': 1085812, 'dropped': 116074, 'drawn': 797350, 'gene_set': 'both', 'panel_genes': 434, 'other_panel_nonzeros': {'NSv1-only genes in NSv2 cells': 0, 'NSv2-only genes in NSv1 cells': 0}, 'cells_by_panel': {'NSv1': 289438, 'NSv2': 507912}, 'zero_count_cells_dropped': 0, 'cells': 797350, 'genes': 434, 'types': 45, 'donors': 22}
+  fold 0, 8 genes, LR: frozen 0.1904, A 0.1904, B 0.1904
+  fold 0, 16 genes, LR: frozen 0.3187, A 0.3130, B 0.3187
+  fold 0, 32 genes, LR: frozen 0.4587, A 0.4582, B 0.4587
+  fold 0: frozen reproduces the stored panels and LR scores; A split 1 of 45 types [('Plasma', 2)]; B: size ratio 1.00, moved 0.000 (B = frozen); selection 32 s, all 73 s, peak 3.7 GB
+  fold 1, 8 genes, LR: frozen 0.1701, A 0.1701, B 0.1701
+  fold 1, 16 genes, LR: frozen 0.2838, A 0.2838, B 0.2838
+  fold 1, 32 genes, LR: frozen 0.4093, A 0.4093, B 0.4093
+  fold 1: frozen reproduces the stored panels and LR scores; A split 0 of 45 types [] (A = frozen); B: size ratio 1.00, moved 0.000 (B = frozen); selection 25 s, all 63 s, peak 3.7 GB
+  fold 2, 8 genes, LR: frozen 0.1831, A 0.1831, B 0.1831
+  fold 2, 16 genes, LR: frozen 0.3199, A 0.3199, B 0.3199
+  fold 2, 32 genes, LR: frozen 0.4524, A 0.4524, B 0.4524
+  fold 2: frozen reproduces the stored panels and LR scores; A split 0 of 45 types [] (A = frozen); B: size ratio 1.00, moved 0.000 (B = frozen); selection 25 s, all 68 s, peak 3.7 GB
+2026-12-14 08:29: done, peak 3.7 GB
