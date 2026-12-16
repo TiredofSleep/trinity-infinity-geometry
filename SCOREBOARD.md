@@ -1,7 +1,8 @@
 # Scoreboard
 
 ProofPanel against every method it has been tested against, as of 15 December 2026. Every number here is recorded in
-this repository, and each test links the file it comes from.
+this repository, and each test links the file it comes from. Full citations for every method and dataset are in
+[REFERENCES.md](REFERENCES.md).
 
 **How to read it**
 - A margin is ProofPanel's balanced accuracy minus the other method's, on samples that neither panel saw during
@@ -175,7 +176,7 @@ reproducibility issue, since fixed. Neither summary error changes a verdict, and
 
 1. **H11.** [RESULTS.md](benchmarks/headtohead/RESULTS.md) (line 90) says ProofPanel beat mRMR on 5 of 6 KEEL tables.
    With the fixed vowel panel, which that file says replaced the original, it is 6 of 6: on vowel the margin is
-   +0.008, not −0.022 (`benchmarks/keel/keelfix_vowel.json`).
+   +0.008, not −0.022 (`benchmarks/keel/keelfix_vowel.json`). A dated note in RESULTS.md now says so.
 2. **H26.** [PREDICTIONS_headtohead.md](benchmarks/PREDICTIONS_headtohead.md) (line 279) says top markers were best in
    3 of 4 cells under angle A6 (the brightest 5% of genes removed). The rows give 2 of 4. Markers were best on mouse at
    8 and 16 genes, ProofPanel on human at 8, and SepSolve on human at 16 (`benchmarks/angles/angles_*.json` and

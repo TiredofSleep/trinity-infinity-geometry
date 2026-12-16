@@ -77,7 +77,8 @@ Reproduces the benchmark panels exactly (libcheck.py). tests/test_cellcover.py: 
 
 ## Prior work (checked 2026-12-04)
 Pair-separating selection is established: the classic test-cover problem; scGeneFit (Nat Commun 2021, LP);
-G-PC (ILP set cover per cell type); SepSolve (Genome Res 2025, LP of c-separation). Our distinct pieces: per-pair
+G-PC (ILP set cover per cell type [corrected 15 December 2026: G-PC is a greedy
+multiset multicover over pairs of cell types; see ../../REFERENCES.md]); SepSolve (Genome Res 2025, LP of c-separation). Our distinct pieces: per-pair
 knife cuts, per-sample coverage with diminishing returns ("converge, then tighten"), exact small-budget ILP, and an
 LP certificate on that accuracy-aligned objective. Claims must be "beats them", not "first to optimize".
 
@@ -87,7 +88,8 @@ Overall wins: vs SepSolve-tuned 39/64 (+0.018), SepSolve default 49/64 (+0.094),
 Note: SepSolve's LP is degenerate at default c (many zero-violation optima); its Gurobi run could land on a different vertex.
 
 ## H11: many-class tabular (KEEL: letter, satimage, texture, segment, penbased, vowel) — FAIL
-CellCover beats ANOVA, mRMR, MI on 5/6; but only 3/6 vs RF importance and 3/6 vs SepSolve-tuned. Kill not triggered.
+CellCover beats ANOVA, mRMR, MI on 5/6 [corrected 15 December 2026: against mRMR it is 6/6 with the
+fixed vowel panel below (vowel +0.008); see ../../SCOREBOARD.md]; but only 3/6 vs RF importance and 3/6 vs SepSolve-tuned. Kill not triggered.
 Bug found during this test: select(n) could return < n picks when the ILP saturated (few candidate features).
 Fixed (pad with geometric continuation), regression test added (13/13 pass). Fix changed only vowel (0.656 -> 0.686);
 verdict unchanged. Gene results unaffected (all 90 saved panels full size).

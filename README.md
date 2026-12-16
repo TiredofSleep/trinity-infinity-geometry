@@ -8,6 +8,10 @@ permission. To ask, write to brayden.ozark@gmail.com. See [LICENSE](LICENSE).
 **Scoreboard.** Every recorded margin against every method ProofPanel has faced, the certificate that proves
 each panel's coverage, and the losses: [SCOREBOARD.md](SCOREBOARD.md).
 
+**References.** Every method, dataset and software package used, with links and licences:
+[REFERENCES.md](REFERENCES.md). Code from other projects, with its licences:
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
 Built from the orthogonal-jump rule in the TIG joint-injectivity work (J06, CL-5): a new measurement is only worth adding if it splits pairs that every current measurement still lumps together. The theory behind it is the separating-systems problem in combinatorics; the J06 theorems are included as a check (`examples/zn_lenses.py`).
 
 ## Use
@@ -96,7 +100,8 @@ test), graded accumulation (0.3.2; rejected by its mouse MERFISH check) and firs
 fresh skin MERFISH test, where it trailed SepSolve by 0.0105 at 8 genes, past the 0.005 line; removed in 0.3.4, and
 the tested code is the git tag first-cuts-tested). See benchmarks/firstcuts/PREREG_2026-12-12_first_cuts_first.md.
 
-Renamed from CellCover in 0.3.0; that name belongs to a published Johns Hopkins method (eLife 2025). The old names
+Renamed from CellCover in 0.3.0; that name belongs to a published Johns Hopkins method (Ji et al., eLife 14:RP107531;
+reviewed preprint 2025, version of record 2026). The old names
 (`CellCover`, `CellCoverResult`, the module `orthojump.cellcover`, and the report's `"cellcover"` key) still work in
 0.3.x and go in 0.4. Benchmark scripts written before 0.3.0 use them and run unchanged.
 
