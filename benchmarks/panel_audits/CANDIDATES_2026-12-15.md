@@ -96,10 +96,27 @@ drawn panel turns out not to meet the rule, the reason is recorded here and the 
 replacement (k = 1, 2, ...) is `numpy.random.default_rng(20261215 + k).choice(remaining)`, where `remaining` is the
 sorted list of indices not yet drawn.
 
-## The draw
+## The draw (16 December 2026)
 
-Not yet run. It runs once, on the final list (n = 40), after the author has confirmed the wording of their bets
-(Amendment 2).
+The author confirmed the wording of their bets (Amendment 2) on 16 December 2026: "yes, run the draw". The draw was
+then run once, with `draw_2026-12-15.py`, which reads section B of this file and checks the order rule first:
+
+```
+python -I draw_2026-12-15.py CANDIDATES_2026-12-15.md
+numpy 2.5.5; n = 40; drawn indices, in draw order: [3, 27, 35, 19, 12, 33]
+```
+
+| Index | Panel | Publication |
+|---|---|---|
+| 3 | OMIP-015 | Mahnke 2013, Cytometry A 83:179-181, https://doi.org/10.1002/cyto.a.22230 |
+| 27 | OMIP-094 | Pierzchalski 2023, Cytometry A 103:695-702, https://doi.org/10.1002/cyto.a.24766 |
+| 35 | HIPC T cell tube | Maecker 2012, Nat Rev Immunol 12:191-200, https://doi.org/10.1038/nri3158; Finak 2016, Sci Rep 6:20686, https://doi.org/10.1038/srep20686 |
+| 19 | OMIP-064 | Hertoghs 2020, Cytometry A 97:1019-1023, https://doi.org/10.1002/cyto.a.24031 |
+| 12 | OMIP-037 | Belkina 2017, Cytometry A 91:175-179, https://doi.org/10.1002/cyto.a.22983 |
+| 33 | EuroFlow SCID-RTE tube | van Dongen 2019, Front Immunol 10:1271, https://doi.org/10.3389/fimmu.2019.01271 |
+
+Next (registration, step 4): each drawn panel's publication is read again, and its mapping tables (markers to Hao
+antibodies, named populations to Hao labels) are committed before any count is read.
 
 ## The search report (verbatim)
 

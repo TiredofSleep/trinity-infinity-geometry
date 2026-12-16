@@ -190,3 +190,5 @@ and before any held-out accuracy is read. The held-out test then scores them.
 - **6c.** The held-out runs, then the scoring.
 
 **My prior (Claude Code), for comparison:** AB1 35%, AB2 45%.
+
+**Confirmed.** The author confirmed this wording on 16 December 2026, before the draw: "yes, run the draw".
