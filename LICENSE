@@ -1,0 +1,19 @@
+Copyright (c) 2026 Brayden Ross Sanders. All rights reserved.
+
+You may read this code and run it to reproduce the results in this repository.
+Any other use, including copying, modifying, redistributing, or using it in
+research, products or services, needs written permission. To ask, write to
+brayden.ozark@gmail.com.
+
+Code by others
+- benchmarks/prior_methods/competitors.py contains a port of SepSolve's marker
+  selection (Borozan et al., "Optimal marker genes for c-separated cell types
+  with SepSolve", Genome Research 35(12):2770, 2025). SepSolve's authors keep
+  their rights in their code.
+- The other published methods compared in the benchmarks (PhenotypeCover, the
+  Johns Hopkins CellCover, SCMER, SpaPROS, scGeneFit) are run through their own
+  packages, which are not included here.
+
+Data
+No dataset is included. The benchmarks download each dataset from its source,
+under that source's own terms, and report results only.

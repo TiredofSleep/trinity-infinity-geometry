@@ -2,6 +2,9 @@
 
 Pick the fewest (or cheapest) measurements that tell states apart, and see exactly what is still confused.
 
+**All rights reserved.** You may read this code and run it to reproduce the results here; any other use needs
+permission. To ask, write to brayden.ozark@gmail.com. See [LICENSE](LICENSE).
+
 Built from the orthogonal-jump rule in the TIG joint-injectivity work (J06, CL-5): a new measurement is only worth adding if it splits pairs that every current measurement still lumps together. The theory behind it is the separating-systems problem in combinatorics; the J06 theorems are included as a check (`examples/zn_lenses.py`).
 
 ## Use
@@ -147,3 +150,8 @@ python -m orthojump.report table.csv --label cell_type --n 8 --out report.html  
 One self-contained HTML page: recommended panel + LP certificate, expected accuracy (3-fold CV), confusion heatmap,
 blind spots with one suggested addition each, and (with --panel) an audit of the user's current panel with best swaps.
 Sample: benchmarks/demo/sample_report.html (Baron human pancreas, 8 genes, vs a textbook marker panel).
+
+## Repository notes
+
+The working notes cited in the preregistrations (`HOME_TODO.md`, `EXTENSIONS_QUEUE.md` and two handoff folders) were
+removed from this version on 15 December 2026. They remain in the git history.
