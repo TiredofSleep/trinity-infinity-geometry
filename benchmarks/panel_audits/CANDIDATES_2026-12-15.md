@@ -10,7 +10,8 @@ the search agent. Nothing has been drawn, and no count has been read.
 - **40 panels meet the rule under the readings fixed below: 31 OMIPs and 9 standard tubes** (EuroFlow 4, HIPC 1,
   the ONE Study 4). 148 panels were examined in all, each with its reason (tables A1 to A3).
 - The four ONE Study lists were rebuilt from gating captions, and two more panels depend on supplementary files.
-  Until those files are read, all six are out of the draw (see "Rows that wait on a supplement").
+  Until those files are read, all six are out of the draw (see "Rows that wait on a supplement"). They were read
+  on 16 December 2026: the ONE Study rows qualify, and the other two stay out (see "The supplements, read").
 
 ## Checks (Claude Code, 15 December 2026)
 
@@ -57,6 +58,37 @@ rules, before the draw.
 
 If none of the three files is read, n = 36, and indices 0 to 35 in section B are final.
 
+## The supplements, read (16 December 2026)
+
+The author downloaded the three files in their own browser on 16 December 2026. Automated requests had met a
+reCAPTCHA page at PubMed Central and a refusal at Europe PMC, and were not pursued. Each file was kept in its own
+folder outside the repository and read as data.
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `2047-1440-2-17-S1.pdf` (Streitz 2013, Additional file 1) | 288,114 | `f94cb4437e5fb5a5dc36cdeb37f50ccb748754d2613265c5c593b49414e0dba0` |
+| `NIHMS854465-supplement-supplement_1.pdf` (OMIP-036) | 3,606,320 | `44b0c01b20c7581a88f94dc78a67fa9eb62e48d5b47c10455216fe87016b06c8` |
+| `NIHMS1984062-supplement-Supinfo.docx` (OMIP-102) | 11,921,619 | `605504c0d838bfac06aad50528f9a96e370a92f4aac87c267b9f1a8e1d61ee0b` |
+
+- **The ONE Study (Supplementary Figure 1, the panel matrix).**
+  - The matrix confirms the rebuilt lists, with one correction: ONE 02 also carries CD45RO (clone UCHL1, on ECD). So
+    ONE 02 has 7 markers, all of them in Hao (7/7), and it still qualifies.
+  - ONE 01, ONE 05 and ONE 06 have exactly the lists given in section B. ONE 06's lineage channel is anti-CD3, -CD14,
+    -CD19, -CD20 and -CD56 (Streitz 2013, main text), all of them in Hao.
+  - ONE 03 and ONE 04 were also rebuilt from captions. Both have the 9 markers the report lists. ONE 03 still fails
+    R5, and ONE 04 still fails R3 (7/9 = 77.8%: CCR7 and CD62L are not in Hao).
+  - The four ONE Study rows are no longer provisional.
+- **OMIP-036 (Online Table 2).** CTLA-4 (BNI3, PE-CF594) is marked "IC": stained inside the cell after fixation and
+  permeabilization. The text says the "Antibody against CTLA-4 required intracellular staining". So OMIP-036 stays
+  out, at 11/15 = 73.3%.
+- **OMIP-102, 45-colour version (Online Figure 14 and the text beside it).**
+  - The 45-colour version omits IgM, IgG, CD40, CXCR3 and KLRG1. Two of these (IgM and CD40) are in Hao.
+  - So 42 of its 44 countable markers match, which is above R4's limit of 40. It stays out.
+  - The figure's list of the 45 markers names IgM where the figure's own plot shows IgD. Both are in Hao, so the count
+    is the same either way.
+
+**The final list: n = 40.** It is indices 0 to 39 in section B, with ONE 02's marker list as corrected above.
+
 ## If a drawn panel fails on closer reading
 
 The mapping step (registration, step 4) reads each drawn panel's publication again, before any count is read. If a
@@ -66,8 +98,8 @@ sorted list of indices not yet drawn.
 
 ## The draw
 
-Not yet run. It runs once, on the final list, after the supplement question is settled and the author has confirmed
-the wording of their bets (Amendment 2).
+Not yet run. It runs once, on the final list (n = 40), after the author has confirmed the wording of their bets
+(Amendment 2).
 
 ## The search report (verbatim)
 
