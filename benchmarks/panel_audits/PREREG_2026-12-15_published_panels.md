@@ -128,3 +128,25 @@ The program's tally (ahead, level, behind) is reported as it comes out.
 ## Compute
 
 One process at a time, at below-normal priority, with 2 BLAS threads.
+
+## Amendments
+
+### Amendment 1 (15 December 2026, before the search results were read and before the draw)
+
+1. **ProofPanel's arm, corrected.** "ProofPanel (the default, `select(n)`)" above becomes
+   `select(n, exact_up_to=0, certify=True)`: greedy plus the certificate. That is what the HIPC audit ran
+   (`../audits/hipc_audit.py`, line 146), and what every benchmark's default arm ran. The package's default adds an
+   exact step up to 8 measurements with a 60-second time limit, and under CPU load that step can return a different
+   panel (recorded at `../PREDICTIONS_headtohead.md`, lines 536-538). Greedy is deterministic. "The HIPC audit's
+   protocol, unchanged" already meant greedy; the wording was wrong.
+2. **The certified share, defined.** R23 and R26 need it. A panel's certified share is `audit(panel)["ratio"]`: the
+   panel's objective over the LP bound at its size. It is computed on each fold's selection sample and averaged over
+   the 8 folds. For the published panel it is computed for the clone combination that panel gets (its best case).
+3. **A new bet (mine).**
+   - **R26. The certificate predicts the verdict.** Across the drawn panels, the Spearman correlation between the
+     published panel's certified share and ProofPanel's LR margin is negative. My prior is 65%.
+   - Why: in the HIPC audit's pooled reports (`../audits/hipc_*.json`, field `user.ratio`), the two tubes ProofPanel
+     beat on new donors were certified at 83.5% (Treg) and 83.3% (B cell), and the one it did not beat at 98.1%
+     (DC/mono/NK). Those are three panels, seen after the fact; this bet tests the pattern on new ones.
+   - Why it matters: if it holds, a lab can screen a panel against its reference data in seconds, before running any
+     new experiment.
