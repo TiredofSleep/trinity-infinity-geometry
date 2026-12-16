@@ -150,3 +150,43 @@ One process at a time, at below-normal priority, with 2 BLAS threads.
      (DC/mono/NK). Those are three panels, seen after the fact; this bet tests the pattern on new ones.
    - Why it matters: if it holds, a lab can screen a panel against its reference data in seconds, before running any
      new experiment.
+
+### Amendment 2 (15 December 2026, before the search results were read and before the draw): the author's bets
+
+**In the author's words (15 December 2026):** "my bets are that we can predict what works and what fails, even with
+their test methods..."
+
+**Made exact.** For each drawn panel, two predictions are written down from the reference data alone: after the draw,
+and before any held-out accuracy is read. The held-out test then scores them.
+
+- **AB1. Which panels work.**
+  - A published panel *fails* if ProofPanel's same-size pick is ahead of it on new donors (+0.01 or more). Otherwise it
+    *works*.
+  - The rule, fixed now: a panel whose certified share (Amendment 1) is below 95% will fail; a panel at 95% or above
+    will work. 95% is the bar this repository has used for "near the best possible" since the cytometry test (C4).
+  - AB1 holds if the rule is wrong on at most one panel.
+- **AB2. Which population fails.**
+  - Coverage of an ordered pair (a, b) is the share of a's cells that some marker of the panel cuts correctly away from
+    b. It is computed by `audit()` on the training donors and averaged over the 8 folds.
+  - The audit names population a of the worst-covered ordered pair, where a is one of the populations the
+    publication names and b is any other class, "other" included. A tie goes to the population with fewer cells.
+  - The prediction: the named population is one of the two named populations with the lowest recall on new donors
+    (mean over the 8 donors).
+  - AB2 holds if it is right on at least two thirds of the panels (4 of 6). By chance, a pick would be right on a panel
+    with probability 2/K, for K named populations.
+- **"Even with their test methods."**
+  - Labs read a panel by gating: one threshold on one marker at a time. So both bets are scored twice:
+    - with logistic regression, the program's reader;
+    - with a gating reader: a decision tree on the panel's markers in which every split is one threshold on one marker
+      (scikit-learn's `DecisionTreeClassifier`, depth at most 6, at least 20 cells per leaf, classes weighted equally,
+      seed 20261215). It is trained on the same cells as logistic regression.
+  - A bet holds only if it holds under both readers. If it holds under one, it is MIXED.
+  - The gating reader's margins are recorded for every panel, and they decide nothing beyond AB1 and AB2.
+
+**The order of work, revised for these bets.** Step 6 becomes three steps:
+- **6a. The reference-only pass.** For every drawn panel and fold, the clone choice, the certified shares and the
+  audit's pair coverages are computed on the training donors. No held-out accuracy is computed.
+- **6b.** The AB1 and AB2 predictions are written into this file and committed.
+- **6c.** The held-out runs, then the scoring.
+
+**My prior (Claude Code), for comparison:** AB1 35%, AB2 45%.
