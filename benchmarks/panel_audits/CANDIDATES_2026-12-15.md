@@ -118,6 +118,10 @@ numpy 2.5.5; n = 40; drawn indices, in draw order: [3, 27, 35, 19, 12, 33]
 Next (registration, step 4): each drawn panel's publication is read again, and its mapping tables (markers to Hao
 antibodies, named populations to Hao labels) are committed before any count is read.
 
+**Step 4, done (16 December 2026):** the publications read again in [REREAD_2026-12-16.md](REREAD_2026-12-16.md)
+(three of six reached; the author chose the search's reading for the three Wiley-only papers), and the mapping
+tables in [MAPPING_2026-12-16.md](MAPPING_2026-12-16.md), from `panel_maps.py`.
+
 ## The search report (verbatim)
 
 **Result.** 40 panels qualify under my primary reading: 31 OMIPs and 9 standard tubes. The qualifying list, in draw
