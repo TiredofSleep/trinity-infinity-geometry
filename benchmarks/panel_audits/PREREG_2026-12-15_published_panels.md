@@ -1,10 +1,12 @@
 # Preregistration (15 December 2026): audits of published blood panels, on donors they have not seen
 
-**Status (15 December 2026): REGISTERED,** before any search for panels. The author's direction that day: "let's keep
-finding real lab studies, and pre-registering our bets, then seeing the results, and how our panel could have helped".
-Before registering, only the reference's data facts were read, and they were already known from the HIPC audit: its
-antibody list (228, four of them isotype controls) and its label names (8 at level 1, 31 at level 2, 58 at level 3).
-Any later change is an amendment: dated, explained here, and made before any accuracy is read.
+**Status (16 December 2026): DONE (see the Outcome). A same-size ProofPanel pick was ahead of 3 panels, level with 1 and
+behind 2. The author's AB1 HELD and AB2 MISSED. Mine: R22 MISSED, R23 MISSED, R24 HELD, R25 MISSED, R26 HELD.**
+Registered on 15 December 2026, before any search for panels. The author's direction that day: "let's keep finding real
+lab studies, and pre-registering our bets, then seeing the results, and how our panel could have helped". Before
+registering, only the reference's data facts were read, and they were already known from the HIPC audit: its antibody
+list (228, four of them isotype controls) and its label names (8 at level 1, 31 at level 2, 58 at level 3). Any later
+change is an amendment: dated, explained here, and made before any accuracy is read.
 
 ## Why this program
 
@@ -237,3 +239,92 @@ reader).
   CD4-2, CD8 with CD8a, and so on). Per fold: 3 in OMIP-015, 1 or 2 in OMIP-094, 0 in the HIPC T cell tube, 3 or 4 in
   OMIP-064, 3 in OMIP-037 and 1 or 2 in the SCID-RTE tube. The objective credits a second correct cut on a class pair,
   and a second clone supplies one. No lab would stain one antigen twice.
+
+## Outcome (16 December 2026)
+
+**The author's bet AB1 HELD: from the reference data alone, the certificate told which published panels a same-size
+ProofPanel pick would beat on new donors. It was wrong on one of the six under each reader. AB2 MISSED. ProofPanel's
+pick was ahead of 3 panels, level with 1 and behind 2. Mine: R22 MISSED, R23 MISSED, R24 HELD, R25 MISSED, R26 HELD.**
+
+- **Runs.** One process at a time, at below-normal priority.
+  - Step 6a (the reference-only pass, 21 minutes) and the predictions (6b) were committed together in 3a99faf, before
+    any held-out accuracy was computed.
+  - Step 6c (10 minutes): [panel_audit.log](panel_audit.log) and [panel_audit.json](panel_audit.json). It checked that
+    the classes, the classes kept in each fold and ProofPanel's picks were the same as in 6a.
+- **The write-up per study,** with the citations, the populations, per-class recall and the caveats:
+  [AUDITS_2026-12-16.md](AUDITS_2026-12-16.md). It is written by `write_audits.py` from the two results files.
+
+### Verdicts per panel
+
+| Panel | n | Published (LR) | ProofPanel (LR) | Margin (SE) | Donors ahead | Verdict | Random forest margin | Gating tree margin | ProofPanel minus mRMR | Random (LR) | Saved |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| OMIP-015 | 12 | 0.966 | 0.950 | -0.016 (0.005) | 1 of 8 | **behind** | -0.019 | -0.011 | +0.001 | 0.605 | 0 |
+| OMIP-094 | 22 | 0.938 | 0.925 | -0.013 (0.003) | 1 of 8 | **behind** | -0.010 | +0.121 | +0.045 | 0.686 | 0 |
+| HIPC T cell tube | 6 | 0.668 | 0.772 | +0.104 (0.008) | 8 of 8 | **ahead** | +0.100 | +0.093 | +0.074 | 0.351 | 2 |
+| OMIP-064 | 21 | 0.948 | 0.947 | -0.001 (0.001) | 3 of 8 | **level** | -0.005 | +0.079 | +0.035 | 0.690 | 2 |
+| OMIP-037 | 13 | 0.936 | 0.950 | +0.014 (0.008) | 5 of 8 | **ahead** | +0.017 | +0.022 | +0.016 | 0.564 | 7 |
+| EuroFlow SCID-RTE tube | 7 | 0.682 | 0.715 | +0.033 (0.010) | 7 of 8 | **ahead** | +0.033 | +0.064 | +0.095 | 0.295 | 0 |
+
+**Tally:** ahead 3 (HIPC T cell tube, OMIP-037, EuroFlow SCID-RTE tube); level 1 (OMIP-064); behind 2 (OMIP-015,
+OMIP-094).
+
+### The bets
+
+| Bet | Whose | Prior | Result | Why |
+|---|---|---|---|---|
+| R22: ProofPanel ahead on at least 4 of 6 | mine | 35% | **MISSED** | ahead on 3 |
+| R23: the median certified share below 90% | mine | 50% | **MISSED** | 93.5%, settled at step 6b |
+| R24: at least 2 measurements saved on at least half | mine | 65% | **HELD** | on 3 of 6, exactly half: HIPC T cell tube (2), OMIP-064 (2), OMIP-037 (7) |
+| R25: mRMR level with or ahead of ProofPanel on at least half | mine | 50% | **MISSED** | on 1 of 6 (OMIP-015, +0.001); ProofPanel was ahead of mRMR on the other five, by +0.016 to +0.095 |
+| R26: Spearman(certified share, LR margin) below 0 | mine | 65% | **HELD** | -0.886 |
+| AB1: a certified share below 95% fails | the author's | mine was 35% | **HELD** | wrong on 1 panel under each reader: OMIP-094 under LR, OMIP-064 under the gating tree |
+| AB2: the worst-covered population is among the 2 sorted worst | the author's | mine was 45% | **MISSED** | right on 2 of 6 under LR and 2 of 6 under the gating tree (OMIP-015, OMIP-037); 2.0 expected by chance |
+
+**AB1 and AB2, panel by panel** ("fails": ProofPanel's same-size pick ahead by 0.01 or more; recalls are means over the
+8 held-out donors):
+
+| Panel | Certified share | AB1 predicts | LR | Gating tree | AB2 names | Two lowest recalls, LR | Two lowest recalls, gating tree |
+|---|---|---|---|---|---|---|---|
+| OMIP-015 | 99.4% | works | works (-0.016) | works (-0.011) | Treg | Treg 0.931, CD4 T, not Treg 0.944 (right) | Treg 0.883, CD4 T, not Treg 0.941 (right) |
+| OMIP-094 | 94.8% | fails | works (-0.013), **wrong** | fails (+0.121) | gdT | MAIT 0.909, mDC 0.917 (wrong) | Plasmablast 0.123, CD14 Mono 0.277 (wrong) |
+| HIPC T cell tube | 89.8% | fails | fails (+0.104) | fails (+0.093) | CD8 TCM | CD8 TEM 0.323, CD4 TCM 0.468 (wrong) | CD4 TCM 0.147, CD8 TEM 0.246 (wrong) |
+| OMIP-064 | 96.3% | works | works (-0.001) | fails (+0.079), **wrong** | CD16 Mono | NK CD56bright 0.901, MAIT 0.914 (wrong) | NK CD56dim 0.786, NK CD56bright 0.831 (wrong) |
+| OMIP-037 | 92.1% | fails | fails (+0.014) | fails (+0.022) | Treg | CD4 T, not Treg 0.831, Treg 0.866 (right) | CD4 T, not Treg 0.759, Treg 0.867 (right) |
+| EuroFlow SCID-RTE tube | 83.8% | fails | fails (+0.033) | fails (+0.064) | CD8 TCM | CD8 TEM 0.426, CD4 TCM 0.476 (wrong) | CD8 TEM 0.363, CD4 TCM 0.378 (wrong) |
+
+### Found after the scoring (no verdict changes)
+
+- **How strong R26 is.** With six panels, a Spearman correlation of -0.886 or lower comes up in 12 of the 720 orderings
+  (one-sided p = 0.017).
+- **Where AB1 was wrong.**
+  - OMIP-094 under LR. Its share, 94.8%, is just under the bar. About half of the published panel's lead (0.006 of
+    0.013) came from the small "other" class: stem and progenitor cells and double-negative T cells, about 86 test cells
+    per donor.
+  - OMIP-064 under the gating tree. Of ProofPanel's +0.079, 0.065 came from "other" (dendritic cells, stem and
+    progenitor cells, double-negative T cells), which the published panel's tree almost never recognized (recall 0.085,
+    against 0.733). The panel removes dendritic cells with CD33, which Hao lacks, and names no gate for them.
+- **Base rates.** Under the gating tree, ProofPanel's pick was ahead on 5 of 6 panels, so calling every panel "fails"
+  would also have been wrong on only one. Under LR it was ahead on 3, and AB1 was right on 5.
+- **AB2's ties.** In the HIPC T cell tube and the SCID-RTE tube, the worst coverage was a tie at 0.0% among five
+  populations: CD4 TCM and TEM, and CD8 naive, TCM and TEM. Both of the two worst-sorted populations (CD8 TEM and CD4
+  TCM, under both readers) were among them. The registered tie rule (fewer cells) chose CD8 TCM. A later registration
+  could predict the tied set and score it against its own chance rate. AB2 stays MISSED.
+- **Where the coverage measure missed.**
+  - OMIP-015 certified at 99.4% and ProofPanel's pick at 100%, yet the published panel sorted Tregs better on new donors
+    (recall 0.931 against 0.882).
+  - The audit's best single swaps would take out CD127 (3 of 8 folds), and ProofPanel's pick never had it. The coverage
+    measure did not credit what CD127 adds for a linear reader separating Tregs from conventional CD4 T cells.
+- **The two largest wins are on tubes missing a marker they need here:** the HIPC T cell tube (CCR7) and the SCID-RTE
+  tube (CD62L). They measure the tubes as Hao's antibodies can, not as designed.
+- **Second clones.** ProofPanel's picks spent up to 4 channels per panel on second clones of one antigen (recorded at
+  6b). In OMIP-094 the pick also held both versions of the stacked CD8 channel. The numbers are for the picks as made.
+
+### What this test supports
+
+- On six published blood panels drawn at random, a same-size ProofPanel pick was ahead of three on held-out donors,
+  level with one and behind two (OMIP-015 and OMIP-094).
+- The certificate, computed from the reference data alone, called in advance which panels a same-size pick would beat
+  (right on 5 of 6 under logistic regression, and on 5 of 6 under a gating tree). It also ranked them: the lower the
+  certificate, the larger the gain (Spearman -0.886).
+- It did not tell which population a panel would sort worst (AB2).
+- Any wording for the README or the scoreboard is the author's call.
