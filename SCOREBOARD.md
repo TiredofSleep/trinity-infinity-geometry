@@ -1,6 +1,6 @@
 # Scoreboard
 
-ProofPanel against every method it has been tested against, as of 15 December 2026. Every number here is recorded in
+ProofPanel against every method it has been tested against, as of 16 December 2026. Every number here is recorded in
 this repository, and each test links the file it comes from. Full citations for every method and dataset are in
 [REFERENCES.md](REFERENCES.md).
 
@@ -29,6 +29,7 @@ could reach on the reference data. The certificate is the panel's share of that 
 | Levine_32dim mass cytometry | 97.9% |
 | Samusik_all mass cytometry | 97.4% |
 | ALS spectral flow cytometry | 100.0% |
+| Six published blood panels, CITE-seq antibodies | 99.0% |
 
 - In every preregistered test, every certified panel was proven within 2.7% of the best possible coverage.
 - None of the other methods comes with a bound. ProofPanel's audit mode computes one for any panel:
@@ -38,16 +39,21 @@ could reach on the reference data. The certificate is the panel's share of that 
     and 83.3%, and ProofPanel's same-size picks at 100.0% (those reports ran the exact step; greedy's picks in the
     held-out test certified at 99.1% or more). On new donors, ProofPanel beat those two tubes. The DC/mono/NK tube
     certifies at 98.1%, and it is the one ProofPanel did not beat.
+  - On six published blood panels drawn at random, the panels themselves certify at 83.8% to 99.4% (means over 8
+    folds). Before the held-out test, the author bet that a share below 95% marks a panel that a same-size pick will
+    beat. The bet held: it was wrong on one panel under logistic regression and on one under a gating tree. The lower
+    the share, the larger the gain (Spearman −0.89). See [the audits](benchmarks/panel_audits/AUDITS_2026-12-16.md).
 - The certificate proves coverage of the reference data. Accuracy on new samples is a separate question, measured
   below.
 
 ## 2. Against published panel-design methods
 
-There are sixteen preregistered comparisons: twelve of gene panels for single-cell and spatial data, three of cytometry
-panels and one of antibody panels. Logistic regression decides. Each margin is the mean over the sizes tested:
+There are seventeen preregistered comparisons: twelve of gene panels for single-cell and spatial data, three of
+cytometry panels and two of antibody panels. Logistic regression decides. Each margin is the mean over the sizes tested:
 - 8, 16 and 32 genes, where 32 was recorded but did not decide;
 - 4, 6, 8 and 12 cytometry markers;
-- 7 antibodies for the HIPC tubes.
+- 7 antibodies for the HIPC tubes;
+- each published panel's own size, 6 to 22 antibodies, for the six published blood panels.
 
 ### By method
 
@@ -61,8 +67,9 @@ panels and one of antibody panels. Logistic regression decides. Each margin is t
 | Top markers per type (round robin) | 16 | 16 | +0.031 to +0.245 | at one size each: plaque at 16 genes (−0.007), and the DC/mono/NK tube's populations (−0.003) |
 | SpaPROS | 12 | 11 | −0.016 to +0.095 | carotid plaque (behind at 16 and 32 genes); at one size each on fetal gut under the two ceilings (−0.004, −0.013) and on skin (−0.011 at 32 genes) |
 | SepSolve | 5 | 3 | −0.036 to +0.287 | carotid plaque (−0.036, which killed the claim there) and human skin (−0.007); at 4 markers on ALS (−0.037) |
-| mRMR | 5 | 2, and level on 3 | −0.009 to +0.044 | level on the three cytometry datasets: mRMR leads at 4 and 6 markers, ProofPanel at 8 and 12 |
+| mRMR | 6 | 3, and level on 3 | −0.009 to +0.045 | level on the three cytometry datasets: mRMR leads at 4 and 6 markers, ProofPanel at 8 and 12 |
 | HIPC standard tubes | 3 | 2 | −0.010 to +0.017 | the DC/mono/NK tube (−0.010) |
+| Published blood panels, drawn at random | 6 | 3, and level on 1 | −0.016 to +0.104 | OMIP-015 (−0.016) and OMIP-094 (−0.013); level with OMIP-064 (−0.001) |
 
 ### By test
 
@@ -84,9 +91,15 @@ panels and one of antibody panels. Logistic regression decides. Each margin is t
 | Samusik_all, 10 mice | +0.215 | | | | +0.059 | −0.009 | +0.059 | +0.151 | +0.090 | +0.249 |
 | ALS spectral flow, 23 donors | +0.171 | | | | +0.007 | −0.002 | | | | +0.293 |
 | HIPC tubes, Hao CITE-seq, 8 donors | +0.031 | | | | | | | | | +0.437 |
+| Six published blood panels, Hao CITE-seq, 8 donors | | | | | | +0.045 | | | | +0.345 |
 
 On the HIPC tubes, the published tube itself is the main rival. ProofPanel was ahead of the Treg tube by +0.017 and
 of the B cell tube by +0.015, and behind the DC/mono/NK tube by 0.010.
+
+On the six published blood panels, too, the published panel is the main rival. ProofPanel's same-size pick was ahead
+of the HIPC T cell tube (+0.104), the EuroFlow SCID-RTE tube (+0.033) and OMIP-037 (+0.014), level with OMIP-064
+(−0.001), and behind OMIP-015 (−0.016) and OMIP-094 (−0.013). The first two tubes lack a marker they need in this data
+(CCR7 and CD62L).
 
 **Sources**
 - Kidney and lung atlases:
@@ -98,13 +111,16 @@ of the B cell tube by +0.015, and behind the DC/mono/NK tube by 0.010.
   [PREREG_2026-12-11_human_spatial.md](benchmarks/spatial_human/PREREG_2026-12-11_human_spatial.md).
 - Human skin: [PREREG_2026-12-12_first_cuts_first.md](benchmarks/firstcuts/PREREG_2026-12-12_first_cuts_first.md).
 - HIPC tubes: [PREREG_2026-12-11_hipc_protein.md](benchmarks/audits/PREREG_2026-12-11_hipc_protein.md).
+- Six published blood panels:
+  [PREREG_2026-12-15_published_panels.md](benchmarks/panel_audits/PREREG_2026-12-15_published_panels.md), with a
+  write-up per study in [AUDITS_2026-12-16.md](benchmarks/panel_audits/AUDITS_2026-12-16.md).
 - Levine_32dim: [PREREG_2026-12-10_cytometry.md](benchmarks/cytometry/PREREG_2026-12-10_cytometry.md).
 - Samusik_all: [PREREG_2026-12-12_cytometry_second.md](benchmarks/cytometry2/PREREG_2026-12-12_cytometry_second.md).
 - ALS spectral flow: [PREREG_2026-12-13_size_switch.md](benchmarks/cytometry3/PREREG_2026-12-13_size_switch.md).
 
 Most figures are printed in each test's summary log, or are the difference of two printed means. A few are averages of
 the per-fold rows in that test's results file: skin (except SepSolve), Levine's and Samusik's random arms, and ALS's
-SepSolve, markers and random arms.
+SepSolve, markers and random arms. The six published panels' mRMR and random columns are means over the six panels.
 
 ## 3. The earlier head-to-heads, H9 to H53
 
@@ -163,7 +179,9 @@ to 8 genes (section 5).
      level.
    - On steel plate faults, mRMR led by 0.103.
 3. **Wrapper selection on tabular and signal data.** SFS-LDA led on 9 of 11 datasets.
-4. **One of three HIPC tubes.** ProofPanel was behind the DC/mono/NK tube by 0.010.
+4. **Two of six published blood panels, and one of three HIPC tubes.** ProofPanel's same-size pick was behind
+   OMIP-015 by 0.016 (mostly in Tregs; its pick lacked the panel's CD127) and OMIP-094 by 0.013, level with OMIP-064,
+   and behind the HIPC DC/mono/NK tube by 0.010.
 5. **Signals with a known optimal reader**, such as qubit readout.
 
 Candidate changes to the default that were tested and failed are listed in the [README](README.md) (the second-cut
