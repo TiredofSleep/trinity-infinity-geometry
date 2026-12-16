@@ -192,3 +192,48 @@ and before any held-out accuracy is read. The held-out test then scores them.
 **My prior (Claude Code), for comparison:** AB1 35%, AB2 45%.
 
 **Confirmed.** The author confirmed this wording on 16 December 2026, before the draw: "yes, run the draw".
+
+## Step 6b (16 December 2026): the author's predictions, from the reference data alone
+
+Step 6a ran first (`panel_audit.py --phase=ref`; [panel_audit_ref.log](panel_audit_ref.log),
+[panel_audit_ref.json](panel_audit_ref.json)). For each fold it used the 7 training donors only, and it computed no
+held-out accuracy. The mapping tables are in [MAPPING_2026-12-16.md](MAPPING_2026-12-16.md). This section is committed
+before step 6c, the held-out runs.
+
+**Dropped by the 200-cell rule:** ILC (132 cells), in OMIP-094 and OMIP-064.
+
+| Panel | n | Published panel's certified share: mean of 8 folds (range) | AB1 predicts | AB2 names: the worst-covered pair, its coverage | Named populations K | Chance that AB2 is right (2/K) |
+|---|---|---|---|---|---|---|
+| OMIP-015 | 12 | 99.4% (98.9-99.7) | works | Treg: Treg against CD4 T not Treg, 82.1% | 3 | 0.67 |
+| OMIP-094 | 22 | 94.8% (93.9-95.4) | fails | gdT: gdT against other, 0.0% | 12 | 0.17 |
+| HIPC T cell tube | 6 | 89.8% (89.2-91.1) | fails | CD8 TCM: CD8 TCM against CD8 TEM, 0.0% (tie) | 6 | 0.33 |
+| OMIP-064 | 21 | 96.3% (95.8-97.3) | works | CD16 Mono: CD16 Mono against CD14 Mono, 90.9% | 9 | 0.22 |
+| OMIP-037 | 13 | 92.1% (90.5-92.9) | fails | Treg: Treg against CD4 T not Treg, 0.0% (tie) | 5 | 0.40 |
+| EuroFlow SCID-RTE tube | 7 | 83.8% (81.6-87.5) | fails | CD8 TCM: CD8 TCM against CD8 Naive, 0.0% (tie) | 8 | 0.25 |
+
+**In words.** AB1 predicts that ProofPanel's same-size pick will be ahead of four published panels (OMIP-094, the HIPC
+T cell tube, OMIP-037 and the SCID-RTE tube) and not ahead of two (OMIP-015 and OMIP-064). OMIP-094 sits just under
+the bar, at 94.8%.
+
+**Ties at the lowest coverage,** broken by the registered rule (the population with fewer cells):
+- HIPC T cell tube: six ordered pairs at 0.0%, among CD4 TCM and TEM and CD8 naive, TCM and TEM. Without CCR7 the
+  panel has no sharp cut between them. Their populations: CD4 TCM (14,889 cells), CD4 TEM (4,282), CD8 Naive
+  (10,768), CD8 TCM (2,883) and CD8 TEM (11,727). The rule gives CD8 TCM.
+- SCID-RTE tube: eight ordered pairs at 0.0%, among the same five populations (without CD62L). The rule gives CD8 TCM.
+- OMIP-037: Treg against CD4 T not Treg, both ways, at 0.0%. The panel has CD127 but no CD25. The rule gives Treg
+  (2,507 cells, against 38,494).
+
+**By chance,** AB2 would be right on 2.0 of the 6 panels on average, and on at least 4 with probability 9% (under one
+reader).
+
+**My bet R23 is settled by this pass.** The median certified share of the six published panels is 93.5% (between
+92.1% and 94.8%), not below 90%. **R23 MISSED.**
+
+**Recorded, deciding nothing:**
+- ProofPanel's own certified share is between 99.6% and 100.0% on every panel.
+- Every panel with a gamma-delta TCR channel got TCR-2 from the clone search, in all 8 folds. This fits the search's
+  tentative reading that TCR-2 is the gamma-delta antibody.
+- ProofPanel's pick spends channels on a second clone of an antigen it already has (CD3-1 with CD3-2, CD4-1 with
+  CD4-2, CD8 with CD8a, and so on). Per fold: 3 in OMIP-015, 1 or 2 in OMIP-094, 0 in the HIPC T cell tube, 3 or 4 in
+  OMIP-064, 3 in OMIP-037 and 1 or 2 in the SCID-RTE tube. The objective credits a second correct cut on a class pair,
+  and a second clone supplies one. No lab would stain one antigen twice.
