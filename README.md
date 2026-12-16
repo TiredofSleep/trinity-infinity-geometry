@@ -80,6 +80,12 @@ certificates (benchmarks/cytometry3/check_switch_flag.log). It was tested on cyt
 unchanged. 0.3.5 also fixes a crash in `hybrid=True` when the budget plus the pair cover's picks exceeded the number of
 measurements; no panel changes.
 
+Since 0.3.6, `select(n)` is greedy at every size, plus the certificate: the recipe every benchmark tested. Before,
+budgets of 8 or fewer also ran an exact step, an integer program stopped after 60 seconds, so under CPU load the same
+call could return a different panel (benchmarks/PREDICTIONS_headtohead.md, lines 536-538). The step is still there as
+an option, `select(n, exact_up_to=8)`. No preregistered test's panel changes, because all of them ran greedy; the
+earlier head-to-heads (through H42) and the HIPC audit's pooled reports ran the exact step.
+
 `hybrid=True` (0.3.1) is the hybrid arm of the benchmarks, and it reproduces all 18 of their human spatial hybrid
 panels exactly (benchmarks/spatial_human/check_hybrid_flag.log). It led the default at 16 genes on mouse MERFISH and
 carotid plaque and trailed it in cytometry, so the default is unchanged (see the Decision in
@@ -142,7 +148,7 @@ benchmarks/firstcuts/PREREG_2026-12-12_first_cuts_first.md) it was ahead of SpaP
 level with scGeneFit at 8 and ahead of it at 16; SepSolve led it at every size (above), and SpaPROS and the hybrid
 arm led it by 0.011 and 0.010 at 32 genes.
 Prior art: test cover, scGeneFit, G-PC, SepSolve. Distinct here: per-pair knife cuts, per-sample coverage with
-diminishing returns, exact small-budget ILP, certificate on that objective, audit mode.
+diminishing returns, an optional exact small-budget ILP, certificate on that objective, audit mode.
 
 ## Panel design report (demo / deliverable)
 

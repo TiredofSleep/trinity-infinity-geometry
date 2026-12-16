@@ -22,7 +22,7 @@ def test_certificate_is_valid_upper_bound():
 def test_exact_never_worse_than_greedy():
     X, y = toy(2); cc = ProofPanel(X, y)
     for n in (2, 4):
-        assert cc.select(n).value + 1e-9 >= cc._value(cc.greedy(n))
+        assert cc.select(n, exact_up_to=8).value + 1e-9 >= cc._value(cc.greedy(n))
 
 def test_greedy_keeps_adding_after_convergence():
     X, y = toy(3); cc = ProofPanel(X, y)
@@ -261,3 +261,18 @@ def test_hybrid_fills_a_budget_up_to_the_pool_size():
     for n in range(1, 9):
         r = pp.select(n, hybrid=True, certify=False)
         assert len(r.chosen) == n == len(set(r.chosen))
+
+
+def test_default_is_greedy_at_every_size():
+    # 0.3.6: select(n) is greedy plus the certificate at every size, the recipe every benchmark tested. The exact step
+    # stops on a clock, so under CPU load it can return a different panel; it stays an option (exact_up_to).
+    for X, y in [toy(0), toy(2), coded_toy(22)]:
+        pp = ProofPanel(X, y)
+        for n in (1, 2, 4, 8, 12):
+            r = pp.select(n)
+            assert r.method == "greedy" and r.chosen == [pp.names[i] for i in pp.greedy(n)]
+            assert r.chosen == pp.select(n, exact_up_to=0).chosen
+            assert r.bound is not None and r.bound + 1e-6 >= r.value
+        g, e = pp.select(4), pp.select(4, exact_up_to=8)
+        assert e.method in ("greedy", "exact-ILP") and e.value + 1e-9 >= g.value
+        assert pp.select(8, small="mrmr").method == "greedy"          # the size switch's default above the cut-off

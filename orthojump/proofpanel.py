@@ -311,13 +311,18 @@ class ProofPanel:
                     swaps=swaps[:top_swaps], not_in_reference=missing,
                     notes=[_skip_note(self.C.shape[1])] if n and certify == "auto" and not self._certify(certify) else [])
 
-    def select(self, n: int, exact_up_to: int = 8, certify="auto", time_limit: float = 60.0,
+    def select(self, n: int, exact_up_to: int = 0, certify="auto", time_limit: float = 60.0,
                hybrid: bool = False, small: str | None = None, cutoff: int = 6) -> ProofPanelResult:
-        """hybrid=True: the hybrid recipe (pair cover, then markers) instead of the default cover; no exact step.
+        """The default (0.3.6): greedy at every size, plus the certificate. That is the recipe every benchmark
+        tested (exact_up_to=0). exact_up_to=k is an option: at a budget of k or fewer it also runs an exact step (an
+        integer program stopped after time_limit seconds) and keeps that panel when it covers at least as well as
+        greedy's. The step stops on the clock, so under CPU load it can return a different panel.
+
+        hybrid=True: the hybrid recipe (pair cover, then markers) instead of the default cover; no exact step.
 
         small="mrmr" (0.3.5, the size switch; an option, the default is unchanged): mRMR's panel, computed on the
         reference data, at a budget of `cutoff` or fewer; the default cover above it (exact_up_to and time_limit apply
-        there; the registered test used exact_up_to=0, as every benchmark's default arm did). Registered test survived,
+        there; the registered test used exact_up_to=0, the default since 0.3.6). Registered test survived,
         margins under 0.01; the cut-off of 6 isn't pinned down by the data (any value from 4 to 7 gave the same
         result). The certificate is always reported for whichever panel is returned: it is computed at any size (by
         the LP over merged patterns, the same bound), so certify=False is refused. Tested on cytometry panels."""

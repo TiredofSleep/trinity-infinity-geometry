@@ -33,9 +33,10 @@ could reach on the reference data. The certificate is the panel's share of that 
 - None of the other methods comes with a bound. ProofPanel's audit mode computes one for any panel:
   - mRMR's panels on the two mass cytometry datasets certify at 96.1% to 99.0%
     ([CERT_STORED.md](benchmarks/cytometry3/CERT_STORED.md)).
-  - The HIPC Treg and B cell tubes certify at 83.5% and 83.3%, and ProofPanel's same-size picks at 100.0%. On new
-    donors, ProofPanel beat those two tubes. The DC/mono/NK tube certifies at 98.1%, and it is the one ProofPanel did
-    not beat. These are from the pooled reports, `benchmarks/audits/hipc_*.json`.
+  - In the HIPC audit's pooled reports (`benchmarks/audits/hipc_*.json`), the Treg and B cell tubes certify at 83.5%
+    and 83.3%, and ProofPanel's same-size picks at 100.0% (those reports ran the exact step; greedy's picks in the
+    held-out test certified at 99.1% or more). On new donors, ProofPanel beat those two tubes. The DC/mono/NK tube
+    certifies at 98.1%, and it is the one ProofPanel did not beat.
 - The certificate proves coverage of the reference data. Accuracy on new samples is a separate question, measured
   below.
 
@@ -169,8 +170,8 @@ cap, graded accumulation, first cuts first) and in the steel follow-up (two fixe
 
 ## 5. Corrections found while compiling this page
 
-Recomputing every margin from the raw result files found two summaries that disagree with their own rows, and one open
-reproducibility issue. Neither summary error changes a verdict, and both understate ProofPanel.
+Recomputing every margin from the raw result files found two summaries that disagree with their own rows, and one
+reproducibility issue, since fixed. Neither summary error changes a verdict, and both understate ProofPanel.
 
 1. **H11.** [RESULTS.md](benchmarks/headtohead/RESULTS.md) (line 90) says ProofPanel beat mRMR on 5 of 6 KEEL tables.
    With the fixed vowel panel, which that file says replaced the original, it is 6 of 6: on vowel the margin is
@@ -184,7 +185,8 @@ reproducibility issue. Neither summary error changes a verdict, and both underst
      the same data and seeds.
    - The cause: the exact step stops after 60 seconds, so under CPU load it can return a different panel. This was
      recorded in PREDICTIONS_headtohead.md (lines 536-538) with "Fix before shipping: deterministic stopping".
-   - That fix has not been made: `select(n)` still runs the step up to 8 measurements.
+   - Fixed in 0.3.6 (15 December 2026): `select(n)` is now greedy at every size, and the exact step is an option
+     (`exact_up_to`).
    - The preregistered tests in section 2 are not affected:
      - From the mouse MERFISH test on, they ran greedy (`exact_up_to=0`).
      - In the two atlas tests, which called the package default, every 8-gene panel came from greedy.
