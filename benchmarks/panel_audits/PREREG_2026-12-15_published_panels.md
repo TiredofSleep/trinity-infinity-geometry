@@ -1,0 +1,130 @@
+# Preregistration (15 December 2026): audits of published blood panels, on donors they have not seen
+
+**Status (15 December 2026): REGISTERED,** before any search for panels. The author's direction that day: "let's keep
+finding real lab studies, and pre-registering our bets, then seeing the results, and how our panel could have helped".
+Before registering, only the reference's data facts were read, and they were already known from the HIPC audit: its
+antibody list (228, four of them isotype controls) and its label names (8 at level 1, 31 at level 2, 58 at level 3).
+Any later change is an amendment: dated, explained here, and made before any accuracy is read.
+
+## Why this program
+
+- Published panels are designed by experts, but they are rarely compared with an alternative of the same size on
+  donors the design never saw, and none comes with a bound on how far it is from the best possible panel.
+- The package's audit mode gives that bound: `ProofPanel.audit(panel)` reports the certified share of the best possible
+  coverage a panel reaches, its worst class pairs and its best single swaps.
+- One audit exists (`../audits/PREREG_2026-12-11_hipc_protein.md`): on 8 held-out donors, a same-size pick was ahead of
+  two HIPC tubes (+0.017 and +0.015) and behind the third (-0.010).
+- This program audits more published panels the same way: bets first, every result published, losses beside wins.
+
+## Reference data
+
+Hao et al. 2021 (Cell 184:3573; GEO GSE164378): 3' CITE-seq of 161,764 PBMCs from 8 donors, 228 antibodies, three
+label levels. It is already on this computer (`../audits/fetch_hao.py`), so no download is needed. The reference is
+reused; the panels are new.
+
+## Which panels qualify (all must hold)
+
+1. **Published.** A peer-reviewed publication states the full marker list and the populations the panel identifies:
+   an OMIP (the Optimized Multicolor Immunofluorescence Panel series of Cytometry Part A) or a standard panel (HIPC,
+   the ONE Study, EuroFlow).
+2. **Built for human peripheral blood** (PBMC or whole blood).
+3. **Measurable here.** At least 80% of the panel's markers match an antibody in Hao's list by antigen (aliases count:
+   CD279 is PD-1).
+   - Markers read inside the cell (transcription factors, cytokines, Ki-67) never match: CITE-seq reads surface
+     proteins only.
+   - Viability dyes, DNA dyes and scatter are not markers here and are left out of the count.
+   - A dump channel matches if all its antibodies do; it is read as the sum of their counts, as in the HIPC audit.
+4. **Size.** 4 to 40 matched markers.
+5. **Populations.** At least 3 of the populations the publication names map onto Hao's level 2 or level 3 labels.
+6. **New.** Not the three HIPC tubes already audited.
+
+## The search and the draw
+
+- **Search frame:** every OMIP, and the standard panels of HIPC, the ONE Study and EuroFlow. The search reads only the
+  publications (marker lists, populations, intended sample), never any data. It is recorded with a reason for every
+  panel that does not qualify.
+- **Draw.** The qualifying panels are sorted (OMIPs by number, then the standards by name), and 6 are drawn with
+  `numpy.random.default_rng(20261215).choice(n, size=min(6, n), replace=False)`. If fewer than 6 qualify, all are
+  audited. Drawing, rather than choosing, keeps us from picking panels we expect to beat.
+
+## Protocol per panel (the HIPC audit's, unchanged unless stated)
+
+- **Values.** log1p(count), each antibody on its own, like one cytometer channel each.
+- **Job classes.** The populations the publication names, mapped to Hao's labels by a table written after the draw and
+  before any count is read. Cells of every other label form one class, "other". A class with fewer than 200 cells in
+  all is dropped, and the drop is recorded.
+- **Folds.** Leave one donor out (8 folds). Each test set is every cell of the held-out donor.
+- **Selection.** At most 500 cells per class from the 7 training donors (seed 20261215).
+- **Arms, all at the panel's matched size n:**
+  - the published panel. Where Hao has two clones of one marker, it gets the combination that scores best by 3-fold
+    cross-validation (by cell, LR) on the training donors: the panel's best case;
+  - ProofPanel (the default, `select(n)`), choosing from the 224 non-isotype antibodies, plus the panel's dump channel
+    if it has one;
+  - mRMR, from the same candidates;
+  - random (mean of 10 draws).
+- **Classifiers.** Trained on at most 2,000 cells per class from the training donors. LR decides; RF is recorded.
+- **Score.** Balanced accuracy on the held-out donor, as a mean over the 8 donors, with its standard error and the
+  number of donors on which ProofPanel is ahead.
+
+**Recorded for every panel (decides nothing):**
+- the certified share of the best possible coverage, for the published panel and for ProofPanel's;
+- per-class recall in both, and the worst class pairs;
+- the best single swaps into the published panel;
+- **measurements saved:** the smallest ProofPanel panel (sizes 2 to n) whose LR mean is within 0.005 of the published
+  panel's. This is the "how our panel could have helped" number: channels freed for other uses at the same sorting
+  accuracy.
+
+## Verdict per panel
+
+ProofPanel minus the published panel, LR, mean over the 8 held-out donors:
+- **ahead** at +0.01 or more;
+- **behind** at -0.01 or less;
+- **level** in between.
+
+The program's tally (ahead, level, behind) is reported as it comes out.
+
+## Bets
+
+**Mine (Claude Code):**
+- **R22.** ProofPanel is ahead on at least 4 of the 6 panels. My prior is 35%. Most published panels are larger than
+  the HIPC tubes, and at larger sizes both arms tend to saturate, which makes "level" common.
+- **R23.** The median certified share of the published panels is below 90%. My prior is 50%.
+- **R24.** On at least half of the panels, ProofPanel matches the published panel with at least 2 fewer measurements.
+  My prior is 65%.
+- **R25.** mRMR is level with or ahead of ProofPanel on at least half of the panels. My prior is 50%; the two were
+  level over three cytometry datasets.
+
+**The author's:** added as a dated amendment before the draw.
+
+## How each audit is published
+
+- The publication is cited and linked, and the populations it says the panel identifies are quoted.
+- Both arms' numbers are given, with the certificate shares, per-class recall and the caveats below.
+- A panel that beats ProofPanel is reported as prominently as one that does not.
+- An audit never says a study's results are wrong. It measures one thing: how well the panel sorts the populations it
+  names on new donors' CITE-seq data, against a certified alternative of the same size.
+
+## Caveats, stated before any search
+
+- **CITE-seq is not flow cytometry.** There is no spillover and no fluorochrome brightness, and clones may differ. The
+  published panel was built under those constraints; ProofPanel's pick was not.
+- **ProofPanel chooses from 224 antibodies;** the panel's designers had to fit an instrument and a fluorochrome set.
+- **Hao's labels partly come from protein.** A panel with a gating antibody gets credit for it; both arms can pick
+  such antibodies.
+- **Panels do more than sort cells.** Many carry functional markers (activation, exhaustion) that these labels do not
+  test. The audit judges only the populations named.
+
+## Order of work
+
+1. This registration, committed.
+2. The search by the rule (publications only), recorded in `CANDIDATES_2026-12-15.md`.
+3. The author's bets, then the draw, committed.
+4. For each drawn panel, the mapping tables (markers to antibodies, populations to labels), committed before any count
+   is read.
+5. The scripts and a smoke test on synthetic data, reusing `../audits/hipc_audit.py` where it fits, committed.
+6. The runs, one at a time.
+7. The Outcome for each panel, the tally, and the bets, here.
+
+## Compute
+
+One process at a time, at below-normal priority, with 2 BLAS threads.
