@@ -142,6 +142,9 @@ may be easier than the full gating.
 Against three classic HIPC flow tubes on CITE-seq antibody counts (8 held-out donors; benchmarks/audits/
 PREREG_2026-12-11_hipc_protein.md), a 7-antibody pick from the same list was ahead on the Treg (+0.017) and B cell
 (+0.015) tubes and behind on DC/mono/NK (-0.010).
+Against six published blood panels drawn at random (benchmarks/panel_audits/PREREG_2026-12-15_published_panels.md), a
+same-size pick was ahead of three on held-out donors, level with one and behind two. The certificate, computed before
+the test, called which ones it would beat (5 of 6).
 On human imaging data (carotid plaque Xenium, 314-gene panel, 12 patients in 3 held-out groups; benchmarks/
 spatial_human/PREREG_2026-12-11_human_spatial.md) it held against top_mean, scGeneFit, mRMR, PhenotypeCover and the
 Johns Hopkins CellCover at 8 and 16 genes, with every panel certified within 0.2% of the best possible coverage.
