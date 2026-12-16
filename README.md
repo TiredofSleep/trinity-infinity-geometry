@@ -5,6 +5,9 @@ Pick the fewest (or cheapest) measurements that tell states apart, and see exact
 **All rights reserved.** You may read this code and run it to reproduce the results here; any other use needs
 permission. To ask, write to brayden.ozark@gmail.com. See [LICENSE](LICENSE).
 
+**Scoreboard.** Every recorded margin against every method ProofPanel has faced, the certificate that proves
+each panel's coverage, and the losses: [SCOREBOARD.md](SCOREBOARD.md).
+
 Built from the orthogonal-jump rule in the TIG joint-injectivity work (J06, CL-5): a new measurement is only worth adding if it splits pairs that every current measurement still lumps together. The theory behind it is the separating-systems problem in combinatorics; the J06 theorems are included as a check (`examples/zn_lenses.py`).
 
 ## Use
