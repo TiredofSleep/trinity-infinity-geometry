@@ -141,7 +141,8 @@ The whole lens, part by part, in the author's words: [`THE_LENS.md`](THE_LENS.md
   is known: [`towers/kernel_ledger/A_LEDGER_OF_NOTHING.md`](towers/kernel_ledger/A_LEDGER_OF_NOTHING.md).
 
 **Author:** Brayden Ross Sanders / 7SiTe LLC · Hot Springs, Arkansas ·
-**License:** [CC BY-SA 4.0](LICENSE) for content, [GPL-3.0-or-later](LICENSE) for code
+**License:** [CC BY-SA 4.0](LICENSE) for content, [GPL-3.0-or-later](LICENSE) for code, except
+[`orthojump/`](orthojump/LICENSE) (all rights reserved)
 
 ### Why towers on one base
 
@@ -277,6 +278,15 @@ inside it, checked, and the test that would decide it. None is a premise. Also t
 [prediction ledger](lab/predictions/README.md), eight dated bets on experiments, each with what would kill it;
 and the [generation loop](lab/generation_loop/README.md), ten pre-registered rounds testing Koide's lepton-mass
 relation against the cube.
+
+## orthojump — [`orthojump/`](orthojump/README.md)
+
+A side project, closed on 16 December 2026, under its own license: all rights reserved
+([`orthojump/LICENSE`](orthojump/LICENSE)). It picks the fewest (or cheapest) measurements that tell states apart
+and shows exactly what is still confused. Its ProofPanel picks gene and antibody panels with a certificate: how close
+each panel comes to the best possible coverage. Every test on its [scoreboard](orthojump/SCOREBOARD.md) was
+preregistered, and the losses are reported beside the wins. Its full history is merged in, so the commits its
+registrations cite are in this repository's log.
 
 ## Citation
 
