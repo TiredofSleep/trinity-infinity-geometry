@@ -2,6 +2,8 @@
 
 Pick the fewest (or cheapest) measurements that tell states apart, and see exactly what is still confused.
 
+**Closed on 16 December 2026.** No further tests are planned. Every result stands as recorded in the scoreboard below.
+
 **All rights reserved.** You may read this code and run it to reproduce the results here; any other use needs
 permission. To ask, write to brayden.ozark@gmail.com. See [LICENSE](LICENSE).
 
