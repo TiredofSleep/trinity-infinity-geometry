@@ -1,0 +1,13 @@
+2026-12-14 08:29: sf_levine
+levine32: 265627 cells, 104184 gated in 14 populations, 32 type markers, donors {'H1': 72463, 'H2': 31721}
+  fold 0, 4 markers, LR: frozen 0.6108, A 0.6108, B 0.6108
+  fold 0, 6 markers, LR: frozen 0.7668, A 0.7668, B 0.7429
+  fold 0, 8 markers, LR: frozen 0.8697, A 0.8697, B 0.8696
+  fold 0, 12 markers, LR: frozen 0.9846, A 0.9846, B 0.9844
+  fold 0: frozen reproduces the stored panels and LR scores; A split [] (A = frozen); B: size ratio 2.75, moved 0.076; 8 s
+  fold 1, 4 markers, LR: frozen 0.6995, A 0.6995, B 0.6995
+  fold 1, 6 markers, LR: frozen 0.8408, A 0.8261, B 0.8408
+  fold 1, 8 markers, LR: frozen 0.9192, A 0.8480, B 0.9192
+  fold 1, 12 markers, LR: frozen 0.9800, A 0.9057, B 0.9800
+  fold 1: frozen reproduces the stored panels and LR scores; A split [('Basophils', 2, [234, 27]), ('Pre_B_cells', 2, [448, 52])]; B: size ratio 5.75, moved 0.126 (B = frozen); 5 s
+2026-12-14 08:29: done, peak 0.2 GB

@@ -1,0 +1,64 @@
+Hardware faults during the brightness-ceiling run, 5 December 2026. Stage 1 was stopped at 21:32. No accuracy had been
+computed on any atlas.
+
+Run: ceil_panels.py fetal_gut and ceil_outside.py fetal_gut, both started 20:23 at below-normal priority with 2 BLAS
+threads each.
+
+WHAT FAILED (times from file stamps and run lengths)
+  ~20:44  fetal_gut|U|0|16 spapros: a SpaPROS worker process was killed after 422 s. loky TerminatedWorkerError: "a
+          worker process ... was unexpectedly terminated. This could be caused by a segmentation fault ... or by an
+          excessive memory usage".
+  ~21:01  fetal_gut|P|0|8 spapros: ValueError "y contains previously unseen labels: np.str_('lr�Fo')", after 152 s.
+          That label is garbage bytes, not one of this atlas's 21 cell types.
+  ~21:02  fetal_gut|P|0|16 spapros: a worker was killed again (TerminatedWorkerError), after 43 s.
+  21:26   ceil_panels.py died with an access violation (bash: "Segmentation fault", exit 139). It died just after
+          finishing fold U|0 (3759 s, peak 9.2 GB).
+The same inputs and the same code finished cleanly at the other panel sizes: U|0 at 8 and 32 genes, P|0 at 32 genes.
+So none of the failures repeats.
+
+WHAT WINDOWS LOGGED
+System log, WHEA-Logger event 19 ("A corrected hardware error has occurred"). There were none in the 60 days before.
+  20:47:54  Processor Core; Corrected Machine Check; Translation Lookaside Buffer Error; APIC ID 32; MCA bank 0;
+            MCi_STATUS 0x8400010000060010
+  21:26:23  the same core and the same type; MCi_STATUS 0x840000c000060010. This is the minute ceil_panels.py died.
+  MCA error code 0x0010 = instruction TLB, level 0. Status bit 61 = 0, so the error was corrected. APIC IDs below 64
+  are P-cores on this processor.
+Earlier on the same PC:
+  2026-12-02 17:33  Bugcheck 0x50 (PAGE_FAULT_IN_NONPAGED_AREA). Parameters: 0xfffff8043ff7a980, 0x10 (execute),
+                    0xfffff804bff7a980, 0x2. The referenced address and the instruction address differ in exactly one
+                    bit (bit 31). Minidump saved by Windows.
+  2026-12-03 20:49  Kernel-Power 41: rebooted without a clean shutdown. The same event also appears on 2026-11-19 at 22:15
+                    and 2026-10-18 at 09:53.
+  Application crashes in the last 30 days: AWCC.UCSubAgent.exe x3 (.NET exception), KAPS.exe x2 and LockApp.exe x1
+                    (access violations).
+
+MACHINE
+  Alienware Aurora R16, Intel Core i9-14900KF; BIOS 2.25.0 (2026-07-06); microcode 0x133 (current).
+  2 x 16 GB DDR5 (Samsung M323R2GA3PB0-CWMOD), at their rated 5600 MT/s.
+  Power plan Balanced since 2026-11-30, when P-cores were measured at 5.7 GHz. Before that, the Power saver plan held
+  the P-cores at 2.3 GHz with turbo off.
+  Memory was not short. After the crash, commit was 21.0 of 33.7 GB. The pagefile stayed at its 2 GB (it never grew),
+  and Windows logged no resource-exhaustion event.
+
+READING
+The processor faults at full boost. Windows saw corrected errors on one P-core. It cannot see the crashes and the
+corrupted data, which come from faults it did not catch. This is consistent with the known instability of
+13th/14th-generation Intel desktop processors. Current microcode stops that instability from getting worse but does not
+repair a processor that is already affected. None of the failures is a fault of a method under test.
+
+ADDENDUM, 6 December 2026
+All unclean restarts since the System log begins (2026-07-29), from Kernel-Power 41:
+  2026-08-16 08:38  in Modern Standby (sleep); no bugcheck
+  2026-09-16 16:29  in Modern Standby; no bugcheck
+  2026-10-18 09:53  the power button was pressed
+  2026-11-19 22:15  awake; no bugcheck
+  2026-12-02 17:33  in Modern Standby; bugcheck 0x50 (the one-bit address difference above)
+  2026-12-03 20:49  in Modern Standby; no bugcheck
+  2026-12-06 05:29  in Modern Standby, while Windows Update was downloading; no bugcheck; started again at 10:27.
+                    Nothing of this run was running (stopped 21:32 the day before).
+Correction to MACHINE above: the restarts in sleep predate the 30 November power-plan change. So the instability is
+older than that change, and its cause is not proven. Degradation of this processor family is one candidate. A
+driver or firmware fault in sleep is another.
+No further corrected hardware error has been logged since 21:26:23 on 5 December.
+Mitigation chosen by the author: P-cores capped at 5.0 GHz (PROCFREQMAX1 = 5000 MHz, Balanced plan, AC). A busy P-core
+measured 4.8 GHz afterwards (logical processors 2 and 8 both at 150% of the 3.2 GHz base).

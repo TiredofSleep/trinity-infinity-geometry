@@ -1,0 +1,8 @@
+﻿# data and environments live outside this folder (not synced, not committed)
+*.h5ad
+*.h5
+*.loom
+data/
+.venv/
+__pycache__/
+*.pyc

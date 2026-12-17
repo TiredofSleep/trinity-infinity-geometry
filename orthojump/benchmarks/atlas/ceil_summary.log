@@ -1,0 +1,459 @@
+
+== arm U, balanced accuracy on held-out donors, LR (mean over folds; folds in brackets)
+atlas       size            frozen            hybrid           markers           spapros          top_mean         scgenefit  scgenefit_orders      scgenefit_pw            random
+kidney         8         0.467 [5]         0.449 [5]         0.246 [5]         0.316 [5]         0.315 [5]         0.370 [5]         0.384 [5]         0.381 [5]         0.073 [5]
+kidney        16         0.660 [5]         0.616 [5]         0.425 [5]         0.599 [5]         0.483 [5]         0.564 [5]         0.539 [5]         0.537 [5]         0.095 [5]
+kidney        32         0.765 [5]         0.714 [5]         0.633 [5]         0.721 [5]         0.631 [5]         0.674 [5]         0.682 [5]         0.693 [5]         0.165 [5]
+mouse_lung     8         0.488 [5]         0.479 [5]         0.259 [5]         0.340 [5]         0.421 [5]         0.378 [5]         0.401 [5]         0.347 [5]         0.127 [5]
+mouse_lung    16         0.667 [5]         0.665 [5]         0.430 [5]         0.579 [5]         0.638 [5]         0.518 [5]         0.564 [5]         0.595 [5]         0.236 [5]
+mouse_lung    32         0.771 [5]         0.753 [5]         0.682 [5]         0.767 [5]         0.733 [5]         0.666 [5]         0.694 [5]         0.728 [5]         0.356 [5]
+fetal_gut      8         0.509 [5]         0.495 [5]         0.327 [5]         0.362 [5]         0.284 [5]         0.373 [5]         0.389 [5]         0.424 [5]         0.150 [5]
+fetal_gut     16         0.636 [5]         0.646 [5]         0.539 [5]         0.607 [5]         0.524 [5]         0.581 [5]         0.536 [5]         0.566 [5]         0.234 [5]
+fetal_gut     32         0.730 [5]         0.730 [5]         0.688 [5]         0.713 [5]         0.652 [5]         0.653 [5]         0.651 [5]         0.667 [5]         0.362 [5]
+
+== arm U, balanced accuracy on held-out donors, RF (mean over folds; folds in brackets)
+atlas       size            frozen            hybrid           markers           spapros          top_mean         scgenefit  scgenefit_orders      scgenefit_pw            random
+kidney         8         0.493 [5]         0.478 [5]         0.222 [5]         0.352 [5]         0.363 [5]         0.405 [5]         0.424 [5]         0.422 [5]         0.079 [5]
+kidney        16         0.669 [5]         0.616 [5]         0.395 [5]         0.602 [5]         0.498 [5]         0.560 [5]         0.568 [5]         0.578 [5]         0.107 [5]
+kidney        32         0.743 [5]         0.712 [5]         0.592 [5]         0.740 [5]         0.564 [5]         0.648 [5]         0.672 [5]         0.681 [5]         0.187 [5]
+mouse_lung     8         0.538 [5]         0.504 [5]         0.238 [5]         0.330 [5]         0.432 [5]         0.409 [5]         0.433 [5]         0.397 [5]         0.127 [5]
+mouse_lung    16         0.654 [5]         0.658 [5]         0.435 [5]         0.555 [5]         0.613 [5]         0.529 [5]         0.581 [5]         0.624 [5]         0.231 [5]
+mouse_lung    32         0.756 [5]         0.719 [5]         0.651 [5]         0.746 [5]         0.709 [5]         0.642 [5]         0.670 [5]         0.693 [5]         0.333 [5]
+fetal_gut      8         0.527 [5]         0.525 [5]         0.331 [5]         0.372 [5]         0.319 [5]         0.394 [5]         0.419 [5]         0.443 [5]         0.158 [5]
+fetal_gut     16         0.637 [5]         0.633 [5]         0.530 [5]         0.615 [5]         0.518 [5]         0.581 [5]         0.539 [5]         0.559 [5]         0.249 [5]
+fetal_gut     32         0.707 [5]         0.712 [5]         0.680 [5]         0.685 [5]         0.597 [5]         0.630 [5]         0.625 [5]         0.606 [5]         0.364 [5]
+
+== arm U, balanced accuracy on held-out donors, KNN (mean over folds; folds in brackets)
+atlas       size            frozen            hybrid           markers           spapros          top_mean         scgenefit  scgenefit_orders      scgenefit_pw            random
+kidney         8         0.472 [5]         0.458 [5]         0.245 [5]         0.331 [5]         0.321 [5]         0.386 [5]         0.392 [5]         0.364 [5]         0.078 [5]
+kidney        16         0.611 [5]         0.574 [5]         0.419 [5]         0.567 [5]         0.418 [5]         0.521 [5]         0.508 [5]         0.491 [5]         0.103 [5]
+kidney        32         0.696 [5]         0.673 [5]         0.623 [5]         0.689 [5]         0.490 [5]         0.599 [5]         0.627 [5]         0.596 [5]         0.172 [5]
+mouse_lung     8         0.493 [5]         0.478 [5]         0.247 [5]         0.321 [5]         0.395 [5]         0.382 [5]         0.404 [5]         0.371 [5]         0.129 [5]
+mouse_lung    16         0.655 [5]         0.611 [5]         0.450 [5]         0.541 [5]         0.538 [5]         0.485 [5]         0.534 [5]         0.582 [5]         0.230 [5]
+mouse_lung    32         0.729 [5]         0.689 [5]         0.677 [5]         0.718 [5]         0.643 [5]         0.607 [5]         0.625 [5]         0.625 [5]         0.326 [5]
+fetal_gut      8         0.523 [5]         0.519 [5]         0.347 [5]         0.371 [5]         0.317 [5]         0.384 [5]         0.406 [5]         0.426 [5]         0.165 [5]
+fetal_gut     16         0.624 [5]         0.634 [5]         0.551 [5]         0.617 [5]         0.490 [5]         0.573 [5]         0.525 [5]         0.508 [5]         0.250 [5]
+fetal_gut     32         0.715 [5]         0.716 [5]         0.696 [5]         0.700 [5]         0.609 [5]         0.631 [5]         0.626 [5]         0.621 [5]         0.363 [5]
+
+== arm P, balanced accuracy on held-out donors, LR (mean over folds; folds in brackets)
+atlas       size            frozen            hybrid           markers           spapros          top_mean         scgenefit  scgenefit_orders      scgenefit_pw            random
+kidney         8         0.463 [5]         0.467 [5]         0.246 [5]         0.332 [5]         0.283 [5]         0.365 [5]         0.355 [5]         0.366 [5]         0.072 [5]
+kidney        16         0.648 [5]         0.596 [5]         0.425 [5]         0.589 [5]         0.469 [5]         0.565 [5]         0.538 [5]         0.537 [5]         0.089 [5]
+kidney        32         0.766 [5]         0.716 [5]         0.633 [5]         0.741 [5]         0.634 [5]         0.677 [5]         0.684 [5]         0.695 [5]         0.178 [5]
+mouse_lung     8         0.477 [5]         0.470 [5]         0.259 [5]         0.331 [5]         0.428 [5]         0.378 [5]         0.389 [5]         0.409 [5]         0.138 [5]
+mouse_lung    16         0.661 [5]         0.666 [5]         0.430 [5]         0.639 [5]         0.590 [5]         0.550 [5]         0.575 [5]         0.621 [5]         0.230 [5]
+mouse_lung    32         0.774 [5]         0.748 [5]         0.686 [5]         0.749 [5]         0.733 [5]         0.636 [5]         0.692 [5]         0.729 [5]         0.358 [5]
+fetal_gut      8         0.509 [5]         0.495 [5]         0.327 [5]         0.357 [5]         0.304 [5]         0.368 [5]         0.380 [5]         0.428 [5]         0.145 [5]
+fetal_gut     16         0.636 [5]         0.646 [5]         0.539 [5]         0.600 [5]         0.533 [5]         0.594 [5]         0.549 [5]         0.580 [5]         0.227 [5]
+fetal_gut     32         0.730 [5]         0.730 [5]         0.688 [5]         0.734 [5]         0.660 [5]         0.657 [5]         0.658 [5]         0.648 [5]         0.358 [5]
+
+== arm P, balanced accuracy on held-out donors, RF (mean over folds; folds in brackets)
+atlas       size            frozen            hybrid           markers           spapros          top_mean         scgenefit  scgenefit_orders      scgenefit_pw            random
+kidney         8         0.499 [5]         0.489 [5]         0.222 [5]         0.335 [5]         0.325 [5]         0.385 [5]         0.404 [5]         0.407 [5]         0.078 [5]
+kidney        16         0.662 [5]         0.627 [5]         0.395 [5]         0.598 [5]         0.479 [5]         0.570 [5]         0.565 [5]         0.581 [5]         0.099 [5]
+kidney        32         0.737 [5]         0.709 [5]         0.592 [5]         0.730 [5]         0.554 [5]         0.654 [5]         0.660 [5]         0.675 [5]         0.194 [5]
+mouse_lung     8         0.500 [5]         0.496 [5]         0.238 [5]         0.340 [5]         0.443 [5]         0.400 [5]         0.426 [5]         0.445 [5]         0.135 [5]
+mouse_lung    16         0.676 [5]         0.650 [5]         0.435 [5]         0.605 [5]         0.551 [5]         0.533 [5]         0.583 [5]         0.652 [5]         0.226 [5]
+mouse_lung    32         0.744 [5]         0.712 [5]         0.653 [5]         0.737 [5]         0.692 [5]         0.636 [5]         0.673 [5]         0.698 [5]         0.334 [5]
+fetal_gut      8         0.527 [5]         0.525 [5]         0.331 [5]         0.367 [5]         0.335 [5]         0.396 [5]         0.408 [5]         0.456 [5]         0.154 [5]
+fetal_gut     16         0.637 [5]         0.633 [5]         0.530 [5]         0.604 [5]         0.526 [5]         0.589 [5]         0.548 [5]         0.575 [5]         0.239 [5]
+fetal_gut     32         0.707 [5]         0.712 [5]         0.680 [5]         0.704 [5]         0.601 [5]         0.633 [5]         0.630 [5]         0.594 [5]         0.366 [5]
+
+== arm P, balanced accuracy on held-out donors, KNN (mean over folds; folds in brackets)
+atlas       size            frozen            hybrid           markers           spapros          top_mean         scgenefit  scgenefit_orders      scgenefit_pw            random
+kidney         8         0.461 [5]         0.466 [5]         0.245 [5]         0.326 [5]         0.283 [5]         0.360 [5]         0.365 [5]         0.347 [5]         0.078 [5]
+kidney        16         0.608 [5]         0.572 [5]         0.419 [5]         0.550 [5]         0.416 [5]         0.540 [5]         0.502 [5]         0.489 [5]         0.097 [5]
+kidney        32         0.707 [5]         0.675 [5]         0.623 [5]         0.688 [5]         0.482 [5]         0.601 [5]         0.629 [5]         0.576 [5]         0.174 [5]
+mouse_lung     8         0.471 [5]         0.468 [5]         0.247 [5]         0.348 [5]         0.415 [5]         0.387 [5]         0.395 [5]         0.409 [5]         0.143 [5]
+mouse_lung    16         0.661 [5]         0.623 [5]         0.450 [5]         0.595 [5]         0.521 [5]         0.508 [5]         0.538 [5]         0.601 [5]         0.228 [5]
+mouse_lung    32         0.729 [5]         0.690 [5]         0.682 [5]         0.718 [5]         0.635 [5]         0.581 [5]         0.625 [5]         0.620 [5]         0.321 [5]
+fetal_gut      8         0.523 [5]         0.519 [5]         0.347 [5]         0.366 [5]         0.335 [5]         0.385 [5]         0.395 [5]         0.432 [5]         0.160 [5]
+fetal_gut     16         0.624 [5]         0.634 [5]         0.551 [5]         0.589 [5]         0.497 [5]         0.589 [5]         0.530 [5]         0.531 [5]         0.245 [5]
+fetal_gut     32         0.715 [5]         0.716 [5]         0.696 [5]         0.719 [5]         0.616 [5]         0.635 [5]         0.627 [5]         0.610 [5]         0.355 [5]
+
+== arm S, balanced accuracy on held-out donors, LR (mean over folds; folds in brackets)
+atlas       size            frozen            hybrid           markers           spapros          top_mean         scgenefit  scgenefit_orders      scgenefit_pw            random
+kidney         8         0.353 [5]         0.351 [5]         0.226 [5]         0.265 [5]         0.184 [5]         0.279 [5]         0.265 [5]         0.277 [5]         0.062 [5]
+kidney        16         0.545 [5]         0.532 [5]         0.421 [5]         0.481 [5]         0.381 [5]         0.414 [5]         0.468 [5]         0.448 [5]         0.092 [5]
+kidney        32         0.710 [5]         0.687 [5]         0.626 [5]         0.669 [5]         0.537 [5]         0.441 [5]         0.593 [5]         0.592 [5]         0.151 [5]
+mouse_lung     8         0.431 [5]         0.415 [5]         0.250 [5]         0.285 [5]         0.256 [5]         0.334 [5]         0.363 [5]         0.345 [5]         0.134 [5]
+mouse_lung    16         0.619 [5]         0.564 [5]         0.416 [5]         0.550 [5]         0.488 [5]         0.481 [5]         0.518 [5]         0.541 [5]         0.220 [5]
+mouse_lung    32         0.755 [5]         0.708 [5]         0.682 [5]         0.737 [5]         0.657 [5]         0.594 [5]         0.649 [5]         0.673 [5]         0.348 [5]
+fetal_gut      8         0.385 [5]         0.416 [5]         0.324 [5]         0.333 [5]         0.329 [5]         0.339 [5]         0.314 [5]         0.339 [5]         0.135 [5]
+fetal_gut     16         0.554 [5]         0.604 [5]         0.533 [5]         0.567 [5]         0.502 [5]         0.550 [5]         0.505 [5]         0.490 [5]         0.215 [5]
+fetal_gut     32         0.710 [5]         0.701 [5]         0.690 [5]         0.693 [5]         0.622 [5]         0.652 [5]         0.640 [5]         0.628 [5]         0.352 [5]
+
+== arm S, balanced accuracy on held-out donors, RF (mean over folds; folds in brackets)
+atlas       size            frozen            hybrid           markers           spapros          top_mean         scgenefit  scgenefit_orders      scgenefit_pw            random
+kidney         8         0.343 [5]         0.346 [5]         0.199 [5]         0.269 [5]         0.222 [5]         0.307 [5]         0.286 [5]         0.299 [5]         0.069 [5]
+kidney        16         0.533 [5]         0.510 [5]         0.394 [5]         0.457 [5]         0.371 [5]         0.395 [5]         0.458 [5]         0.416 [5]         0.100 [5]
+kidney        32         0.668 [5]         0.653 [5]         0.588 [5]         0.631 [5]         0.475 [5]         0.441 [5]         0.558 [5]         0.532 [5]         0.165 [5]
+mouse_lung     8         0.465 [5]         0.439 [5]         0.239 [5]         0.286 [5]         0.283 [5]         0.347 [5]         0.362 [5]         0.365 [5]         0.127 [5]
+mouse_lung    16         0.619 [5]         0.575 [5]         0.407 [5]         0.557 [5]         0.436 [5]         0.494 [5]         0.516 [5]         0.515 [5]         0.206 [5]
+mouse_lung    32         0.731 [5]         0.680 [5]         0.675 [5]         0.687 [5]         0.586 [5]         0.541 [5]         0.607 [5]         0.631 [5]         0.322 [5]
+fetal_gut      8         0.397 [5]         0.412 [5]         0.331 [5]         0.348 [5]         0.360 [5]         0.358 [5]         0.329 [5]         0.362 [5]         0.147 [5]
+fetal_gut     16         0.557 [5]         0.604 [5]         0.529 [5]         0.570 [5]         0.494 [5]         0.538 [5]         0.498 [5]         0.482 [5]         0.230 [5]
+fetal_gut     32         0.690 [5]         0.686 [5]         0.692 [5]         0.660 [5]         0.560 [5]         0.636 [5]         0.610 [5]         0.562 [5]         0.358 [5]
+
+== arm S, balanced accuracy on held-out donors, KNN (mean over folds; folds in brackets)
+atlas       size            frozen            hybrid           markers           spapros          top_mean         scgenefit  scgenefit_orders      scgenefit_pw            random
+kidney         8         0.344 [5]         0.343 [5]         0.230 [5]         0.268 [5]         0.193 [5]         0.287 [5]         0.273 [5]         0.294 [5]         0.070 [5]
+kidney        16         0.522 [5]         0.512 [5]         0.412 [5]         0.464 [5]         0.348 [5]         0.404 [5]         0.446 [5]         0.412 [5]         0.099 [5]
+kidney        32         0.659 [5]         0.653 [5]         0.616 [5]         0.635 [5]         0.486 [5]         0.422 [5]         0.554 [5]         0.555 [5]         0.153 [5]
+mouse_lung     8         0.433 [5]         0.429 [5]         0.242 [5]         0.305 [5]         0.272 [5]         0.349 [5]         0.350 [5]         0.343 [5]         0.128 [5]
+mouse_lung    16         0.609 [5]         0.547 [5]         0.419 [5]         0.520 [5]         0.418 [5]         0.471 [5]         0.490 [5]         0.477 [5]         0.229 [5]
+mouse_lung    32         0.705 [5]         0.646 [5]         0.672 [5]         0.674 [5]         0.546 [5]         0.536 [5]         0.585 [5]         0.581 [5]         0.315 [5]
+fetal_gut      8         0.397 [5]         0.417 [5]         0.342 [5]         0.347 [5]         0.345 [5]         0.356 [5]         0.327 [5]         0.350 [5]         0.153 [5]
+fetal_gut     16         0.553 [5]         0.607 [5]         0.547 [5]         0.570 [5]         0.481 [5]         0.539 [5]         0.490 [5]         0.486 [5]         0.237 [5]
+fetal_gut     32         0.690 [5]         0.706 [5]         0.696 [5]         0.682 [5]         0.590 [5]         0.645 [5]         0.623 [5]         0.600 [5]         0.350 [5]
+
+== arm U, paired differences, LR: frozen minus each method (mean ± s.e., folds, per-fold min..max)
+  kidney        8  frozen - hybrid           +0.018 ± 0.019 (5)  [-0.046..+0.055]
+  kidney        8  frozen - markers          +0.221 ± 0.026 (5)  [+0.165..+0.301]
+  kidney        8  frozen - spapros          +0.151 ± 0.033 (5)  [+0.034..+0.227]
+  kidney        8  frozen - top_mean         +0.152 ± 0.024 (5)  [+0.079..+0.211]
+  kidney        8  frozen - scgenefit        +0.097 ± 0.025 (5)  [+0.015..+0.155]
+  kidney        8  frozen - scgenefit_orders +0.083 ± 0.020 (5)  [+0.008..+0.114]
+  kidney        8  frozen - scgenefit_pw     +0.086 ± 0.025 (5)  [+0.015..+0.148]
+  kidney        8  frozen - random           +0.394 ± 0.031 (5)  [+0.294..+0.489]
+  kidney       16  frozen - hybrid           +0.044 ± 0.022 (5)  [-0.031..+0.094]
+  kidney       16  frozen - markers          +0.235 ± 0.023 (5)  [+0.183..+0.311]
+  kidney       16  frozen - spapros          +0.062 ± 0.026 (5)  [-0.019..+0.118]
+  kidney       16  frozen - top_mean         +0.177 ± 0.015 (5)  [+0.121..+0.211]
+  kidney       16  frozen - scgenefit        +0.096 ± 0.006 (5)  [+0.078..+0.108]
+  kidney       16  frozen - scgenefit_orders +0.122 ± 0.016 (5)  [+0.094..+0.165]
+  kidney       16  frozen - scgenefit_pw     +0.123 ± 0.018 (5)  [+0.071..+0.170]
+  kidney       16  frozen - random           +0.565 ± 0.032 (5)  [+0.483..+0.668]
+  kidney       32  frozen - hybrid           +0.051 ± 0.025 (5)  [-0.033..+0.121]
+  kidney       32  frozen - markers          +0.131 ± 0.028 (5)  [+0.045..+0.218]
+  kidney       32  frozen - spapros          +0.044 ± 0.011 (5)  [+0.020..+0.080]
+  kidney       32  frozen - top_mean         +0.134 ± 0.028 (5)  [+0.024..+0.176]
+  kidney       32  frozen - scgenefit        +0.091 ± 0.019 (5)  [+0.037..+0.133]
+  kidney       32  frozen - scgenefit_orders +0.082 ± 0.016 (5)  [+0.029..+0.124]
+  kidney       32  frozen - scgenefit_pw     +0.072 ± 0.026 (5)  [-0.005..+0.136]
+  kidney       32  frozen - random           +0.600 ± 0.025 (5)  [+0.539..+0.663]
+  mouse_lung    8  frozen - hybrid           +0.009 ± 0.021 (5)  [-0.068..+0.052]
+  mouse_lung    8  frozen - markers          +0.229 ± 0.063 (5)  [-0.023..+0.306]
+  mouse_lung    8  frozen - spapros          +0.148 ± 0.074 (5)  [-0.145..+0.251]
+  mouse_lung    8  frozen - top_mean         +0.067 ± 0.039 (5)  [-0.085..+0.141]
+  mouse_lung    8  frozen - scgenefit        +0.109 ± 0.043 (5)  [-0.054..+0.179]
+  mouse_lung    8  frozen - scgenefit_orders +0.086 ± 0.042 (5)  [-0.072..+0.161]
+  mouse_lung    8  frozen - scgenefit_pw     +0.141 ± 0.036 (5)  [+0.013..+0.206]
+  mouse_lung    8  frozen - random           +0.361 ± 0.071 (5)  [+0.079..+0.467]
+  mouse_lung   16  frozen - hybrid           +0.003 ± 0.017 (5)  [-0.030..+0.046]
+  mouse_lung   16  frozen - markers          +0.237 ± 0.049 (5)  [+0.053..+0.336]
+  mouse_lung   16  frozen - spapros          +0.088 ± 0.019 (5)  [+0.052..+0.139]
+  mouse_lung   16  frozen - top_mean         +0.029 ± 0.039 (5)  [-0.126..+0.079]
+  mouse_lung   16  frozen - scgenefit        +0.150 ± 0.016 (5)  [+0.107..+0.202]
+  mouse_lung   16  frozen - scgenefit_orders +0.104 ± 0.017 (5)  [+0.051..+0.146]
+  mouse_lung   16  frozen - scgenefit_pw     +0.072 ± 0.014 (5)  [+0.021..+0.099]
+  mouse_lung   16  frozen - random           +0.432 ± 0.046 (5)  [+0.253..+0.493]
+  mouse_lung   32  frozen - hybrid           +0.019 ± 0.013 (5)  [-0.015..+0.050]
+  mouse_lung   32  frozen - markers          +0.090 ± 0.006 (5)  [+0.069..+0.102]
+  mouse_lung   32  frozen - spapros          +0.005 ± 0.022 (5)  [-0.076..+0.047]
+  mouse_lung   32  frozen - top_mean         +0.039 ± 0.020 (5)  [-0.042..+0.068]
+  mouse_lung   32  frozen - scgenefit        +0.106 ± 0.025 (5)  [+0.051..+0.196]
+  mouse_lung   32  frozen - scgenefit_orders +0.078 ± 0.005 (5)  [+0.069..+0.093]
+  mouse_lung   32  frozen - scgenefit_pw     +0.044 ± 0.010 (5)  [+0.014..+0.070]
+  mouse_lung   32  frozen - random           +0.416 ± 0.031 (5)  [+0.295..+0.474]
+  fetal_gut     8  frozen - hybrid           +0.014 ± 0.026 (5)  [-0.031..+0.108]
+  fetal_gut     8  frozen - markers          +0.182 ± 0.023 (5)  [+0.123..+0.259]
+  fetal_gut     8  frozen - spapros          +0.147 ± 0.018 (5)  [+0.089..+0.178]
+  fetal_gut     8  frozen - top_mean         +0.225 ± 0.013 (5)  [+0.191..+0.252]
+  fetal_gut     8  frozen - scgenefit        +0.137 ± 0.005 (5)  [+0.121..+0.149]
+  fetal_gut     8  frozen - scgenefit_orders +0.121 ± 0.017 (5)  [+0.071..+0.159]
+  fetal_gut     8  frozen - scgenefit_pw     +0.085 ± 0.021 (5)  [+0.036..+0.142]
+  fetal_gut     8  frozen - random           +0.359 ± 0.026 (5)  [+0.264..+0.418]
+  fetal_gut    16  frozen - hybrid           -0.010 ± 0.010 (5)  [-0.035..+0.015]
+  fetal_gut    16  frozen - markers          +0.097 ± 0.014 (5)  [+0.066..+0.140]
+  fetal_gut    16  frozen - spapros          +0.028 ± 0.019 (5)  [-0.014..+0.091]
+  fetal_gut    16  frozen - top_mean         +0.112 ± 0.019 (5)  [+0.054..+0.154]
+  fetal_gut    16  frozen - scgenefit        +0.055 ± 0.011 (5)  [+0.024..+0.081]
+  fetal_gut    16  frozen - scgenefit_orders +0.100 ± 0.010 (5)  [+0.072..+0.131]
+  fetal_gut    16  frozen - scgenefit_pw     +0.070 ± 0.022 (5)  [-0.004..+0.117]
+  fetal_gut    16  frozen - random           +0.402 ± 0.034 (5)  [+0.284..+0.490]
+  fetal_gut    32  frozen - hybrid           -0.000 ± 0.009 (5)  [-0.020..+0.030]
+  fetal_gut    32  frozen - markers          +0.042 ± 0.009 (5)  [+0.010..+0.066]
+  fetal_gut    32  frozen - spapros          +0.017 ± 0.016 (5)  [-0.040..+0.051]
+  fetal_gut    32  frozen - top_mean         +0.078 ± 0.019 (5)  [+0.031..+0.133]
+  fetal_gut    32  frozen - scgenefit        +0.076 ± 0.018 (5)  [+0.014..+0.119]
+  fetal_gut    32  frozen - scgenefit_orders +0.078 ± 0.007 (5)  [+0.067..+0.104]
+  fetal_gut    32  frozen - scgenefit_pw     +0.063 ± 0.011 (5)  [+0.035..+0.102]
+  fetal_gut    32  frozen - random           +0.367 ± 0.028 (5)  [+0.269..+0.422]
+
+== arm P, paired differences, LR: frozen minus each method (mean ± s.e., folds, per-fold min..max)
+  kidney        8  frozen - hybrid           -0.004 ± 0.032 (5)  [-0.113..+0.055]
+  kidney        8  frozen - markers          +0.217 ± 0.028 (5)  [+0.153..+0.301]
+  kidney        8  frozen - spapros          +0.131 ± 0.031 (5)  [+0.028..+0.193]
+  kidney        8  frozen - top_mean         +0.180 ± 0.015 (5)  [+0.134..+0.211]
+  kidney        8  frozen - scgenefit        +0.098 ± 0.025 (5)  [+0.039..+0.170]
+  kidney        8  frozen - scgenefit_orders +0.108 ± 0.020 (5)  [+0.039..+0.147]
+  kidney        8  frozen - scgenefit_pw     +0.097 ± 0.028 (5)  [+0.000..+0.161]
+  kidney        8  frozen - random           +0.391 ± 0.036 (5)  [+0.284..+0.506]
+  kidney       16  frozen - hybrid           +0.052 ± 0.013 (5)  [+0.009..+0.080]
+  kidney       16  frozen - markers          +0.223 ± 0.023 (5)  [+0.188..+0.311]
+  kidney       16  frozen - spapros          +0.059 ± 0.017 (5)  [+0.012..+0.118]
+  kidney       16  frozen - top_mean         +0.179 ± 0.015 (5)  [+0.135..+0.223]
+  kidney       16  frozen - scgenefit        +0.083 ± 0.008 (5)  [+0.053..+0.103]
+  kidney       16  frozen - scgenefit_orders +0.110 ± 0.013 (5)  [+0.091..+0.162]
+  kidney       16  frozen - scgenefit_pw     +0.111 ± 0.007 (5)  [+0.085..+0.126]
+  kidney       16  frozen - random           +0.559 ± 0.036 (5)  [+0.483..+0.695]
+  kidney       32  frozen - hybrid           +0.050 ± 0.029 (5)  [-0.057..+0.112]
+  kidney       32  frozen - markers          +0.132 ± 0.030 (5)  [+0.037..+0.218]
+  kidney       32  frozen - spapros          +0.025 ± 0.022 (5)  [-0.050..+0.080]
+  kidney       32  frozen - top_mean         +0.131 ± 0.030 (5)  [+0.027..+0.195]
+  kidney       32  frozen - scgenefit        +0.089 ± 0.019 (5)  [+0.037..+0.137]
+  kidney       32  frozen - scgenefit_orders +0.082 ± 0.015 (5)  [+0.029..+0.122]
+  kidney       32  frozen - scgenefit_pw     +0.070 ± 0.035 (5)  [-0.025..+0.178]
+  kidney       32  frozen - random           +0.588 ± 0.030 (5)  [+0.484..+0.652]
+  mouse_lung    8  frozen - hybrid           +0.007 ± 0.020 (5)  [-0.032..+0.086]
+  mouse_lung    8  frozen - markers          +0.218 ± 0.037 (5)  [+0.082..+0.281]
+  mouse_lung    8  frozen - spapros          +0.146 ± 0.032 (5)  [+0.040..+0.226]
+  mouse_lung    8  frozen - top_mean         +0.049 ± 0.014 (5)  [+0.014..+0.086]
+  mouse_lung    8  frozen - scgenefit        +0.099 ± 0.017 (5)  [+0.059..+0.152]
+  mouse_lung    8  frozen - scgenefit_orders +0.088 ± 0.011 (5)  [+0.068..+0.132]
+  mouse_lung    8  frozen - scgenefit_pw     +0.068 ± 0.014 (5)  [+0.035..+0.110]
+  mouse_lung    8  frozen - random           +0.339 ± 0.041 (5)  [+0.182..+0.414]
+  mouse_lung   16  frozen - hybrid           -0.004 ± 0.013 (5)  [-0.049..+0.023]
+  mouse_lung   16  frozen - markers          +0.232 ± 0.051 (5)  [+0.034..+0.323]
+  mouse_lung   16  frozen - spapros          +0.023 ± 0.047 (5)  [-0.160..+0.092]
+  mouse_lung   16  frozen - top_mean         +0.072 ± 0.024 (5)  [-0.019..+0.113]
+  mouse_lung   16  frozen - scgenefit        +0.111 ± 0.030 (5)  [+0.050..+0.215]
+  mouse_lung   16  frozen - scgenefit_orders +0.086 ± 0.015 (5)  [+0.040..+0.120]
+  mouse_lung   16  frozen - scgenefit_pw     +0.041 ± 0.009 (5)  [+0.014..+0.057]
+  mouse_lung   16  frozen - random           +0.431 ± 0.060 (5)  [+0.199..+0.541]
+  mouse_lung   32  frozen - hybrid           +0.027 ± 0.007 (5)  [+0.007..+0.050]
+  mouse_lung   32  frozen - markers          +0.089 ± 0.006 (5)  [+0.073..+0.104]
+  mouse_lung   32  frozen - spapros          +0.025 ± 0.005 (5)  [+0.009..+0.041]
+  mouse_lung   32  frozen - top_mean         +0.041 ± 0.005 (5)  [+0.033..+0.059]
+  mouse_lung   32  frozen - scgenefit        +0.138 ± 0.023 (5)  [+0.092..+0.216]
+  mouse_lung   32  frozen - scgenefit_orders +0.083 ± 0.010 (5)  [+0.070..+0.124]
+  mouse_lung   32  frozen - scgenefit_pw     +0.045 ± 0.008 (5)  [+0.030..+0.073]
+  mouse_lung   32  frozen - random           +0.417 ± 0.024 (5)  [+0.322..+0.452]
+  fetal_gut     8  frozen - hybrid           +0.014 ± 0.026 (5)  [-0.031..+0.108]
+  fetal_gut     8  frozen - markers          +0.182 ± 0.023 (5)  [+0.123..+0.259]
+  fetal_gut     8  frozen - spapros          +0.152 ± 0.013 (5)  [+0.122..+0.185]
+  fetal_gut     8  frozen - top_mean         +0.206 ± 0.013 (5)  [+0.182..+0.238]
+  fetal_gut     8  frozen - scgenefit        +0.141 ± 0.010 (5)  [+0.117..+0.178]
+  fetal_gut     8  frozen - scgenefit_orders +0.129 ± 0.015 (5)  [+0.076..+0.165]
+  fetal_gut     8  frozen - scgenefit_pw     +0.082 ± 0.033 (5)  [+0.001..+0.176]
+  fetal_gut     8  frozen - random           +0.365 ± 0.029 (5)  [+0.264..+0.428]
+  fetal_gut    16  frozen - hybrid           -0.010 ± 0.010 (5)  [-0.035..+0.015]
+  fetal_gut    16  frozen - markers          +0.097 ± 0.014 (5)  [+0.066..+0.140]
+  fetal_gut    16  frozen - spapros          +0.036 ± 0.014 (5)  [-0.008..+0.074]
+  fetal_gut    16  frozen - top_mean         +0.102 ± 0.022 (5)  [+0.053..+0.165]
+  fetal_gut    16  frozen - scgenefit        +0.042 ± 0.012 (5)  [+0.006..+0.075]
+  fetal_gut    16  frozen - scgenefit_orders +0.086 ± 0.004 (5)  [+0.076..+0.097]
+  fetal_gut    16  frozen - scgenefit_pw     +0.056 ± 0.030 (5)  [-0.017..+0.132]
+  fetal_gut    16  frozen - random           +0.409 ± 0.029 (5)  [+0.306..+0.470]
+  fetal_gut    32  frozen - hybrid           -0.000 ± 0.009 (5)  [-0.020..+0.030]
+  fetal_gut    32  frozen - markers          +0.041 ± 0.009 (5)  [+0.010..+0.063]
+  fetal_gut    32  frozen - spapros          -0.004 ± 0.017 (5)  [-0.042..+0.036]
+  fetal_gut    32  frozen - top_mean         +0.070 ± 0.024 (5)  [+0.010..+0.138]
+  fetal_gut    32  frozen - scgenefit        +0.073 ± 0.018 (5)  [+0.015..+0.127]
+  fetal_gut    32  frozen - scgenefit_orders +0.071 ± 0.004 (5)  [+0.062..+0.084]
+  fetal_gut    32  frozen - scgenefit_pw     +0.082 ± 0.015 (5)  [+0.034..+0.119]
+  fetal_gut    32  frozen - random           +0.371 ± 0.028 (5)  [+0.263..+0.409]
+
+== arm S, paired differences, LR: frozen minus each method (mean ± s.e., folds, per-fold min..max)
+  kidney        8  frozen - hybrid           +0.002 ± 0.009 (5)  [-0.023..+0.020]
+  kidney        8  frozen - markers          +0.127 ± 0.008 (5)  [+0.102..+0.144]
+  kidney        8  frozen - spapros          +0.088 ± 0.032 (5)  [+0.022..+0.168]
+  kidney        8  frozen - top_mean         +0.169 ± 0.017 (5)  [+0.110..+0.209]
+  kidney        8  frozen - scgenefit        +0.074 ± 0.044 (5)  [-0.017..+0.234]
+  kidney        8  frozen - scgenefit_orders +0.087 ± 0.018 (5)  [+0.039..+0.147]
+  kidney        8  frozen - scgenefit_pw     +0.076 ± 0.011 (5)  [+0.033..+0.096]
+  kidney        8  frozen - random           +0.291 ± 0.022 (5)  [+0.233..+0.365]
+  kidney       16  frozen - hybrid           +0.014 ± 0.023 (5)  [-0.055..+0.067]
+  kidney       16  frozen - markers          +0.125 ± 0.019 (5)  [+0.061..+0.178]
+  kidney       16  frozen - spapros          +0.065 ± 0.023 (5)  [-0.006..+0.121]
+  kidney       16  frozen - top_mean         +0.165 ± 0.023 (5)  [+0.075..+0.199]
+  kidney       16  frozen - scgenefit        +0.132 ± 0.019 (5)  [+0.076..+0.190]
+  kidney       16  frozen - scgenefit_orders +0.077 ± 0.009 (5)  [+0.055..+0.097]
+  kidney       16  frozen - scgenefit_pw     +0.097 ± 0.026 (5)  [+0.007..+0.169]
+  kidney       16  frozen - random           +0.454 ± 0.021 (5)  [+0.385..+0.494]
+  kidney       32  frozen - hybrid           +0.022 ± 0.020 (5)  [-0.028..+0.088]
+  kidney       32  frozen - markers          +0.084 ± 0.014 (5)  [+0.054..+0.121]
+  kidney       32  frozen - spapros          +0.041 ± 0.022 (5)  [-0.018..+0.115]
+  kidney       32  frozen - top_mean         +0.173 ± 0.014 (5)  [+0.135..+0.204]
+  kidney       32  frozen - scgenefit        +0.269 ± 0.019 (5)  [+0.239..+0.340]
+  kidney       32  frozen - scgenefit_orders +0.117 ± 0.013 (5)  [+0.091..+0.162]
+  kidney       32  frozen - scgenefit_pw     +0.118 ± 0.024 (5)  [+0.056..+0.177]
+  kidney       32  frozen - random           +0.559 ± 0.011 (5)  [+0.532..+0.596]
+  mouse_lung    8  frozen - hybrid           +0.016 ± 0.013 (5)  [-0.022..+0.060]
+  mouse_lung    8  frozen - markers          +0.180 ± 0.010 (5)  [+0.151..+0.204]
+  mouse_lung    8  frozen - spapros          +0.146 ± 0.020 (5)  [+0.095..+0.210]
+  mouse_lung    8  frozen - top_mean         +0.175 ± 0.009 (5)  [+0.153..+0.199]
+  mouse_lung    8  frozen - scgenefit        +0.097 ± 0.011 (5)  [+0.069..+0.125]
+  mouse_lung    8  frozen - scgenefit_orders +0.068 ± 0.007 (5)  [+0.050..+0.093]
+  mouse_lung    8  frozen - scgenefit_pw     +0.086 ± 0.016 (5)  [+0.033..+0.123]
+  mouse_lung    8  frozen - random           +0.296 ± 0.013 (5)  [+0.252..+0.322]
+  mouse_lung   16  frozen - hybrid           +0.055 ± 0.022 (5)  [+0.012..+0.124]
+  mouse_lung   16  frozen - markers          +0.203 ± 0.020 (5)  [+0.135..+0.242]
+  mouse_lung   16  frozen - spapros          +0.070 ± 0.018 (5)  [+0.015..+0.124]
+  mouse_lung   16  frozen - top_mean         +0.132 ± 0.021 (5)  [+0.069..+0.184]
+  mouse_lung   16  frozen - scgenefit        +0.139 ± 0.012 (5)  [+0.110..+0.176]
+  mouse_lung   16  frozen - scgenefit_orders +0.101 ± 0.003 (5)  [+0.089..+0.109]
+  mouse_lung   16  frozen - scgenefit_pw     +0.078 ± 0.016 (5)  [+0.021..+0.110]
+  mouse_lung   16  frozen - random           +0.399 ± 0.033 (5)  [+0.275..+0.470]
+  mouse_lung   32  frozen - hybrid           +0.047 ± 0.012 (5)  [+0.024..+0.079]
+  mouse_lung   32  frozen - markers          +0.073 ± 0.014 (5)  [+0.020..+0.101]
+  mouse_lung   32  frozen - spapros          +0.018 ± 0.015 (5)  [-0.033..+0.047]
+  mouse_lung   32  frozen - top_mean         +0.098 ± 0.010 (5)  [+0.071..+0.128]
+  mouse_lung   32  frozen - scgenefit        +0.161 ± 0.019 (5)  [+0.092..+0.200]
+  mouse_lung   32  frozen - scgenefit_orders +0.106 ± 0.013 (5)  [+0.056..+0.133]
+  mouse_lung   32  frozen - scgenefit_pw     +0.082 ± 0.021 (5)  [+0.031..+0.151]
+  mouse_lung   32  frozen - random           +0.407 ± 0.040 (5)  [+0.246..+0.455]
+  fetal_gut     8  frozen - hybrid           -0.031 ± 0.008 (5)  [-0.060..-0.017]
+  fetal_gut     8  frozen - markers          +0.061 ± 0.013 (5)  [+0.019..+0.097]
+  fetal_gut     8  frozen - spapros          +0.052 ± 0.024 (5)  [-0.013..+0.120]
+  fetal_gut     8  frozen - top_mean         +0.056 ± 0.034 (5)  [+0.011..+0.190]
+  fetal_gut     8  frozen - scgenefit        +0.046 ± 0.010 (5)  [+0.011..+0.066]
+  fetal_gut     8  frozen - scgenefit_orders +0.071 ± 0.011 (5)  [+0.041..+0.099]
+  fetal_gut     8  frozen - scgenefit_pw     +0.046 ± 0.013 (5)  [+0.012..+0.080]
+  fetal_gut     8  frozen - random           +0.250 ± 0.017 (5)  [+0.207..+0.296]
+  fetal_gut    16  frozen - hybrid           -0.050 ± 0.014 (5)  [-0.087..-0.004]
+  fetal_gut    16  frozen - markers          +0.021 ± 0.006 (5)  [+0.004..+0.041]
+  fetal_gut    16  frozen - spapros          -0.013 ± 0.017 (5)  [-0.075..+0.022]
+  fetal_gut    16  frozen - top_mean         +0.051 ± 0.020 (5)  [-0.019..+0.092]
+  fetal_gut    16  frozen - scgenefit        +0.004 ± 0.017 (5)  [-0.045..+0.057]
+  fetal_gut    16  frozen - scgenefit_orders +0.049 ± 0.023 (5)  [+0.000..+0.112]
+  fetal_gut    16  frozen - scgenefit_pw     +0.064 ± 0.018 (5)  [+0.026..+0.115]
+  fetal_gut    16  frozen - random           +0.339 ± 0.025 (5)  [+0.261..+0.404]
+  fetal_gut    32  frozen - hybrid           +0.009 ± 0.022 (5)  [-0.024..+0.096]
+  fetal_gut    32  frozen - markers          +0.020 ± 0.021 (5)  [-0.025..+0.101]
+  fetal_gut    32  frozen - spapros          +0.018 ± 0.020 (5)  [-0.016..+0.092]
+  fetal_gut    32  frozen - top_mean         +0.088 ± 0.019 (5)  [+0.049..+0.156]
+  fetal_gut    32  frozen - scgenefit        +0.058 ± 0.009 (5)  [+0.032..+0.086]
+  fetal_gut    32  frozen - scgenefit_orders +0.070 ± 0.016 (5)  [+0.039..+0.119]
+  fetal_gut    32  frozen - scgenefit_pw     +0.082 ± 0.025 (5)  [+0.014..+0.140]
+  fetal_gut    32  frozen - random           +0.358 ± 0.010 (5)  [+0.342..+0.389]
+
+== verdicts (as registered; LR, frozen minus the other method)
+A1 (= D1) atlas C, no ceiling: frozen >= markers at 8 and 16: HELD (8: +0.182, 16: +0.097)
+A2 (= D2) atlas C, no ceiling: frozen >= SpaPROS at 8 and 16: HELD (8: +0.147, 16: +0.028)
+P1 ceiling P: frozen >= SpaPROS: HELD (kidney 8: +0.131, kidney 16: +0.059, mouse_lung 8: +0.146, mouse_lung 16: +0.023, fetal_gut 8: +0.152, fetal_gut 16: +0.036)
+P2 ceiling P: frozen >= top_mean: HELD (kidney 8: +0.180, kidney 16: +0.179, mouse_lung 8: +0.049, mouse_lung 16: +0.072, fetal_gut 8: +0.206, fetal_gut 16: +0.102)
+P3 ceiling P: frozen >= scGeneFit: HELD (kidney 8: +0.098, kidney 16: +0.083, mouse_lung 8: +0.099, mouse_lung 16: +0.111, fetal_gut 8: +0.141, fetal_gut 16: +0.042)
+S1 ceiling S: frozen >= SpaPROS: MIXED (kidney 8: +0.088, kidney 16: +0.065, mouse_lung 8: +0.146, mouse_lung 16: +0.070, fetal_gut 8: +0.052, fetal_gut 16: -0.013)
+S2 ceiling S: frozen >= top_mean: HELD (kidney 8: +0.169, kidney 16: +0.165, mouse_lung 8: +0.175, mouse_lung 16: +0.132, fetal_gut 8: +0.056, fetal_gut 16: +0.051)
+S3 ceiling S: frozen >= scGeneFit: HELD (kidney 8: +0.074, kidney 16: +0.132, mouse_lung 8: +0.097, mouse_lung 16: +0.139, fetal_gut 8: +0.046, fetal_gut 16: +0.004)
+    ceiling P: frozen >= scGeneFit pairwise: HELD (recorded, not a prediction) (kidney 8: +0.097, kidney 16: +0.111, mouse_lung 8: +0.068, mouse_lung 16: +0.041, fetal_gut 8: +0.082, fetal_gut 16: +0.056)
+    ceiling S: frozen >= scGeneFit pairwise: HELD (recorded, not a prediction) (kidney 8: +0.076, kidney 16: +0.097, mouse_lung 8: +0.086, mouse_lung 16: +0.078, fetal_gut 8: +0.046, fetal_gut 16: +0.064)
+    ceiling P: frozen >= scGeneFit, mean of 5 label orders: HELD (recorded, not a prediction) (kidney 8: +0.108, kidney 16: +0.110, mouse_lung 8: +0.088, mouse_lung 16: +0.086, fetal_gut 8: +0.129, fetal_gut 16: +0.086)
+    ceiling S: frozen >= scGeneFit, mean of 5 label orders: HELD (recorded, not a prediction) (kidney 8: +0.087, kidney 16: +0.077, mouse_lung 8: +0.068, mouse_lung 16: +0.101, fetal_gut 8: +0.071, fetal_gut 16: +0.049)
+C2 certificate >= 95% at 8 and 16 on every fold of every arm: HELD (lowest 97.3% at mouse_lung|S|1, 8 genes; 35 fold-arms; ILP status at 8 genes: greedy 35)
+Product kill (ceiling P; SpaPROS beats frozen and hybrid by >= 0.02 at 8, 16, 32 on >= 2 atlases, AND C2 missed): not triggered (atlases where SpaPROS beat both at every size: none)
+R3 (rival) ceiling S, frozen - SpaPROS at 8 genes < +0.05 on >= 2 atlases: MISSED (kidney: +0.088, mouse_lung: +0.146, fetal_gut: +0.052; no ceiling: kidney +0.151, mouse_lung +0.148)
+R4 (rival) ceiling S, frozen - top_mean at 8 genes larger than without a ceiling on kidney and mouse lung: HELD (kidney: +0.169 vs +0.152, mouse_lung: +0.175 vs +0.067)
+R5 (rival) ceiling P, same sign of frozen - SpaPROS at 8 genes under LR, RF, kNN on each atlas: HELD (kidney: lr +0.131, rf +0.165, knn +0.135; mouse_lung: lr +0.146, rf +0.161, knn +0.124; fetal_gut: lr +0.152, rf +0.160, knn +0.158)
+
+== recorded: no ceiling on kidney and mouse lung (4 December panels; scGeneFit and top_mean added), LR
+  kidney        8: frozen - top_mean +0.152 ± 0.024 (5); frozen - scgenefit +0.097 ± 0.025 (5); frozen - scgenefit_orders +0.083 ± 0.020 (5); frozen - scgenefit_pw +0.086 ± 0.025 (5)
+  kidney       16: frozen - top_mean +0.177 ± 0.015 (5); frozen - scgenefit +0.096 ± 0.006 (5); frozen - scgenefit_orders +0.122 ± 0.016 (5); frozen - scgenefit_pw +0.123 ± 0.018 (5)
+  kidney       32: frozen - top_mean +0.134 ± 0.028 (5); frozen - scgenefit +0.091 ± 0.019 (5); frozen - scgenefit_orders +0.082 ± 0.016 (5); frozen - scgenefit_pw +0.072 ± 0.026 (5)
+  mouse_lung    8: frozen - top_mean +0.067 ± 0.039 (5); frozen - scgenefit +0.109 ± 0.043 (5); frozen - scgenefit_orders +0.086 ± 0.042 (5); frozen - scgenefit_pw +0.141 ± 0.036 (5)
+  mouse_lung   16: frozen - top_mean +0.029 ± 0.039 (5); frozen - scgenefit +0.150 ± 0.016 (5); frozen - scgenefit_orders +0.104 ± 0.017 (5); frozen - scgenefit_pw +0.072 ± 0.014 (5)
+  mouse_lung   32: frozen - top_mean +0.039 ± 0.020 (5); frozen - scgenefit +0.106 ± 0.025 (5); frozen - scgenefit_orders +0.078 ± 0.005 (5); frozen - scgenefit_pw +0.044 ± 0.010 (5)
+
+== recorded: scGeneFit 'centers' under five seeded label orders, LR (the registered run codes the types in sorted order of their names; the PREREG's "scGeneFit's label order")
+  P3 arithmetic with each order alone: order 1 HELD, order 2 HELD, order 3 HELD, order 4 HELD, order 5 HELD
+  S3 arithmetic with each order alone: order 1 HELD, order 2 HELD, order 3 HELD, order 4 HELD, order 5 HELD
+  U kidney       8: frozen - scGeneFit, registered order +0.097; mean of 5 orders +0.083; each order +0.051..+0.119 (5 orders)
+  U kidney      16: frozen - scGeneFit, registered order +0.096; mean of 5 orders +0.122; each order +0.105..+0.141 (5 orders)
+  U kidney      32: frozen - scGeneFit, registered order +0.091; mean of 5 orders +0.082; each order +0.032..+0.159 (5 orders)
+  U mouse_lung   8: frozen - scGeneFit, registered order +0.109; mean of 5 orders +0.086; each order +0.038..+0.139 (5 orders)
+  U mouse_lung  16: frozen - scGeneFit, registered order +0.150; mean of 5 orders +0.104; each order +0.065..+0.160 (5 orders)
+  U mouse_lung  32: frozen - scGeneFit, registered order +0.106; mean of 5 orders +0.078; each order +0.046..+0.106 (5 orders)
+  U fetal_gut    8: frozen - scGeneFit, registered order +0.137; mean of 5 orders +0.121; each order +0.092..+0.140 (5 orders)
+  U fetal_gut   16: frozen - scGeneFit, registered order +0.055; mean of 5 orders +0.100; each order +0.077..+0.124 (5 orders)
+  U fetal_gut   32: frozen - scGeneFit, registered order +0.076; mean of 5 orders +0.078; each order +0.041..+0.124 (5 orders)
+  P kidney       8: frozen - scGeneFit, registered order +0.098; mean of 5 orders +0.108; each order +0.060..+0.163 (5 orders)
+  P kidney      16: frozen - scGeneFit, registered order +0.083; mean of 5 orders +0.110; each order +0.095..+0.138 (5 orders)
+  P kidney      32: frozen - scGeneFit, registered order +0.089; mean of 5 orders +0.082; each order +0.031..+0.152 (5 orders)
+  P mouse_lung   8: frozen - scGeneFit, registered order +0.099; mean of 5 orders +0.088; each order +0.028..+0.185 (5 orders)
+  P mouse_lung  16: frozen - scGeneFit, registered order +0.111; mean of 5 orders +0.086; each order +0.029..+0.131 (5 orders)
+  P mouse_lung  32: frozen - scGeneFit, registered order +0.138; mean of 5 orders +0.083; each order +0.047..+0.161 (5 orders)
+  P fetal_gut    8: frozen - scGeneFit, registered order +0.141; mean of 5 orders +0.129; each order +0.112..+0.141 (5 orders)
+  P fetal_gut   16: frozen - scGeneFit, registered order +0.042; mean of 5 orders +0.086; each order +0.059..+0.104 (5 orders)
+  P fetal_gut   32: frozen - scGeneFit, registered order +0.073; mean of 5 orders +0.071; each order +0.042..+0.099 (5 orders)
+  S kidney       8: frozen - scGeneFit, registered order +0.074; mean of 5 orders +0.087; each order +0.062..+0.118 (5 orders)
+  S kidney      16: frozen - scGeneFit, registered order +0.132; mean of 5 orders +0.077; each order +0.054..+0.147 (5 orders)
+  S kidney      32: frozen - scGeneFit, registered order +0.269; mean of 5 orders +0.117; each order +0.065..+0.249 (5 orders)
+  S mouse_lung   8: frozen - scGeneFit, registered order +0.097; mean of 5 orders +0.068; each order +0.019..+0.094 (5 orders)
+  S mouse_lung  16: frozen - scGeneFit, registered order +0.139; mean of 5 orders +0.101; each order +0.053..+0.144 (5 orders)
+  S mouse_lung  32: frozen - scGeneFit, registered order +0.161; mean of 5 orders +0.106; each order +0.049..+0.210 (5 orders)
+  S fetal_gut    8: frozen - scGeneFit, registered order +0.046; mean of 5 orders +0.071; each order +0.023..+0.103 (5 orders)
+  S fetal_gut   16: frozen - scGeneFit, registered order +0.004; mean of 5 orders +0.049; each order +0.007..+0.085 (5 orders)
+  S fetal_gut   32: frozen - scGeneFit, registered order +0.058; mean of 5 orders +0.070; each order +0.053..+0.113 (5 orders)
+
+== recorded: HVGs removed by each ceiling, per fold (most frequent symbols)
+  kidney      P: 2, 1, 1, 3, 0 of 2000 HVGs; MALAT1×4, FTL×1, B2M×1, MT-CO1×1
+  kidney      S: 61, 68, 70, 72, 67 of 2000 HVGs; JUN×5, S100A9×5, S100A8×5, S100A4×5, RGS1×5, TMSB10×5, GNLY×5, CXCR4×5, IGFBP5×5, HES1×5, IGFBP7×5, SPP1×5
+  mouse_lung  P: 10, 10, 11, 11, 8 of 2000 HVGs; Ccl5×5, S100a8×5, Cd74×5, S100a9×5, Mgp×5, Malat1×5, Retnlg×4, Sftpc×4, Actb×4, Tmsb4x×3, Gsn×3, Fth1×2
+  mouse_lung  S: 68, 67, 65, 68, 66 of 2000 HVGs; H2-Ab1×5, Lyz2×5, Cebpd×5, Cxcl2×5, Apoe×5, Dcn×5, Ccn1×5, Col3a1×5, Ccl5×5, Plac8×5, Jun×5, Retnlg×5
+  fetal_gut   P: 5, 4, 6, 6, 5 of 2000 HVGs; HBG2×5, MALAT1×5, HBA2×5, HBA1×5, HBG1×4, HBB×2
+  fetal_gut   S: 36, 38, 35, 29, 38 of 2000 HVGs; S100A10×5, ACTG2×5, COL3A1×5, MYLK×5, CD74×5, H4C3×5, EEF1A1×5, HBB×5, HBG1×5, HBG2×5, MALAT1×5, APOA1×5
+
+== recorded: panel brightness (median q99 of its genes; raw counts per cell from its genes) and separators (weakest pair; share of pairs with none), mean over folds
+  U kidney       8: scgenefit 4.75/214/0.0/0.09; scgenefit_orders 5.07/272/0.0/0.10; scgenefit_pw 5.17/280/0.0/0.11
+  U kidney      16: scgenefit 4.21/89/0.0/0.04; scgenefit_orders 4.69/298/0.0/0.05; scgenefit_pw 4.83/330/0.0/0.05
+  U mouse_lung   8: scgenefit 4.92/91/0.0/0.09; scgenefit_orders 5.56/121/0.0/0.10; scgenefit_pw 6.00/161/0.0/0.13
+  U mouse_lung  16: scgenefit 4.30/108/0.0/0.07; scgenefit_orders 4.81/157/0.0/0.06; scgenefit_pw 5.20/234/0.0/0.04
+  U fetal_gut    8: frozen 3.91/152/0.0/0.08; hybrid 3.66/148/0.0/0.05; markers 2.22/11/0.0/0.31; spapros 3.44/137/0.0/0.20; top_mean 5.32/1101/0.0/0.35; scgenefit 4.41/177/0.0/0.16; scgenefit_orders 4.36/228/0.0/0.17; scgenefit_pw 4.37/288/0.0/0.16; random 1.20/5/0.0/0.74
+  U fetal_gut   16: frozen 3.54/201/0.0/0.03; hybrid 3.36/190/0.6/0.00; markers 2.55/18/0.0/0.11; spapros 3.56/259/0.0/0.06; top_mean 5.00/1348/0.0/0.17; scgenefit 4.02/152/0.0/0.08; scgenefit_orders 4.02/250/0.0/0.12; scgenefit_pw 4.08/615/0.0/0.12; random 1.13/17/0.0/0.52
+  P kidney       8: frozen 4.87/103/0.0/0.05; hybrid 4.88/93/0.0/0.04; markers 3.42/7/0.0/0.49; spapros 3.99/47/0.0/0.22; top_mean 4.99/203/0.0/0.25; scgenefit 4.77/58/0.0/0.10; scgenefit_orders 4.99/68/0.0/0.10; scgenefit_pw 5.13/89/0.0/0.11; random 0.36/2/0.0/0.87
+  P kidney      16: frozen 4.67/171/0.0/0.02; hybrid 4.11/117/0.2/0.00; markers 3.15/12/0.0/0.21; spapros 4.36/107/0.0/0.04; top_mean 4.79/283/0.0/0.12; scgenefit 4.22/88/0.0/0.04; scgenefit_orders 4.65/121/0.0/0.05; scgenefit_pw 4.77/139/0.0/0.04; random 0.19/7/0.0/0.75
+  P mouse_lung   8: frozen 4.68/85/0.0/0.06; hybrid 4.68/78/0.0/0.04; markers 2.69/5/0.0/0.44; spapros 4.46/24/0.0/0.21; top_mean 4.87/111/0.0/0.11; scgenefit 4.42/35/0.0/0.11; scgenefit_orders 4.88/72/0.0/0.11; scgenefit_pw 5.04/89/0.0/0.11; random 1.36/3/0.0/0.74
+  P mouse_lung  16: frozen 4.62/122/0.0/0.03; hybrid 4.06/98/0.0/0.01; markers 2.62/10/0.0/0.21; spapros 4.20/55/0.0/0.04; top_mean 4.66/167/0.0/0.07; scgenefit 4.04/52/0.0/0.06; scgenefit_orders 4.51/95/0.0/0.06; scgenefit_pw 4.84/133/0.0/0.03; random 1.65/4/0.0/0.59
+  P fetal_gut    8: frozen 3.91/152/0.0/0.08; hybrid 3.66/148/0.0/0.05; markers 2.22/11/0.0/0.31; spapros 3.32/66/0.0/0.20; top_mean 5.22/834/0.0/0.34; scgenefit 4.50/106/0.0/0.15; scgenefit_orders 4.33/112/0.0/0.17; scgenefit_pw 4.37/161/0.0/0.15; random 1.17/3/0.0/0.75
+  P fetal_gut   16: frozen 3.54/201/0.0/0.03; hybrid 3.36/190/0.6/0.00; markers 2.55/18/0.0/0.11; spapros 3.44/148/0.0/0.05; top_mean 4.81/1004/0.0/0.16; scgenefit 3.97/174/0.0/0.08; scgenefit_orders 4.06/196/0.0/0.11; scgenefit_pw 4.03/224/0.0/0.11; random 1.06/15/0.0/0.59
+  S kidney       8: frozen 3.71/16/0.0/0.09; hybrid 3.65/14/0.0/0.08; markers 3.25/3/0.0/0.59; spapros 3.49/11/0.0/0.30; top_mean 3.73/21/0.0/0.40; scgenefit 3.69/14/0.0/0.19; scgenefit_orders 3.77/17/0.0/0.19; scgenefit_pw 3.84/22/0.0/0.19; random 0.29/1/0.0/0.91
+  S kidney      16: frozen 3.67/26/0.0/0.04; hybrid 3.59/21/0.0/0.02; markers 3.09/8/0.0/0.28; spapros 3.54/22/0.0/0.08; top_mean 3.73/36/0.0/0.17; scgenefit 3.56/21/0.0/0.11; scgenefit_orders 3.70/28/0.0/0.09; scgenefit_pw 3.77/37/0.0/0.11; random 0.13/2/0.0/0.81
+  S mouse_lung   8: frozen 3.55/14/0.0/0.09; hybrid 3.49/12/0.0/0.08; markers 2.60/2/0.0/0.48; spapros 3.43/7/0.0/0.29; top_mean 3.74/23/0.0/0.31; scgenefit 3.66/12/0.0/0.16; scgenefit_orders 3.72/17/0.0/0.17; scgenefit_pw 3.78/24/0.0/0.18; random 1.14/1/0.0/0.80
+  S mouse_lung  16: frozen 3.56/24/0.0/0.04; hybrid 3.45/20/0.0/0.02; markers 2.57/5/0.0/0.24; spapros 3.44/17/0.0/0.06; top_mean 3.64/40/0.0/0.13; scgenefit 3.41/17/0.0/0.10; scgenefit_orders 3.58/25/0.0/0.09; scgenefit_pw 3.75/39/0.0/0.10; random 1.69/3/0.0/0.63
+  S fetal_gut    8: frozen 2.98/27/0.0/0.10; hybrid 3.19/26/0.0/0.07; markers 2.09/10/0.0/0.34; spapros 3.05/16/0.0/0.30; top_mean 3.54/56/0.0/0.23; scgenefit 3.48/45/0.0/0.16; scgenefit_orders 3.52/46/0.0/0.21; scgenefit_pw 3.55/53/0.0/0.17; random 1.12/3/0.0/0.77
+  S fetal_gut   16: frozen 2.76/44/0.0/0.03; hybrid 3.02/44/0.0/0.02; markers 2.52/15/0.0/0.12; spapros 3.12/45/0.0/0.07; top_mean 3.42/96/0.0/0.13; scgenefit 3.41/73/0.0/0.09; scgenefit_orders 3.48/83/0.0/0.12; scgenefit_pw 3.36/90/0.0/0.14; random 1.13/8/0.0/0.62
+
+== recorded: certificate per fold-arm (8 genes: ILP status, ratio; 16 genes: ratio), run time, peak memory
+  fetal_gut|U|0: greedy 98.1%, 16: 99.1%, 32: 99.5%; 4694 s, 10.4 GB
+  fetal_gut|P|0: greedy 98.1%, 16: 99.1%, 32: 99.5%; 6624 s, 10.4 GB
+  fetal_gut|S|0: greedy 98.5%, 16: 99.0%, 32: 98.9%; 4001 s, 10.4 GB
+  fetal_gut|U|1: greedy 99.0%, 16: 99.1%, 32: 99.0%; 3704 s, 10.4 GB
+  fetal_gut|P|1: greedy 99.0%, 16: 99.1%, 32: 99.0%; 3635 s, 10.4 GB
+  fetal_gut|S|1: greedy 98.3%, 16: 99.2%, 32: 98.8%; 4737 s, 10.4 GB
+  fetal_gut|U|2: greedy 99.1%, 16: 99.1%, 32: 99.6%; 3259 s, 10.4 GB
+  fetal_gut|P|2: greedy 99.1%, 16: 99.1%, 32: 99.6%; 3304 s, 10.4 GB
+  fetal_gut|S|2: greedy 98.1%, 16: 98.9%, 32: 99.3%; 4450 s, 10.4 GB
+  fetal_gut|U|3: greedy 98.9%, 16: 99.2%, 32: 99.5%; 9125 s, 7.3 GB
+  fetal_gut|P|3: greedy 98.9%, 16: 99.2%, 32: 99.5%; 5804 s, 7.3 GB
+  fetal_gut|S|3: greedy 98.7%, 16: 98.9%, 32: 99.2%; 4828 s, 7.3 GB
+  fetal_gut|U|4: greedy 99.1%, 16: 98.9%, 32: 99.6%; 4506 s, 7.9 GB
+  fetal_gut|P|4: greedy 99.1%, 16: 98.9%, 32: 99.6%; 4678 s, 7.9 GB
+  fetal_gut|S|4: greedy 98.8%, 16: 98.6%, 32: 98.9%; 5864 s, 7.9 GB
+  mouse_lung|P|0: greedy 98.6%, 16: 98.5%, 32: 99.5%; 3377 s, 9.6 GB
+  mouse_lung|S|0: greedy 98.5%, 16: 98.9%, 32: 99.0%; 16414 s, 5.4 GB
+  mouse_lung|P|1: greedy 99.0%, 16: 98.9%, 32: 99.2%; 3565 s, 5.4 GB
+  mouse_lung|S|1: greedy 97.3%, 16: 98.5%, 32: 98.8%; 8041 s, 5.4 GB
+  mouse_lung|P|2: greedy 98.2%, 16: 98.5%, 32: 99.4%; 4819 s, 5.5 GB
+  mouse_lung|S|2: greedy 98.1%, 16: 98.3%, 32: 98.7%; 8830 s, 5.2 GB
+  mouse_lung|S|4: greedy 97.9%, 16: 98.9%, 32: 99.1%; 8879 s, 5.2 GB
+  mouse_lung|P|3: greedy 97.3%, 16: 98.8%, 32: 99.4%; 4515 s, 5.3 GB
+  mouse_lung|S|3: greedy 98.2%, 16: 98.3%, 32: 98.7%; 7986 s, 5.3 GB
+  mouse_lung|P|4: greedy 98.8%, 16: 99.0%, 32: 99.3%; 5159 s, 5.4 GB
+  kidney|P|0: greedy 98.6%, 16: 99.5%, 32: 99.4%; 3831 s, 5.4 GB
+  kidney|S|0: greedy 99.2%, 16: 99.2%, 32: 98.7%; 5224 s, 5.4 GB
+  kidney|P|1: greedy 98.3%, 16: 99.1%, 32: 99.4%; 4024 s, 6.4 GB
+  kidney|S|1: greedy 99.1%, 16: 99.0%, 32: 99.0%; 4988 s, 6.4 GB
+  kidney|P|2: greedy 98.5%, 16: 99.1%, 32: 99.5%; 2259 s, 6.4 GB
+  kidney|S|2: greedy 98.5%, 16: 98.9%, 32: 98.8%; 3167 s, 6.4 GB
+  kidney|P|3: greedy 98.7%, 16: 98.9%, 32: 99.3%; 6434 s, 7.1 GB
+  kidney|S|3: greedy 98.9%, 16: 98.8%, 32: 98.8%; 5243 s, 7.1 GB
+  kidney|P|4: greedy 99.2%, 16: 99.1%, 32: 99.2%; 7876 s, 7.1 GB
+  kidney|S|4: greedy 98.4%, 16: 99.6%, 32: 98.9%; 4908 s, 4.8 GB
+
+== recorded: SpaPROS and scGeneFit runs (status count; mean seconds)
+  spapros: 105/105 ok, mean 1082 s
+  scgenefit: 135/135 ok, mean 4 s
+  scgenefit_pw: 135/135 ok, mean 7 s
+  scgenefit_orders (recorded): 135/135 ok, mean 5 s; order 0 reproduces the registered panel at 135 of 135 keys

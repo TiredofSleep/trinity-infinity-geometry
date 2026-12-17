@@ -1,0 +1,9 @@
+mouse_lung: 24540 cells, 15184 genes, 30 types, 16 donors; counts from raw.X; arms P, S
+mouse_lung|P|0: 28 types; pool 1990 of 2000 HVGs (ceiling 6.0; removed 10); test 8013 cells from 1 donors; frozen at 8 by greedy, proven >= 98.6% (16: 98.5%); 3654 s, peak 5.6 GB
+time budget of 0.50 h reached; stopping cleanly
+kidney: 40268 cells, 23204 genes, 29 types, 13 donors; counts from raw.X; arms P, S
+kidney|P|0: 29 types; pool 1998 of 2000 HVGs (ceiling 6.0; removed 2); test 15065 cells from 1 donors; frozen at 8 by greedy, proven >= 98.6% (16: 99.5%); 4167 s, peak 5.4 GB
+time budget of 0.50 h reached; stopping cleanly
+fetal_gut: 62849 cells, 25641 genes, 21 types, 9 donors; counts from raw.X; arms U, P, S
+fetal_gut|P|0: 21 types; pool 1995 of 2000 HVGs (ceiling 6.0; removed 5); test 11104 cells from 1 donors; frozen at 8 by greedy, proven >= 98.1% (16: 99.1%); 7802 s, peak 9.2 GB
+time budget of 0.50 h reached; stopping cleanly

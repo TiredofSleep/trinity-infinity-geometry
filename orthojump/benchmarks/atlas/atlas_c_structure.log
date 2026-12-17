@@ -1,0 +1,23 @@
+file f3e9fca9-ae11-42fa-a081-8ab3ad796367.h5ad: 898093319 bytes (expected 898093319: ok); SHA-256 2cc8b4ecbfd75a4e00ca78373d50d55ce9c038032fa45af576d5ad72d510dd6c
+X: (62849, 25776), float32, csr_matrix; raw: present (62849, 25776)
+obs['donor_id'] present: True
+obs['cell_type'] present: True
+counts from raw.X: 189758637 stored values, all integers: True; min 1, max 13303
+cell types (21; 'unknown' present: False): mesodermal cell 19753, enterocyte 9853, enteric smooth muscle cell 7154, fibroblast 5225, neural crest cell 3141, progenitor cell 2659, colon epithelial cell 2354, myofibroblast cell 1919, enteric neuron 1804, vein endothelial cell 1704, pericyte 1222, hematopoietic cell 1033, stem cell 1001, erythroblast 933, mesothelial cell 797, interstitial cell of Cajal 752, intestine goblet cell 504, enteroendocrine cell 383, endothelial cell of artery 372, epithelial cell 182, endothelial cell of lymphatic vessel 104
+donors (cells; developmental stage; tissues):
+  2026: 7717 cells; Carnegie stage 23; colon, duodeno-jejunal junction, ileum
+  2029: 7548 cells; Carnegie stage 17; colon, duodeno-jejunal junction, ileum
+  2043: 4356 cells; 10th week post-fertilization stage; colon, duodeno-jejunal junction, ileum
+  2046: 5461 cells; Carnegie stage 18; colon, duodeno-jejunal junction, ileum
+  2049: 3917 cells; Carnegie stage 19; colon, duodeno-jejunal junction, ileum
+  2119: 4318 cells; Carnegie stage 22; colon, duodeno-jejunal junction, ileum
+  2121: 7682 cells; Carnegie stage 23; colon, duodeno-jejunal junction, ileum
+  2133: 10746 cells; Carnegie stage 23; colon, duodeno-jejunal junction, ileum
+  2134: 11104 cells; Carnegie stage 23; colon, duodeno-jejunal junction, ileum
+load_atlas: 62849 cells, 25641 genes after the >= 3 cells filter, 21 types, 9 donors; counts from raw.X
+fold 0: test donors ['2134'] (11104 cells, 11104 of kept types); train 51745 cells; types with >= 15 training cells: 21 (ok); dropped: none
+fold 1: test donors ['2049', '2133'] (14663 cells, 14663 of kept types); train 48186 cells; types with >= 15 training cells: 21 (ok); dropped: none
+fold 2: test donors ['2026', '2119'] (12035 cells, 12035 of kept types); train 50814 cells; types with >= 15 training cells: 21 (ok); dropped: none
+fold 3: test donors ['2043', '2121'] (12038 cells, 12038 of kept types); train 50811 cells; types with >= 15 training cells: 21 (ok); dropped: none
+fold 4: test donors ['2029', '2046'] (13009 cells, 13009 of kept types); train 49840 cells; types with >= 15 training cells: 21 (ok); dropped: none
+structural check: PASS (floor: integer counts, >= 15 types with >= 15 training cells in every fold)

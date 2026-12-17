@@ -1,0 +1,12 @@
+2026-12-11 16:03: cyto_panels levine32
+levine32: 265627 cells, 104184 gated in 14 populations, 32 type markers, donors {'H1': 72463, 'H2': 31721}
+  levine32|0 4 markers: frozen proven >= 99.0% of optimal; 182 s (SepSolve 6 s, c = 0.975)
+  levine32|0 6 markers: frozen proven >= 98.5% of optimal; 108 s (SepSolve 5 s, c = 1.000)
+  levine32|0 8 markers: frozen proven >= 99.5% of optimal; 50 s (SepSolve 5 s, c = 0.975)
+  levine32|0 12 markers: frozen proven >= 99.7% of optimal; 10 s (SepSolve 7 s, c = 1.000)
+levine32|0: train ['H1'] (72463 cells), test ['H2'] (31721); 14 populations kept; 6128 selection cells; 79664 items; 351 s
+  levine32|1 4 markers: frozen proven >= 97.9% of optimal; 159 s (SepSolve 4 s, c = 0.900)
+  levine32|1 6 markers: frozen proven >= 99.8% of optimal; 87 s (SepSolve 5 s, c = 0.975)
+  levine32|1 8 markers: frozen proven >= 100.0% of optimal; 52 s (SepSolve 6 s, c = 0.975)
+  levine32|1 12 markers: frozen proven >= 99.7% of optimal; 11 s (SepSolve 6 s, c = 0.950)
+levine32|1: train ['H2'] (31721 cells), test ['H1'] (72463); 14 populations kept; 5500 selection cells; 71500 items; 309 s

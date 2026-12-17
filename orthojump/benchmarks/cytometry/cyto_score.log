@@ -1,0 +1,12 @@
+2026-12-11 17:29: cyto_score levine32
+levine32: 265627 cells, 104184 gated in 14 populations, 32 type markers, donors {'H1': 72463, 'H2': 31721}
+  levine32|0 4 markers, LR: frozen 0.611, hopkins_cellcover 0.654, hybrid 0.611, markers 0.501, mrmr 0.738, phenotype_cover 0.575, random 0.322, scmer 0.550, sepsolve 0.601
+  levine32|0 6 markers, LR: frozen 0.767, hopkins_cellcover 0.801, hybrid 0.763, markers 0.635, mrmr 0.800, phenotype_cover 0.713, random 0.381, scmer 0.695, sepsolve 0.665
+  levine32|0 8 markers, LR: frozen 0.870, hopkins_cellcover 0.637, hybrid 0.879, markers 0.766, mrmr 0.870, phenotype_cover 0.770, random 0.516, scmer 0.823, sepsolve 0.620
+  levine32|0 12 markers, LR: frozen 0.985, hopkins_cellcover 0.976, hybrid 0.984, markers 0.980, mrmr 0.984, phenotype_cover 0.983, random 0.688, scmer 0.887, sepsolve 0.695
+levine32|0: 18676 training cells, 31721 test cells; 310 s
+  levine32|1 4 markers, LR: frozen 0.699, hopkins_cellcover 0.563, hybrid 0.550, markers 0.359, mrmr 0.699, phenotype_cover 0.511, random 0.290, scmer 0.550, sepsolve 0.454
+  levine32|1 6 markers, LR: frozen 0.841, hopkins_cellcover 0.662, hybrid 0.765, markers 0.542, mrmr 0.827, phenotype_cover 0.644, random 0.327, scmer 0.758, sepsolve 0.391
+  levine32|1 8 markers, LR: frozen 0.919, hopkins_cellcover 0.810, hybrid 0.870, markers 0.635, mrmr 0.834, phenotype_cover 0.682, random 0.459, scmer 0.783, sepsolve 0.410
+  levine32|1 12 markers, LR: frozen 0.980, hopkins_cellcover 0.975, hybrid 0.955, markers 0.913, mrmr 0.848, phenotype_cover 0.954, random 0.641, scmer 0.848, sepsolve 0.542
+levine32|1: 14612 training cells, 72463 test cells; 333 s

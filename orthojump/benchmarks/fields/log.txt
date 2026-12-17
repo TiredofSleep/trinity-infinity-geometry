@@ -1,0 +1,6 @@
+gas 0 58s
+gas 1 56s
+gas 2 57s
+har 0 300s
+har 1 322s
+har 2 329s

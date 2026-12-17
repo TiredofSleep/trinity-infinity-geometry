@@ -1,0 +1,227 @@
+{
+ "record": 16749283,
+ "doi": "10.5281/zenodo.16749283",
+ "licence": "cc-by-4.0",
+ "files": [
+  {
+   "key": "#1 Spectral.wsp",
+   "size": 3193162,
+   "checksum": "md5:7ae9789b899b2af4394fb5c75e762d54"
+  },
+  {
+   "key": "#2 Spectral.wsp",
+   "size": 2230879,
+   "checksum": "md5:d617362921596b72893656e1b3b61ab7"
+  },
+  {
+   "key": "#3 Spectral.wsp",
+   "size": 3243811,
+   "checksum": "md5:2c23466aa33bde92505cae1756791eed"
+  },
+  {
+   "key": "#4 Spectral.wsp",
+   "size": 3442202,
+   "checksum": "md5:052843912f54dd72baef49060fb8d059"
+  },
+  {
+   "key": "#5 Spectral.wsp",
+   "size": 3148160,
+   "checksum": "md5:23256e2cf8eadd98a33860a4018a7501"
+  },
+  {
+   "key": "A1 6936 ALS.fcs",
+   "size": 46125916,
+   "checksum": "md5:a7fd27c3f1180ebc079464c3f90f1e9d"
+  },
+  {
+   "key": "A1 6941 ALS.fcs",
+   "size": 7584800,
+   "checksum": "md5:0594f8b9d9e0f6ebf44a345a65d715e3"
+  },
+  {
+   "key": "A1 7114 ALS.fcs",
+   "size": 23416160,
+   "checksum": "md5:37c308b0d7ab6ee9386945c5d59727be"
+  },
+  {
+   "key": "A1 7182 ALS.fcs",
+   "size": 64707676,
+   "checksum": "md5:703b8b251b34f355df0a9834073babec"
+  },
+  {
+   "key": "A1 8592 ALS.fcs",
+   "size": 74575516,
+   "checksum": "md5:049a26460def3d4fda047781f92e770e"
+  },
+  {
+   "key": "A10 7101 HC.fcs",
+   "size": 91851676,
+   "checksum": "md5:858d0bad84e778f735458288c95097a1"
+  },
+  {
+   "key": "A2 6910 ALS.fcs",
+   "size": 11691680,
+   "checksum": "md5:0d3b730801502087f8953267602f8fc5"
+  },
+  {
+   "key": "A2 6936 ALS.fcs",
+   "size": 9751520,
+   "checksum": "md5:0baf47fada0cdb3eb690bb2048b043d5"
+  },
+  {
+   "key": "A2 7181 ALS.fcs",
+   "size": 25306396,
+   "checksum": "md5:1f17b24f4a84860f7dff61f10e0bb23a"
+  },
+  {
+   "key": "A2 7184 ALS.fcs",
+   "size": 26719516,
+   "checksum": "md5:fefcb3b9fb0b05c9693901ba7c8c4f55"
+  },
+  {
+   "key": "A2 8610 ALS.fcs",
+   "size": 72643996,
+   "checksum": "md5:357b25757d30ca49bcc04a279ec2e2bd"
+  },
+  {
+   "key": "A3 6944 ALS.fcs",
+   "size": 21971360,
+   "checksum": "md5:4fe6f31c8ebc01be6e5132cf4c6658bc"
+  },
+  {
+   "key": "A3 6989 ALS.fcs",
+   "size": 25256480,
+   "checksum": "md5:7aa3ce65d103cba796ef2983756e55db"
+  },
+  {
+   "key": "A3 7183 ALS.fcs",
+   "size": 27164956,
+   "checksum": "md5:015f5ef44d2bd629a23d79242d48aace"
+  },
+  {
+   "key": "A3 8509 ALS.fcs",
+   "size": 68381596,
+   "checksum": "md5:47b47bb62e9d58d725e0a33e5fa8001f"
+  },
+  {
+   "key": "A3 8830 ALS.fcs",
+   "size": 21852316,
+   "checksum": "md5:2b2d88bb02ff528f465d0f7351dbf7d8"
+  },
+  {
+   "key": "A4 3549 HC.fcs",
+   "size": 36160160,
+   "checksum": "md5:813cc9069994c5d2f3512179fb4129ce"
+  },
+  {
+   "key": "A4 7195 ALS.fcs",
+   "size": 26293280,
+   "checksum": "md5:0604da2ff35cb7dfd3334b633bd49b1d"
+  },
+  {
+   "key": "A4 7207 ALS.fcs",
+   "size": 50324956,
+   "checksum": "md5:1dc3cbc681cffe94d35aeb1a60d40c48"
+  },
+  {
+   "key": "A4 8710 ALS.fcs",
+   "size": 45641116,
+   "checksum": "md5:ac3fad1f6c976ef87507377a6b2e4781"
+  },
+  {
+   "key": "A5 2238 HC.fcs",
+   "size": 30837916,
+   "checksum": "md5:c273eb3304e43fbf46171126afaae0f7"
+  },
+  {
+   "key": "A5 3550 HC.fcs",
+   "size": 22311200,
+   "checksum": "md5:792c7248a2a5480885699e40b5d68a22"
+  },
+  {
+   "key": "A5 6807 HC.fcs",
+   "size": 46776800,
+   "checksum": "md5:750a7059b83516bb087ce85bee09c59d"
+  },
+  {
+   "key": "A5 6934 HC.fcs",
+   "size": 31241116,
+   "checksum": "md5:aed9c83740ac7929ba560b39617b22d0"
+  },
+  {
+   "key": "A5 8075 ALS.fcs",
+   "size": 60721756,
+   "checksum": "md5:89b4b1c804b398e5b1d215466bc38e41"
+  },
+  {
+   "key": "A6 3553 HC.fcs",
+   "size": 40303520,
+   "checksum": "md5:80a51c9a553fb6f817237ef43e80204e"
+  },
+  {
+   "key": "A6 4191 HC.fcs",
+   "size": 34662556,
+   "checksum": "md5:48b1a9b321c98a2a433815171b8d860e"
+  },
+  {
+   "key": "A6 4348 HC.fcs",
+   "size": 59946076,
+   "checksum": "md5:5066b0157d2a9cb846ab16b60fe50194"
+  },
+  {
+   "key": "A6 4595 HC.fcs",
+   "size": 34355356,
+   "checksum": "md5:cd5c09e42ec8a0ca17f416d01c790698"
+  },
+  {
+   "key": "A6 7102 HC.fcs",
+   "size": 37699040,
+   "checksum": "md5:0e770f3b46cb93e24c43010d1ce70c5f"
+  },
+  {
+   "key": "A7 2008 HC.fcs",
+   "size": 48653596,
+   "checksum": "md5:6315b26e0dd85474ae4c89cd944d7f4e"
+  },
+  {
+   "key": "A7 3545 HC.fcs",
+   "size": 34743200,
+   "checksum": "md5:82345d070554388b4110f3934cbb3874"
+  },
+  {
+   "key": "A7 3740 HC.fcs",
+   "size": 45803356,
+   "checksum": "md5:812fb39bd93a3e6110a1734f430fde6e"
+  },
+  {
+   "key": "A7 7529 HC.fcs",
+   "size": 59538076,
+   "checksum": "md5:587c507f31acf1d94ed440812a945e33"
+  },
+  {
+   "key": "A8 3417 HC.fcs",
+   "size": 32595676,
+   "checksum": "md5:3f1844bac283fe8202a3382451ca62f8"
+  },
+  {
+   "key": "A8 3551 HC.fcs",
+   "size": 21730396,
+   "checksum": "md5:ceb46ad1711d3ae8639bfffa909e0248"
+  },
+  {
+   "key": "A8 3592 HC.fcs",
+   "size": 80100316,
+   "checksum": "md5:a508b1f6daba3eb3e0558804bbb5fa91"
+  },
+  {
+   "key": "A8 4660 HC.fcs",
+   "size": 49772000,
+   "checksum": "md5:c7244594038fb23a90b3ebc7a44cfb44"
+  },
+  {
+   "key": "A9 4652 HC.fcs",
+   "size": 76829596,
+   "checksum": "md5:4d4858e26f7eb5cd595a910e4a6f9460"
+  }
+ ]
+}

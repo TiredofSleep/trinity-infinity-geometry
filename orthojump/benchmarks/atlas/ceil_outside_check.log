@@ -1,0 +1,30 @@
+fetal_gut|P|0: pool 1995 genes, subsample 9201 cells
+fetal_gut|P|0|8|spapros: ok; 1078 s
+fetal_gut|P|0|16|spapros: ok; 1034 s
+fetal_gut|P|0|32|spapros: ok; 1029 s
+fetal_gut|P|0|8|scgenefit: ok; 4 s; LP [1995, 119]
+fetal_gut|P|0|16|scgenefit: ok; 3 s; LP [1995, 119]
+fetal_gut|P|0|32|scgenefit: ok; 3 s; LP [1995, 119]
+fetal_gut|P|0|8|scgenefit_pw: ok; 7 s; LP [1995, 1000]
+fetal_gut|P|0|16|scgenefit_pw: ok; 7 s; LP [1995, 1000]
+fetal_gut|P|0|32|scgenefit_pw: ok; 7 s; LP [1995, 1000]
+kidney|P|0: pool 1998 genes, subsample 7332 cells
+kidney|P|0|8|spapros: ok; 1346 s
+kidney|P|0|16|spapros: ok; 1349 s
+kidney|P|0|32|spapros: ok; 1357 s
+kidney|P|0|8|scgenefit: ok; 4 s; LP [1998, 203]
+kidney|P|0|16|scgenefit: ok; 4 s; LP [1998, 203]
+kidney|P|0|32|scgenefit: ok; 4 s; LP [1998, 203]
+kidney|P|0|8|scgenefit_pw: ok; 7 s; LP [1998, 1000]
+kidney|P|0|16|scgenefit_pw: ok; 7 s; LP [1998, 1000]
+kidney|P|0|32|scgenefit_pw: ok; 7 s; LP [1998, 1000]
+mouse_lung|P|0: pool 1990 genes, subsample 8208 cells
+mouse_lung|P|0|8|spapros: ok; 1204 s
+mouse_lung|P|0|16|spapros: ok; 1192 s
+mouse_lung|P|0|32|spapros: ok; 1267 s
+mouse_lung|P|0|8|scgenefit: ok; 4 s; LP [1990, 191]
+mouse_lung|P|0|16|scgenefit: ok; 4 s; LP [1990, 191]
+mouse_lung|P|0|32|scgenefit: ok; 4 s; LP [1990, 191]
+mouse_lung|P|0|8|scgenefit_pw: ok; 9 s; LP [1990, 1000]
+mouse_lung|P|0|16|scgenefit_pw: ok; 8 s; LP [1990, 1000]
+mouse_lung|P|0|32|scgenefit_pw: ok; 8 s; LP [1990, 1000]

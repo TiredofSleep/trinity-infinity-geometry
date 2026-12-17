@@ -1,0 +1,32 @@
+2026-12-14 08:23: sf_tabular steel
+  read check steel: 1941 samples, 27 measurements, 7 classes {'0': 158, '1': 190, '2': 391, '3': 72, '4': 55, '5': 402, '6': 673}: PASSES (>= 20 measurements and >= 6 classes of 30)
+read check only: passes
+2026-12-14 08:23: sf_tabular steel
+  read check steel: 1941 samples, 27 measurements, 7 classes {'0': 158, '1': 190, '2': 391, '3': 72, '4': 55, '5': 402, '6': 673}: PASSES (>= 20 measurements and >= 6 classes of 30)
+budgets (3, 4, 6, 8); arms ('frozen', 'A', 'B', 'mrmr', 'sfs_lda', 'anova_f', 'mutual_info', 'random', 'switch')
+  split 0, 3: RF frozen 0.555, A 0.692, B 0.550, mrmr 0.719, sfs_lda 0.591, anova_f 0.490, mutual_info 0.728, random 0.464, switch 0.719
+  split 0, 4: RF frozen 0.623, A 0.701, B 0.599, mrmr 0.743, sfs_lda 0.658, anova_f 0.493, mutual_info 0.719, random 0.581, switch 0.759
+  split 0, 6: RF frozen 0.654, A 0.743, B 0.654, mrmr 0.761, sfs_lda 0.699, anova_f 0.545, mutual_info 0.736, random 0.623, switch 0.767
+  split 0, 8: RF frozen 0.693, A 0.743, B 0.685, mrmr 0.770, sfs_lda 0.739, anova_f 0.573, mutual_info 0.716, random 0.653, switch 0.698
+  split 0: A split [('1', 2, [65, 30]), ('2', 3, [50, 119, 26])]; B: size ratio 10.71, moved 0.230; selection 2 s, all 22 s
+  split 1, 3: RF frozen 0.506, A 0.649, B 0.512, mrmr 0.653, sfs_lda 0.590, anova_f 0.490, mutual_info 0.662, random 0.486, switch 0.653
+  split 1, 4: RF frozen 0.641, A 0.741, B 0.655, mrmr 0.736, sfs_lda 0.658, anova_f 0.531, mutual_info 0.669, random 0.545, switch 0.736
+  split 1, 6: RF frozen 0.707, A 0.762, B 0.700, mrmr 0.749, sfs_lda 0.713, anova_f 0.538, mutual_info 0.734, random 0.627, switch 0.716
+  split 1, 8: RF frozen 0.731, A 0.756, B 0.751, mrmr 0.752, sfs_lda 0.747, anova_f 0.573, mutual_info 0.714, random 0.685, switch 0.731
+  split 1: A split [('1', 2, [24, 71]), ('2', 4, [21, 92, 65, 17])]; B: size ratio 10.71, moved 0.230; selection 2 s, all 25 s
+  split 2, 3: RF frozen 0.543, A 0.550, B 0.548, mrmr 0.691, sfs_lda 0.602, anova_f 0.489, mutual_info 0.646, random 0.505, switch 0.637
+  split 2, 4: RF frozen 0.657, A 0.677, B 0.650, mrmr 0.755, sfs_lda 0.666, anova_f 0.529, mutual_info 0.730, random 0.533, switch 0.724
+  split 2, 6: RF frozen 0.635, A 0.748, B 0.636, mrmr 0.757, sfs_lda 0.707, anova_f 0.541, mutual_info 0.729, random 0.620, switch 0.713
+  split 2, 8: RF frozen 0.727, A 0.761, B 0.726, mrmr 0.750, sfs_lda 0.738, anova_f 0.532, mutual_info 0.728, random 0.674, switch 0.745
+  split 2: A split [('2', 3, [101, 70, 24])]; B: size ratio 10.71, moved 0.230; selection 2 s, all 24 s
+  split 3, 3: RF frozen 0.536, A 0.536, B 0.536, mrmr 0.710, sfs_lda 0.596, anova_f 0.454, mutual_info 0.735, random 0.502, switch 0.710
+  split 3, 4: RF frozen 0.606, A 0.606, B 0.606, mrmr 0.744, sfs_lda 0.691, anova_f 0.521, mutual_info 0.710, random 0.549, switch 0.756
+  split 3, 6: RF frozen 0.674, A 0.674, B 0.674, mrmr 0.760, sfs_lda 0.718, anova_f 0.579, mutual_info 0.730, random 0.640, switch 0.748
+  split 3, 8: RF frozen 0.694, A 0.694, B 0.710, mrmr 0.729, sfs_lda 0.767, anova_f 0.576, mutual_info 0.693, random 0.691, switch 0.701
+  split 3: A split [] (A = frozen); B: size ratio 10.71, moved 0.230; selection 2 s, all 23 s
+  split 4, 3: RF frozen 0.547, A 0.481, B 0.547, mrmr 0.749, sfs_lda 0.561, anova_f 0.471, mutual_info 0.699, random 0.522, switch 0.749
+  split 4, 4: RF frozen 0.654, A 0.613, B 0.654, mrmr 0.770, sfs_lda 0.642, anova_f 0.484, mutual_info 0.756, random 0.576, switch 0.746
+  split 4, 6: RF frozen 0.705, A 0.657, B 0.705, mrmr 0.755, sfs_lda 0.673, anova_f 0.522, mutual_info 0.747, random 0.613, switch 0.742
+  split 4, 8: RF frozen 0.679, A 0.682, B 0.679, mrmr 0.772, sfs_lda 0.730, anova_f 0.573, mutual_info 0.710, random 0.663, switch 0.685
+  split 4: A split [('2', 2, [137, 58])]; B: size ratio 10.71, moved 0.230 (B = frozen); selection 2 s, all 22 s
+2026-12-14 08:25: done, peak 0.2 GB

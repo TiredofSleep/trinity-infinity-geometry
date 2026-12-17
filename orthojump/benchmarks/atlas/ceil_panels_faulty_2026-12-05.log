@@ -1,0 +1,2 @@
+fetal_gut: 62849 cells, 25641 genes, 21 types, 9 donors; counts from raw.X; arms U, P, S
+fetal_gut|U|0: 21 types; pool 2000 of 2000 HVGs (ceiling None; removed 0); test 11104 cells from 1 donors; frozen at 8 by greedy, proven >= 98.1% (16: 99.1%); 3759 s, peak 9.2 GB

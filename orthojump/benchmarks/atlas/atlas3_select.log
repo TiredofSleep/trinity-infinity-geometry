@@ -1,0 +1,27 @@
+datasets listed: 2302; collections of the first two atlases: ['0b9d8a04-bb9d-44da-aa27-705bb65b54eb', '120e86b4-1195-48c5-845b-b98054105eec']
+
+== the registered rule | assay 10x 3' v3: 0 datasets pass (ranked: donors, types, fewest cells)
+
+== the registered rule | assay 10x 3' v2: 0 datasets pass (ranked: donors, types, fewest cells)
+
+== amendment 1: types 15-35 | assay 10x 3' v3: 0 datasets pass (ranked: donors, types, fewest cells)
+
+== amendment 1: types 15-35 | assay 10x 3' v2: 0 datasets pass (ranked: donors, types, fewest cells)
+
+== amendment 2: and donors >= 8 | assay 10x 3' v3: 0 datasets pass (ranked: donors, types, fewest cells)
+
+== amendment 2: and donors >= 8 | assay 10x 3' v2: 1 datasets pass (ranked: donors, types, fewest cells)
+   1. 9 donors, 21 types, 62849 cells, 898 MB | Homo sapiens | colon, duodeno-jejunal junction, ileum | Fetal Human Gut (6-11 PCW) | b46237d1-19c6-4af2-9335-9854634bad16
+
+== chosen
+  title: Fetal Human Gut (6-11 PCW)
+  dataset_id: b46237d1-19c6-4af2-9335-9854634bad16 | dataset_version_id: f3e9fca9-ae11-42fa-a081-8ab3ad796367
+  collection: 17481d16-ee44-49e5-bcf0-28c0780d8c4a | doi: 10.1016/j.devcel.2020.11.010
+  citation: Publication: https://doi.org/10.1016/j.devcel.2020.11.010 Dataset Version: https://datasets.cellxgene.cziscience.com/f3e9fca9-ae11-42fa-a081-8ab3ad796367.h5ad curated and distributed by CZ CELLxGENE Discover in Collection: https://cellxgene.cziscience.com/collections/17481d16-ee44-49e5-bcf0-28c0780d
+  organism: ['Homo sapiens'] | assay: ["10x 3' v2"] | suspension: ['cell']
+  cells: 62849 (primary 62849) | donors: 9
+  tissue: ['colon', 'duodeno-jejunal junction', 'ileum']
+  development stage: ['10th week post-fertilization stage', 'Carnegie stage 17', 'Carnegie stage 18', 'Carnegie stage 19', 'Carnegie stage 22', 'Carnegie stage 23']
+  sex: ['female', 'male'] | raw data location: None
+  cell types (21): colon epithelial cell, endothelial cell of artery, endothelial cell of lymphatic vessel, enteric neuron, enteric smooth muscle cell, enterocyte, enteroendocrine cell, epithelial cell, erythroblast, fibroblast, hematopoietic cell, interstitial cell of Cajal, intestine goblet cell, mesodermal cell, mesothelial cell, myofibroblast cell, neural crest cell, pericyte, progenitor cell, stem cell, vein endothelial cell
+  h5ad: https://datasets.cellxgene.cziscience.com/f3e9fca9-ae11-42fa-a081-8ab3ad796367.h5ad | 898 MB

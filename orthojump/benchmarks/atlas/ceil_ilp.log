@@ -1,0 +1,38 @@
+fetal_gut: 62849 cells; ILP at 8 genes, time limit 60 s
+fetal_gut|U|0: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 129 s; would be kept: False
+fetal_gut|P|0: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 127 s; would be kept: False
+fetal_gut|S|0: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 100 s; would be kept: False
+fetal_gut|U|1: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 138 s; would be kept: False
+fetal_gut|P|1: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 134 s; would be kept: False
+fetal_gut|S|1: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 107 s; would be kept: False
+fetal_gut|U|2: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 147 s; would be kept: False
+fetal_gut|P|2: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 146 s; would be kept: False
+fetal_gut|S|2: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 118 s; would be kept: False
+fetal_gut|U|3: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 146 s; would be kept: False
+fetal_gut|P|3: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 142 s; would be kept: False
+fetal_gut|S|3: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 121 s; would be kept: False
+fetal_gut|U|4: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 173 s; would be kept: False
+fetal_gut|P|4: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 167 s; would be kept: False
+fetal_gut|S|4: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 127 s; would be kept: False
+kidney: 40268 cells; ILP at 8 genes, time limit 60 s
+kidney|P|0: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: Time limit reached)), incumbent 928.0316 vs greedy 1085.2646, dual bound 1208.9233578284998, gap 27804.237230055496, 63 s; would be kept: False
+kidney|S|0: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: Time limit reached)), incumbent 668.7540 vs greedy 1004.2312, dual bound 1206.01465507912, gap 27737.337066819764, 62 s; would be kept: False
+kidney|P|1: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: Time limit reached)), incumbent 723.0362 vs greedy 1083.0514, dual bound 1209.9528916311128, gap 25408.01072425337, 63 s; would be kept: False
+kidney|S|1: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: Time limit reached)), incumbent 599.8998 vs greedy 1015.2072, dual bound 1206.7972522296686, gap 692.4475397653442, 62 s; would be kept: False
+kidney|P|2: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: Time limit reached)), incumbent 697.3364 vs greedy 1023.8752, dual bound 1126.2835934117295, gap 19145.821087999404, 63 s; would be kept: False
+kidney|S|2: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: Time limit reached)), incumbent 741.3992 vs greedy 951.7179, dual bound 1122.7493665114853, gap 19085.73923069525, 62 s; would be kept: False
+kidney|P|3: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: Time limit reached)), incumbent 671.5492 vs greedy 1005.7314, dual bound 1126.0843778928433, gap 18016.350046285494, 63 s; would be kept: False
+kidney|S|3: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: Time limit reached)), incumbent 557.0294 vs greedy 931.0044, dual bound 1122.1891947630181, gap 20198.405505734325, 62 s; would be kept: False
+kidney|P|4: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: Time limit reached)), incumbent 682.1585 vs greedy 1011.2478, dual bound 1125.0205369608539, gap 23624.431276177933, 63 s; would be kept: False
+kidney|S|4: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: Time limit reached)), incumbent 727.1904 vs greedy 919.1892, dual bound 1120.8955535241182, gap 23537.806624006484, 62 s; would be kept: False
+mouse_lung: 24540 cells; ILP at 8 genes, time limit 60 s
+mouse_lung|P|0: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 177 s; would be kept: False
+mouse_lung|S|0: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 130 s; would be kept: False
+mouse_lung|P|1: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 150 s; would be kept: False
+mouse_lung|S|1: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 110 s; would be kept: False
+mouse_lung|P|2: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 147 s; would be kept: False
+mouse_lung|S|2: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 107 s; would be kept: False
+mouse_lung|P|3: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 143 s; would be kept: False
+mouse_lung|S|3: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 109 s; would be kept: False
+mouse_lung|P|4: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 155 s; would be kept: False
+mouse_lung|S|4: kept greedy; greedy reproduced: True; ILP status 1 (Time limit reached. (HiGHS Status 13: model_status is Time l), no incumbent, dual bound None, gap None, 111 s; would be kept: False

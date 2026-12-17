@@ -1,0 +1,53 @@
+Diagnosis of A1's failed count check (13 December 2026). No labels were written or used; no panel or accuracy.
+
+== vertex_scan.py: biex settings, FlowKit's table range, vertices outside it
+experiment 3: biex neg 0, width -1, pos 4, top 1e+07; FlowKit's table covers [0.0, 9977544.5] -> [0, 4096]; 68 vertex coordinates on biex dimensions: 1 above the top, 20 below the bottom
+   above: cd45+, SSC-A subset 1
+   below: Other B 6, Memory 6, Ab Secreting 4, Live, SSC-A subset 2, Tregs 2
+experiment 4: biex neg 0, width -1, pos 2.1, top 100000; FlowKit's table covers [0.0, 99875.7] -> [0, 4096]; 68 vertex coordinates on biex dimensions: 13 above the top, 22 below the bottom
+   above: Memory 5, cd45+, SSC-A subset 4, Other B 2, MAIT 2
+   below: Other B 6, Memory 6, Ab Secreting 4, Live, SSC-A subset 2, MAIT 2, Tregs 2
+experiment 5: biex neg 0, width -1000, pos 4, top 100000; FlowKit's table covers [-15868.5, 108411.6] -> [0, 4096]; 68 vertex coordinates on biex dimensions: 17 above the top, 3 below the bottom
+   above: Memory 5, cd45+, SSC-A subset 4, Ab Secreting 4, Other B 2, MAIT 2
+   below: Live, SSC-A subset 2, Other B 1
+
+== cd45test.py: one sample each from experiments 5 and 4
+A8 3417 HC.fcs: CD45 transform WSPBiexTransform(width: -1000.0, neg: 0.0, pos: 4.0, top: 100000.0)
+  raw vertices: [[24766.0, -555609.0], [22288.0, 827967.0], [24766.0, 4248775.0], [4595556.0, 4281458.0], [8466935.0, 1165690.0], [24653129.0, -206992.0], [671454.0, -533821.0], [37834.0, -1721299.0]]
+  the same in FlowKit's display space: [[3336.3, -0.1], [3275.7, 0.2], [3336.3, 1.0], [4096.0, 1.0], [4096.0, 0.3], [4096.0, -0.0], [4096.0, -0.1], [3568.8, -0.4]]
+  parent 194355; FlowKit CD45+ 164081; FlowJo 187751; parent events above the transform's top (100000): 34959
+  clipped (FlowKit): CD45+ 164081 (FlowJo 187751; -23670); above the top: 11480 of 34959 inside; same membership as FlowKit's: 100.00%
+  continued past the top: CD45+ 187560 (FlowJo 187751; -191); above the top: 34959 of 34959 inside; same membership as FlowKit's: 87.92%
+A5 2238 HC.fcs: CD45 transform WSPBiexTransform(width: -1.0, neg: 0.0, pos: 2.1, top: 100000.0)
+  raw vertices: [[24766.0, -555609.0], [22288.0, 827967.0], [24766.0, 4248775.0], [4595556.0, 4281458.0], [8466935.0, 1165690.0], [24653129.0, -206992.0], [671454.0, -533821.0], [37834.0, -1721299.0]]
+  the same in FlowKit's display space: [[2915.3, -0.1], [2826.2, 0.2], [2915.3, 1.0], [4096.0, 1.0], [4096.0, 0.3], [4096.0, -0.0], [4096.0, -0.1], [3273.8, -0.4]]
+  parent 195643; FlowKit CD45+ 156882; FlowJo 191736; parent events above the transform's top (100000): 34142
+  clipped (FlowKit): CD45+ 156882 (FlowJo 191736; -34854); above the top: 0 of 34142 inside; same membership as FlowKit's: 100.00%
+  continued past the top: CD45+ 191270 (FlowJo 191736; -466); above the top: 34142 of 34142 inside; same membership as FlowKit's: 82.42%
+
+== survivors.py: the count check as registered (run 1), then with the biex continued (biexfix.py), bottom three ways
+run 1 (FlowKit as is): 837 misses in 23 of 24 samples; populations with a missed gate on the path: 30 -> 0 kept
+   not vouched for: (a doublet gate), Ab Secreting, CD4+,CCR6+ / CCR4+,CXCR3+, CD4+,CCR6+ / CCR4-, CXCR3-, CD4+,CCR6+ / Th1*, CD4+,CCR6+ / Th17, CD4+,CCR6- / CCR4+,CXCR3+, CD4+,CCR6- / CCR4-, CXCR3-, CD4+,CCR6- / Th1, CD4+,CCR6- / Th2, CD4, CD8 T, CD4-,CD8- T, CD8 TEMRA, CD8 Tcm, CD8 Tem, CD8 Tn, Classical Monocyte, Interm. Monocyte, MAIT, Monocyte Negative, NK CD56 hi, NK CD56 int, NKT CD3 high, NKT CD3 intermediate, Non-classical Monocyte, Other B, TEMRA, Tcm, Tn, Tregs, gd T
+top continued, bottom clipped: 37 misses in 22 of 24 samples; populations with a missed gate on the path: 8 -> 22 kept
+   not vouched for: Ab Secreting, CD4+,CCR6+ / CCR4+,CXCR3+, CD4+,CCR6+ / CCR4-, CXCR3-, CD4+,CCR6+ / Th1*, CD4+,CCR6+ / Th17, MAIT, Other B, Tregs
+   Tregs (14): e3 6944: 776 vs 744 (+4.3%); e3 7195: 2891 vs 2825 (+2.3%); e3 6807: 5800 vs 5608 (+3.4%); e3 3553: 4605 vs 4476 (+2.9%); e3 3545: 4609 vs 4498 (+2.5%); e3 4660: 3933 vs 3813 (+3.1%); e5 6936: 3308 vs 3395 (-2.6%); e5 7181: 4725 vs 4778 (-1.1%); e5 8830: 3230 vs 3267 (-1.1%); e5 8710: 7750 vs 7842 (-1.2%); e5 6934: 3489 vs 3541 (-1.5%); e5 4595: 5189 vs 5309 (-2.3%); e5 3740: 3617 vs 3676 (-1.6%); e5 3417: 4591 vs 4661 (-1.5%)
+   MAIT (14): e3 3553: 4122 vs 4180 (-1.4%); e3 3545: 1474 vs 1526 (-3.4%); e4 7182: 9390 vs 7173 (+30.9%); e4 7184: 2693 vs 2493 (+8.0%); e4 7183: 1678 vs 1490 (+12.6%); e4 7207: 14298 vs 13657 (+4.7%); e4 2238: 5701 vs 5144 (+10.8%); e4 4191: 2215 vs 1915 (+15.7%); e4 3551: 1469 vs 1359 (+8.1%); e5 7181: 1345 vs 1368 (-1.7%); e5 8830: 2467 vs 2504 (-1.5%); e5 6934: 1884 vs 1939 (-2.8%); e5 4595: 1789 vs 1833 (-2.4%); e5 3740: 7413 vs 7621 (-2.7%)
+   Ab Secreting (6): e3 6941: 97 vs 597 (-83.8%); e3 3553: 3257 vs 3303 (-1.4%); e4 7183: 2071 vs 2101 (-1.4%); e4 2238: 4606 vs 5358 (-14.0%); e4 4191: 2574 vs 2623 (-1.9%); e4 3551: 1923 vs 1954 (-1.6%)
+   Other B (1): e3 6941: 30107 vs 29593 (+1.7%)
+   CD4+,CCR6+ (1): e5 3740: 14114 vs 14265 (-1.1%)
+   CCR4-, CXCR3- (1): e5 3740: 8556 vs 8649 (-1.1%)
+top continued, bottom mirrored: 41 misses in 19 of 24 samples; populations with a missed gate on the path: 8 -> 22 kept
+   not vouched for: Ab Secreting, CD4+,CCR6+ / CCR4+,CXCR3+, CD4+,CCR6+ / CCR4-, CXCR3-, CD4+,CCR6+ / Th1*, CD4+,CCR6+ / Th17, MAIT, Other B, Tregs
+   Tregs (16): e4 7182: 7375 vs 7467 (-1.2%); e4 7184: 2838 vs 2889 (-1.8%); e4 7183: 2685 vs 2772 (-3.1%); e4 7207: 4203 vs 4260 (-1.3%); e4 2238: 3778 vs 3849 (-1.8%); e4 4191: 3698 vs 3782 (-2.2%); e4 2008: 5183 vs 5300 (-2.2%); e4 3551: 3600 vs 3647 (-1.3%); e5 6936: 3308 vs 3395 (-2.6%); e5 7181: 4725 vs 4778 (-1.1%); e5 8830: 3230 vs 3267 (-1.1%); e5 8710: 7750 vs 7842 (-1.2%); e5 6934: 3489 vs 3541 (-1.5%); e5 4595: 5189 vs 5309 (-2.3%); e5 3740: 3617 vs 3676 (-1.6%); e5 3417: 4591 vs 4661 (-1.5%)
+   MAIT (14): e3 3553: 4120 vs 4180 (-1.4%); e3 3545: 1470 vs 1526 (-3.7%); e4 7182: 7391 vs 7173 (+3.0%); e4 7184: 2638 vs 2493 (+5.8%); e4 7183: 1579 vs 1490 (+6.0%); e4 7207: 14102 vs 13657 (+3.3%); e4 2238: 5273 vs 5144 (+2.5%); e4 4191: 2040 vs 1915 (+6.5%); e4 3551: 1396 vs 1359 (+2.7%); e5 7181: 1345 vs 1368 (-1.7%); e5 8830: 2467 vs 2504 (-1.5%); e5 6934: 1884 vs 1939 (-2.8%); e5 4595: 1789 vs 1833 (-2.4%); e5 3740: 7413 vs 7621 (-2.7%)
+   Ab Secreting (8): e3 6941: 232 vs 597 (-61.1%); e3 3553: 3262 vs 3303 (-1.2%); e3 3545: 1557 vs 1578 (-1.3%); e4 7183: 2065 vs 2101 (-1.7%); e4 2238: 4579 vs 5358 (-14.5%); e4 4191: 2566 vs 2623 (-2.2%); e4 2008: 5617 vs 5676 (-1.0%); e4 3551: 1922 vs 1954 (-1.6%)
+   Other B (1): e3 6941: 29921 vs 29593 (+1.1%)
+   CD4+,CCR6+ (1): e5 3740: 14114 vs 14265 (-1.1%)
+   CCR4-, CXCR3- (1): e5 3740: 8556 vs 8649 (-1.1%)
+top continued, bottom straight: 41 misses in 19 of 24 samples; populations with a missed gate on the path: 7 -> 23 kept
+   not vouched for: Ab Secreting, CD4+,CCR6+ / CCR4+,CXCR3+, CD4+,CCR6+ / CCR4-, CXCR3-, CD4+,CCR6+ / Th1*, CD4+,CCR6+ / Th17, MAIT, Tregs
+   Tregs (16): e4 7182: 7353 vs 7467 (-1.5%); e4 7184: 2831 vs 2889 (-2.0%); e4 7183: 2683 vs 2772 (-3.2%); e4 7207: 4185 vs 4260 (-1.8%); e4 2238: 3766 vs 3849 (-2.2%); e4 4191: 3683 vs 3782 (-2.6%); e4 2008: 5173 vs 5300 (-2.4%); e4 3551: 3583 vs 3647 (-1.8%); e5 6936: 3308 vs 3395 (-2.6%); e5 7181: 4725 vs 4778 (-1.1%); e5 8830: 3230 vs 3267 (-1.1%); e5 8710: 7750 vs 7842 (-1.2%); e5 6934: 3489 vs 3541 (-1.5%); e5 4595: 5189 vs 5309 (-2.3%); e5 3740: 3617 vs 3676 (-1.6%); e5 3417: 4591 vs 4661 (-1.5%)
+   MAIT (14): e3 3553: 4120 vs 4180 (-1.4%); e3 3545: 1470 vs 1526 (-3.7%); e4 7182: 7391 vs 7173 (+3.0%); e4 7184: 2638 vs 2493 (+5.8%); e4 7183: 1579 vs 1490 (+6.0%); e4 7207: 14103 vs 13657 (+3.3%); e4 2238: 5273 vs 5144 (+2.5%); e4 4191: 2040 vs 1915 (+6.5%); e4 3551: 1396 vs 1359 (+2.7%); e5 7181: 1345 vs 1368 (-1.7%); e5 8830: 2467 vs 2504 (-1.5%); e5 6934: 1884 vs 1939 (-2.8%); e5 4595: 1789 vs 1833 (-2.4%); e5 3740: 7413 vs 7621 (-2.7%)
+   Ab Secreting (9): e3 6941: 267 vs 597 (-55.3%); e3 3553: 3261 vs 3303 (-1.3%); e3 3545: 1557 vs 1578 (-1.3%); e4 7184: 10457 vs 10563 (-1.0%); e4 7183: 2064 vs 2101 (-1.8%); e4 2238: 4579 vs 5358 (-14.5%); e4 4191: 2568 vs 2623 (-2.1%); e4 2008: 5611 vs 5676 (-1.1%); e4 3551: 1919 vs 1954 (-1.8%)
+   CD4+,CCR6+ (1): e5 3740: 14114 vs 14265 (-1.1%)
+   CCR4-, CXCR3- (1): e5 3740: 8556 vs 8649 (-1.1%)

@@ -1,0 +1,17 @@
+2026-12-13 13:05: c3_panels (orthojump 0.3.4)
+als_spectral: 4014915 labelled cells in 22 populations, 21 antibodies, 24 files, 23 donors
+  als_spectral|0 4 markers: certificates (proven share of the best, rounded down) frozen 100.0%, hybrid 94.6%, markers 85.8%, mrmr 96.7%, sepsolve 89.6%, random 58.8%; LP 0 s; SepSolve 56 s (c = 0.600); 57 s
+  als_spectral|0 6 markers: certificates (proven share of the best, rounded down) frozen 100.0%, hybrid 99.1%, markers 95.3%, mrmr 100.0%, sepsolve 100.0%, random 56.5%; LP 0 s; SepSolve 71 s (c = 0.850); 72 s
+  als_spectral|0 8 markers: certificates (proven share of the best, rounded down) frozen 100.0%, hybrid 100.0%, markers 93.1%, mrmr 96.4%, sepsolve 87.1%, random 70.9%; LP 0 s; SepSolve 87 s (c = 0.625); 88 s
+2026-12-13 13:10: c3_panels (orthojump 0.3.4)
+als_spectral: 4014915 labelled cells in 22 populations, 21 antibodies, 24 files, 23 donors
+  als_spectral|0 4 markers: certificates (proven share of the best, rounded down) frozen 100.0%, hybrid 94.6%, markers 85.8%, mrmr 96.7%, sepsolve 89.6%, random 58.8%; LP 0 s; SepSolve 55 s (c = 0.600); 56 s
+  als_spectral|0 6 markers: certificates (proven share of the best, rounded down) frozen 100.0%, hybrid 99.1%, markers 95.3%, mrmr 100.0%, sepsolve 100.0%, random 56.5%; LP 0 s; SepSolve 71 s (c = 0.850); 72 s
+  als_spectral|0 8 markers: certificates (proven share of the best, rounded down) frozen 100.0%, hybrid 100.0%, markers 93.1%, mrmr 96.4%, sepsolve 87.1%, random 70.9%; LP 0 s; SepSolve 83 s (c = 0.625); 84 s
+  als_spectral|0 12 markers: certificates (proven share of the best, rounded down) frozen 100.0%, hybrid 99.8%, markers 91.3%, mrmr 96.8%, sepsolve 98.8%, random 81.1%; LP 0 s; SepSolve 113 s (c = 0.950); 114 s
+als_spectral|0: train donors ['2008', '3417', '3545', '3551', '4595', '4660', '6936', '6944', '7182', '7184', '8710'] (2081698 cells), test donors ['2238', '3553', '3740', '4191', '6807', '6934', '6941', '7181', '7183', '7195', '7207', '8830'] (1933217); 22 populations kept; 11000 selection cells; 231000 items -> 805 patterns; 330 s
+  als_spectral|1 4 markers: certificates (proven share of the best, rounded down) frozen 100.0%, hybrid 100.0%, markers 63.0%, mrmr 97.4%, sepsolve 98.6%, random 56.9%; LP 0 s; SepSolve 52 s (c = 0.750); 53 s
+  als_spectral|1 6 markers: certificates (proven share of the best, rounded down) frozen 100.0%, hybrid 100.0%, markers 70.2%, mrmr 100.0%, sepsolve 100.0%, random 52.4%; LP 0 s; SepSolve 66 s (c = 0.825); 67 s
+  als_spectral|1 8 markers: certificates (proven share of the best, rounded down) frozen 100.0%, hybrid 100.0%, markers 83.6%, mrmr 98.7%, sepsolve 99.5%, random 69.0%; LP 0 s; SepSolve 87 s (c = 0.850); 88 s
+  als_spectral|1 12 markers: certificates (proven share of the best, rounded down) frozen 100.0%, hybrid 100.0%, markers 92.3%, mrmr 98.0%, sepsolve 99.0%, random 78.7%; LP 0 s; SepSolve 115 s (c = 0.950); 115 s
+als_spectral|1: train donors ['2238', '3553', '3740', '4191', '6807', '6934', '6941', '7181', '7183', '7195', '7207', '8830'] (1933217 cells), test donors ['2008', '3417', '3545', '3551', '4595', '4660', '6936', '6944', '7182', '7184', '8710'] (2081698); 22 populations kept; 11000 selection cells; 231000 items -> 627 patterns; 327 s

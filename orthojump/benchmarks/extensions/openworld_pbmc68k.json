@@ -1,0 +1,1 @@
+{"data": "pbmc68k", "introduced": ["CD4+/CD25 T Reg", "CD8+ Cytotoxic T"], "intro": {"Dendritic": 0, "CD14+ Monocyte": 0, "CD19+ B": 0, "CD4+/CD25 T Reg": 1, "CD8+ Cytotoxic T": 3}, "v3": {"CD4+/CD25 T Reg": 0}, "leiden": {"CD4+/CD25 T Reg": 0}, "v3_within3": 0.5, "v3_ever": 0.5, "leiden_within3": 0.5}

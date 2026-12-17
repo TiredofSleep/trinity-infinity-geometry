@@ -1,0 +1,22 @@
+Corrected hardware errors in the System log: 2
+  2026-12-05 20:47:54  event 19; APIC 32; bank 0; status 0x8400010000060010; error type 8
+  2026-12-05 21:26:23  event 19; APIC 32; bank 0; status 0x840000c000060010; error type 8
+
+Runs whose window (fold data to panel, +/- 60 s) contains one:
+  0 run(s)
+
+Recompute checks:
+  ceil_panels_faulty_2026-12-05.json vs ceil_panels.json: 1 keys in both; identical 1, different 0
+  ceil_outside_faulty_2026-12-05.json vs ceil_outside.json: 19 keys in both; identical 16, different 0, not comparable (a failed run) 3
+  ceil_panels.json vs ceil_panels_check.json: 3 keys in both; identical 3, different 0
+  ceil_outside.json vs ceil_outside_check.json: 27 keys in both; identical 27, different 0
+  ceil_orders.json vs ceil_orders_check.json: ok / missing (no comparison)
+
+Outside runs with more than one attempt:
+  0 run(s)
+
+Panels with fewer genes than their size (the select(n) fault fixed in orthojump 0.2.x):
+  0 panel(s); frozen chosen by {'greedy': 114}
+
+scGeneFit order 0 of the label-order check (ceil_orders.json) against the registered panel (ceil_outside.json):
+  identical 135, different 0, not comparable (missing or failed) 0

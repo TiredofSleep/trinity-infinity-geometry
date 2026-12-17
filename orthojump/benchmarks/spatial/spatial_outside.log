@@ -1,0 +1,32 @@
+zhuang|0: 1122 genes, subsample 16148 cells
+zhuang|0|8|spapros: ok; 1643 s
+zhuang|0|16|spapros: ok; 1655 s
+zhuang|0|32|spapros: ok; 1728 s
+zhuang|0|8|scgenefit: ok; 4 s; LP [1122, 308]
+zhuang|0|16|scgenefit: ok; 4 s; LP [1122, 308]
+zhuang|0|32|scgenefit: ok; 3 s; LP [1122, 308]
+zhuang|0|8|scgenefit_pw: ok; 8 s; LP [1122, 1000]
+zhuang|0|16|scgenefit_pw: ok; 8 s; LP [1122, 1000]
+zhuang|0|32|scgenefit_pw: ok; 8 s; LP [1122, 1000]
+zhuang|1: 1122 genes, subsample 16579 cells
+zhuang|1|8|spapros: ok; 1572 s
+zhuang|1|16|spapros: ok; 1576 s
+zhuang|1|32|spapros: ok; 1575 s
+zhuang|1|8|scgenefit: ok; 3 s; LP [1122, 319]
+zhuang|1|16|scgenefit: ok; 4 s; LP [1122, 319]
+zhuang|1|32|scgenefit: ok; 3 s; LP [1122, 319]
+zhuang|1|8|scgenefit_pw: ok; 8 s; LP [1122, 1000]
+zhuang|1|16|scgenefit_pw: ok; 8 s; LP [1122, 1000]
+zhuang|1|32|scgenefit_pw: ok; 8 s; LP [1122, 1000]
+zhuang|2: 1122 genes, subsample 16590 cells
+# note added by hand, 2026-12-09 07:25: Windows Update restarted the PC at 01:33 on 2026-12-09 (System event 1074, TrustedInstaller; no hardware error logged). Fold 2's first run (SpaPROS, 8 genes) was killed after about 9 minutes, before any status was saved; folds 0 and 1 (18 runs, all ok) had been saved. Restarted at 2026-12-09 07:25; fold 2 runs from its start.
+zhuang|2: 1122 genes, subsample 16590 cells
+zhuang|2|8|spapros: ok; 1569 s
+zhuang|2|16|spapros: ok; 1575 s
+zhuang|2|32|spapros: ok; 1591 s
+zhuang|2|8|scgenefit: ok; 3 s; LP [1122, 313]
+zhuang|2|16|scgenefit: ok; 3 s; LP [1122, 313]
+zhuang|2|32|scgenefit: ok; 3 s; LP [1122, 313]
+zhuang|2|8|scgenefit_pw: ok; 7 s; LP [1122, 1000]
+zhuang|2|16|scgenefit_pw: ok; 7 s; LP [1122, 1000]
+zhuang|2|32|scgenefit_pw: ok; 7 s; LP [1122, 1000]

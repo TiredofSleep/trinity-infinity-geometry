@@ -1,0 +1,253 @@
+datasets loaded: plaque, cah; verdicts on plaque only, cah is a comparison
+
+== balanced accuracy on held-out donors, LR (mean over folds; folds in brackets)
+dataset  size             frozen             hybrid            markers           top_mean            spapros          scgenefit               mrmr           sepsolve    phenotype_cover  hopkins_cellcover       scgenefit_pw             random
+plaque      8          0.417 [3]          0.421 [3]          0.317 [3]          0.299 [3]          0.406 [3]          0.413 [3]          0.407 [3]          0.440 [3]          0.311 [3]          0.299 [3]          0.346 [3]          0.198 [3]
+plaque     16          0.548 [3]          0.592 [3]          0.554 [3]          0.412 [3]          0.582 [3]          0.470 [3]          0.501 [3]          0.610 [3]          0.459 [3]          0.476 [3]          0.465 [3]          0.188 [3]
+plaque     32          0.650 [3]          0.651 [3]          0.640 [3]          0.518 [3]          0.676 [3]          0.596 [3]          0.575 [3]          0.672 [3]          0.595 [3]          0.577 [3]          0.557 [3]          0.263 [3]
+cah         8          0.531 [3]          0.569 [3]          0.431 [3]          0.431 [3]          0.539 [3]          0.479 [3]          0.522 [3]          0.557 [3]          0.474 [3]          0.369 [3]          0.482 [3]          0.298 [3]
+cah        16          0.757 [3]          0.748 [3]          0.713 [3]          0.484 [3]          0.766 [3]          0.730 [3]          0.685 [3]          0.742 [3]          0.704 [3]          0.590 [3]          0.694 [3]          0.387 [3]
+cah        32          0.841 [3]          0.826 [3]          0.815 [3]          0.561 [3]          0.845 [3]          0.823 [3]          0.811 [3]          0.843 [3]          0.813 [3]          0.743 [3]          0.802 [3]          0.581 [3]
+
+== balanced accuracy on held-out donors, RF (mean over folds; folds in brackets)
+dataset  size             frozen             hybrid            markers           top_mean            spapros          scgenefit               mrmr           sepsolve    phenotype_cover  hopkins_cellcover       scgenefit_pw             random
+plaque      8          0.407 [3]          0.399 [3]          0.315 [3]          0.307 [3]          0.403 [3]          0.409 [3]          0.403 [3]          0.418 [3]          0.306 [3]          0.285 [3]          0.351 [3]          0.192 [3]
+plaque     16          0.542 [3]          0.585 [3]          0.533 [3]          0.429 [3]          0.572 [3]          0.480 [3]          0.509 [3]          0.599 [3]          0.466 [3]          0.449 [3]          0.476 [3]          0.174 [3]
+plaque     32          0.644 [3]          0.648 [3]          0.612 [3]          0.525 [3]          0.668 [3]          0.604 [3]          0.587 [3]          0.666 [3]          0.602 [3]          0.542 [3]          0.559 [3]          0.247 [3]
+cah         8          0.527 [3]          0.575 [3]          0.416 [3]          0.474 [3]          0.558 [3]          0.513 [3]          0.565 [3]          0.599 [3]          0.492 [3]          0.345 [3]          0.520 [3]          0.297 [3]
+cah        16          0.774 [3]          0.756 [3]          0.694 [3]          0.538 [3]          0.792 [3]          0.762 [3]          0.724 [3]          0.771 [3]          0.723 [3]          0.576 [3]          0.730 [3]          0.389 [3]
+cah        32          0.856 [3]          0.837 [3]          0.816 [3]          0.597 [3]          0.860 [3]          0.843 [3]          0.824 [3]          0.856 [3]          0.819 [3]          0.729 [3]          0.824 [3]          0.586 [3]
+
+== balanced accuracy on held-out donors, KNN (mean over folds; folds in brackets)
+dataset  size             frozen             hybrid            markers           top_mean            spapros          scgenefit               mrmr           sepsolve    phenotype_cover  hopkins_cellcover       scgenefit_pw             random
+plaque      8          0.389 [3]          0.380 [3]          0.307 [3]          0.293 [3]          0.389 [3]          0.399 [3]          0.388 [3]          0.416 [3]          0.306 [3]          0.291 [3]          0.338 [3]          0.191 [3]
+plaque     16          0.520 [3]          0.556 [3]          0.516 [3]          0.368 [3]          0.552 [3]          0.445 [3]          0.473 [3]          0.584 [3]          0.427 [3]          0.439 [3]          0.420 [3]          0.183 [3]
+plaque     32          0.593 [3]          0.604 [3]          0.598 [3]          0.453 [3]          0.622 [3]          0.543 [3]          0.520 [3]          0.628 [3]          0.535 [3]          0.532 [3]          0.485 [3]          0.240 [3]
+cah         8          0.530 [3]          0.583 [3]          0.444 [3]          0.438 [3]          0.552 [3]          0.513 [3]          0.554 [3]          0.592 [3]          0.483 [3]          0.352 [3]          0.503 [3]          0.310 [3]
+cah        16          0.721 [3]          0.731 [3]          0.705 [3]          0.436 [3]          0.746 [3]          0.713 [3]          0.643 [3]          0.720 [3]          0.687 [3]          0.597 [3]          0.651 [3]          0.384 [3]
+cah        32          0.820 [3]          0.806 [3]          0.803 [3]          0.478 [3]          0.829 [3]          0.800 [3]          0.770 [3]          0.830 [3]          0.794 [3]          0.733 [3]          0.769 [3]          0.534 [3]
+
+== paired differences, LR: frozen minus each method (mean ± s.e., folds, per-fold min..max)
+  plaque     8  frozen - hybrid            -0.004 ± 0.005 (3)  [-0.010..+0.006]
+  plaque     8  frozen - markers           +0.100 ± 0.011 (3)  [+0.086..+0.123]
+  plaque     8  frozen - top_mean          +0.118 ± 0.005 (3)  [+0.111..+0.128]
+  plaque     8  frozen - spapros           +0.011 ± 0.016 (3)  [-0.018..+0.037]
+  plaque     8  frozen - scgenefit         +0.005 ± 0.015 (3)  [-0.017..+0.034]
+  plaque     8  frozen - mrmr              +0.010 ± 0.014 (3)  [-0.019..+0.025]
+  plaque     8  frozen - sepsolve          -0.023 ± 0.028 (3)  [-0.060..+0.033]
+  plaque     8  frozen - phenotype_cover   +0.106 ± 0.003 (3)  [+0.099..+0.111]
+  plaque     8  frozen - hopkins_cellcover +0.119 ± 0.011 (3)  [+0.106..+0.140]
+  plaque     8  frozen - scgenefit_pw      +0.071 ± 0.015 (3)  [+0.042..+0.092]
+  plaque     8  frozen - random            +0.219 ± 0.012 (3)  [+0.197..+0.236]
+  plaque    16  frozen - hybrid            -0.044 ± 0.008 (3)  [-0.059..-0.032]
+  plaque    16  frozen - markers           -0.007 ± 0.013 (3)  [-0.031..+0.014]
+  plaque    16  frozen - top_mean          +0.136 ± 0.012 (3)  [+0.114..+0.153]
+  plaque    16  frozen - spapros           -0.034 ± 0.010 (3)  [-0.049..-0.016]
+  plaque    16  frozen - scgenefit         +0.077 ± 0.011 (3)  [+0.061..+0.097]
+  plaque    16  frozen - mrmr              +0.047 ± 0.011 (3)  [+0.027..+0.065]
+  plaque    16  frozen - sepsolve          -0.063 ± 0.001 (3)  [-0.065..-0.060]
+  plaque    16  frozen - phenotype_cover   +0.089 ± 0.028 (3)  [+0.054..+0.145]
+  plaque    16  frozen - hopkins_cellcover +0.072 ± 0.023 (3)  [+0.038..+0.116]
+  plaque    16  frozen - scgenefit_pw      +0.083 ± 0.017 (3)  [+0.053..+0.112]
+  plaque    16  frozen - random            +0.360 ± 0.008 (3)  [+0.350..+0.376]
+  plaque    32  frozen - hybrid            -0.001 ± 0.011 (3)  [-0.017..+0.019]
+  plaque    32  frozen - markers           +0.010 ± 0.017 (3)  [-0.012..+0.044]
+  plaque    32  frozen - top_mean          +0.133 ± 0.022 (3)  [+0.103..+0.175]
+  plaque    32  frozen - spapros           -0.026 ± 0.007 (3)  [-0.038..-0.013]
+  plaque    32  frozen - scgenefit         +0.055 ± 0.014 (3)  [+0.039..+0.084]
+  plaque    32  frozen - mrmr              +0.075 ± 0.008 (3)  [+0.067..+0.091]
+  plaque    32  frozen - sepsolve          -0.022 ± 0.009 (3)  [-0.031..-0.004]
+  plaque    32  frozen - phenotype_cover   +0.055 ± 0.011 (3)  [+0.044..+0.077]
+  plaque    32  frozen - hopkins_cellcover +0.073 ± 0.011 (3)  [+0.062..+0.095]
+  plaque    32  frozen - scgenefit_pw      +0.094 ± 0.026 (3)  [+0.047..+0.136]
+  plaque    32  frozen - random            +0.387 ± 0.011 (3)  [+0.366..+0.402]
+  cah        8  frozen - hybrid            -0.038 ± 0.012 (3)  [-0.052..-0.014]
+  cah        8  frozen - markers           +0.100 ± 0.010 (3)  [+0.089..+0.120]
+  cah        8  frozen - top_mean          +0.101 ± 0.016 (3)  [+0.075..+0.130]
+  cah        8  frozen - spapros           -0.008 ± 0.033 (3)  [-0.041..+0.058]
+  cah        8  frozen - scgenefit         +0.052 ± 0.039 (3)  [-0.025..+0.099]
+  cah        8  frozen - mrmr              +0.009 ± 0.014 (3)  [-0.017..+0.033]
+  cah        8  frozen - sepsolve          -0.026 ± 0.014 (3)  [-0.046..+0.000]
+  cah        8  frozen - phenotype_cover   +0.057 ± 0.013 (3)  [+0.032..+0.074]
+  cah        8  frozen - hopkins_cellcover +0.162 ± 0.019 (3)  [+0.134..+0.198]
+  cah        8  frozen - scgenefit_pw      +0.049 ± 0.029 (3)  [-0.002..+0.096]
+  cah        8  frozen - random            +0.233 ± 0.011 (3)  [+0.219..+0.255]
+  cah       16  frozen - hybrid            +0.009 ± 0.004 (3)  [+0.002..+0.016]
+  cah       16  frozen - markers           +0.044 ± 0.006 (3)  [+0.032..+0.050]
+  cah       16  frozen - top_mean          +0.272 ± 0.021 (3)  [+0.232..+0.305]
+  cah       16  frozen - spapros           -0.009 ± 0.011 (3)  [-0.022..+0.012]
+  cah       16  frozen - scgenefit         +0.027 ± 0.009 (3)  [+0.015..+0.043]
+  cah       16  frozen - mrmr              +0.071 ± 0.010 (3)  [+0.060..+0.091]
+  cah       16  frozen - sepsolve          +0.015 ± 0.002 (3)  [+0.012..+0.018]
+  cah       16  frozen - phenotype_cover   +0.053 ± 0.013 (3)  [+0.027..+0.066]
+  cah       16  frozen - hopkins_cellcover +0.167 ± 0.016 (3)  [+0.136..+0.192]
+  cah       16  frozen - scgenefit_pw      +0.062 ± 0.012 (3)  [+0.046..+0.085]
+  cah       16  frozen - random            +0.370 ± 0.015 (3)  [+0.340..+0.389]
+  cah       32  frozen - hybrid            +0.015 ± 0.002 (3)  [+0.013..+0.019]
+  cah       32  frozen - markers           +0.026 ± 0.003 (3)  [+0.023..+0.033]
+  cah       32  frozen - top_mean          +0.280 ± 0.005 (3)  [+0.273..+0.290]
+  cah       32  frozen - spapros           -0.004 ± 0.005 (3)  [-0.011..+0.007]
+  cah       32  frozen - scgenefit         +0.019 ± 0.004 (3)  [+0.012..+0.026]
+  cah       32  frozen - mrmr              +0.031 ± 0.007 (3)  [+0.021..+0.044]
+  cah       32  frozen - sepsolve          -0.002 ± 0.003 (3)  [-0.005..+0.004]
+  cah       32  frozen - phenotype_cover   +0.028 ± 0.012 (3)  [+0.006..+0.045]
+  cah       32  frozen - hopkins_cellcover +0.098 ± 0.005 (3)  [+0.089..+0.106]
+  cah       32  frozen - scgenefit_pw      +0.039 ± 0.004 (3)  [+0.032..+0.045]
+  cah       32  frozen - random            +0.260 ± 0.006 (3)  [+0.248..+0.267]
+
+== plaque: verdicts (as registered); LR, frozen minus the other method, fold mean, at 8 and 16 genes
+HS1 frozen >= markers: MIXED (8: +0.100, 16: -0.007)
+HS2 frozen >= top_mean: HELD (8: +0.118, 16: +0.136)
+HS3 frozen >= spapros: MIXED (8: +0.011, 16: -0.034)
+HS4 frozen >= scgenefit: HELD (8: +0.005, 16: +0.077)
+HS5 frozen >= mrmr: HELD (8: +0.010, 16: +0.047)
+HS6 frozen >= sepsolve: KILLED (8: -0.023, 16: -0.063)
+HS7 frozen >= phenotype_cover: HELD (8: +0.106, 16: +0.089)
+HS8 frozen >= hopkins_cellcover: HELD (8: +0.119, 16: +0.072)
+    frozen >= hybrid (recorded): MIXED (8: -0.004, 16: -0.044)
+    frozen >= scGeneFit pairwise (recorded): HELD (8: +0.071, 16: +0.083)
+    frozen >= random (recorded): HELD (8: +0.219, 16: +0.360)
+C5 certificate >= 95% at 8 and 16 on every fold: HELD (lowest 99.8% at plaque|2, 16 genes)
+Kill (a rival ahead of frozen and hybrid by >= 0.02 at 8, 16 and 32): not triggered
+Hybrid replaces frozen: YES (hybrid - frozen at 16 per fold +0.041 +0.032 +0.059, >= +0.01 on 3 of 3; fold mean at 8 +0.004, at 32 +0.001)
+R13 frozen - mRMR >= +0.02 at 16 genes: HELD (+0.047)
+R14 frozen - SpaPROS >= +0.05 at 8 genes: MISSED (+0.011)
+
+== cah: comparison, no verdict (research only); LR, frozen minus the other method, fold mean, at 8 and 16 genes
+    frozen >= markers: HELD (8: +0.100, 16: +0.044)
+    frozen >= top_mean: HELD (8: +0.101, 16: +0.272)
+    frozen >= spapros: MIXED (8: -0.008, 16: -0.009)
+    frozen >= scgenefit: HELD (8: +0.052, 16: +0.027)
+    frozen >= mrmr: HELD (8: +0.009, 16: +0.071)
+    frozen >= sepsolve: MIXED (8: -0.026, 16: +0.015)
+    frozen >= phenotype_cover: HELD (8: +0.057, 16: +0.053)
+    frozen >= hopkins_cellcover: HELD (8: +0.162, 16: +0.167)
+    frozen >= hybrid (recorded): MIXED (8: -0.038, 16: +0.009)
+    frozen >= scGeneFit pairwise (recorded): HELD (8: +0.049, 16: +0.062)
+    frozen >= random (recorded): HELD (8: +0.233, 16: +0.370)
+   certificate >= 95% at 8 and 16 on every fold: HELD (lowest 98.2% at cah|2, 8 genes)
+     (a rival ahead of frozen and hybrid by >= 0.02 at 8, 16 and 32): not triggered
+       replaces frozen: no (footnote) (hybrid - frozen at 16 per fold -0.008 -0.002 -0.016, >= +0.01 on 0 of 3; fold mean at 8 +0.038, at 32 -0.015)
+R13 (comparison) frozen - mRMR >= +0.02 at 16 genes: HELD (+0.071)
+R14 (comparison) frozen - SpaPROS >= +0.05 at 8 genes: MISSED (-0.008)
+
+== recorded: per fold, LR at 8 and 16 genes
+  plaque|0 test P10, P11, P4, P7 (38429 cells; classifiers trained on 23850): 8: frozen 0.437, hybrid 0.431, markers 0.345, top_mean 0.308, spapros 0.400, scgenefit 0.402, mrmr 0.413, sepsolve 0.479, phenotype_cover 0.337, hopkins_cellcover 0.331, scgenefit_pw 0.357, random 0.212 | 16: frozen 0.582, hybrid 0.623, markers 0.613, top_mean 0.429, spapros 0.619, scgenefit 0.508, mrmr 0.517, sepsolve 0.642, phenotype_cover 0.515, hopkins_cellcover 0.544, scgenefit_pw 0.470, random 0.206
+  plaque|1 test P12, P2, P8, P9 (37067 cells; classifiers trained on 23832): 8: frozen 0.382, hybrid 0.392, markers 0.296, top_mean 0.266, spapros 0.399, scgenefit 0.398, mrmr 0.400, sepsolve 0.442, phenotype_cover 0.271, hopkins_cellcover 0.272, scgenefit_pw 0.339, random 0.185 | 16: frozen 0.521, hybrid 0.553, markers 0.507, top_mean 0.407, spapros 0.537, scgenefit 0.423, mrmr 0.493, sepsolve 0.583, phenotype_cover 0.375, hopkins_cellcover 0.460, scgenefit_pw 0.436, random 0.165
+  plaque|2 test P1, P3, P5, P6 (36561 cells; classifiers trained on 24034): 8: frozen 0.433, hybrid 0.439, markers 0.311, top_mean 0.323, spapros 0.419, scgenefit 0.437, mrmr 0.408, sepsolve 0.401, phenotype_cover 0.325, hopkins_cellcover 0.293, scgenefit_pw 0.341, random 0.197 | 16: frozen 0.541, hybrid 0.600, markers 0.543, top_mean 0.399, spapros 0.590, scgenefit 0.480, mrmr 0.491, sepsolve 0.606, phenotype_cover 0.487, hopkins_cellcover 0.425, scgenefit_pw 0.488, random 0.191
+  cah|0 test H19.33.004, H20.33.026, H21.33.004 (82338 cells; classifiers trained on 25062): 8: frozen 0.557, hybrid 0.572, markers 0.437, top_mean 0.427, spapros 0.500, scgenefit 0.459, mrmr 0.524, sepsolve 0.557, phenotype_cover 0.525, hopkins_cellcover 0.359, scgenefit_pw 0.461, random 0.302 | 16: frozen 0.770, hybrid 0.762, markers 0.720, top_mean 0.492, spapros 0.759, scgenefit 0.747, mrmr 0.708, sepsolve 0.752, phenotype_cover 0.705, hopkins_cellcover 0.579, scgenefit_pw 0.686, random 0.382
+  cah|1 test H20.33.001, H20.33.017, H21.33.027 (82346 cells; classifiers trained on 25034): 8: frozen 0.521, hybrid 0.574, markers 0.432, top_mean 0.446, spapros 0.562, scgenefit 0.440, mrmr 0.538, sepsolve 0.567, phenotype_cover 0.447, hopkins_cellcover 0.366, scgenefit_pw 0.468, random 0.302 | 16: frozen 0.739, hybrid 0.737, markers 0.707, top_mean 0.507, spapros 0.762, scgenefit 0.725, mrmr 0.679, sepsolve 0.724, phenotype_cover 0.712, hopkins_cellcover 0.566, scgenefit_pw 0.693, random 0.399
+  cah|2 test H20.33.012, H20.33.031, H21.33.002 (79961 cells; classifiers trained on 25276): 8: frozen 0.514, hybrid 0.563, markers 0.426, top_mean 0.418, spapros 0.556, scgenefit 0.540, mrmr 0.504, sepsolve 0.546, phenotype_cover 0.448, hopkins_cellcover 0.381, scgenefit_pw 0.517, random 0.291 | 16: frozen 0.760, hybrid 0.744, markers 0.712, top_mean 0.455, spapros 0.777, scgenefit 0.717, mrmr 0.669, sepsolve 0.748, phenotype_cover 0.694, hopkins_cellcover 0.624, scgenefit_pw 0.705, random 0.380
+
+== recorded: RF and kNN, frozen minus each rival (fold mean) at 8 / 16 / 32
+  plaque   rf  vs markers           +0.093  +0.009  +0.033
+  plaque   rf  vs top_mean          +0.100  +0.114  +0.120
+  plaque   rf  vs spapros           +0.004  -0.030  -0.024
+  plaque   rf  vs scgenefit         -0.002  +0.063  +0.040
+  plaque   rf  vs mrmr              +0.004  +0.033  +0.057
+  plaque   rf  vs sepsolve          -0.010  -0.057  -0.021
+  plaque   rf  vs phenotype_cover   +0.101  +0.076  +0.042
+  plaque   rf  vs hopkins_cellcover +0.123  +0.093  +0.103
+  plaque   knn vs markers           +0.081  +0.004  -0.005
+  plaque   knn vs top_mean          +0.095  +0.153  +0.140
+  plaque   knn vs spapros           -0.001  -0.032  -0.029
+  plaque   knn vs scgenefit         -0.010  +0.075  +0.050
+  plaque   knn vs mrmr              +0.000  +0.048  +0.073
+  plaque   knn vs sepsolve          -0.027  -0.064  -0.035
+  plaque   knn vs phenotype_cover   +0.083  +0.093  +0.058
+  plaque   knn vs hopkins_cellcover +0.098  +0.081  +0.061
+  cah      rf  vs markers           +0.111  +0.080  +0.040
+  cah      rf  vs top_mean          +0.053  +0.235  +0.259
+  cah      rf  vs spapros           -0.031  -0.018  -0.004
+  cah      rf  vs scgenefit         +0.015  +0.012  +0.013
+  cah      rf  vs mrmr              -0.038  +0.050  +0.032
+  cah      rf  vs sepsolve          -0.072  +0.003  +0.000
+  cah      rf  vs phenotype_cover   +0.035  +0.051  +0.037
+  cah      rf  vs hopkins_cellcover +0.182  +0.197  +0.127
+  cah      knn vs markers           +0.086  +0.016  +0.018
+  cah      knn vs top_mean          +0.092  +0.286  +0.342
+  cah      knn vs spapros           -0.022  -0.025  -0.008
+  cah      knn vs scgenefit         +0.018  +0.009  +0.021
+  cah      knn vs mrmr              -0.024  +0.079  +0.051
+  cah      knn vs sepsolve          -0.062  +0.002  -0.009
+  cah      knn vs phenotype_cover   +0.047  +0.035  +0.027
+  cah      knn vs hopkins_cellcover +0.178  +0.124  +0.087
+
+== recorded: brightness (median q99 / raw counts per cell from its genes) and separators (weakest pair / share of pairs with none), mean over folds
+  plaque    8: frozen 7.46/11.3/0.0/0.17; hybrid 7.39/10.8/0.0/0.17; markers 7.32/5.9/0.0/0.57; top_mean 7.53/19.5/0.0/0.59; spapros 7.55/10.3/0.0/0.27; scgenefit 7.75/18.7/0.0/0.30; mrmr 7.80/20.4/0.0/0.31; sepsolve 7.64/11.7/0.0/0.26; phenotype_cover 7.53/12.4/0.0/0.61; hopkins_cellcover 6.95/5.4/0.0/0.68; scgenefit_pw 7.70/20.2/0.0/0.45; random 6.42/3.3/0.0/0.80
+  plaque   16: frozen 7.48/21.7/0.0/0.05; hybrid 7.47/23.2/0.3/0.01; markers 7.26/11.0/0.0/0.10; top_mean 7.44/28.0/0.0/0.39; spapros 7.44/17.5/0.0/0.08; scgenefit 7.51/26.2/0.0/0.18; mrmr 7.57/29.0/0.0/0.19; sepsolve 7.57/25.2/0.0/0.05; phenotype_cover 7.34/23.1/0.0/0.31; hopkins_cellcover 6.80/8.1/0.0/0.31; scgenefit_pw 7.47/28.4/0.0/0.28; random 6.00/3.3/0.0/0.88
+  cah       8: frozen 6.04/30.7/0.0/0.10; hybrid 6.18/28.0/0.0/0.06; markers 5.39/4.7/0.0/0.38; top_mean 6.85/85.7/0.0/0.43; spapros 6.46/18.2/0.0/0.18; scgenefit 6.46/34.5/0.0/0.20; mrmr 6.69/71.1/0.0/0.17; sepsolve 6.55/23.3/0.0/0.16; phenotype_cover 5.92/26.0/0.0/0.42; hopkins_cellcover 4.99/2.1/0.0/0.72; scgenefit_pw 6.56/46.7/0.0/0.24; random 5.07/8.8/0.0/0.73
+  cah      16: frozen 6.21/57.4/0.0/0.01; hybrid 6.03/36.9/1.0/0.00; markers 5.66/15.9/0.0/0.14; top_mean 6.27/130.9/0.0/0.40; spapros 6.37/35.9/0.0/0.03; scgenefit 6.37/55.3/0.0/0.08; mrmr 6.52/104.5/0.0/0.11; sepsolve 6.42/43.6/0.0/0.05; phenotype_cover 6.04/44.7/0.0/0.17; hopkins_cellcover 5.01/8.0/0.0/0.43; scgenefit_pw 6.33/70.6/0.0/0.13; random 4.62/16.6/0.0/0.71
+
+== recorded: data loaded (the one-time draw), certificates, run times
+  plaque: {"matrix_cells": 120164, "labelled": 120164, "drawn": 112057, "gene_names": "symbol", "samples": 16, "zero_count_cells_dropped": 0, "cells": 112057, "genes": 314, "types": 16, "donors": 12}
+  cah: {"matrix_cells": 1541475, "used_in_analysis": 963299, "labelled": 963299, "drawn": 244645, "gene_names": "symbol", "subclass_conf_ge_half": 0.9999460188373496, "sections": 25, "zero_count_cells_dropped": 0, "cells": 244645, "genes": 464, "types": 15, "donors": 9}
+  plaque|0: 8: 100.0%, 16: 100.0%; 107850 items, density 0.008; hybrid knife-edge genes {'8': 8, '16': 16, '32': 19}; 8 genes 121 s, 16 genes 40 s, 32 genes 0 s; 161 s, 0.9 GB
+  plaque|1: 8: 100.0%, 16: 100.0%; 107325 items, density 0.011; hybrid knife-edge genes {'8': 8, '16': 16, '32': 17}; 8 genes 162 s, 16 genes 48 s, 32 genes 0 s; 211 s, 0.9 GB
+  plaque|2: 8: 100.0%, 16: 99.8%; 102075 items, density 0.009; hybrid knife-edge genes {'8': 8, '16': 16, '32': 16}; 8 genes 151 s, 16 genes 39 s, 32 genes 0 s; 191 s, 0.9 GB
+  cah|0: 8: 98.3%, 16: 99.1%; 95144 items, density 0.032; hybrid knife-edge genes {'8': 8, '16': 13, '32': 13}; 8 genes 445 s, 16 genes 129 s, 32 genes 0 s; 576 s, 1.6 GB
+  cah|1: 8: 99.1%, 16: 99.5%; 94360 items, density 0.033; hybrid knife-edge genes {'8': 8, '16': 13, '32': 13}; 8 genes 522 s, 16 genes 191 s, 32 genes 0 s; 714 s, 1.6 GB
+  cah|2: 8: 98.2%, 16: 99.1%; 95816 items, density 0.033; hybrid knife-edge genes {'8': 8, '16': 12, '32': 12}; 8 genes 467 s, 16 genes 189 s, 32 genes 0 s; 657 s, 1.8 GB
+
+== recorded: rival runs (status; mean seconds; notes)
+  spapros: 18/18 ok, mean 332 s
+  scgenefit: 18/18 ok, mean 3 s
+  mrmr: 18/18 ok, mean 9 s
+  sepsolve: 18/18 ok, mean 16 s
+    cah|0|16|sepsolve: {"c": 0.4749999999999999}
+    cah|0|32|sepsolve: {"c": 0.575}
+    cah|0|8|sepsolve: {"c": 0.375}
+    cah|1|16|sepsolve: {"c": 0.42499999999999993}
+    cah|1|32|sepsolve: {"c": 0.5999999999999999}
+    cah|1|8|sepsolve: {"c": 0.42499999999999993}
+    cah|2|16|sepsolve: {"c": 0.5999999999999999}
+    cah|2|32|sepsolve: {"c": 0.6499999999999999}
+    cah|2|8|sepsolve: {"c": 0.375}
+    plaque|0|16|sepsolve: {"c": 0.49999999999999994}
+    plaque|0|32|sepsolve: {"c": 0.575}
+    plaque|0|8|sepsolve: {"c": 0.42499999999999993}
+    plaque|1|16|sepsolve: {"c": 0.49999999999999994}
+    plaque|1|32|sepsolve: {"c": 0.575}
+    plaque|1|8|sepsolve: {"c": 0.42499999999999993}
+    plaque|2|16|sepsolve: {"c": 0.5499999999999999}
+    plaque|2|32|sepsolve: {"c": 0.7249999999999999}
+    plaque|2|8|sepsolve: {"c": 0.5249999999999999}
+  phenotype_cover: 18/18 ok, mean 0 s
+    cah|0|16|phenotype_cover: {"coverage": 4, "uncapped_size": 17, "incomplete_pairs": 0}
+    cah|0|32|phenotype_cover: {"coverage": 9, "uncapped_size": 33, "incomplete_pairs": 0}
+    cah|0|8|phenotype_cover: {"coverage": 2, "uncapped_size": 11, "incomplete_pairs": 0}
+    cah|1|16|phenotype_cover: {"coverage": 4, "uncapped_size": 16, "incomplete_pairs": 0}
+    cah|1|32|phenotype_cover: {"coverage": 8, "uncapped_size": 32, "incomplete_pairs": 0}
+    cah|1|8|phenotype_cover: {"coverage": 1, "uncapped_size": 8, "incomplete_pairs": 0}
+    cah|2|16|phenotype_cover: {"coverage": 5, "uncapped_size": 18, "incomplete_pairs": 0}
+    cah|2|32|phenotype_cover: {"coverage": 9, "uncapped_size": 34, "incomplete_pairs": 0}
+    cah|2|8|phenotype_cover: {"coverage": 1, "uncapped_size": 8, "incomplete_pairs": 0}
+    plaque|0|16|phenotype_cover: {"coverage": 2, "uncapped_size": 17, "incomplete_pairs": 1}
+    plaque|0|32|phenotype_cover: {"coverage": 6, "uncapped_size": 38, "incomplete_pairs": 7}
+    plaque|0|8|phenotype_cover: {"coverage": 1, "uncapped_size": 12, "incomplete_pairs": 0}
+    plaque|1|16|phenotype_cover: {"coverage": 3, "uncapped_size": 20, "incomplete_pairs": 0}
+    plaque|1|32|phenotype_cover: {"coverage": 5, "uncapped_size": 32, "incomplete_pairs": 0}
+    plaque|1|8|phenotype_cover: {"coverage": 1, "uncapped_size": 8, "incomplete_pairs": 0}
+    plaque|2|16|phenotype_cover: {"coverage": 3, "uncapped_size": 20, "incomplete_pairs": 1}
+    plaque|2|32|phenotype_cover: {"coverage": 5, "uncapped_size": 33, "incomplete_pairs": 8}
+    plaque|2|8|phenotype_cover: {"coverage": 1, "uncapped_size": 9, "incomplete_pairs": 1}
+  hopkins_cellcover: 18/18 ok, mean 10 s
+    cah|0|16|hopkins_cellcover: {"threshold": 2.5, "inner_f1": 0.6633241916779611, "time_limited": []}
+    cah|0|32|hopkins_cellcover: {"threshold": 0.0, "inner_f1": 0.7705098899421287, "time_limited": []}
+    cah|0|8|hopkins_cellcover: {"threshold": 0.0, "inner_f1": 0.36060818157494656, "time_limited": []}
+    cah|1|16|hopkins_cellcover: {"threshold": 2.5, "inner_f1": 0.6355040856524222, "time_limited": []}
+    cah|1|32|hopkins_cellcover: {"threshold": 2.5, "inner_f1": 0.7617523377735161, "time_limited": []}
+    cah|1|8|hopkins_cellcover: {"threshold": 0.0, "inner_f1": 0.3243689930497609, "time_limited": []}; unsolved 1
+    cah|2|16|hopkins_cellcover: {"threshold": 2.0, "inner_f1": 0.6239979690651596, "time_limited": []}
+    cah|2|32|hopkins_cellcover: {"threshold": 2.0, "inner_f1": 0.7937941669496532, "time_limited": []}
+    cah|2|8|hopkins_cellcover: {"threshold": 2.0, "inner_f1": 0.407782128304204, "time_limited": []}
+    plaque|0|16|hopkins_cellcover: {"threshold": 2.5, "inner_f1": 0.5650312360135958, "time_limited": []}; unsolved 2
+    plaque|0|32|hopkins_cellcover: {"threshold": 2.5, "inner_f1": 0.6413014037805267, "time_limited": []}; unsolved 2
+    plaque|0|8|hopkins_cellcover: {"threshold": 0.0, "inner_f1": 0.28470984460533244, "time_limited": []}; unsolved 2
+    plaque|1|16|hopkins_cellcover: {"threshold": 0.0, "inner_f1": 0.5416949891923477, "time_limited": []}; unsolved 1
+    plaque|1|32|hopkins_cellcover: {"threshold": 2.5, "inner_f1": 0.6718319545676938, "time_limited": []}; unsolved 1
+    plaque|1|8|hopkins_cellcover: {"threshold": 0.0, "inner_f1": 0.24458215098905806, "time_limited": []}; unsolved 1
+    plaque|2|16|hopkins_cellcover: {"threshold": 0.0, "inner_f1": 0.47626935295418754, "time_limited": []}; unsolved 3
+    plaque|2|32|hopkins_cellcover: {"threshold": 0.0, "inner_f1": 0.6410269930497792, "time_limited": []}; unsolved 3
+    plaque|2|8|hopkins_cellcover: {"threshold": 0.0, "inner_f1": 0.27311687326365475, "time_limited": []}; unsolved 3
+  scgenefit_pw: 18/18 ok, mean 4 s

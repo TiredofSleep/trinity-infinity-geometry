@@ -1,0 +1,291 @@
+fetal_gut|P|0: pool 1995 genes, subsample 9201 cells
+fetal_gut|S|0: pool 1964 genes, subsample 9201 cells
+fetal_gut|U|0: pool 2000 genes, subsample 9201 cells
+fetal_gut|U|0|8|spapros: ok; 968 s
+fetal_gut|U|0|16|spapros: ok; 961 s
+fetal_gut|U|0|32|spapros: ok; 1057 s
+fetal_gut|U|0|8|scgenefit: ok; 4 s; LP [2000, 119]
+fetal_gut|U|0|16|scgenefit: ok; 4 s; LP [2000, 119]
+fetal_gut|U|0|32|scgenefit: ok; 4 s; LP [2000, 119]
+fetal_gut|U|0|8|scgenefit_pw: ok; 8 s; LP [2000, 1000]
+fetal_gut|U|0|16|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+fetal_gut|U|0|32|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+fetal_gut|P|0|8|spapros: ok; 1022 s
+fetal_gut|P|0|16|spapros: ok; 1087 s
+fetal_gut|P|0|32|spapros: ok; 1062 s
+fetal_gut|P|0|8|scgenefit: ok; 4 s; LP [1995, 119]
+fetal_gut|P|0|16|scgenefit: ok; 4 s; LP [1995, 119]
+fetal_gut|P|0|32|scgenefit: ok; 4 s; LP [1995, 119]
+fetal_gut|P|0|8|scgenefit_pw: ok; 6 s; LP [1995, 1000]
+fetal_gut|P|0|16|scgenefit_pw: ok; 8 s; LP [1995, 1000]
+fetal_gut|P|0|32|scgenefit_pw: ok; 7 s; LP [1995, 1000]
+fetal_gut|S|0|8|spapros: ok; 1000 s
+fetal_gut|S|0|16|spapros: ok; 1049 s
+fetal_gut|S|0|32|spapros: ok; 1017 s
+fetal_gut|S|0|8|scgenefit: ok; 3 s; LP [1964, 119]
+fetal_gut|S|0|16|scgenefit: ok; 3 s; LP [1964, 119]
+fetal_gut|S|0|32|scgenefit: ok; 3 s; LP [1964, 119]
+fetal_gut|S|0|8|scgenefit_pw: ok; 6 s; LP [1964, 1000]
+fetal_gut|S|0|16|scgenefit_pw: ok; 6 s; LP [1964, 1000]
+fetal_gut|S|0|32|scgenefit_pw: ok; 6 s; LP [1964, 1000]
+fetal_gut|P|1: pool 1996 genes, subsample 9248 cells
+fetal_gut|S|1: pool 1962 genes, subsample 9248 cells
+fetal_gut|U|1: pool 2000 genes, subsample 9248 cells
+fetal_gut|U|1|8|spapros: ok; 1015 s
+fetal_gut|U|1|16|spapros: ok; 1012 s
+fetal_gut|U|1|32|spapros: ok; 1004 s
+fetal_gut|U|1|8|scgenefit: ok; 3 s; LP [2000, 118]
+fetal_gut|U|1|16|scgenefit: ok; 4 s; LP [2000, 118]
+fetal_gut|U|1|32|scgenefit: ok; 3 s; LP [2000, 118]
+fetal_gut|U|1|8|scgenefit_pw: ok; 6 s; LP [2000, 1000]
+fetal_gut|U|1|16|scgenefit_pw: ok; 6 s; LP [2000, 1000]
+fetal_gut|U|1|32|scgenefit_pw: ok; 6 s; LP [2000, 1000]
+fetal_gut|P|1|8|spapros: ok; 986 s
+fetal_gut|P|1|16|spapros: ok; 985 s
+fetal_gut|P|1|32|spapros: ok; 987 s
+fetal_gut|P|1|8|scgenefit: ok; 3 s; LP [1996, 118]
+fetal_gut|P|1|16|scgenefit: ok; 3 s; LP [1996, 118]
+fetal_gut|P|1|32|scgenefit: ok; 3 s; LP [1996, 118]
+fetal_gut|P|1|8|scgenefit_pw: ok; 5 s; LP [1996, 1000]
+fetal_gut|P|1|16|scgenefit_pw: ok; 5 s; LP [1996, 1000]
+fetal_gut|P|1|32|scgenefit_pw: ok; 5 s; LP [1996, 1000]
+fetal_gut|S|1|8|spapros: ok; 1173 s
+fetal_gut|S|1|16|spapros: ok; 1183 s
+fetal_gut|S|1|32|spapros: ok; 1211 s
+fetal_gut|S|1|8|scgenefit: ok; 3 s; LP [1962, 118]
+fetal_gut|S|1|16|scgenefit: ok; 3 s; LP [1962, 118]
+fetal_gut|S|1|32|scgenefit: ok; 3 s; LP [1962, 118]
+fetal_gut|S|1|8|scgenefit_pw: ok; 6 s; LP [1962, 1000]
+fetal_gut|S|1|16|scgenefit_pw: ok; 6 s; LP [1962, 1000]
+fetal_gut|S|1|32|scgenefit_pw: ok; 6 s; LP [1962, 1000]
+fetal_gut|P|2: pool 1994 genes, subsample 9283 cells
+fetal_gut|S|2: pool 1965 genes, subsample 9283 cells
+fetal_gut|U|2: pool 2000 genes, subsample 9283 cells
+fetal_gut|U|2|8|spapros: ok; 870 s
+fetal_gut|U|2|16|spapros: ok; 897 s
+fetal_gut|U|2|32|spapros: ok; 871 s
+fetal_gut|U|2|8|scgenefit: ok; 3 s; LP [2000, 118]
+fetal_gut|U|2|16|scgenefit: ok; 3 s; LP [2000, 118]
+fetal_gut|U|2|32|scgenefit: ok; 3 s; LP [2000, 118]
+fetal_gut|U|2|8|scgenefit_pw: ok; 6 s; LP [2000, 1000]
+fetal_gut|U|2|16|scgenefit_pw: ok; 6 s; LP [2000, 1000]
+fetal_gut|U|2|32|scgenefit_pw: ok; 6 s; LP [2000, 1000]
+fetal_gut|P|2|8|spapros: ok; 876 s
+fetal_gut|P|2|16|spapros: ok; 868 s
+fetal_gut|P|2|32|spapros: ok; 870 s
+fetal_gut|P|2|8|scgenefit: ok; 18 s; LP [1994, 118]
+fetal_gut|P|2|16|scgenefit: ok; 3 s; LP [1994, 118]
+fetal_gut|P|2|32|scgenefit: ok; 3 s; LP [1994, 118]
+fetal_gut|P|2|8|scgenefit_pw: ok; 6 s; LP [1994, 1000]
+fetal_gut|P|2|16|scgenefit_pw: ok; 6 s; LP [1994, 1000]
+fetal_gut|P|2|32|scgenefit_pw: ok; 6 s; LP [1994, 1000]
+fetal_gut|S|2|8|spapros: ok; 765 s
+fetal_gut|S|2|16|spapros: ok; 760 s
+fetal_gut|S|2|32|spapros: ok; 765 s
+fetal_gut|S|2|8|scgenefit: ok; 3 s; LP [1965, 118]
+fetal_gut|S|2|16|scgenefit: ok; 3 s; LP [1965, 118]
+fetal_gut|S|2|32|scgenefit: ok; 3 s; LP [1965, 118]
+fetal_gut|S|2|8|scgenefit_pw: ok; 6 s; LP [1965, 1000]
+fetal_gut|S|2|16|scgenefit_pw: ok; 6 s; LP [1965, 1000]
+fetal_gut|S|2|32|scgenefit_pw: ok; 6 s; LP [1965, 1000]
+fetal_gut|P|3: pool 1994 genes, subsample 8800 cells
+fetal_gut|S|3: pool 1971 genes, subsample 8800 cells
+fetal_gut|U|3: pool 2000 genes, subsample 8800 cells
+fetal_gut|U|3|8|spapros: ok; 871 s
+fetal_gut|U|3|16|spapros: ok; 870 s
+fetal_gut|U|3|32|spapros: ok; 874 s
+fetal_gut|U|3|8|scgenefit: ok; 3 s; LP [2000, 116]
+fetal_gut|U|3|16|scgenefit: ok; 3 s; LP [2000, 116]
+fetal_gut|U|3|32|scgenefit: ok; 3 s; LP [2000, 116]
+fetal_gut|U|3|8|scgenefit_pw: ok; 6 s; LP [2000, 1000]
+fetal_gut|U|3|16|scgenefit_pw: ok; 6 s; LP [2000, 1000]
+fetal_gut|U|3|32|scgenefit_pw: ok; 6 s; LP [2000, 1000]
+fetal_gut|P|3|8|spapros: ok; 879 s
+fetal_gut|P|3|16|spapros: ok; 879 s
+fetal_gut|P|3|32|spapros: ok; 900 s
+fetal_gut|P|3|8|scgenefit: ok; 4 s; LP [1994, 116]
+fetal_gut|P|3|16|scgenefit: ok; 3 s; LP [1994, 116]
+fetal_gut|P|3|32|scgenefit: ok; 3 s; LP [1994, 116]
+fetal_gut|P|3|8|scgenefit_pw: ok; 6 s; LP [1994, 1000]
+fetal_gut|P|3|16|scgenefit_pw: ok; 7 s; LP [1994, 1000]
+fetal_gut|P|3|32|scgenefit_pw: ok; 6 s; LP [1994, 1000]
+fetal_gut|S|3|8|spapros: ok; 926 s
+fetal_gut|S|3|16|spapros: ok; 931 s
+fetal_gut|S|3|32|spapros: ok; 899 s
+fetal_gut|S|3|8|scgenefit: ok; 3 s; LP [1971, 116]
+fetal_gut|S|3|16|scgenefit: ok; 3 s; LP [1971, 116]
+fetal_gut|S|3|32|scgenefit: ok; 3 s; LP [1971, 116]
+fetal_gut|S|3|8|scgenefit_pw: ok; 6 s; LP [1971, 1000]
+fetal_gut|S|3|16|scgenefit_pw: ok; 6 s; LP [1971, 1000]
+fetal_gut|S|3|32|scgenefit_pw: ok; 6 s; LP [1971, 1000]
+fetal_gut|P|4: pool 1995 genes, subsample 9424 cells
+fetal_gut|S|4: pool 1962 genes, subsample 9424 cells
+fetal_gut|U|4: pool 2000 genes, subsample 9424 cells
+fetal_gut|U|4|8|spapros: ok; 813 s
+fetal_gut|U|4|16|spapros: ok; 816 s
+time budget of 10.00 h reached; stopping cleanly
+fetal_gut|P|4: pool 1995 genes, subsample 9424 cells
+fetal_gut|S|4: pool 1962 genes, subsample 9424 cells
+fetal_gut|U|4: pool 2000 genes, subsample 9424 cells
+fetal_gut|U|4|32|spapros: ok; 816 s
+fetal_gut|U|4|8|scgenefit: ok; 3 s; LP [2000, 118]
+fetal_gut|U|4|16|scgenefit: ok; 3 s; LP [2000, 118]
+fetal_gut|U|4|32|scgenefit: ok; 3 s; LP [2000, 118]
+fetal_gut|U|4|8|scgenefit_pw: ok; 6 s; LP [2000, 1000]
+fetal_gut|U|4|16|scgenefit_pw: ok; 6 s; LP [2000, 1000]
+fetal_gut|U|4|32|scgenefit_pw: ok; 6 s; LP [2000, 1000]
+fetal_gut|P|4|8|spapros: ok; 827 s
+fetal_gut|P|4|16|spapros: ok; 816 s
+fetal_gut|P|4|32|spapros: ok; 846 s
+fetal_gut|P|4|8|scgenefit: ok; 4 s; LP [1995, 118]
+fetal_gut|P|4|16|scgenefit: ok; 3 s; LP [1995, 118]
+fetal_gut|P|4|32|scgenefit: ok; 3 s; LP [1995, 118]
+fetal_gut|P|4|8|scgenefit_pw: ok; 7 s; LP [1995, 1000]
+fetal_gut|P|4|16|scgenefit_pw: ok; 7 s; LP [1995, 1000]
+fetal_gut|P|4|32|scgenefit_pw: ok; 7 s; LP [1995, 1000]
+fetal_gut|S|4|8|spapros: ok; 810 s
+fetal_gut|S|4|16|spapros: ok; 811 s
+fetal_gut|S|4|32|spapros: ok; 812 s
+fetal_gut|S|4|8|scgenefit: ok; 3 s; LP [1962, 118]
+fetal_gut|S|4|16|scgenefit: ok; 3 s; LP [1962, 118]
+fetal_gut|S|4|32|scgenefit: ok; 4 s; LP [1962, 118]
+fetal_gut|S|4|8|scgenefit_pw: ok; 7 s; LP [1962, 1000]
+fetal_gut|S|4|16|scgenefit_pw: ok; 7 s; LP [1962, 1000]
+fetal_gut|S|4|32|scgenefit_pw: ok; 7 s; LP [1962, 1000]
+kidney|P|0: pool 1998 genes, subsample 7332 cells
+kidney|S|0: pool 1939 genes, subsample 7332 cells
+kidney|U|0: pool 2000 genes, subsample 7332 cells
+kidney|P|0|8|spapros: ok; 1352 s
+kidney|P|0|16|spapros: ok; 1367 s
+kidney|P|0|32|spapros: ok; 1368 s
+kidney|P|0|8|scgenefit: ok; 4 s; LP [1998, 203]
+kidney|P|0|16|scgenefit: ok; 3 s; LP [1998, 203]
+kidney|P|0|32|scgenefit: ok; 4 s; LP [1998, 203]
+kidney|P|0|8|scgenefit_pw: ok; 7 s; LP [1998, 1000]
+kidney|P|0|16|scgenefit_pw: ok; 7 s; LP [1998, 1000]
+kidney|P|0|32|scgenefit_pw: ok; 7 s; LP [1998, 1000]
+kidney|S|0|8|spapros: ok; 1370 s
+kidney|S|0|16|spapros: ok; 1369 s
+kidney|S|0|32|spapros: ok; 1369 s
+kidney|S|0|8|scgenefit: ok; 4 s; LP [1939, 203]
+kidney|S|0|16|scgenefit: ok; 4 s; LP [1939, 203]
+kidney|S|0|32|scgenefit: ok; 3 s; LP [1939, 203]
+kidney|S|0|8|scgenefit_pw: ok; 7 s; LP [1939, 1000]
+kidney|S|0|16|scgenefit_pw: ok; 7 s; LP [1939, 1000]
+kidney|S|0|32|scgenefit_pw: ok; 7 s; LP [1939, 1000]
+kidney|U|0|8|scgenefit: ok; 4 s; LP [2000, 203]
+kidney|U|0|16|scgenefit: ok; 4 s; LP [2000, 203]
+kidney|U|0|32|scgenefit: ok; 4 s; LP [2000, 203]
+kidney|U|0|8|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+kidney|U|0|16|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+kidney|U|0|32|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+kidney|P|1: pool 1999 genes, subsample 7385 cells
+kidney|S|1: pool 1932 genes, subsample 7385 cells
+kidney|U|1: pool 2000 genes, subsample 7385 cells
+kidney|P|1|8|spapros: ok; 1404 s
+kidney|P|1|16|spapros: ok; 1409 s
+kidney|P|1|32|spapros: ok; 1404 s
+kidney|P|1|8|scgenefit: ok; 4 s; LP [1999, 221]
+kidney|P|1|16|scgenefit: ok; 4 s; LP [1999, 221]
+kidney|P|1|32|scgenefit: ok; 4 s; LP [1999, 221]
+kidney|P|1|8|scgenefit_pw: ok; 7 s; LP [1999, 1000]
+kidney|P|1|16|scgenefit_pw: ok; 7 s; LP [1999, 1000]
+kidney|P|1|32|scgenefit_pw: ok; 7 s; LP [1999, 1000]
+kidney|S|1|8|spapros: ok; 1265 s
+kidney|S|1|16|spapros: ok; 1274 s
+kidney|S|1|32|spapros: ok; 1277 s
+kidney|S|1|8|scgenefit: ok; 4 s; LP [1932, 221]
+kidney|S|1|16|scgenefit: ok; 4 s; LP [1932, 221]
+kidney|S|1|32|scgenefit: ok; 4 s; LP [1932, 221]
+kidney|S|1|8|scgenefit_pw: ok; 7 s; LP [1932, 1000]
+kidney|S|1|16|scgenefit_pw: ok; 7 s; LP [1932, 1000]
+kidney|S|1|32|scgenefit_pw: ok; 7 s; LP [1932, 1000]
+kidney|U|1|8|scgenefit: ok; 4 s; LP [2000, 221]
+kidney|U|1|16|scgenefit: ok; 4 s; LP [2000, 221]
+kidney|U|1|32|scgenefit: ok; 4 s; LP [2000, 221]
+kidney|U|1|8|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+kidney|U|1|16|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+kidney|U|1|32|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+kidney|P|2: pool 1999 genes, subsample 6025 cells
+kidney|S|2: pool 1930 genes, subsample 6025 cells
+kidney|U|2: pool 2000 genes, subsample 6025 cells
+kidney|P|2|8|spapros: ok; 943 s
+kidney|P|2|16|spapros: ok; 952 s
+kidney|P|2|32|spapros: ok; 947 s
+kidney|P|2|8|scgenefit: ok; 4 s; LP [1999, 214]
+kidney|P|2|16|scgenefit: ok; 4 s; LP [1999, 214]
+kidney|P|2|32|scgenefit: ok; 4 s; LP [1999, 214]
+kidney|P|2|8|scgenefit_pw: ok; 6 s; LP [1999, 1000]
+kidney|P|2|16|scgenefit_pw: ok; 7 s; LP [1999, 1000]
+kidney|P|2|32|scgenefit_pw: ok; 7 s; LP [1999, 1000]
+kidney|S|2|8|spapros: ok; 888 s
+kidney|S|2|16|spapros: ok; 889 s
+kidney|S|2|32|spapros: ok; 906 s
+kidney|S|2|8|scgenefit: ok; 4 s; LP [1930, 214]
+kidney|S|2|16|scgenefit: ok; 4 s; LP [1930, 214]
+kidney|S|2|32|scgenefit: ok; 4 s; LP [1930, 214]
+kidney|S|2|8|scgenefit_pw: ok; 7 s; LP [1930, 1000]
+kidney|S|2|16|scgenefit_pw: ok; 7 s; LP [1930, 1000]
+kidney|S|2|32|scgenefit_pw: ok; 7 s; LP [1930, 1000]
+kidney|U|2|8|scgenefit: ok; 4 s; LP [2000, 214]
+kidney|U|2|16|scgenefit: ok; 4 s; LP [2000, 214]
+kidney|U|2|32|scgenefit: ok; 4 s; LP [2000, 214]
+kidney|U|2|8|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+kidney|U|2|16|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+kidney|U|2|32|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+kidney|P|3: pool 1997 genes, subsample 7230 cells
+kidney|S|3: pool 1928 genes, subsample 7230 cells
+kidney|U|3: pool 2000 genes, subsample 7230 cells
+kidney|P|3|8|spapros: ok; 1277 s
+kidney|P|3|16|spapros: ok; 1262 s
+kidney|P|3|32|spapros: ok; 1253 s
+kidney|P|3|8|scgenefit: ok; 4 s; LP [1997, 214]
+kidney|P|3|16|scgenefit: ok; 4 s; LP [1997, 214]
+kidney|P|3|32|scgenefit: ok; 4 s; LP [1997, 214]
+kidney|P|3|8|scgenefit_pw: ok; 7 s; LP [1997, 1000]
+kidney|P|3|16|scgenefit_pw: ok; 7 s; LP [1997, 1000]
+kidney|P|3|32|scgenefit_pw: ok; 7 s; LP [1997, 1000]
+kidney|S|3|8|spapros: ok; 1410 s
+kidney|S|3|16|spapros: ok; 1409 s
+kidney|S|3|32|spapros: ok; 1409 s
+kidney|S|3|8|scgenefit: ok; 4 s; LP [1928, 214]
+kidney|S|3|16|scgenefit: ok; 4 s; LP [1928, 214]
+kidney|S|3|32|scgenefit: ok; 4 s; LP [1928, 214]
+kidney|S|3|8|scgenefit_pw: ok; 7 s; LP [1928, 1000]
+kidney|S|3|16|scgenefit_pw: ok; 7 s; LP [1928, 1000]
+kidney|S|3|32|scgenefit_pw: ok; 6 s; LP [1928, 1000]
+kidney|U|3|8|scgenefit: ok; 4 s; LP [2000, 214]
+time budget of 10.00 h reached; stopping cleanly
+kidney|U|3: pool 2000 genes, subsample 7230 cells
+kidney|U|3|16|scgenefit: ok; 4 s; LP [2000, 214]
+kidney|U|3|32|scgenefit: ok; 4 s; LP [2000, 214]
+kidney|U|3|8|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+kidney|U|3|16|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+kidney|U|3|32|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+kidney|P|4: pool 2000 genes, subsample 7373 cells
+kidney|S|4: pool 1933 genes, subsample 7373 cells
+kidney|U|4: pool 2000 genes, subsample 7373 cells
+kidney|P|4|8|spapros: ok; 1308 s
+kidney|P|4|16|spapros: ok; 1309 s
+kidney|P|4|32|spapros: ok; 1311 s
+kidney|P|4|8|scgenefit: ok; 4 s; LP [2000, 193]
+kidney|P|4|16|scgenefit: ok; 4 s; LP [2000, 193]
+kidney|P|4|32|scgenefit: ok; 4 s; LP [2000, 193]
+kidney|P|4|8|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+kidney|P|4|16|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+kidney|P|4|32|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+kidney|S|4|8|spapros: ok; 1182 s
+kidney|S|4|16|spapros: ok; 1212 s
+kidney|S|4|32|spapros: ok; 1212 s
+kidney|S|4|8|scgenefit: ok; 4 s; LP [1933, 193]
+kidney|S|4|16|scgenefit: ok; 4 s; LP [1933, 193]
+kidney|S|4|32|scgenefit: ok; 4 s; LP [1933, 193]
+kidney|S|4|8|scgenefit_pw: ok; 7 s; LP [1933, 1000]
+kidney|S|4|16|scgenefit_pw: ok; 7 s; LP [1933, 1000]
+kidney|S|4|32|scgenefit_pw: ok; 7 s; LP [1933, 1000]
+kidney|U|4|8|scgenefit: ok; 4 s; LP [2000, 193]
+kidney|U|4|16|scgenefit: ok; 4 s; LP [2000, 193]
+kidney|U|4|32|scgenefit: ok; 4 s; LP [2000, 193]
+kidney|U|4|8|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+kidney|U|4|16|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+kidney|U|4|32|scgenefit_pw: ok; 7 s; LP [2000, 1000]

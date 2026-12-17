@@ -1,0 +1,4 @@
+2026-12-12 12:36: lp_feasibility; orthojump 0.3.3; development data, no accuracy
+zhuang|0: 1122 genes; 532,884 items; 528,021 cut by some gene; 95,236 distinct patterns (1 s); 1,552,573 nonzeros
+   8 genes: LP finished in 56 s (limit 3600 s); certificate 99.4% (LP bound); online bound alone 90.1%; peak 4.5 GB
+  16 genes: LP finished in 22 s (limit 3600 s); certificate 98.7% (LP bound); online bound alone 92.8%; peak 4.5 GB

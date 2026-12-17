@@ -1,0 +1,88 @@
+2026-12-16 11:17: panel_audit --phase=test on hao2021_adt.npz
+161764 cells, 228 antibodies
+
+== OMIP-015: n = 12; named classes ['CD4 T, not Treg', 'CD8 T', 'Treg']
+  fold P1: LR published 0.9705, ProofPanel 0.9513, mRMR 0.9555, random 0.5909; tree published 0.9467, ProofPanel 0.9285; 4 s
+  fold P2: LR published 0.9765, ProofPanel 0.9662, mRMR 0.9627, random 0.6058; tree published 0.9501, ProofPanel 0.9499; 4 s
+  fold P3: LR published 0.9567, ProofPanel 0.9219, mRMR 0.9221, random 0.5555; tree published 0.9223, ProofPanel 0.9080; 4 s
+  fold P4: LR published 0.9611, ProofPanel 0.9379, mRMR 0.9401, random 0.5961; tree published 0.9250, ProofPanel 0.9271; 4 s
+  fold P5: LR published 0.9745, ProofPanel 0.9626, mRMR 0.9613, random 0.6493; tree published 0.9654, ProofPanel 0.9505; 4 s
+  fold P6: LR published 0.9721, ProofPanel 0.9437, mRMR 0.9317, random 0.6682; tree published 0.9395, ProofPanel 0.9270; 4 s
+  fold P7: LR published 0.9611, ProofPanel 0.9683, mRMR 0.9673, random 0.5704; tree published 0.9494, ProofPanel 0.9336; 4 s
+  fold P8: LR published 0.9563, ProofPanel 0.9457, mRMR 0.9452, random 0.6042; tree published 0.9490, ProofPanel 0.9322; 5 s
+  -> ProofPanel minus published (LR) -0.0164 (SE 0.0046; ahead on 1 of 8): behind; tree -0.0113; vs mRMR +0.0015; measurements saved 0
+
+== OMIP-094: n = 22; named classes ['B', 'CD14 Mono', 'CD16 Mono', 'CD4 T, not Treg', 'CD8 T', 'MAIT', 'NK', 'Plasmablast', 'Treg', 'gdT', 'mDC', 'pDC']
+  fold P1: LR published 0.9162, ProofPanel 0.9235, mRMR 0.8826, random 0.6822; tree published 0.6562, ProofPanel 0.7977; 25 s
+  fold P2: LR published 0.9598, ProofPanel 0.9413, mRMR 0.8929, random 0.6976; tree published 0.7032, ProofPanel 0.8211; 25 s
+  fold P3: LR published 0.9484, ProofPanel 0.9294, mRMR 0.8815, random 0.7019; tree published 0.6667, ProofPanel 0.6505; 29 s
+  fold P4: LR published 0.9179, ProofPanel 0.8978, mRMR 0.8634, random 0.6599; tree published 0.6275, ProofPanel 0.7621; 31 s
+  fold P5: LR published 0.9396, ProofPanel 0.9333, mRMR 0.8773, random 0.7045; tree published 0.6768, ProofPanel 0.7766; 29 s
+  fold P6: LR published 0.9484, ProofPanel 0.9350, mRMR 0.8917, random 0.7166; tree published 0.6429, ProofPanel 0.8194; 28 s
+  fold P7: LR published 0.9419, ProofPanel 0.9282, mRMR 0.8882, random 0.6408; tree published 0.6554, ProofPanel 0.8215; 29 s
+  fold P8: LR published 0.9317, ProofPanel 0.9152, mRMR 0.8650, random 0.6851; tree published 0.6213, ProofPanel 0.7651; 31 s
+  -> ProofPanel minus published (LR) -0.0125 (SE 0.0032; ahead on 1 of 8): behind; tree +0.1205; vs mRMR +0.0451; measurements saved 0
+
+== HIPC T cell tube: n = 6; named classes ['CD4 Naive', 'CD4 TCM', 'CD4 TEM', 'CD8 Naive', 'CD8 TCM', 'CD8 TEM']
+  fold P1: LR published 0.6932, ProofPanel 0.8177, mRMR 0.7461, random 0.3559; tree published 0.6621, ProofPanel 0.8042; 8 s
+  fold P2: LR published 0.6538, ProofPanel 0.7901, mRMR 0.6054, random 0.3500; tree published 0.6372, ProofPanel 0.7619; 8 s
+  fold P3: LR published 0.6366, ProofPanel 0.7210, mRMR 0.7592, random 0.3471; tree published 0.6212, ProofPanel 0.6907; 7 s
+  fold P4: LR published 0.6508, ProofPanel 0.7335, mRMR 0.6255, random 0.3768; tree published 0.6445, ProofPanel 0.7041; 8 s
+  fold P5: LR published 0.6863, ProofPanel 0.7797, mRMR 0.6614, random 0.3363; tree published 0.6837, ProofPanel 0.7773; 8 s
+  fold P6: LR published 0.6531, ProofPanel 0.7800, mRMR 0.7339, random 0.3423; tree published 0.6595, ProofPanel 0.7621; 7 s
+  fold P7: LR published 0.6857, ProofPanel 0.7665, mRMR 0.6882, random 0.3511; tree published 0.6697, ProofPanel 0.7433; 8 s
+  fold P8: LR published 0.6832, ProofPanel 0.7860, mRMR 0.7589, random 0.3497; tree published 0.6845, ProofPanel 0.7611; 8 s
+  -> ProofPanel minus published (LR) +0.1040 (SE 0.0079; ahead on 8 of 8): ahead; tree +0.0928; vs mRMR +0.0745; measurements saved 2
+
+== OMIP-064: n = 21; named classes ['B', 'CD14 Mono', 'CD16 Mono', 'CD4 T', 'CD8 T', 'MAIT', 'NK CD56bright', 'NK CD56dim', 'gdT']
+  fold P1: LR published 0.9396, ProofPanel 0.9394, mRMR 0.8762, random 0.6949; tree published 0.7701, ProofPanel 0.8615; 16 s
+  fold P2: LR published 0.9587, ProofPanel 0.9526, mRMR 0.9533, random 0.7065; tree published 0.8636, ProofPanel 0.8862; 16 s
+  fold P3: LR published 0.9640, ProofPanel 0.9624, mRMR 0.9526, random 0.6965; tree published 0.8046, ProofPanel 0.9028; 20 s
+  fold P4: LR published 0.9033, ProofPanel 0.9049, mRMR 0.8276, random 0.6143; tree published 0.7839, ProofPanel 0.8129; 18 s
+  fold P5: LR published 0.9585, ProofPanel 0.9604, mRMR 0.9534, random 0.7527; tree published 0.8044, ProofPanel 0.9122; 19 s
+  fold P6: LR published 0.9682, ProofPanel 0.9658, mRMR 0.9645, random 0.7311; tree published 0.8246, ProofPanel 0.9442; 17 s
+  fold P7: LR published 0.9555, ProofPanel 0.9602, mRMR 0.8985, random 0.6251; tree published 0.7728, ProofPanel 0.9142; 17 s
+  fold P8: LR published 0.9364, ProofPanel 0.9333, mRMR 0.8691, random 0.6976; tree published 0.7689, ProofPanel 0.7922; 18 s
+  -> ProofPanel minus published (LR) -0.0007 (SE 0.0012; ahead on 3 of 8): level; tree +0.0792; vs mRMR +0.0355; measurements saved 2
+
+== OMIP-037: n = 13; named classes ['CD4 T, not Treg', 'CD8 T', 'NK', 'Treg', 'gdT']
+  fold P1: LR published 0.9190, ProofPanel 0.9441, mRMR 0.9489, random 0.5491; tree published 0.8983, ProofPanel 0.9233; 7 s
+  fold P2: LR published 0.9169, ProofPanel 0.9640, mRMR 0.8709, random 0.5916; tree published 0.8828, ProofPanel 0.9441; 7 s
+  fold P3: LR published 0.9408, ProofPanel 0.9374, mRMR 0.9382, random 0.5082; tree published 0.9115, ProofPanel 0.9164; 8 s
+  fold P4: LR published 0.9446, ProofPanel 0.9468, mRMR 0.9512, random 0.5640; tree published 0.9144, ProofPanel 0.9187; 7 s
+  fold P5: LR published 0.9375, ProofPanel 0.9589, mRMR 0.9707, random 0.6153; tree published 0.8894, ProofPanel 0.9394; 8 s
+  fold P6: LR published 0.9642, ProofPanel 0.9500, mRMR 0.9552, random 0.6189; tree published 0.9357, ProofPanel 0.9255; 8 s
+  fold P7: LR published 0.9224, ProofPanel 0.9631, mRMR 0.8930, random 0.5190; tree published 0.8788, ProofPanel 0.9056; 8 s
+  fold P8: LR published 0.9390, ProofPanel 0.9350, mRMR 0.9404, random 0.5464; tree published 0.8849, ProofPanel 0.9022; 8 s
+  -> ProofPanel minus published (LR) +0.0144 (SE 0.0080; ahead on 5 of 8): ahead; tree +0.0224; vs mRMR +0.0164; measurements saved 7
+
+== EuroFlow SCID-RTE tube: n = 7; named classes ['CD4 Naive', 'CD4 TCM', 'CD4 TEM', 'CD8 Naive', 'CD8 TCM', 'CD8 TEM', 'dnT', 'gdT']
+  fold P1: LR published 0.7069, ProofPanel 0.7466, mRMR 0.6239, random 0.2869; tree published 0.6624, ProofPanel 0.7384; 13 s
+  fold P2: LR published 0.6701, ProofPanel 0.7487, mRMR 0.6140, random 0.3096; tree published 0.6557, ProofPanel 0.7485; 11 s
+  fold P3: LR published 0.6926, ProofPanel 0.7218, mRMR 0.6708, random 0.2908; tree published 0.6772, ProofPanel 0.7005; 10 s
+  fold P4: LR published 0.6697, ProofPanel 0.6712, mRMR 0.5907, random 0.2800; tree published 0.6464, ProofPanel 0.6960; 11 s
+  fold P5: LR published 0.6916, ProofPanel 0.7131, mRMR 0.6467, random 0.3067; tree published 0.7122, ProofPanel 0.7748; 11 s
+  fold P6: LR published 0.6886, ProofPanel 0.6792, mRMR 0.5251, random 0.3023; tree published 0.6712, ProofPanel 0.7292; 11 s
+  fold P7: LR published 0.6670, ProofPanel 0.7092, mRMR 0.6033, random 0.3128; tree published 0.6367, ProofPanel 0.7071; 11 s
+  fold P8: LR published 0.6697, ProofPanel 0.7302, mRMR 0.6858, random 0.2749; tree published 0.6915, ProofPanel 0.7744; 11 s
+  -> ProofPanel minus published (LR) +0.0330 (SE 0.0103; ahead on 7 of 8): ahead; tree +0.0644; vs mRMR +0.0950; measurements saved 0
+
+== Verdicts per panel (ProofPanel minus the published panel, LR, mean over the 8 held-out donors)
+  OMIP-015: -0.0164 -> behind
+  OMIP-094: -0.0125 -> behind
+  HIPC T cell tube: +0.1040 -> ahead
+  OMIP-064: -0.0007 -> level
+  OMIP-037: +0.0144 -> ahead
+  EuroFlow SCID-RTE tube: +0.0330 -> ahead
+  tally: {'ahead': 3, 'level': 1, 'behind': 2}
+  Spearman(published certified share, ProofPanel's LR margin) = -0.886
+  R22 ahead on >= 4: MISSED
+  R23 median certified share < 90%: MISSED
+  R24 >= 2 saved on at least half: HELD
+  R25 mRMR level or ahead on at least half: MISSED
+  R26 Spearman(share, margin) < 0: HELD
+  AB1 (author): HELD
+  AB2 (author): MISSED
+  AB by reader: {'lr': {'AB1_wrong': 1, 'AB1': True, 'AB2_right': 2, 'AB2': False}, 'tree': {'AB1_wrong': 1, 'AB1': True, 'AB2_right': 2, 'AB2': False}}
+
+done in 10 min

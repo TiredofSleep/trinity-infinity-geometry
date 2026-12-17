@@ -1,0 +1,5 @@
+standby check: fold kidney|1 recomputed in a fresh process (29 types, subsample 7385)
+  8 genes: IDENTICAL to the saved panel; now greedy, proven >= 98.31% (saved: greedy, 98.31%); 1917 s
+  16 genes: IDENTICAL to the saved panel; now greedy, proven >= 99.12% (saved: greedy, 99.12%); 784 s
+  32 genes: IDENTICAL to the saved panel; now greedy, proven >= 99.37% (saved: greedy, 99.37%); 114 s
+standby check PASS: 3/3 sizes identical

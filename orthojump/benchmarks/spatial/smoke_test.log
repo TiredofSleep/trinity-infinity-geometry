@@ -1,0 +1,407 @@
+SMOKE TEST ON SYNTHETIC (RANDOM) DATA. No number or verdict below is a result of the spatial test.
+It shows only that the scripts run end to end on files in the real layout (smoke/smoke_test.sh).
+
+== synthetic data
+$ python -I -B smoke/synth_spatial.py <work>/data
+written to <work>/data
+(exit 0)
+
+== loaders against the source files
+$ python -I -B smoke/check_loaders.py . <work>/data
+  Zhuang-ABCA-1: {'annotated': 5500, 'high_quality': 4897, 'rule': 'high_quality_transfer', 'drawn': 4795, 'classes': 8, 'sections': 6, 'matrix_cells': 6875, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-2: {'annotated': 1890, 'high_quality': 1722, 'rule': 'high_quality_transfer', 'drawn': 1722, 'classes': 8, 'sections': 6, 'matrix_cells': 2362, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-3: {'annotated': 1670, 'high_quality': 506, 'rule': 'all annotated (under half high quality)', 'drawn': 1670, 'classes': 9, 'sections': 6, 'matrix_cells': 2087, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-4: {'annotated': 467, 'high_quality': 415, 'rule': 'high_quality_transfer', 'drawn': 415, 'classes': 8, 'sections': 3, 'matrix_cells': 583, 'genes_matched_by': 'gene_identifier'}
+zhuang: (8602, 160) types 9 {'Zhuang-ABCA-1': {'annotated': 5500, 'high_quality': 4897, 'rule': 'high_quality_transfer', 'drawn': 4795, 'classes': 8, 'sections': 6, 'matrix_cells': 6875, 'genes_matched_by': 'gene_identifier'}, 'Zhuang-ABCA-2': {'annotated': 1890, 'high_quality': 1722, 'rule': 'high_quality_transfer', 'drawn': 1722, 'classes': 8, 'sections': 6, 'matrix_cells': 2362, 'genes_matched_by': 'gene_identifier'}, 'Zhuang-ABCA-3': {'annotated': 1670, 'high_quality': 506, 'rule': 'all annotated (under half high quality)', 'drawn': 1670, 'classes': 9, 'sections': 6, 'matrix_cells': 2087, 'genes_matched_by': 'gene_identifier'}, 'Zhuang-ABCA-4': {'annotated': 467, 'high_quality': 415, 'rule': 'high_quality_transfer', 'drawn': 415, 'classes': 8, 'sections': 3, 'matrix_cells': 583, 'genes_matched_by': 'gene_identifier'}, 'duplicate_cell_labels': 0, 'zero_count_cells_dropped': 0}
+per mouse x class:
+ celltype       01 Class1  02 Class2  03 Class3  ...  07 Class7  08 Class8  09 Class9
+donor                                           ...                                 
+Zhuang-ABCA-1       3000        545        366  ...        138         91          0
+Zhuang-ABCA-2        720        271        181  ...         74         55          0
+Zhuang-ABCA-3        700        250        200  ...         70         50         40
+Zhuang-ABCA-4        168         73         56  ...         18         11          0
+
+[4 rows x 9 columns]
+zhuang values match source: True
+ fold 0 test ['Zhuang-ABCA-1'] train ['Zhuang-ABCA-2', 'Zhuang-ABCA-3', 'Zhuang-ABCA-4']
+ fold 1 test ['Zhuang-ABCA-2'] train ['Zhuang-ABCA-1', 'Zhuang-ABCA-3', 'Zhuang-ABCA-4']
+ fold 2 test ['Zhuang-ABCA-3'] train ['Zhuang-ABCA-1', 'Zhuang-ABCA-2', 'Zhuang-ABCA-4']
+  moffitt: {'genes': 108, 'genes_dropped_missing': ['Mg3', 'Mg7'], 'drawn': 5266, 'duplicate_cell_ids': 0, 'classes': 7, 'animals': 8}
+moffitt: (5266, 108) {'genes': 108, 'genes_dropped_missing': ['Mg3', 'Mg7'], 'drawn': 5266, 'duplicate_cell_ids': 0, 'classes': 7, 'animals': 8}
+moffitt values match source: True
+ fold 0 test animals ['6']
+ fold 1 test animals ['7']
+ fold 2 test animals ['3', '5']
+ fold 3 test animals ['1', '4']
+ fold 4 test animals ['2', '8']
+(exit 0)
+
+== panels: fold 0 alone (its own file), then every fold (fold 0 again: the readers must find the two equal)
+$ python -I spatial_panels.py --data=<work>/data --folds=0 --out=<work>/out/spatial_panels_f0.json zhuang
+  Zhuang-ABCA-1: {'annotated': 5500, 'high_quality': 4897, 'rule': 'high_quality_transfer', 'drawn': 4795, 'classes': 8, 'sections': 6, 'matrix_cells': 6875, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-2: {'annotated': 1890, 'high_quality': 1722, 'rule': 'high_quality_transfer', 'drawn': 1722, 'classes': 8, 'sections': 6, 'matrix_cells': 2362, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-3: {'annotated': 1670, 'high_quality': 506, 'rule': 'all annotated (under half high quality)', 'drawn': 1670, 'classes': 9, 'sections': 6, 'matrix_cells': 2087, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-4: {'annotated': 467, 'high_quality': 415, 'rule': 'high_quality_transfer', 'drawn': 415, 'classes': 8, 'sections': 3, 'matrix_cells': 583, 'genes_matched_by': 'gene_identifier'}
+zhuang: 8602 cells drawn, 160 genes, 9 types, 4 animals, 21 sections; loaded in 5 s, peak 0.3 GB
+  zhuang|0 8 genes: frozen greedy, proven >= 98.7%; 2 s, peak 0.4 GB
+  zhuang|0 16 genes: frozen greedy, proven >= 100.0%; 0 s, peak 0.4 GB
+  zhuang|0 32 genes: frozen greedy; 0 s, peak 0.4 GB
+zhuang|0: 9 types; 160 genes; 21000 items (cover density 0.054); test 4795 cells from Zhuang-ABCA-1; frozen proven >= 98.7% at 8, 100.0% at 16; 2 s, peak 0.4 GB
+(exit 0)
+$ python -I spatial_panels.py --data=<work>/data --out=<work>/out/spatial_panels.json zhuang moffitt
+  Zhuang-ABCA-1: {'annotated': 5500, 'high_quality': 4897, 'rule': 'high_quality_transfer', 'drawn': 4795, 'classes': 8, 'sections': 6, 'matrix_cells': 6875, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-2: {'annotated': 1890, 'high_quality': 1722, 'rule': 'high_quality_transfer', 'drawn': 1722, 'classes': 8, 'sections': 6, 'matrix_cells': 2362, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-3: {'annotated': 1670, 'high_quality': 506, 'rule': 'all annotated (under half high quality)', 'drawn': 1670, 'classes': 9, 'sections': 6, 'matrix_cells': 2087, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-4: {'annotated': 467, 'high_quality': 415, 'rule': 'high_quality_transfer', 'drawn': 415, 'classes': 8, 'sections': 3, 'matrix_cells': 583, 'genes_matched_by': 'gene_identifier'}
+zhuang: 8602 cells drawn, 160 genes, 9 types, 4 animals, 21 sections; loaded in 5 s, peak 0.3 GB
+  zhuang|0 8 genes: frozen greedy, proven >= 98.7%; 2 s, peak 0.4 GB
+  zhuang|0 16 genes: frozen greedy, proven >= 100.0%; 0 s, peak 0.4 GB
+  zhuang|0 32 genes: frozen greedy; 0 s, peak 0.4 GB
+zhuang|0: 9 types; 160 genes; 21000 items (cover density 0.054); test 4795 cells from Zhuang-ABCA-1; frozen proven >= 98.7% at 8, 100.0% at 16; 2 s, peak 0.4 GB
+  zhuang|1 8 genes: frozen greedy, proven >= 99.4%; 2 s, peak 0.5 GB
+  zhuang|1 16 genes: frozen greedy, proven >= 100.0%; 0 s, peak 0.5 GB
+  zhuang|1 32 genes: frozen greedy; 0 s, peak 0.5 GB
+zhuang|1: 9 types; 160 genes; 24176 items (cover density 0.056); test 1722 cells from Zhuang-ABCA-2; frozen proven >= 99.4% at 8, 100.0% at 16; 3 s, peak 0.5 GB
+  zhuang|2 8 genes: frozen greedy, proven >= 98.4%; 2 s, peak 0.5 GB
+  zhuang|2 16 genes: frozen greedy, proven >= 100.0%; 0 s, peak 0.5 GB
+  zhuang|2 32 genes: frozen greedy; 0 s, peak 0.5 GB
+zhuang|2: 8 types; 160 genes; 21364 items (cover density 0.053); test 1630 cells from Zhuang-ABCA-3; frozen proven >= 98.4% at 8, 100.0% at 16; 2 s, peak 0.5 GB
+  moffitt: {'genes': 108, 'genes_dropped_missing': ['Mg3', 'Mg7'], 'drawn': 5266, 'duplicate_cell_ids': 0, 'classes': 7, 'animals': 8}
+moffitt: 5266 cells drawn, 108 genes, 7 types, 8 animals, 24 sections; loaded in 0 s, peak 0.5 GB
+  moffitt|0 8 genes: frozen greedy, proven >= 99.9%; 2 s, peak 0.5 GB
+  moffitt|0 16 genes: frozen greedy, proven >= 100.0%; 0 s, peak 0.5 GB
+  moffitt|0 32 genes: frozen greedy; 0 s, peak 0.5 GB
+moffitt|0: 7 types; 108 genes; 20964 items (cover density 0.054); test 753 cells from 6; frozen proven >= 99.9% at 8, 100.0% at 16; 2 s, peak 0.5 GB
+  moffitt|1 8 genes: frozen greedy, proven >= 99.9%; 2 s, peak 0.5 GB
+  moffitt|1 16 genes: frozen greedy, proven >= 100.0%; 0 s, peak 0.5 GB
+  moffitt|1 32 genes: frozen greedy; 0 s, peak 0.5 GB
+moffitt|1: 7 types; 108 genes; 20556 items (cover density 0.055); test 735 cells from 7; frozen proven >= 99.9% at 8, 100.0% at 16; 2 s, peak 0.5 GB
+  moffitt|2 8 genes: frozen greedy, proven >= 99.9%; 2 s, peak 0.5 GB
+  moffitt|2 16 genes: frozen greedy, proven >= 100.0%; 0 s, peak 0.5 GB
+  moffitt|2 32 genes: frozen greedy; 0 s, peak 0.5 GB
+moffitt|2: 7 types; 108 genes; 20850 items (cover density 0.054); test 1307 cells from 3, 5; frozen proven >= 99.9% at 8, 100.0% at 16; 2 s, peak 0.5 GB
+  moffitt|3 8 genes: frozen greedy, proven >= 99.9%; 1 s, peak 0.5 GB
+  moffitt|3 16 genes: frozen greedy, proven >= 100.0%; 0 s, peak 0.5 GB
+  moffitt|3 32 genes: frozen greedy; 0 s, peak 0.5 GB
+moffitt|3: 7 types; 108 genes; 20364 items (cover density 0.055); test 1224 cells from 1, 4; frozen proven >= 99.9% at 8, 100.0% at 16; 2 s, peak 0.5 GB
+  moffitt|4 8 genes: frozen greedy, proven >= 99.9%; 2 s, peak 0.5 GB
+  moffitt|4 16 genes: frozen greedy, proven >= 100.0%; 0 s, peak 0.5 GB
+  moffitt|4 32 genes: frozen greedy; 0 s, peak 0.5 GB
+moffitt|4: 7 types; 108 genes; 20934 items (cover density 0.054); test 1247 cells from 2, 8; frozen proven >= 99.9% at 8, 100.0% at 16; 2 s, peak 0.5 GB
+(exit 0)
+
+== panels again: resumes, nothing left to do
+$ python -I spatial_panels.py --data=<work>/data --out=<work>/out/spatial_panels.json zhuang moffitt
+  Zhuang-ABCA-1: {'annotated': 5500, 'high_quality': 4897, 'rule': 'high_quality_transfer', 'drawn': 4795, 'classes': 8, 'sections': 6, 'matrix_cells': 6875, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-2: {'annotated': 1890, 'high_quality': 1722, 'rule': 'high_quality_transfer', 'drawn': 1722, 'classes': 8, 'sections': 6, 'matrix_cells': 2362, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-3: {'annotated': 1670, 'high_quality': 506, 'rule': 'all annotated (under half high quality)', 'drawn': 1670, 'classes': 9, 'sections': 6, 'matrix_cells': 2087, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-4: {'annotated': 467, 'high_quality': 415, 'rule': 'high_quality_transfer', 'drawn': 415, 'classes': 8, 'sections': 3, 'matrix_cells': 583, 'genes_matched_by': 'gene_identifier'}
+zhuang: 8602 cells drawn, 160 genes, 9 types, 4 animals, 21 sections; loaded in 5 s, peak 0.3 GB
+  moffitt: {'genes': 108, 'genes_dropped_missing': ['Mg3', 'Mg7'], 'drawn': 5266, 'duplicate_cell_ids': 0, 'classes': 7, 'animals': 8}
+moffitt: 5266 cells drawn, 108 genes, 7 types, 8 animals, 24 sections; loaded in 0 s, peak 0.4 GB
+(exit 0)
+
+== SpaPROS and scGeneFit
+$ python -I spatial_outside.py --data=<work>/data --tmp=<work>/tmp --out=<work>/out/spatial_outside.json zhuang moffitt
+zhuang|0: 160 genes, subsample 2625 cells
+zhuang|0|8|spapros: ok; 102 s
+zhuang|0|16|spapros: ok; 102 s
+zhuang|0|32|spapros: ok; 101 s
+zhuang|0|8|scgenefit: ok; 3 s; LP [160, 25]
+zhuang|0|16|scgenefit: ok; 3 s; LP [160, 25]
+zhuang|0|32|scgenefit: ok; 3 s; LP [160, 25]
+zhuang|0|8|scgenefit_pw: ok; 3 s; LP [160, 1000]
+zhuang|0|16|scgenefit_pw: ok; 3 s; LP [160, 1000]
+zhuang|0|32|scgenefit_pw: ok; 3 s; LP [160, 1000]
+zhuang|1: 160 genes, subsample 3022 cells
+zhuang|1|8|spapros: ok; 59 s
+zhuang|1|16|spapros: ok; 60 s
+zhuang|1|32|spapros: ok; 60 s
+zhuang|1|8|scgenefit: ok; 3 s; LP [160, 25]
+zhuang|1|16|scgenefit: ok; 3 s; LP [160, 25]
+zhuang|1|32|scgenefit: ok; 3 s; LP [160, 25]
+zhuang|1|8|scgenefit_pw: ok; 3 s; LP [160, 1000]
+zhuang|1|16|scgenefit_pw: ok; 3 s; LP [160, 1000]
+zhuang|1|32|scgenefit_pw: ok; 3 s; LP [160, 1000]
+zhuang|2: 160 genes, subsample 3052 cells
+zhuang|2|8|spapros: ok; 57 s
+zhuang|2|16|spapros: ok; 57 s
+zhuang|2|32|spapros: ok; 57 s
+zhuang|2|8|scgenefit: ok; 3 s; LP [160, 21]
+zhuang|2|16|scgenefit: ok; 3 s; LP [160, 21]
+zhuang|2|32|scgenefit: ok; 3 s; LP [160, 21]
+zhuang|2|8|scgenefit_pw: ok; 3 s; LP [160, 1000]
+zhuang|2|16|scgenefit_pw: ok; 3 s; LP [160, 1000]
+zhuang|2|32|scgenefit_pw: ok; 3 s; LP [160, 1000]
+moffitt|0: 108 genes, subsample 3494 cells
+moffitt|0|8|spapros: ok; 60 s
+moffitt|0|16|spapros: ok; 61 s
+moffitt|0|32|spapros: ok; 60 s
+moffitt|0|8|scgenefit: ok; 3 s; LP [108, 14]
+moffitt|0|16|scgenefit: ok; 3 s; LP [108, 14]
+moffitt|0|32|scgenefit: ok; 3 s; LP [108, 14]
+moffitt|0|8|scgenefit_pw: ok; 3 s; LP [108, 1000]
+moffitt|0|16|scgenefit_pw: ok; 3 s; LP [108, 1000]
+moffitt|0|32|scgenefit_pw: ok; 3 s; LP [108, 1000]
+moffitt|1: 108 genes, subsample 3426 cells
+moffitt|1|8|spapros: ok; 59 s
+moffitt|1|16|spapros: ok; 60 s
+moffitt|1|32|spapros: ok; 58 s
+moffitt|1|8|scgenefit: ok; 3 s; LP [108, 15]
+moffitt|1|16|scgenefit: ok; 3 s; LP [108, 15]
+moffitt|1|32|scgenefit: ok; 3 s; LP [108, 15]
+moffitt|1|8|scgenefit_pw: ok; 3 s; LP [108, 1000]
+moffitt|1|16|scgenefit_pw: ok; 3 s; LP [108, 1000]
+moffitt|1|32|scgenefit_pw: ok; 3 s; LP [108, 1000]
+moffitt|2: 108 genes, subsample 3475 cells
+moffitt|2|8|spapros: ok; 60 s
+moffitt|2|16|spapros: ok; 60 s
+moffitt|2|32|spapros: ok; 60 s
+moffitt|2|8|scgenefit: ok; 3 s; LP [108, 14]
+moffitt|2|16|scgenefit: ok; 3 s; LP [108, 14]
+moffitt|2|32|scgenefit: ok; 3 s; LP [108, 14]
+moffitt|2|8|scgenefit_pw: ok; 3 s; LP [108, 1000]
+moffitt|2|16|scgenefit_pw: ok; 3 s; LP [108, 1000]
+moffitt|2|32|scgenefit_pw: ok; 3 s; LP [108, 1000]
+moffitt|3: 108 genes, subsample 3394 cells
+moffitt|3|8|spapros: ok; 100 s
+moffitt|3|16|spapros: ok; 101 s
+moffitt|3|32|spapros: ok; 100 s
+moffitt|3|8|scgenefit: ok; 3 s; LP [108, 15]
+moffitt|3|16|scgenefit: ok; 3 s; LP [108, 15]
+moffitt|3|32|scgenefit: ok; 3 s; LP [108, 15]
+moffitt|3|8|scgenefit_pw: ok; 3 s; LP [108, 1000]
+moffitt|3|16|scgenefit_pw: ok; 3 s; LP [108, 1000]
+moffitt|3|32|scgenefit_pw: ok; 3 s; LP [108, 1000]
+moffitt|4: 108 genes, subsample 3489 cells
+moffitt|4|8|spapros: ok; 58 s
+moffitt|4|16|spapros: ok; 57 s
+moffitt|4|32|spapros: ok; 57 s
+moffitt|4|8|scgenefit: ok; 3 s; LP [108, 14]
+moffitt|4|16|scgenefit: ok; 3 s; LP [108, 14]
+moffitt|4|32|scgenefit: ok; 3 s; LP [108, 14]
+moffitt|4|8|scgenefit_pw: ok; 3 s; LP [108, 1000]
+moffitt|4|16|scgenefit_pw: ok; 3 s; LP [108, 1000]
+moffitt|4|32|scgenefit_pw: ok; 3 s; LP [108, 1000]
+(exit 0)
+
+== scores: Z split over two files (as separate processes would write them), M whole
+$ python -I spatial_score.py --data=<work>/data --dir=<work>/out --folds=0 zhuang
+zhuang fold 0 scored: 24 panels; classifiers trained on 3807 of 3807 training cells, tested on 4795; 31 s, peak 0.5 GB
+(exit 0)
+$ python -I spatial_score.py --data=<work>/data --dir=<work>/out --folds=1,2 zhuang
+zhuang fold 1 scored: 24 panels; classifiers trained on 5012 of 6880 training cells, tested on 1722; 38 s, peak 0.5 GB
+zhuang fold 2 scored: 24 panels; classifiers trained on 5044 of 6932 training cells, tested on 1630; 37 s, peak 0.5 GB
+(exit 0)
+$ python -I spatial_score.py --data=<work>/data --dir=<work>/out moffitt
+moffitt fold 0 scored: 24 panels; classifiers trained on 4513 of 4513 training cells, tested on 753; 34 s, peak 0.3 GB
+moffitt fold 1 scored: 24 panels; classifiers trained on 4531 of 4531 training cells, tested on 735; 34 s, peak 0.3 GB
+moffitt fold 2 scored: 24 panels; classifiers trained on 3959 of 3959 training cells, tested on 1307; 31 s, peak 0.3 GB
+moffitt fold 3 scored: 24 panels; classifiers trained on 4042 of 4042 training cells, tested on 1224; 32 s, peak 0.3 GB
+moffitt fold 4 scored: 24 panels; classifiers trained on 4019 of 4019 training cells, tested on 1247; 31 s, peak 0.3 GB
+(exit 0)
+
+== summary
+$ python -I spatial_summary.py --dir=<work>/out
+datasets in the test: zhuang, moffitt
+
+== balanced accuracy on held-out animals, LR (mean over folds; folds in brackets)
+dataset   size         frozen         hybrid        markers        spapros       top_mean      scgenefit   scgenefit_pw         random
+zhuang       8      0.964 [3]      0.868 [3]      0.901 [3]      0.977 [3]      0.670 [3]      0.713 [3]      0.804 [3]      0.381 [3]
+zhuang      16      0.992 [3]      0.975 [3]      0.973 [3]      0.991 [3]      0.859 [3]      0.923 [3]      0.894 [3]      0.629 [3]
+zhuang      32      0.997 [3]      0.998 [3]      0.997 [3]      0.996 [3]      0.979 [3]      0.995 [3]      0.960 [3]      0.825 [3]
+moffitt      8      0.991 [5]      0.908 [5]      0.984 [5]      0.991 [5]      0.859 [5]      0.920 [5]      0.975 [5]      0.574 [5]
+moffitt     16      0.999 [5]      0.998 [5]      0.997 [5]      0.999 [5]      0.971 [5]      0.998 [5]      0.998 [5]      0.713 [5]
+moffitt     32      0.999 [5]      1.000 [5]      1.000 [5]      1.000 [5]      0.996 [5]      1.000 [5]      1.000 [5]      0.918 [5]
+
+== balanced accuracy on held-out animals, RF (mean over folds; folds in brackets)
+dataset   size         frozen         hybrid        markers        spapros       top_mean      scgenefit   scgenefit_pw         random
+zhuang       8      0.978 [3]      0.895 [3]      0.921 [3]      0.987 [3]      0.745 [3]      0.730 [3]      0.820 [3]      0.403 [3]
+zhuang      16      0.999 [3]      0.986 [3]      0.985 [3]      0.997 [3]      0.894 [3]      0.943 [3]      0.911 [3]      0.669 [3]
+zhuang      32      1.000 [3]      1.000 [3]      1.000 [3]      1.000 [3]      0.981 [3]      0.998 [3]      0.972 [3]      0.833 [3]
+moffitt      8      0.988 [5]      0.905 [5]      0.980 [5]      0.987 [5]      0.851 [5]      0.917 [5]      0.971 [5]      0.550 [5]
+moffitt     16      0.997 [5]      0.996 [5]      0.993 [5]      0.997 [5]      0.959 [5]      0.996 [5]      0.996 [5]      0.686 [5]
+moffitt     32      0.999 [5]      0.999 [5]      0.999 [5]      0.999 [5]      0.988 [5]      1.000 [5]      0.999 [5]      0.896 [5]
+
+== balanced accuracy on held-out animals, KNN (mean over folds; folds in brackets)
+dataset   size         frozen         hybrid        markers        spapros       top_mean      scgenefit   scgenefit_pw         random
+zhuang       8      0.783 [3]      0.697 [3]      0.701 [3]      0.786 [3]      0.661 [3]      0.610 [3]      0.612 [3]      0.345 [3]
+zhuang      16      0.883 [3]      0.837 [3]      0.855 [3]      0.856 [3]      0.694 [3]      0.784 [3]      0.745 [3]      0.408 [3]
+zhuang      32      0.969 [3]      0.962 [3]      0.960 [3]      0.936 [3]      0.764 [3]      0.956 [3]      0.872 [3]      0.503 [3]
+moffitt      8      0.991 [5]      0.898 [5]      0.981 [5]      0.991 [5]      0.844 [5]      0.910 [5]      0.971 [5]      0.544 [5]
+moffitt     16      0.998 [5]      0.997 [5]      0.994 [5]      0.999 [5]      0.953 [5]      0.996 [5]      0.998 [5]      0.654 [5]
+moffitt     32      0.998 [5]      0.999 [5]      0.999 [5]      0.999 [5]      0.989 [5]      0.999 [5]      0.999 [5]      0.875 [5]
+
+== paired differences, LR: frozen minus each method (mean � s.e., folds, per-fold min..max)
+  zhuang      8  frozen - hybrid        +0.096 � 0.013 (3)  [+0.071..+0.117]
+  zhuang      8  frozen - markers       +0.063 � 0.007 (3)  [+0.052..+0.076]
+  zhuang      8  frozen - spapros       -0.013 � 0.007 (3)  [-0.022..+0.001]
+  zhuang      8  frozen - top_mean      +0.294 � 0.009 (3)  [+0.282..+0.311]
+  zhuang      8  frozen - scgenefit     +0.251 � 0.049 (3)  [+0.159..+0.326]
+  zhuang      8  frozen - scgenefit_pw  +0.160 � 0.005 (3)  [+0.150..+0.166]
+  zhuang      8  frozen - random        +0.583 � 0.003 (3)  [+0.579..+0.589]
+  zhuang     16  frozen - hybrid        +0.016 � 0.003 (3)  [+0.012..+0.021]
+  zhuang     16  frozen - markers       +0.018 � 0.005 (3)  [+0.010..+0.026]
+  zhuang     16  frozen - spapros       +0.000 � 0.000 (3)  [-0.000..+0.001]
+  zhuang     16  frozen - top_mean      +0.133 � 0.006 (3)  [+0.125..+0.146]
+  zhuang     16  frozen - scgenefit     +0.069 � 0.029 (3)  [+0.019..+0.119]
+  zhuang     16  frozen - scgenefit_pw  +0.097 � 0.010 (3)  [+0.078..+0.111]
+  zhuang     16  frozen - random        +0.363 � 0.001 (3)  [+0.362..+0.364]
+  zhuang     32  frozen - hybrid        -0.000 � 0.001 (3)  [-0.002..+0.001]
+  zhuang     32  frozen - markers       -0.000 � 0.002 (3)  [-0.003..+0.003]
+  zhuang     32  frozen - spapros       +0.001 � 0.001 (3)  [-0.001..+0.003]
+  zhuang     32  frozen - top_mean      +0.018 � 0.002 (3)  [+0.016..+0.021]
+  zhuang     32  frozen - scgenefit     +0.002 � 0.000 (3)  [+0.002..+0.003]
+  zhuang     32  frozen - scgenefit_pw  +0.037 � 0.006 (3)  [+0.031..+0.049]
+  zhuang     32  frozen - random        +0.172 � 0.004 (3)  [+0.165..+0.179]
+  moffitt     8  frozen - hybrid        +0.083 � 0.011 (5)  [+0.042..+0.109]
+  moffitt     8  frozen - markers       +0.007 � 0.003 (5)  [+0.001..+0.016]
+  moffitt     8  frozen - spapros       +0.000 � 0.001 (5)  [-0.002..+0.003]
+  moffitt     8  frozen - top_mean      +0.133 � 0.021 (5)  [+0.080..+0.185]
+  moffitt     8  frozen - scgenefit     +0.071 � 0.017 (5)  [+0.026..+0.107]
+  moffitt     8  frozen - scgenefit_pw  +0.016 � 0.002 (5)  [+0.013..+0.024]
+  moffitt     8  frozen - random        +0.417 � 0.003 (5)  [+0.408..+0.426]
+  moffitt    16  frozen - hybrid        +0.000 � 0.001 (5)  [-0.002..+0.003]
+  moffitt    16  frozen - markers       +0.002 � 0.000 (5)  [+0.001..+0.003]
+  moffitt    16  frozen - spapros       -0.000 � 0.001 (5)  [-0.003..+0.003]
+  moffitt    16  frozen - top_mean      +0.028 � 0.003 (5)  [+0.019..+0.035]
+  moffitt    16  frozen - scgenefit     +0.001 � 0.001 (5)  [-0.001..+0.003]
+  moffitt    16  frozen - scgenefit_pw  +0.000 � 0.000 (5)  [-0.000..+0.001]
+  moffitt    16  frozen - random        +0.286 � 0.003 (5)  [+0.280..+0.293]
+  moffitt    32  frozen - hybrid        -0.000 � 0.000 (5)  [-0.001..+0.001]
+  moffitt    32  frozen - markers       -0.000 � 0.000 (5)  [-0.001..+0.001]
+  moffitt    32  frozen - spapros       -0.001 � 0.000 (5)  [-0.001..+0.000]
+  moffitt    32  frozen - top_mean      +0.003 � 0.002 (5)  [-0.001..+0.009]
+  moffitt    32  frozen - scgenefit     -0.001 � 0.000 (5)  [-0.001..+0.000]
+  moffitt    32  frozen - scgenefit_pw  -0.001 � 0.000 (5)  [-0.001..+0.001]
+  moffitt    32  frozen - random        +0.082 � 0.002 (5)  [+0.074..+0.085]
+
+== verdicts (as registered; LR, frozen minus the other method, on each dataset in the test)
+Q1 frozen >= markers: HELD (zhuang 8: +0.063, zhuang 16: +0.018, moffitt 8: +0.007, moffitt 16: +0.002)
+Q2 frozen >= SpaPROS: MIXED (zhuang 8: -0.013, zhuang 16: +0.000, moffitt 8: +0.000, moffitt 16: -0.000; dataset by dataset: zhuang: mixed; moffitt: mixed)
+Q3 frozen >= scGeneFit: HELD (zhuang 8: +0.251, zhuang 16: +0.069, moffitt 8: +0.071, moffitt 16: +0.001)
+Q4 frozen >= top_mean: HELD (zhuang 8: +0.294, zhuang 16: +0.133, moffitt 8: +0.133, moffitt 16: +0.028)
+    frozen >= hybrid (recorded): HELD (zhuang 8: +0.096, zhuang 16: +0.016, moffitt 8: +0.083, moffitt 16: +0.000)
+    frozen >= scGeneFit pairwise (recorded): HELD (zhuang 8: +0.160, zhuang 16: +0.097, moffitt 8: +0.016, moffitt 16: +0.000)
+    frozen >= random (recorded): HELD (zhuang 8: +0.583, zhuang 16: +0.363, moffitt 8: +0.417, moffitt 16: +0.286)
+C3 certificate >= 95% at 8 and 16 on every fold: HELD (lowest 98.4% at zhuang|2, 8 genes; 8 folds)
+Product kill (SpaPROS beats frozen and hybrid by >= 0.02 at 8, 16 and 32 on every dataset, AND C3 missed): not triggered (datasets where SpaPROS beat both at every size: none)
+R6 (rival) frozen - SpaPROS at 8 genes < +0.05 on every dataset: HELD (zhuang: -0.013, moffitt: +0.000; dissociated atlases, no ceiling or SpaPROS's own: +0.13 to +0.15)
+R7 (rival) same sign of frozen - SpaPROS at 8 genes under LR, RF, kNN on each dataset: MISSED (zhuang: lr -0.013, rf -0.010, knn -0.003; moffitt: lr +0.000, rf +0.000, knn -0.000)
+
+== recorded: per fold, LR at 8 and 16 genes (which held-out animals are hardest)
+  zhuang|0 test Zhuang-ABCA-1 (4795 cells; classifiers trained on 3807): 8: frozen 0.965, hybrid 0.848, markers 0.889, spapros 0.964, top_mean 0.654, scgenefit 0.806, scgenefit_pw 0.799, random 0.376 | 16: frozen 0.988, hybrid 0.972, markers 0.969, spapros 0.987, top_mean 0.842, scgenefit 0.869, scgenefit_pw 0.877, random 0.625
+  zhuang|1 test Zhuang-ABCA-2 (1722 cells; classifiers trained on 5012): 8: frozen 0.963, hybrid 0.862, markers 0.901, spapros 0.985, top_mean 0.673, scgenefit 0.637, scgenefit_pw 0.813, random 0.384 | 16: frozen 0.992, hybrid 0.972, markers 0.966, spapros 0.993, top_mean 0.868, scgenefit 0.924, scgenefit_pw 0.890, random 0.628
+  zhuang|2 test Zhuang-ABCA-3 (1630 cells; classifiers trained on 5044): 8: frozen 0.966, hybrid 0.894, markers 0.913, spapros 0.983, top_mean 0.684, scgenefit 0.697, scgenefit_pw 0.801, random 0.383 | 16: frozen 0.994, hybrid 0.982, markers 0.985, spapros 0.994, top_mean 0.866, scgenefit 0.975, scgenefit_pw 0.916, random 0.633
+  moffitt|0 test 6 (753 cells; classifiers trained on 4513): 8: frozen 0.988, hybrid 0.947, markers 0.983, spapros 0.990, top_mean 0.898, scgenefit 0.909, scgenefit_pw 0.971, random 0.562 | 16: frozen 0.999, hybrid 0.999, markers 0.996, spapros 0.999, top_mean 0.967, scgenefit 1.000, scgenefit_pw 0.999, random 0.706
+  moffitt|1 test 7 (735 cells; classifiers trained on 4531): 8: frozen 0.998, hybrid 0.889, markers 0.981, spapros 0.996, top_mean 0.831, scgenefit 0.972, scgenefit_pw 0.974, random 0.580 | 16: frozen 1.000, hybrid 0.997, markers 0.999, spapros 0.997, top_mean 0.968, scgenefit 0.999, scgenefit_pw 1.000, random 0.720
+  moffitt|2 test 3, 5 (1307 cells; classifiers trained on 3959): 8: frozen 0.989, hybrid 0.907, markers 0.978, spapros 0.988, top_mean 0.846, scgenefit 0.881, scgenefit_pw 0.975, random 0.580 | 16: frozen 0.996, hybrid 0.998, markers 0.995, spapros 0.999, top_mean 0.977, scgenefit 0.996, scgenefit_pw 0.995, random 0.716
+  moffitt|3 test 1, 4 (1224 cells; classifiers trained on 4042): 8: frozen 0.989, hybrid 0.901, markers 0.988, spapros 0.990, top_mean 0.805, scgenefit 0.952, scgenefit_pw 0.974, random 0.575 | 16: frozen 0.999, hybrid 0.999, markers 0.998, spapros 1.000, top_mean 0.965, scgenefit 0.996, scgenefit_pw 0.998, random 0.708
+  moffitt|4 test 2, 8 (1247 cells; classifiers trained on 4019): 8: frozen 0.993, hybrid 0.899, markers 0.989, spapros 0.991, top_mean 0.914, scgenefit 0.886, scgenefit_pw 0.980, random 0.573 | 16: frozen 0.999, hybrid 0.999, markers 0.996, spapros 1.000, top_mean 0.976, scgenefit 1.000, scgenefit_pw 1.000, random 0.715
+
+== recorded: panel brightness (median q99 of its genes; on Z raw counts per cell from its genes) and separators (weakest pair; share of pairs with none), mean over folds
+  zhuang     8: frozen 7.25/35/1.3/0.00; hybrid 6.34/25/1.0/0.00; markers 6.24/16/1.3/0.00; spapros 7.26/34/1.3/0.00; top_mean 6.67/42/0.0/0.26; scgenefit 6.48/21/0.0/0.25; scgenefit_pw 6.55/16/0.0/0.14; random 5.36/10/0.0/0.64
+  zhuang    16: frozen 6.88/53/3.0/0.00; hybrid 6.31/42/2.3/0.00; markers 6.35/41/2.3/0.00; spapros 6.73/49/2.0/0.00; top_mean 6.53/74/0.0/0.04; scgenefit 6.34/35/0.3/0.06; scgenefit_pw 6.23/26/0.0/0.08; random 5.54/22/0.0/0.29
+  moffitt    8: frozen 2.85/-/2.0/0.00; hybrid 2.76/-/1.0/0.00; markers 2.85/-/1.6/0.00; spapros 2.81/-/2.0/0.00; top_mean 3.00/-/0.0/0.23; scgenefit 2.87/-/0.4/0.03; scgenefit_pw 3.04/-/1.0/0.00; random 1.95/-/0.0/0.64
+  moffitt   16: frozen 2.95/-/3.6/0.00; hybrid 2.65/-/3.0/0.00; markers 2.54/-/2.6/0.00; spapros 2.98/-/2.8/0.00; top_mean 2.95/-/0.0/0.05; scgenefit 2.84/-/2.8/0.00; scgenefit_pw 2.84/-/2.4/0.00; random 1.54/-/0.0/0.52
+
+== recorded: data loaded (the one-time draw)
+  zhuang: {"Zhuang-ABCA-1": {"annotated": 5500, "high_quality": 4897, "rule": "high_quality_transfer", "drawn": 4795, "classes": 8, "sections": 6, "matrix_cells": 6875, "genes_matched_by": "gene_identifier"}, "Zhuang-ABCA-2": {"annotated": 1890, "high_quality": 1722, "rule": "high_quality_transfer", "drawn": 1722, "classes": 8, "sections": 6, "matrix_cells": 2362, "genes_matched_by": "gene_identifier"}, "Zhuang-ABCA-3": {"annotated": 1670, "high_quality": 506, "rule": "all annotated (under half high quality)", "drawn": 1670, "classes": 9, "sections": 6, "matrix_cells": 2087, "genes_matched_by": "gene_identifier"}, "Zhuang-ABCA-4": {"annotated": 467, "high_quality": 415, "rule": "high_quality_transfer", "drawn": 415, "classes": 8, "sections": 3, "matrix_cells": 583, "genes_matched_by": "gene_identifier"}, "duplicate_cell_labels": 0, "zero_count_cells_dropped": 0}
+  moffitt: {"genes": 108, "genes_dropped_missing": ["Mg3", "Mg7"], "drawn": 5266, "duplicate_cell_ids": 0, "classes": 7, "animals": 8}
+
+== recorded: certificate per fold (ratios at 8 and 16), items, cover density, run time, peak memory
+  zhuang|0: 8: 98.7%, 16: 100.0% (32: greedy, no certificate); 21000 items, density 0.054; 8 genes 2 s, 16 genes 0 s, 32 genes 0 s; 2 s, 0.4 GB
+  zhuang|1: 8: 99.4%, 16: 100.0% (32: greedy, no certificate); 24176 items, density 0.056; 8 genes 2 s, 16 genes 0 s, 32 genes 0 s; 3 s, 0.5 GB
+  zhuang|2: 8: 98.4%, 16: 100.0% (32: greedy, no certificate); 21364 items, density 0.053; 8 genes 2 s, 16 genes 0 s, 32 genes 0 s; 2 s, 0.5 GB
+  moffitt|0: 8: 99.9%, 16: 100.0% (32: greedy, no certificate); 20964 items, density 0.054; 8 genes 2 s, 16 genes 0 s, 32 genes 0 s; 2 s, 0.5 GB
+  moffitt|1: 8: 99.9%, 16: 100.0% (32: greedy, no certificate); 20556 items, density 0.055; 8 genes 2 s, 16 genes 0 s, 32 genes 0 s; 2 s, 0.5 GB
+  moffitt|2: 8: 99.9%, 16: 100.0% (32: greedy, no certificate); 20850 items, density 0.054; 8 genes 2 s, 16 genes 0 s, 32 genes 0 s; 2 s, 0.5 GB
+  moffitt|3: 8: 99.9%, 16: 100.0% (32: greedy, no certificate); 20364 items, density 0.055; 8 genes 1 s, 16 genes 0 s, 32 genes 0 s; 2 s, 0.5 GB
+  moffitt|4: 8: 99.9%, 16: 100.0% (32: greedy, no certificate); 20934 items, density 0.054; 8 genes 2 s, 16 genes 0 s, 32 genes 0 s; 2 s, 0.5 GB
+
+== recorded: SpaPROS and scGeneFit runs (status count; mean seconds)
+  spapros: 24/24 ok, mean 69 s
+  scgenefit: 24/24 ok, mean 3 s
+  scgenefit_pw: 24/24 ok, mean 3 s
+(exit 0)
+
+== summary with Z alone (as when M is not downloaded): the same files without M
+$ python -I spatial_summary.py --dir=<work>/out_z
+datasets in the test: zhuang
+
+== balanced accuracy on held-out animals, LR (mean over folds; folds in brackets)
+dataset   size         frozen         hybrid        markers        spapros       top_mean      scgenefit   scgenefit_pw         random
+zhuang       8      0.964 [3]      0.868 [3]      0.901 [3]      0.977 [3]      0.670 [3]      0.713 [3]      0.804 [3]      0.381 [3]
+zhuang      16      0.992 [3]      0.975 [3]      0.973 [3]      0.991 [3]      0.859 [3]      0.923 [3]      0.894 [3]      0.629 [3]
+zhuang      32      0.997 [3]      0.998 [3]      0.997 [3]      0.996 [3]      0.979 [3]      0.995 [3]      0.960 [3]      0.825 [3]
+
+== balanced accuracy on held-out animals, RF (mean over folds; folds in brackets)
+dataset   size         frozen         hybrid        markers        spapros       top_mean      scgenefit   scgenefit_pw         random
+zhuang       8      0.978 [3]      0.895 [3]      0.921 [3]      0.987 [3]      0.745 [3]      0.730 [3]      0.820 [3]      0.403 [3]
+zhuang      16      0.999 [3]      0.986 [3]      0.985 [3]      0.997 [3]      0.894 [3]      0.943 [3]      0.911 [3]      0.669 [3]
+zhuang      32      1.000 [3]      1.000 [3]      1.000 [3]      1.000 [3]      0.981 [3]      0.998 [3]      0.972 [3]      0.833 [3]
+
+== balanced accuracy on held-out animals, KNN (mean over folds; folds in brackets)
+dataset   size         frozen         hybrid        markers        spapros       top_mean      scgenefit   scgenefit_pw         random
+zhuang       8      0.783 [3]      0.697 [3]      0.701 [3]      0.786 [3]      0.661 [3]      0.610 [3]      0.612 [3]      0.345 [3]
+zhuang      16      0.883 [3]      0.837 [3]      0.855 [3]      0.856 [3]      0.694 [3]      0.784 [3]      0.745 [3]      0.408 [3]
+zhuang      32      0.969 [3]      0.962 [3]      0.960 [3]      0.936 [3]      0.764 [3]      0.956 [3]      0.872 [3]      0.503 [3]
+
+== paired differences, LR: frozen minus each method (mean � s.e., folds, per-fold min..max)
+  zhuang      8  frozen - hybrid        +0.096 � 0.013 (3)  [+0.071..+0.117]
+  zhuang      8  frozen - markers       +0.063 � 0.007 (3)  [+0.052..+0.076]
+  zhuang      8  frozen - spapros       -0.013 � 0.007 (3)  [-0.022..+0.001]
+  zhuang      8  frozen - top_mean      +0.294 � 0.009 (3)  [+0.282..+0.311]
+  zhuang      8  frozen - scgenefit     +0.251 � 0.049 (3)  [+0.159..+0.326]
+  zhuang      8  frozen - scgenefit_pw  +0.160 � 0.005 (3)  [+0.150..+0.166]
+  zhuang      8  frozen - random        +0.583 � 0.003 (3)  [+0.579..+0.589]
+  zhuang     16  frozen - hybrid        +0.016 � 0.003 (3)  [+0.012..+0.021]
+  zhuang     16  frozen - markers       +0.018 � 0.005 (3)  [+0.010..+0.026]
+  zhuang     16  frozen - spapros       +0.000 � 0.000 (3)  [-0.000..+0.001]
+  zhuang     16  frozen - top_mean      +0.133 � 0.006 (3)  [+0.125..+0.146]
+  zhuang     16  frozen - scgenefit     +0.069 � 0.029 (3)  [+0.019..+0.119]
+  zhuang     16  frozen - scgenefit_pw  +0.097 � 0.010 (3)  [+0.078..+0.111]
+  zhuang     16  frozen - random        +0.363 � 0.001 (3)  [+0.362..+0.364]
+  zhuang     32  frozen - hybrid        -0.000 � 0.001 (3)  [-0.002..+0.001]
+  zhuang     32  frozen - markers       -0.000 � 0.002 (3)  [-0.003..+0.003]
+  zhuang     32  frozen - spapros       +0.001 � 0.001 (3)  [-0.001..+0.003]
+  zhuang     32  frozen - top_mean      +0.018 � 0.002 (3)  [+0.016..+0.021]
+  zhuang     32  frozen - scgenefit     +0.002 � 0.000 (3)  [+0.002..+0.003]
+  zhuang     32  frozen - scgenefit_pw  +0.037 � 0.006 (3)  [+0.031..+0.049]
+  zhuang     32  frozen - random        +0.172 � 0.004 (3)  [+0.165..+0.179]
+
+== verdicts (as registered; LR, frozen minus the other method, on each dataset in the test)
+Q1 frozen >= markers: HELD (zhuang 8: +0.063, zhuang 16: +0.018)
+Q2 frozen >= SpaPROS: MIXED (zhuang 8: -0.013, zhuang 16: +0.000; dataset by dataset: zhuang: mixed)
+Q3 frozen >= scGeneFit: HELD (zhuang 8: +0.251, zhuang 16: +0.069)
+Q4 frozen >= top_mean: HELD (zhuang 8: +0.294, zhuang 16: +0.133)
+    frozen >= hybrid (recorded): HELD (zhuang 8: +0.096, zhuang 16: +0.016)
+    frozen >= scGeneFit pairwise (recorded): HELD (zhuang 8: +0.160, zhuang 16: +0.097)
+    frozen >= random (recorded): HELD (zhuang 8: +0.583, zhuang 16: +0.363)
+C3 certificate >= 95% at 8 and 16 on every fold: HELD (lowest 98.4% at zhuang|2, 8 genes; 3 folds)
+Product kill (SpaPROS beats frozen and hybrid by >= 0.02 at 8, 16 and 32 on every dataset, AND C3 missed): not triggered (datasets where SpaPROS beat both at every size: none)
+R6 (rival) frozen - SpaPROS at 8 genes < +0.05 on every dataset: HELD (zhuang: -0.013; dissociated atlases, no ceiling or SpaPROS's own: +0.13 to +0.15)
+R7 (rival) same sign of frozen - SpaPROS at 8 genes under LR, RF, kNN on each dataset: HELD (zhuang: lr -0.013, rf -0.010, knn -0.003)
+
+== recorded: per fold, LR at 8 and 16 genes (which held-out animals are hardest)
+  zhuang|0 test Zhuang-ABCA-1 (4795 cells; classifiers trained on 3807): 8: frozen 0.965, hybrid 0.848, markers 0.889, spapros 0.964, top_mean 0.654, scgenefit 0.806, scgenefit_pw 0.799, random 0.376 | 16: frozen 0.988, hybrid 0.972, markers 0.969, spapros 0.987, top_mean 0.842, scgenefit 0.869, scgenefit_pw 0.877, random 0.625
+  zhuang|1 test Zhuang-ABCA-2 (1722 cells; classifiers trained on 5012): 8: frozen 0.963, hybrid 0.862, markers 0.901, spapros 0.985, top_mean 0.673, scgenefit 0.637, scgenefit_pw 0.813, random 0.384 | 16: frozen 0.992, hybrid 0.972, markers 0.966, spapros 0.993, top_mean 0.868, scgenefit 0.924, scgenefit_pw 0.890, random 0.628
+  zhuang|2 test Zhuang-ABCA-3 (1630 cells; classifiers trained on 5044): 8: frozen 0.966, hybrid 0.894, markers 0.913, spapros 0.983, top_mean 0.684, scgenefit 0.697, scgenefit_pw 0.801, random 0.383 | 16: frozen 0.994, hybrid 0.982, markers 0.985, spapros 0.994, top_mean 0.866, scgenefit 0.975, scgenefit_pw 0.916, random 0.633
+
+== recorded: panel brightness (median q99 of its genes; on Z raw counts per cell from its genes) and separators (weakest pair; share of pairs with none), mean over folds
+  zhuang     8: frozen 7.25/35/1.3/0.00; hybrid 6.34/25/1.0/0.00; markers 6.24/16/1.3/0.00; spapros 7.26/34/1.3/0.00; top_mean 6.67/42/0.0/0.26; scgenefit 6.48/21/0.0/0.25; scgenefit_pw 6.55/16/0.0/0.14; random 5.36/10/0.0/0.64
+  zhuang    16: frozen 6.88/53/3.0/0.00; hybrid 6.31/42/2.3/0.00; markers 6.35/41/2.3/0.00; spapros 6.73/49/2.0/0.00; top_mean 6.53/74/0.0/0.04; scgenefit 6.34/35/0.3/0.06; scgenefit_pw 6.23/26/0.0/0.08; random 5.54/22/0.0/0.29
+
+== recorded: data loaded (the one-time draw)
+  zhuang: {"Zhuang-ABCA-1": {"annotated": 5500, "high_quality": 4897, "rule": "high_quality_transfer", "drawn": 4795, "classes": 8, "sections": 6, "matrix_cells": 6875, "genes_matched_by": "gene_identifier"}, "Zhuang-ABCA-2": {"annotated": 1890, "high_quality": 1722, "rule": "high_quality_transfer", "drawn": 1722, "classes": 8, "sections": 6, "matrix_cells": 2362, "genes_matched_by": "gene_identifier"}, "Zhuang-ABCA-3": {"annotated": 1670, "high_quality": 506, "rule": "all annotated (under half high quality)", "drawn": 1670, "classes": 9, "sections": 6, "matrix_cells": 2087, "genes_matched_by": "gene_identifier"}, "Zhuang-ABCA-4": {"annotated": 467, "high_quality": 415, "rule": "high_quality_transfer", "drawn": 415, "classes": 8, "sections": 3, "matrix_cells": 583, "genes_matched_by": "gene_identifier"}, "duplicate_cell_labels": 0, "zero_count_cells_dropped": 0}
+
+== recorded: certificate per fold (ratios at 8 and 16), items, cover density, run time, peak memory
+  zhuang|0: 8: 98.7%, 16: 100.0% (32: greedy, no certificate); 21000 items, density 0.054; 8 genes 2 s, 16 genes 0 s, 32 genes 0 s; 2 s, 0.4 GB
+  zhuang|1: 8: 99.4%, 16: 100.0% (32: greedy, no certificate); 24176 items, density 0.056; 8 genes 2 s, 16 genes 0 s, 32 genes 0 s; 3 s, 0.5 GB
+  zhuang|2: 8: 98.4%, 16: 100.0% (32: greedy, no certificate); 21364 items, density 0.053; 8 genes 2 s, 16 genes 0 s, 32 genes 0 s; 2 s, 0.5 GB
+
+== recorded: SpaPROS and scGeneFit runs (status count; mean seconds)
+  spapros: 9/9 ok, mean 73 s
+  scgenefit: 9/9 ok, mean 3 s
+  scgenefit_pw: 9/9 ok, mean 3 s
+(exit 0)

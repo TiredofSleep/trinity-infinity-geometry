@@ -1,0 +1,42 @@
+2026-12-10 07:24: 10 keys; budget 60 s per size, sparse copy included
+  kidney|P|0 8 genes: greedy 1085.2646 (as recorded: True); LP 1101.0797; warm start +7.49%; Lagrangian 1105.2959 = LP +0.383% after 60 s (1523 steps; copy 5.3 s); within 1% / 0.5% / 0.1% at 7.9 s / 12.0 s / -
+  kidney|P|0 16 genes: greedy 1167.7648 (as recorded: True); LP 1173.9034; warm start +2.24%; Lagrangian 1176.0161 = LP +0.180% after 60 s (1411 steps; copy 5.5 s); within 1% / 0.5% / 0.1% at 6.2 s / 9.3 s / -
+  kidney|P|0 32 genes: greedy 1197.5439 (as recorded: True); LP 1205.2579; warm start +0.72%; Lagrangian 1206.0514 = LP +0.066% after 60 s (1325 steps; copy 5.5 s); within 1% / 0.5% / 0.1% at 5.5 s / 6.5 s / 38.2 s
+kidney|P|0: pool 1998 (recorded 1998); 205296 items; 5667025 nonzeros (density 0.0138)
+  kidney|P|1 8 genes: greedy 1083.0514 (as recorded: True); LP 1101.5833; warm start +5.62%; Lagrangian 1105.2014 = LP +0.328% after 60 s (1359 steps; copy 6.0 s); within 1% / 0.5% / 0.1% at 8.0 s / 12.7 s / -
+  kidney|P|1 16 genes: greedy 1165.7121 (as recorded: True); LP 1176.0211; warm start +2.48%; Lagrangian 1177.6413 = LP +0.138% after 60 s (1348 steps; copy 5.7 s); within 1% / 0.5% / 0.1% at 6.4 s / 9.1 s / -
+  kidney|P|1 32 genes: greedy 1199.1130 (as recorded: True); LP 1206.6211; warm start +0.71%; Lagrangian 1207.4269 = LP +0.067% after 60 s (1254 steps; copy 5.5 s); within 1% / 0.5% / 0.1% at 5.6 s / 7.2 s / 38.4 s
+kidney|P|1: pool 1999 (recorded 1999); 206780 items; 6684569 nonzeros (density 0.0162)
+  kidney|P|2 8 genes: greedy 1023.8752 (as recorded: True); LP 1039.2764; warm start +6.75%; Lagrangian 1041.9814 = LP +0.260% after 60 s (1837 steps; copy 4.3 s); within 1% / 0.5% / 0.1% at 6.6 s / 11.0 s / -
+  kidney|P|2 16 genes: greedy 1089.4221 (as recorded: True); LP 1098.9156; warm start +1.94%; Lagrangian 1100.3063 = LP +0.127% after 60 s (1715 steps; copy 4.1 s); within 1% / 0.5% / 0.1% at 4.6 s / 6.6 s / -
+  kidney|P|2 32 genes: greedy 1117.8473 (as recorded: True); LP 1123.8566; warm start +0.53%; Lagrangian 1124.3276 = LP +0.042% after 60 s (1539 steps; copy 4.4 s); within 1% / 0.5% / 0.1% at 4.5 s / 4.5 s / 28.1 s
+kidney|P|2: pool 1999 (recorded 1999); 162675 items; 5333101 nonzeros (density 0.0164)
+  kidney|P|3 8 genes: greedy 1005.7314 (as recorded: True); LP 1019.4532; warm start +9.13%; Lagrangian 1024.9132 = LP +0.536% after 60 s (1542 steps; copy 5.3 s); within 1% / 0.5% / 0.1% at 9.0 s / - / -
+  kidney|P|3 16 genes: greedy 1082.7344 (as recorded: True); LP 1094.9589; warm start +2.97%; Lagrangian 1096.8245 = LP +0.170% after 60 s (1453 steps; copy 5.2 s); within 1% / 0.5% / 0.1% at 5.8 s / 7.9 s / -
+  kidney|P|3 32 genes: greedy 1115.4828 (as recorded: True); LP 1123.1849; warm start +1.63%; Lagrangian 1123.9997 = LP +0.073% after 60 s (1360 steps; copy 5.1 s); within 1% / 0.5% / 0.1% at 5.6 s / 8.5 s / 47.3 s
+kidney|P|3: pool 1997 (recorded 1997); 195210 items; 5975663 nonzeros (density 0.0153)
+  kidney|P|4 8 genes: greedy 1011.2478 (as recorded: True); LP 1018.9332; warm start +5.29%; Lagrangian 1022.9733 = LP +0.397% after 60 s (1459 steps; copy 4.9 s); within 1% / 0.5% / 0.1% at 7.3 s / 17.3 s / -
+  kidney|P|4 16 genes: greedy 1083.3040 (as recorded: True); LP 1093.2270; warm start +2.59%; Lagrangian 1095.1533 = LP +0.176% after 60 s (1335 steps; copy 5.3 s); within 1% / 0.5% / 0.1% at 6.0 s / 8.7 s / -
+  kidney|P|4 32 genes: greedy 1113.2950 (as recorded: True); LP 1121.9338; warm start +0.66%; Lagrangian 1122.5689 = LP +0.057% after 60 s (1232 steps; copy 5.6 s); within 1% / 0.5% / 0.1% at 5.7 s / 7.1 s / 42.3 s
+kidney|P|4: pool 2000 (recorded 2000); 199071 items; 5841960 nonzeros (density 0.0147)
+  kidney|S|0 8 genes: greedy 1004.2312 (as recorded: True); LP 1012.7618; warm start +11.60%; Lagrangian 1017.0174 = LP +0.420% after 60 s (1640 steps; copy 5.1 s); within 1% / 0.5% / 0.1% at 8.6 s / 16.2 s / -
+  kidney|S|0 16 genes: greedy 1129.5428 (as recorded: True); LP 1138.7977; warm start +4.46%; Lagrangian 1141.0430 = LP +0.197% after 60 s (1527 steps; copy 5.1 s); within 1% / 0.5% / 0.1% at 5.8 s / 8.0 s / -
+  kidney|S|0 32 genes: greedy 1180.1494 (as recorded: True); LP 1195.7682; warm start +2.09%; Lagrangian 1196.6812 = LP +0.076% after 60 s (1449 steps; copy 5.0 s); within 1% / 0.5% / 0.1% at 5.5 s / 6.7 s / 23.7 s
+kidney|S|0: pool 1939 (recorded 1939); 205296 items; 3575656 nonzeros (density 0.0090)
+  kidney|S|1 8 genes: greedy 1015.2072 (as recorded: True); LP 1024.8746; warm start +11.64%; Lagrangian 1028.9195 = LP +0.395% after 60 s (1577 steps; copy 5.0 s); within 1% / 0.5% / 0.1% at 7.9 s / 14.2 s / -
+  kidney|S|1 16 genes: greedy 1128.9010 (as recorded: True); LP 1140.6654; warm start +3.90%; Lagrangian 1142.7965 = LP +0.187% after 60 s (1492 steps; copy 5.0 s); within 1% / 0.5% / 0.1% at 5.7 s / 7.7 s / -
+  kidney|S|1 32 genes: greedy 1182.8351 (as recorded: True); LP 1194.9167; warm start +1.63%; Lagrangian 1195.8036 = LP +0.074% after 60 s (1410 steps; copy 5.0 s); within 1% / 0.5% / 0.1% at 5.4 s / 7.8 s / 32.0 s
+kidney|S|1: pool 1932 (recorded 1932); 206780 items; 4140281 nonzeros (density 0.0104)
+  kidney|S|2 8 genes: greedy 951.7179 (as recorded: True); LP 965.8338; warm start +10.68%; Lagrangian 969.0014 = LP +0.328% after 60 s (2028 steps; copy 4.0 s); within 1% / 0.5% / 0.1% at 8.8 s / 12.3 s / -
+  kidney|S|2 16 genes: greedy 1053.8304 (as recorded: True); LP 1065.6964; warm start +4.56%; Lagrangian 1069.0543 = LP +0.315% after 60 s (1899 steps; copy 3.8 s); within 1% / 0.5% / 0.1% at 5.0 s / 8.7 s / -
+  kidney|S|2 32 genes: greedy 1100.1513 (as recorded: True); LP 1113.0206; warm start +2.08%; Lagrangian 1114.0909 = LP +0.096% after 60 s (1763 steps; copy 4.0 s); within 1% / 0.5% / 0.1% at 4.4 s / 4.9 s / 34.0 s
+kidney|S|2: pool 1930 (recorded 1930); 162675 items; 3349998 nonzeros (density 0.0107)
+  kidney|S|3 8 genes: greedy 931.0044 (as recorded: True); LP 941.6473; warm start +11.29%; Lagrangian 944.6943 = LP +0.324% after 60 s (1746 steps; copy 4.7 s); within 1% / 0.5% / 0.1% at 8.5 s / 13.8 s / -
+  kidney|S|3 16 genes: greedy 1046.9311 (as recorded: True); LP 1059.4079; warm start +4.23%; Lagrangian 1061.6806 = LP +0.215% after 60 s (1651 steps; copy 4.6 s); within 1% / 0.5% / 0.1% at 5.7 s / 9.1 s / -
+  kidney|S|3 32 genes: greedy 1099.1040 (as recorded: True); LP 1112.5254; warm start +2.03%; Lagrangian 1113.6140 = LP +0.098% after 60 s (1551 steps; copy 4.6 s); within 1% / 0.5% / 0.1% at 5.3 s / 7.2 s / 31.7 s
+kidney|S|3: pool 1928 (recorded 1928); 195210 items; 3655899 nonzeros (density 0.0097)
+  kidney|S|4 8 genes: greedy 919.1892 (as recorded: True); LP 934.5699; warm start +10.44%; Lagrangian 937.6678 = LP +0.331% after 60 s (1740 steps; copy 4.7 s); within 1% / 0.5% / 0.1% at 7.6 s / 12.3 s / -
+  kidney|S|4 16 genes: greedy 1052.4562 (as recorded: True); LP 1056.5200; warm start +4.08%; Lagrangian 1058.5891 = LP +0.196% after 60 s (1650 steps; copy 4.8 s); within 1% / 0.5% / 0.1% at 6.3 s / 9.6 s / -
+  kidney|S|4 32 genes: greedy 1099.3106 (as recorded: True); LP 1111.3298; warm start +1.77%; Lagrangian 1112.4740 = LP +0.103% after 60 s (1525 steps; copy 4.7 s); within 1% / 0.5% / 0.1% at 5.2 s / 8.3 s / -
+kidney|S|4: pool 1933 (recorded 1933); 199071 items; 3474852 nonzeros (density 0.0090)
+SUMMARY at 8 and 16 genes: within 0.5% of the LP in <= 60 s at 19 of 20; largest gap +0.536%; below the LP at any size (invalid): none

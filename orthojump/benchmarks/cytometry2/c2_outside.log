@@ -1,0 +1,26 @@
+2026-12-12 21:57: c2_outside; installed: {'phenotype_cover': True, 'hopkins_cellcover': True, 'scmer': True}
+samusik_all: 841644 cells, 514386 gated in 24 populations, 39 type markers, 10 mice
+  samusik_all|0 phenotype_cover 4 markers: 1 s
+  samusik_all|0 phenotype_cover 6 markers: 0 s
+  samusik_all|0 phenotype_cover 8 markers: 0 s
+  samusik_all|0 phenotype_cover 12 markers: 0 s
+  samusik_all|0 hopkins_cellcover 4 markers: 4 s
+  samusik_all|0 hopkins_cellcover 6 markers: 4 s
+  samusik_all|0 hopkins_cellcover 8 markers: 5 s
+  samusik_all|0 hopkins_cellcover 12 markers: 5 s
+  samusik_all|0 scmer 4 markers: 1221 s (returned 2, completed by markers)
+  samusik_all|0 scmer 6 markers: 1859 s
+  samusik_all|0 scmer 8 markers: 1828 s
+  samusik_all|0 scmer 12 markers: 1893 s
+  samusik_all|1 phenotype_cover 4 markers: 0 s
+  samusik_all|1 phenotype_cover 6 markers: 0 s
+  samusik_all|1 phenotype_cover 8 markers: 0 s
+  samusik_all|1 phenotype_cover 12 markers: 0 s
+  samusik_all|1 hopkins_cellcover 4 markers: 3 s
+  samusik_all|1 hopkins_cellcover 6 markers: 3 s
+  samusik_all|1 hopkins_cellcover 8 markers: 4 s
+  samusik_all|1 hopkins_cellcover 12 markers: 5 s
+  samusik_all|1 scmer 4 markers: 2035 s
+  samusik_all|1 scmer 6 markers: 2034 s
+  samusik_all|1 scmer 8 markers: 1978 s (returned 7, completed by markers)
+  samusik_all|1 scmer 12 markers: 2060 s

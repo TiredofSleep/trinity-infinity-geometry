@@ -1,0 +1,30 @@
+2026-12-14 08:23: sf_tabular mice
+mice: 1080 rows, 77 measurement columns (not counted: MouseID, Genotype, Treatment, Behavior, class)
+  missing values: 1396 cells; measurement columns missing in more than 10% of rows dropped: ['BAD_N', 'BCL2_N', 'H3AcK18_N', 'EGR1_N', 'H3MeK4_N'] (5); then rows with any missing value dropped: 108 of 1080
+  MouseID identifies rows (mouse_measurement, e.g. 309_1): the mouse is the part before the last '_'
+  65 mice; rows per mouse 12 to 15
+  read check mice: 972 samples, 72 measurements, 8 classes {'c-CS-m': 120, 'c-CS-s': 120, 'c-SC-m': 150, 'c-SC-s': 120, 't-CS-m': 120, 't-CS-s': 90, 't-SC-m': 135, 't-SC-s': 117}: PASSES (>= 20 measurements and >= 6 classes of 30)
+read check only: passes
+2026-12-14 08:31: sf_tabular mice
+mice: 1080 rows, 77 measurement columns (not counted: MouseID, Genotype, Treatment, Behavior, class)
+  missing values: 1396 cells; measurement columns missing in more than 10% of rows dropped: ['BAD_N', 'BCL2_N', 'H3AcK18_N', 'EGR1_N', 'H3MeK4_N'] (5); then rows with any missing value dropped: 108 of 1080
+  MouseID identifies rows (mouse_measurement, e.g. 309_1): the mouse is the part before the last '_'
+  65 mice; rows per mouse 12 to 15
+  read check mice: 972 samples, 72 measurements, 8 classes {'c-CS-m': 120, 'c-CS-s': 120, 'c-SC-m': 150, 'c-SC-s': 120, 't-CS-m': 120, 't-CS-s': 90, 't-SC-m': 135, 't-SC-s': 117}: PASSES (>= 20 measurements and >= 6 classes of 30)
+  fold 0: 43 training mice (642 rows), 22 test mice (330 rows); test classes ['c-CS-m', 'c-CS-s', 'c-SC-m', 'c-SC-s', 't-CS-m', 't-CS-s', 't-SC-m', 't-SC-s']
+  fold 1: 43 training mice (645 rows), 22 test mice (327 rows); test classes ['c-CS-m', 'c-CS-s', 'c-SC-m', 'c-SC-s', 't-CS-m', 't-SC-m', 't-SC-s']
+  fold 2: 44 training mice (657 rows), 21 test mice (315 rows); test classes ['c-CS-m', 'c-CS-s', 'c-SC-m', 'c-SC-s', 't-CS-m', 't-CS-s', 't-SC-m', 't-SC-s']
+budgets (4, 6, 8); arms ('frozen', 'A', 'B', 'mrmr', 'sfs_lda', 'anova_f', 'mutual_info', 'random', 'switch')
+  split 0, 4: RF frozen 0.483, A 0.476, B 0.483, mrmr 0.435, sfs_lda 0.549, anova_f 0.366, mutual_info 0.458, random 0.288, switch 0.435
+  split 0, 6: RF frozen 0.594, A 0.528, B 0.594, mrmr 0.442, sfs_lda 0.524, anova_f 0.421, mutual_info 0.481, random 0.302, switch 0.460
+  split 0, 8: RF frozen 0.554, A 0.538, B 0.549, mrmr 0.415, sfs_lda 0.573, anova_f 0.533, mutual_info 0.538, random 0.362, switch 0.563
+  split 0: A split [('c-CS-m', 3, [30, 29, 31]), ('c-CS-s', 3, [26, 28, 21]), ('c-SC-s', 2, [66, 24]), ('t-CS-m', 2, [60, 30]), ('t-CS-s', 2, [27, 18]), ('t-SC-m', 3, [60, 15, 15]), ('t-SC-s', 3, [34, 15, 23])]; B: size ratio 2.00, moved 0.057; selection 6 s, all 18 s
+  split 1, 4: RF frozen 0.542, A 0.410, B 0.542, mrmr 0.440, sfs_lda 0.545, anova_f 0.464, mutual_info 0.492, random 0.303, switch 0.440
+  split 1, 6: RF frozen 0.625, A 0.603, B 0.625, mrmr 0.505, sfs_lda 0.545, anova_f 0.448, mutual_info 0.523, random 0.360, switch 0.505
+  split 1, 8: RF frozen 0.593, A 0.624, B 0.593, mrmr 0.536, sfs_lda 0.548, anova_f 0.470, mutual_info 0.530, random 0.373, switch 0.582
+  split 1: A split [('c-CS-m', 2, [33, 42]), ('c-CS-s', 2, [17, 58]), ('t-CS-m', 2, [37, 38]), ('t-SC-m', 2, [15, 75]), ('t-SC-s', 2, [42, 33])]; B: size ratio 1.75, moved 0.048 (B = frozen); selection 5 s, all 17 s
+  split 2, 4: RF frozen 0.365, A 0.407, B 0.365, mrmr 0.369, sfs_lda 0.508, anova_f 0.425, mutual_info 0.442, random 0.297, switch 0.369
+  split 2, 6: RF frozen 0.399, A 0.435, B 0.399, mrmr 0.418, sfs_lda 0.583, anova_f 0.514, mutual_info 0.438, random 0.379, switch 0.418
+  split 2, 8: RF frozen 0.458, A 0.540, B 0.444, mrmr 0.447, sfs_lda 0.621, anova_f 0.556, mutual_info 0.499, random 0.410, switch 0.446
+  split 2: A split [('c-CS-m', 2, [45, 30]), ('c-CS-s', 4, [15, 30, 30, 15]), ('c-SC-s', 2, [29, 61]), ('t-CS-m', 4, [19, 15, 26, 15]), ('t-CS-s', 3, [15, 15, 15]), ('t-SC-m', 3, [32, 15, 43]), ('t-SC-s', 2, [35, 52])]; B: size ratio 2.33, moved 0.065; selection 5 s, all 17 s
+2026-12-14 08:32: done, peak 0.2 GB

@@ -1,0 +1,27 @@
+Copyright (c) 2026 Brayden Ross Sanders. All rights reserved.
+
+You may read this code and run it to reproduce the results in this repository.
+Any other use, including copying, modifying, redistributing, or using it in
+research, products or services, needs written permission. To ask, write to
+brayden.ozark@gmail.com.
+
+Code by others
+Parts of three MIT-licensed projects appear in benchmark scripts. Those parts
+stay under their own licences, not under the reservation above. Their copyright
+and permission notices are in THIRD_PARTY_NOTICES.md.
+- SepSolve (Borozan et al., Genome Research 35(12):2770, 2025): a port of its
+  marker selection and of its tuning workflow, in
+  benchmarks/prior_methods/competitors.py.
+- PhenotypeCover (Hasanaj et al., Cell Reports Methods 2(11):100332, 2022): the
+  body of GreedyPC.fit, re-run in benchmarks/cytometry/cyto_outside.py and
+  benchmarks/spatial_human/human_rivals.py.
+- scGeneFit (Dumitrascu et al., Nature Communications 12:1186, 2021): a
+  three-line helper from its README, in benchmarks/atlas/w2_scgenefit.py.
+The other published methods compared in the benchmarks (the Johns Hopkins
+CellCover, SCMER, SpaPROS, and the rest of PhenotypeCover and scGeneFit) are
+run through their own packages, which are not included here. REFERENCES.md
+cites every method, dataset and software package used.
+
+Data
+No dataset is included. The benchmarks download each dataset from its source,
+under that source's own terms, and report results only.

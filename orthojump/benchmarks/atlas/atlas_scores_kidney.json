@@ -1,0 +1,2162 @@
+[
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.47996351447646435
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.442706773428267
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.48091366047003753
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.3114786775408666
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.21247472451239754
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.28375970626036123
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.47928508842490397
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.4578939479381519
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.48091366047003753
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.2857806631664422
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.3187854305724956
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.32144890191703496
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "random",
+"clf": "lr",
+"bacc": 0.09492940905371298
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "random",
+"clf": "rf",
+"bacc": 0.08762737245809238
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "random",
+"clf": "knn",
+"bacc": 0.0895978974818159
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.312066326298542
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.4086010174897483
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 8,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.35933294667215426
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.680548406089134
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.6928438408169862
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.6128379823347214
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.4350270722725505
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.3985697397742699
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.41680789850403205
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.654152962454225
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.5998952337986837
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.592876586264124
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.48569564101306406
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.48980742578455616
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.4107021270181152
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "random",
+"clf": "lr",
+"bacc": 0.07853862678261384
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "random",
+"clf": "rf",
+"bacc": 0.08163320666915772
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "random",
+"clf": "knn",
+"bacc": 0.08128228529464304
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.6330466952556377
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.605643543958161
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 16,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.5490681334359705
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.7329647709047681
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.7277143861830702
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.6633831630870677
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.6882034443171402
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.6613806089459348
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.6535079191421627
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.7663420797193491
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.7241672347362961
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.7156761094149953
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.7675867615413137
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.7676552207436557
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.7164164634974554
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "random",
+"clf": "lr",
+"bacc": 0.1935635949992615
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "random",
+"clf": "rf",
+"bacc": 0.2404149664114529
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "random",
+"clf": "knn",
+"bacc": 0.21321048431302078
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.7079075809019412
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.7733577514139257
+},
+{
+"data": "kidney",
+"fold": 0,
+"size": 32,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.7326041269433968
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.5661051503303519
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.5770371384364686
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.5639651176037963
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.26533686506172377
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.24435765869767118
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.26345871449718544
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.5107682522299609
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.534260530763246
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.5213721509594401
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.3033841005453005
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.3270902909512595
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.2712873694342447
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "random",
+"clf": "lr",
+"bacc": 0.07720449118143731
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "random",
+"clf": "rf",
+"bacc": 0.07645047401403123
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "random",
+"clf": "knn",
+"bacc": 0.08288646976453513
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.3395626961240947
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.37847120052099914
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 8,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.38339306387915745
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.7785233305690836
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.7947271865736218
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.7502475795289908
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.4679395707896059
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.43758505664317887
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.45893648157855144
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.7287477185312168
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.7310669537624981
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.6772551432853214
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.4449243082569525
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.4454237715751157
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.4052754208770175
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "random",
+"clf": "lr",
+"bacc": 0.11038318860752702
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "random",
+"clf": "rf",
+"bacc": 0.11460010598922807
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "random",
+"clf": "knn",
+"bacc": 0.11356836390235422
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.7348603159970282
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.7212452619827984
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 16,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.7124068488693853
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.8546456985310372
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.8540302714290925
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.7937181413820399
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.6364534182402479
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.595047892970122
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.6619638116693705
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.8150189237151276
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.8367853332811873
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.7475295202102643
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.8142963749611946
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.8158245624213456
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.7389073087653433
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "random",
+"clf": "lr",
+"bacc": 0.20056794098832795
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "random",
+"clf": "rf",
+"bacc": 0.21504976712610135
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "random",
+"clf": "knn",
+"bacc": 0.20479152133285128
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.7950007364267867
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.8402399250109972
+},
+{
+"data": "kidney",
+"fold": 1,
+"size": 32,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.7596294188864104
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.4863057260155631
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.5200362954426825
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.4515616037803075
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.23481998822876488
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.21667157239146567
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.2349913110065984
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.4561214322368856
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.497355067791448
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.46636876707496094
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.30467846804719345
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.33092106069112426
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.29834758912396203
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "random",
+"clf": "lr",
+"bacc": 0.07046449809464514
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "random",
+"clf": "rf",
+"bacc": 0.08348140389685652
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "random",
+"clf": "knn",
+"bacc": 0.07679174576334148
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.35113729853544096
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.37358333264051363
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 8,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.3577136422521821
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.6499084688186242
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.658626717110787
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.5793233920168857
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.40221414087026824
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.3872954293062212
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.38820190928531073
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.5557764059895532
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.5776992704037531
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.5505066643563216
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.4559596943640876
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.45462909828118697
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.4052573647958781
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "random",
+"clf": "lr",
+"bacc": 0.11571616993111325
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "random",
+"clf": "rf",
+"bacc": 0.1302616971103731
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "random",
+"clf": "knn",
+"bacc": 0.12290585872694668
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.5322131205853291
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.5615146008390135
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 16,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.5350769079000737
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.7717996203686861
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.7322846188796825
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.712038538390607
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.621411885483519
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.6154261888382451
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.5985048303821251
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.6509958224251577
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.6644808269646406
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.627519344779537
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.6844619888721218
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.7068834366685229
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.6835155632704937
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "random",
+"clf": "lr",
+"bacc": 0.10868831011931095
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "random",
+"clf": "rf",
+"bacc": 0.12871627574556604
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "random",
+"clf": "knn",
+"bacc": 0.11234194499572125
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.7516608596863557
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.7182345137470151
+},
+{
+"data": "kidney",
+"fold": 2,
+"size": 32,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.6763381013853933
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.3440636057185218
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.3998992469370178
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.3679334834234818
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.17941031893117515
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.18519540413666885
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.19715208137748963
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.3903917822601644
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.4444633271419688
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.38385092062216664
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.27258118629426853
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.322513540199216
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.3023028247705282
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "random",
+"clf": "lr",
+"bacc": 0.0498017793211295
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "random",
+"clf": "rf",
+"bacc": 0.06202309929833273
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "random",
+"clf": "knn",
+"bacc": 0.05587648222185708
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.3099371195567396
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.31226152410332814
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 8,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.30191417000811505
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.5557038713212428
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.562249557647909
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.503320780640353
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.37261711276869475
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.35162698106131896
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.394299078641932
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.5870569784741261
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.6026525416180594
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.5293512679781646
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.46621306569497273
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.47933138025965916
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.46683876964215554
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "random",
+"clf": "lr",
+"bacc": 0.07318841295895645
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "random",
+"clf": "rf",
+"bacc": 0.09716351563555764
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "random",
+"clf": "knn",
+"bacc": 0.09046205661145808
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.5745675526556534
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.5633386666776097
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 16,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.5344199220664769
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.7048116560796593
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.7007993791940043
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.6486690694253457
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.5667065136067182
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.5264322356243505
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.5653769908008431
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.6498996442546184
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.6973532946578503
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.6126354787117206
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.6764090066073555
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.6379968903510103
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.6763243802615423
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "random",
+"clf": "lr",
+"bacc": 0.14048105865388436
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "random",
+"clf": "rf",
+"bacc": 0.15608801884631254
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "random",
+"clf": "knn",
+"bacc": 0.15996923774165758
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.6246162311978433
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.6509886666227714
+},
+{
+"data": "kidney",
+"fold": 3,
+"size": 32,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.6105843177658554
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.4585525093831827
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.5254679334390269
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.4958527032487756
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.23833003876638148
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.2520921138307799
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.24482670881982926
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.40796374080116665
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.45729632809154214
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.43514337958874544
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.35696642275569923
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.3169549302185689
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.31717717188980743
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "random",
+"clf": "lr",
+"bacc": 0.07332917886442468
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "random",
+"clf": "rf",
+"bacc": 0.08502517953390387
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "random",
+"clf": "knn",
+"bacc": 0.08543503410097694
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.2656972431555291
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.2858376289713083
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 8,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.2546021769036703
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.6362831511344063
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.6390500937054507
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.610330632959714
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.44869648348612423
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.39927199094204574
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.4351606342366592
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.5565002248459432
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.5708917213936784
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.5177674796964238
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.5223781564016865
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.527649171434898
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.48840865943687245
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "random",
+"clf": "lr",
+"bacc": 0.099617097534046
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "random",
+"clf": "rf",
+"bacc": 0.11180508538141862
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "random",
+"clf": "knn",
+"bacc": 0.10880275183212293
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.5187195284618552
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.5583717292264967
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 16,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.5033744981834631
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "frozen",
+"clf": "lr",
+"bacc": 0.7596386378122624
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "frozen",
+"clf": "rf",
+"bacc": 0.6998394975250222
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "frozen",
+"clf": "knn",
+"bacc": 0.6644017567992789
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "markers",
+"clf": "lr",
+"bacc": 0.653936397198345
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "markers",
+"clf": "rf",
+"bacc": 0.5640686039930495
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "markers",
+"clf": "knn",
+"bacc": 0.633715566084522
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "hybrid",
+"clf": "lr",
+"bacc": 0.6862017856835934
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "hybrid",
+"clf": "rf",
+"bacc": 0.6371325461635261
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "hybrid",
+"clf": "knn",
+"bacc": 0.6596372740461256
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "ck_tree",
+"clf": "lr",
+"bacc": 0.7510893635136207
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "ck_tree",
+"clf": "rf",
+"bacc": 0.7095138288994037
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "ck_tree",
+"clf": "knn",
+"bacc": 0.7205982345241972
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "random",
+"clf": "lr",
+"bacc": 0.1822161968521709
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "random",
+"clf": "rf",
+"bacc": 0.19290691965371112
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "random",
+"clf": "knn",
+"bacc": 0.17126768715501126
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "spapros",
+"clf": "lr",
+"bacc": 0.7239890599647475
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "spapros",
+"clf": "rf",
+"bacc": 0.718640884884978
+},
+{
+"data": "kidney",
+"fold": 4,
+"size": 32,
+"method": "spapros",
+"clf": "knn",
+"bacc": 0.6636768976782237
+}
+]

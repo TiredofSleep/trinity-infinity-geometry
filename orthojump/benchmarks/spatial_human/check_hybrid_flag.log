@@ -1,0 +1,20 @@
+orthojump 0.3.1: select(n, hybrid=True) against the committed hybrid panels
+  plaque|0  8 genes: identical; hybrid: 8 from the single-cut pair cover, 0 from the markers order
+  plaque|0 16 genes: identical; hybrid: 16 from the single-cut pair cover, 0 from the markers order
+  plaque|0 32 genes: identical; hybrid: 19 from the single-cut pair cover, 13 from the markers order
+  plaque|1  8 genes: identical; hybrid: 8 from the single-cut pair cover, 0 from the markers order
+  plaque|1 16 genes: identical; hybrid: 16 from the single-cut pair cover, 0 from the markers order
+  plaque|1 32 genes: identical; hybrid: 17 from the single-cut pair cover, 15 from the markers order
+  plaque|2  8 genes: identical; hybrid: 8 from the single-cut pair cover, 0 from the markers order
+  plaque|2 16 genes: identical; hybrid: 16 from the single-cut pair cover, 0 from the markers order
+  plaque|2 32 genes: identical; hybrid: 16 from the single-cut pair cover, 16 from the markers order
+  cah|0  8 genes: identical; hybrid: 8 from the single-cut pair cover, 0 from the markers order
+  cah|0 16 genes: identical; hybrid: 13 from the single-cut pair cover, 3 from the markers order
+  cah|0 32 genes: identical; hybrid: 13 from the single-cut pair cover, 19 from the markers order
+  cah|1  8 genes: identical; hybrid: 8 from the single-cut pair cover, 0 from the markers order
+  cah|1 16 genes: identical; hybrid: 13 from the single-cut pair cover, 3 from the markers order
+  cah|1 32 genes: identical; hybrid: 13 from the single-cut pair cover, 19 from the markers order
+  cah|2  8 genes: identical; hybrid: 8 from the single-cut pair cover, 0 from the markers order
+  cah|2 16 genes: identical; hybrid: 12 from the single-cut pair cover, 4 from the markers order
+  cah|2 32 genes: identical; hybrid: 12 from the single-cut pair cover, 20 from the markers order
+ALL IDENTICAL

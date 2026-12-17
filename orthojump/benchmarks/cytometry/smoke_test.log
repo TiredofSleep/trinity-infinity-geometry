@@ -1,0 +1,66 @@
+# Smoke test of the cytometry chain on synthetic data (cyto_smoke.py), 10 December 2026, 08:01-08:52.
+# All four stages exited 0. Synthetic numbers mean nothing about real data. No outside package was installed.
+# Run before two cosmetic fixes (donor names printed as np.str_; types and donors now plain str) and a compute note.
+
+2026-12-10 08:01: cyto_panels levine32
+levine32: 71445 cells, 65445 gated in 14 populations, 32 type markers, donors {np.str_('H1'): 40907, np.str_('H2'): 24538}
+  levine32|0 4 markers: frozen proven >= 95.5% of optimal; 715 s (SepSolve 16 s, c = 0.400)
+  levine32|0 6 markers: frozen proven >= 98.7% of optimal; 113 s (SepSolve 17 s, c = 0.800)
+  levine32|0 8 markers: frozen proven >= 99.8% of optimal; 26 s (SepSolve 17 s, c = 0.575)
+  levine32|0 12 markers: frozen proven >= 100.0% of optimal; 20 s (SepSolve 14 s, c = 0.450)
+levine32|0: train [np.str_('H1')] (40907 cells), test [np.str_('H2')] (24538); 14 populations kept; 6048 selection cells; 78624 items; 874 s
+  levine32|1 4 markers: frozen proven >= 95.7% of optimal; 542 s (SepSolve 16 s, c = 1.000)
+  levine32|1 6 markers: frozen proven >= 98.6% of optimal; 57 s (SepSolve 18 s, c = 1.000)
+  levine32|1 8 markers: frozen proven >= 99.9% of optimal; 25 s (SepSolve 18 s, c = 0.925)
+  levine32|1 12 markers: frozen proven >= 100.0% of optimal; 21 s (SepSolve 16 s, c = 0.825)
+levine32|1: train [np.str_('H2')] (24538 cells), test [np.str_('H1')] (40907); 14 populations kept; 5827 selection cells; 75751 items; 646 s
+2026-12-10 08:26: cyto_outside levine32; installed: {'phenotype_cover': False, 'hopkins_cellcover': False, 'scmer': False}
+levine32: 71445 cells, 65445 gated in 14 populations, 32 type markers, donors {np.str_('H1'): 40907, np.str_('H2'): 24538}
+2026-12-10 08:26: cyto_score levine32
+levine32: 71445 cells, 65445 gated in 14 populations, 32 type markers, donors {np.str_('H1'): 40907, np.str_('H2'): 24538}
+  levine32|0 4 markers, LR: frozen 0.748, hybrid 0.570, markers 0.355, mrmr 0.701, random 0.507, sepsolve 0.340
+  levine32|0 6 markers, LR: frozen 0.932, hybrid 0.741, markers 0.553, mrmr 0.919, random 0.673, sepsolve 0.457
+  levine32|0 8 markers, LR: frozen 0.971, hybrid 0.811, markers 0.792, mrmr 0.942, random 0.830, sepsolve 0.941
+  levine32|0 12 markers, LR: frozen 0.997, hybrid 0.956, markers 0.967, mrmr 0.962, random 0.975, sepsolve 0.914
+levine32|0: 21145 training cells, 24538 test cells; 738 s
+  levine32|1 4 markers, LR: frozen 0.626, hybrid 0.620, markers 0.422, mrmr 0.516, random 0.500, sepsolve 0.470
+  levine32|1 6 markers, LR: frozen 0.851, hybrid 0.817, markers 0.506, mrmr 0.736, random 0.652, sepsolve 0.763
+  levine32|1 8 markers, LR: frozen 0.942, hybrid 0.855, markers 0.625, mrmr 0.850, random 0.802, sepsolve 0.752
+  levine32|1 12 markers, LR: frozen 0.968, hybrid 0.958, markers 0.897, mrmr 0.927, random 0.942, sepsolve 0.918
+levine32|1: 19442 training cells, 40907 test cells; 782 s
+levine32: folds ['levine32|0', 'levine32|1']
+
+LR balanced accuracy, mean over folds (per fold in brackets)
+method                                   4                     6                     8                    12
+frozen                 0.687 [0.748 0.626]   0.892 [0.932 0.851]   0.957 [0.971 0.942]   0.983 [0.997 0.968]
+hybrid                 0.595 [0.570 0.620]   0.779 [0.741 0.817]   0.833 [0.811 0.855]   0.957 [0.956 0.958]
+markers                0.389 [0.355 0.422]   0.529 [0.553 0.506]   0.708 [0.792 0.625]   0.932 [0.967 0.897]
+sepsolve               0.405 [0.340 0.470]   0.610 [0.457 0.763]   0.846 [0.941 0.752]   0.916 [0.914 0.918]
+mrmr                   0.608 [0.701 0.516]   0.827 [0.919 0.736]   0.896 [0.942 0.850]   0.945 [0.962 0.927]
+random                 0.504 [0.507 0.500]   0.663 [0.673 0.652]   0.816 [0.830 0.802]   0.958 [0.975 0.942]
+
+Verdicts (frozen minus the other method, LR, fold mean)
+  K1 frozen >= markers: HELD  (4: +0.298, 6: +0.362, 8: +0.248, 12: +0.050)
+  K2 frozen >= sepsolve: HELD  (4: +0.282, 6: +0.282, 8: +0.110, 12: +0.067)
+  K3 frozen >= mrmr: HELD  (4: +0.078, 6: +0.064, 8: +0.061, 12: +0.038)
+  K4 frozen >= phenotype_cover: not in the test (arm absent)
+  K5 frozen >= hopkins_cellcover: not in the test (arm absent)
+  K6 frozen >= scmer: not in the test (arm absent)
+  C4 certificate >= 95% everywhere: HELD (lowest 95.5% at levine32|0, 4 markers)
+  KILL (a rival ahead of frozen and hybrid by >= 0.02 at every budget): not triggered
+  HYBRID replaces frozen: no (footnote)  (hybrid - frozen at 8 per fold -0.160 -0.087; fold mean at 4 -0.092, at 12 -0.025)
+  R9 frozen - markers >= +0.05 at 4 markers: HELD (+0.298)
+  R10 |frozen - SepSolve| <= 0.02 at 12 markers: MISSED (+0.067)
+
+Recorded: RF and kNN (frozen minus each method, fold mean)
+  rf vs markers: 4: +0.301, 6: +0.373, 8: +0.244, 12: +0.035
+  rf vs sepsolve: 4: +0.265, 6: +0.274, 8: +0.090, 12: +0.050
+  rf vs mrmr: 4: +0.069, 6: +0.061, 8: +0.048, 12: +0.036
+  knn vs markers: 4: +0.307, 6: +0.370, 8: +0.256, 12: +0.064
+  knn vs sepsolve: 4: +0.275, 6: +0.276, 8: +0.097, 12: +0.078
+  knn vs mrmr: 4: +0.079, 6: +0.063, 8: +0.054, 12: +0.036
+synthetic levine32.npz: (71445, 39)
+cyto_panels.py: exit 0
+cyto_outside.py: exit 0
+cyto_score.py: exit 0
+cyto_summary.py: exit 0

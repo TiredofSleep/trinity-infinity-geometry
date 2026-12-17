@@ -1,0 +1,136 @@
+== Malaria CD4 set (Zenodo 17567448): three workspaces
+Pf_Pv_Exvivo_Cohort2_final: 25 samples; 20 non-scatter channels; most common tree (24 samples): 7 gates {'Population': 7}, 1 end-points
+   channels: BUV395-A=Ki67; LIVE DEAD Blue-A=livedead; BUV496-A=CD8; BUV563-A=CD45RA; BUV737-A=CD25; BUV805-A=CD3; BV480-A=CD38; BV510-A=CD14CD19; BV570-A=CD127; BV605-A=CCR4; BV650-A=CCR6; BV711-A=CXCR5; BV785-A=CD4; PerCP-Cy5.5-A=CCR7; PE-A=GzmB; PE-CF594-A=CXCR3; PE-Cy7-A=PD-1; Alexa Fluor 647-A=FOXP3; Alexa Fluor 700-A=CD161; APC-Cy7-A=ICOS
+   end-points: nonnaive
+PfPv_PMA_Nalubega: 40 samples; 20 non-scatter channels; most common tree (38 samples): 54 gates {'Population': 22, 'AndNode': 30, 'NotNode': 2}, 47 end-points
+   channels: BUV395-A=IFNg; LIVE DEAD Blue-A=LD Blue; BUV496-A=CD8; BUV563-A=CD45RA; BUV805-A=CD3; BV421-A=IL-10; BV510-A=CD14CD19; BV605-A=CCR4; BV650-A=CCR6; BV711-A=CXCR5; BV750-A=TNFa; BV785-A=CD4; FITC-A=IL-17; PerCP-Cy5.5-A=CCR7; PE-A=IL-21; PE-CF594-A=CXCR3; PE-Cy7-A=PD-1; APC-A=IL-4; APC-R700-A=CD107a; APC-Fire 750-A=Vd2
+   end-points:  Tfh17 & IL-10+ & IL-21+; CCR4; CD107a; CD107a+ & IL-21+; CXCR3+CCR6+; CXCR3+CCR6+ & IL-10+ & IL-21+; CXCR3+CCR6-; CXCR3+CCR6-+ & IL-10+ & IL-21+; CXCR3-CCR6+; CXCR3-CCR6+ & IL-10+ & IL-21+; CXCR3-CCR6-; CXCR3-CCR6-+ & IL-10+ & IL-21+; IFNg; IFNg+ & IL-10+; IFNg+ & IL-10+ & IL-21+; IFNg+ & IL-10+ & Tfh+; IFNg+ & IL-21+; IFNg+ & Tfh+; IL-10; IL-10+ & IL-21+; IL-10+ & IL-21+ & Tfh+; IL-10+ & Tfh+; IL-10-; IL-17; IL-17+ & IL-21+; IL-17+ & Tfh+; IL-21; IL-21+ & IL10v2+; IL-21+ & TNFa+; IL-21+ & Tfh+; IL-4; IL-4+ & IL-21+; IL-4+ & Tfh+; IL10v2; IL10v2+ & Tfh+; IL10v2-; TNFa; Tfh; Tfh1 & IL-10+ & IL
+Tfreg_Nalubega: 44 samples; 10 non-scatter channels; most common tree (15 samples): 39 gates {'Population': 20, 'NotNode': 1, 'AndNode': 18}, 33 end-points
+   channels: FL1-A=Ki67 FITC; FL10-A=DUMP; FL2-A=PD-1 PE; FL3-A=CD25 PE-CF594; FL4-A=CD4 PERCP CY5.5; FL5-A=CXCR5 PC7; FL6-A=FoxP3 AF647; FL7-A=CCR6 AF700; FL8-A=ICOS APC CY7; FL9-A=CXCR3 BV421
+   end-points: CD4.FoxP3; CD4.FoxP3.CD25; CD4.FoxP3.CD25-; CD4.Ki67; CD4.Ki67+ & clean.Tfh+; CD4.Ki67+ & clean.Tfh1+; CD4.Ki67+ & clean.Tfh17+; CD4.Ki67+ & clean.Tfh1_17+; CD4.Ki67+ & clean.Tfh2+; CD4.cxcr5+; CD4.cxcr5-; CD4.cxcr5.PD-1; CD4.icos; Th1; Th1-17; Th17; Th2; CD4.icos+ & clean.Tfh+; CD4.icos+ & clean.Tfh1+; CD4.icos+ & clean.Tfh17+; CD4.icos+ & clean.Tfh1_17+; CD4.icos+ & clean.Tfh2+; Th1; Th1-17; Th17; Th2; clean.ICOS.Ki67.Tfh1; clean.ICOS.Tfh1; clean.Tfh; clean.Tfh1; clean.Tfh17; clean.Tfh1_17; clean.Tfh2
+
+== ALS spectral set (Zenodo 16749283): 44 files, 39 FCS, 1626.0 MB of FCS
+experiment 1: 9 samples, 1 distinct tree(s), 61 gates, 39 end-points
+   23 non-scatter channels; stain names in the files: none
+   panel (paper): BUV395-A=CCR6; BUV496-A=CD8; BUV563-A=CD20; BUV805-A=CD3; BV421-A=gdTCR; BV480-A=CD14; BV570-A=CD45RA; BV605-A=CD19; BV650-A=CD161; BV711-A=CD25; BV785-A=CCR7; FITC-A=CD26; PerCP-Cy5.5-A=CD38; PE-A=CXCR3; PE-Dazzle594-A=CD45; PE-Cy5-A=CD16; PE-Fire 700-A=CD127; PE-Cy7-A=CCR4; APC-A=CD56; Alexa Fluor 700-A=HLA-DR; APC-eFluor 780-A=CD4
+   21 antibodies; not markers: viability, autofluorescence
+experiment 2: 6 samples, 1 distinct tree(s), 61 gates, 39 end-points
+experiment 3: 8 samples, 1 distinct tree(s), 72 gates, 47 end-points
+experiment 4: 8 samples, 1 distinct tree(s), 72 gates, 47 end-points
+experiment 5: 8 samples, 1 distinct tree(s), 72 gates, 47 end-points
+gates in experiments 3-5 and not 1-2: 11, all under ['CD4 T/Memory']; in 1-2 and not 3-5: 0
+
+per sample (FlowJo counts): CD4 T split Tn/Tcm/Tem/TEMRA | CD8 T split
+   exp 1  A1 8592 ALS | 0.02 0.00 0.33 0.65 | 0.48 0.04 0.09 0.39
+   exp 1  A2 8610 ALS | 0.02 0.00 0.52 0.46 | 0.29 0.03 0.16 0.52
+   exp 1  A3 8509 ALS | 0.01 0.00 0.63 0.36 | 0.53 0.09 0.10 0.29
+   exp 1  A5 8075 ALS | 0.01 0.00 0.56 0.43 | 0.10 0.04 0.26 0.59
+   exp 1  A6 4348 HC  | 0.07 0.00 0.38 0.54 | 0.73 0.05 0.08 0.14
+   exp 1  A7 7529 HC  | 0.02 0.00 0.30 0.68 | 0.53 0.02 0.04 0.41
+   exp 1  A8 3592 HC  | 0.01 0.00 0.56 0.42 | 0.50 0.10 0.15 0.24
+   exp 1  A9 4652 HC  | 0.07 0.01 0.31 0.61 | 0.30 0.09 0.14 0.47
+   exp 1 A10 7101 HC  | 0.01 0.00 0.78 0.21 | 0.29 0.07 0.25 0.39
+   exp 2  A1 7114 ALS | 0.01 0.00 0.26 0.73 | 0.47 0.04 0.21 0.28
+   exp 2  A2 6910 ALS | 0.01 0.00 0.38 0.61 | 0.28 0.04 0.21 0.47
+   exp 2  A3 6989 ALS | 0.01 0.00 0.35 0.64 | 0.41 0.03 0.17 0.38
+   exp 2  A4 3549 HC  | 0.00 0.00 0.52 0.48 | 0.19 0.04 0.36 0.41
+   exp 2  A5 3550 HC  | 0.00 0.00 0.77 0.22 | 0.13 0.02 0.18 0.67
+   exp 2  A6 7102 HC  | 0.01 0.00 0.46 0.53 | 0.55 0.01 0.07 0.37
+   exp 3  A3 6944 ALS | 0.68 0.21 0.09 0.01 | 0.58 0.05 0.17 0.20
+   exp 3  A4 7195 ALS | 0.30 0.36 0.29 0.05 | 0.19 0.06 0.23 0.52
+   exp 3  A5 6807 HC  | 0.39 0.34 0.23 0.05 | 0.10 0.06 0.24 0.60
+   exp 3  A6 3553 HC  | 0.70 0.16 0.12 0.02 | 0.81 0.02 0.09 0.08
+   exp 3  A7 3545 HC  | 0.40 0.35 0.23 0.01 | 0.23 0.05 0.56 0.17
+   exp 3  A8 4660 HC  | 0.52 0.28 0.18 0.02 | 0.29 0.13 0.36 0.22
+   exp 3  A1 6941 ALS | 0.81 0.11 0.07 0.01 | 0.80 0.03 0.10 0.07
+   exp 3  A2 6936 ALS | 0.68 0.26 0.05 0.01 | 0.36 0.11 0.18 0.34
+   exp 4  A2 7184 ALS | 0.26 0.23 0.50 0.01 | 0.13 0.04 0.40 0.43
+   exp 4  A3 7183 ALS | 0.50 0.23 0.21 0.06 | 0.32 0.02 0.27 0.39
+   exp 4  A4 7207 ALS | 0.31 0.35 0.31 0.02 | 0.25 0.03 0.37 0.35
+   exp 4  A5 2238 HC  | 0.33 0.41 0.24 0.03 | 0.17 0.07 0.37 0.39
+   exp 4  A6 4191 HC  | 0.37 0.28 0.32 0.03 | 0.26 0.03 0.44 0.28
+   exp 4  A7 2008 HC  | 0.49 0.28 0.21 0.01 | 0.44 0.01 0.34 0.21
+   exp 4  A8 3551 HC  | 0.78 0.00 0.01 0.21 | 0.26 0.00 0.00 0.74
+   exp 4  A1 7182 ALS | 0.28 0.27 0.43 0.02 | 0.07 0.06 0.44 0.43
+   exp 5  A3 8830 ALS | 0.54 0.24 0.21 0.02 | 0.59 0.02 0.12 0.27
+   exp 5  A4 8710 ALS | 0.65 0.23 0.12 0.01 | 0.41 0.07 0.23 0.29
+   exp 5  A5 6934 HC  | 0.42 0.30 0.25 0.03 | 0.40 0.06 0.24 0.30
+   exp 5  A6 4595 HC  | 0.72 0.15 0.11 0.02 | 0.69 0.03 0.16 0.12
+   exp 5  A7 3740 HC  | 0.40 0.18 0.38 0.04 | 0.49 0.02 0.26 0.24
+   exp 5  A8 3417 HC  | 0.25 0.35 0.37 0.03 | 0.15 0.09 0.38 0.37
+   exp 5  A1 6936 ALS | 0.66 0.24 0.09 0.01 | 0.23 0.07 0.29 0.40
+   exp 5  A2 7181 ALS | 0.55 0.24 0.18 0.02 | 0.19 0.08 0.37 0.37
+experiments 1-2: CD4 naive 0.00-0.07, CD4 central memory 0.00-0.01
+experiments 3-5: CD4 naive 0.25-0.81, CD4 central memory 0.00-0.41
+
+39 samples, 38 donors: ALS 18, HC 20; repeated donors: [6936]
+
+folds, experiments 3-5: 24 files, 23 donors, 824.9 MB
+   fold 0: 12 files; donors ALS 5, HC 6: e3 6936 ALS, e3 6944 ALS, e3 3545 HC, e3 4660 HC, e4 7182 ALS, e4 7184 ALS, e4 2008 HC, e4 3551 HC, e5 6936 ALS, e5 8710 ALS, e5 3417 HC, e5 4595 HC
+   fold 1: 12 files; donors ALS 6, HC 6: e3 6941 ALS, e3 7195 ALS, e3 3553 HC, e3 6807 HC, e4 7183 ALS, e4 7207 ALS, e4 2238 HC, e4 4191 HC, e5 7181 ALS, e5 8830 ALS, e5 3740 HC, e5 6934 HC
+   populations under the proposed rule: 30 (FlowJo counts, overlaps not removed)
+      CD4+,CCR6- / CCR4+,CXCR3+: 799 / 2515
+      CD4+,CCR6+ / CCR4+,CXCR3+: 1449 / 2182
+      CD4+,CCR6- / Th1: 4507 / 28439
+      NKT CD3 high: 5771 / 11884
+      CD4, CD8 T: 7587 / 10297
+      CD4+,CCR6+ / Th1*: 8175 / 20974
+      NK CD56 hi: 13650 / 9137
+      CD8 Tcm: 20203 / 13560
+      CD4+,CCR6- / Th2: 19803 / 22552
+      TEMRA: 19804 / 30038
+      Ab Secreting: 30722 / 23804
+      CD4+,CCR6+ / Th17: 24707 / 27622
+      Interm. Monocyte: 73461 / 37577
+      Tregs: 50060 / 43084
+      CD4-,CD8- T: 43500 / 47801
+      MAIT: 46852 / 45297
+      CD4+,CCR6- / CCR4-, CXCR3-: 46288 / 58885
+      NKT CD3 intermediate: 46421 / 88044
+      Monocyte Negative: 67065 / 55853
+      CD4+,CCR6+ / CCR4-, CXCR3-: 65729 / 61922
+      CD8 Tn: 87056 / 122085
+      CD8 Tem: 149090 / 95383
+      Non-classical Monocyte: 121121 / 111835
+      CD8 TEMRA: 138356 / 121052
+      gd T: 132679 / 125249
+      NK CD56 int: 247254 / 193971
+      Tcm: 211373 / 249755
+      Other B: 282973 / 231077
+      Classical Monocyte: 351746 / 281650
+      Tn: 477785 / 410366
+
+folds, all five: 39 files, 38 donors, 1626.0 MB
+   fold 0: 20 files; donors ALS 9, HC 11: e1 8075 ALS, e1 8592 ALS, e1 3592 HC, e1 4652 HC, e1 7529 HC, e2 6989 ALS, e2 3549 HC, e2 7102 HC, e3 6941 ALS, e3 7195 ALS, e3 3553 HC, e3 6807 HC, e4 7183 ALS, e4 7207 ALS, e4 2238 HC, e4 4191 HC, e5 7181 ALS, e5 8830 ALS, e5 3740 HC, e5 6934 HC
+   fold 1: 19 files; donors ALS 9, HC 9: e1 8509 ALS, e1 8610 ALS, e1 4348 HC, e1 7101 HC, e2 6910 ALS, e2 7114 ALS, e2 3550 HC, e3 6936 ALS, e3 6944 ALS, e3 3545 HC, e3 4660 HC, e4 7182 ALS, e4 7184 ALS, e4 2008 HC, e4 3551 HC, e5 6936 ALS, e5 8710 ALS, e5 3417 HC, e5 4595 HC
+   populations under the proposed rule: 30 (FlowJo counts, overlaps not removed)
+      CD4+,CCR6- / CCR4+,CXCR3+: 4379 / 4140
+      CD4+,CCR6+ / CCR4+,CXCR3+: 4929 / 6489
+      CD4, CD8 T: 21995 / 15949
+      CD4+,CCR6- / Th1: 41655 / 26317
+      CD8 Tcm: 28183 / 32251
+      Ab Secreting: 42231 / 57664
+      CD4+,CCR6+ / Th1*: 43177 / 44318
+      NKT CD3 high: 48240 / 58590
+      CD4-,CD8- T: 86886 / 77270
+      CD4+,CCR6- / Th2: 80097 / 84811
+      Tregs: 82431 / 87191
+      MAIT: 108852 / 94170
+      CD4+,CCR6+ / Th17: 98621 / 118432
+      NK CD56 hi: 145162 / 104574
+      CD4+,CCR6- / CCR4-, CXCR3-: 147457 / 127286
+      Monocyte Negative: 141991 / 128531
+      CD8 Tem: 137297 / 186609
+      Non-classical Monocyte: 158288 / 147390
+      NKT CD3 intermediate: 218831 / 166074
+      CD4+,CCR6+ / CCR4-, CXCR3-: 174314 / 190260
+      CD8 Tn: 245366 / 180264
+      Interm. Monocyte: 187911 / 183187
+      Tcm: 251777 / 213212
+      CD8 TEMRA: 240991 / 223397
+      gd T: 276639 / 317259
+      TEMRA: 537534 / 341448
+      Other B: 396336 / 461691
+      NK CD56 int: 423647 / 406389
+      Tn: 431783 / 496389
+      Classical Monocyte: 706287 / 536572

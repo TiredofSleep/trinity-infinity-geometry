@@ -1,0 +1,2719 @@
+{
+ "flowkit": "1.3.2",
+ "reader": "FlowKit's biex continued past its top as a logarithm (A3)",
+ "tolerance": {
+  "events": 20,
+  "relative": 0.01
+ },
+ "dropped_populations": [
+  "Ab Secreting",
+  "CD4+,CCR6+ / CCR4+,CXCR3+",
+  "CD4+,CCR6+ / CCR4-, CXCR3-",
+  "CD4+,CCR6+ / Th1*",
+  "CD4+,CCR6+ / Th17",
+  "MAIT",
+  "Other B",
+  "Tregs"
+ ],
+ "samples": {
+  "A1 6941 ALS.fcs": {
+   "experiment": 3,
+   "events": 63144,
+   "cd45": 42295,
+   "labelled": 11134,
+   "dropped": {
+    "doublet": 336,
+    "none": 20896,
+    "two": 0,
+    "none_within": 47,
+    "excluded": 30778,
+    "excluded_in_kept_leaf": 249
+   },
+   "worst_relative_deviation": 0.038461538461538464,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 30238,
+     "flowjo": 30235
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 30206,
+     "flowjo": 30203
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 97,
+     "flowjo": 597
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 30107,
+     "flowjo": 29593
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 8137,
+     "flowjo": 8123
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 97,
+     "flowjo": 101
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 325,
+     "flowjo": 324
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 29,
+     "flowjo": 29
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 87,
+     "flowjo": 87
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 75,
+     "flowjo": 74
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 134,
+     "flowjo": 134
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 254,
+     "flowjo": 250
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 7,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 41,
+    "CD4+,CCR6- / Th1": 31,
+    "CD4+,CCR6- / Th2": 27,
+    "CD4, CD8 T": 41,
+    "CD4-,CD8- T": 70,
+    "CD8 TEMRA": 86,
+    "CD8 Tcm": 31,
+    "CD8 Tem": 117,
+    "CD8 Tn": 988,
+    "Classical Monocyte": 1092,
+    "Interm. Monocyte": 195,
+    "Monocyte Negative": 362,
+    "NK CD56 hi": 131,
+    "NK CD56 int": 1400,
+    "NKT CD3 high": 19,
+    "NKT CD3 intermediate": 33,
+    "Non-classical Monocyte": 344,
+    "TEMRA": 53,
+    "Tcm": 682,
+    "Tn": 5329,
+    "gd T": 55
+   },
+   "sec": 1.2777512073516846
+  },
+  "A2 6936 ALS.fcs": {
+   "experiment": 3,
+   "events": 81200,
+   "cd45": 36324,
+   "labelled": 28313,
+   "dropped": {
+    "doublet": 657,
+    "none": 45107,
+    "two": 0,
+    "none_within": 231,
+    "excluded": 7123,
+    "excluded_in_kept_leaf": 681
+   },
+   "worst_relative_deviation": 0.010638297872340425,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 6224,
+     "flowjo": 6213
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 6177,
+     "flowjo": 6166
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 1441,
+     "flowjo": 1442
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 4612,
+     "flowjo": 4600
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 21247,
+     "flowjo": 21204
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 316,
+     "flowjo": 320
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 418,
+     "flowjo": 416
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 3,
+     "flowjo": 3
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 132,
+     "flowjo": 131
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 5,
+     "flowjo": 5
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 278,
+     "flowjo": 277
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 513,
+     "flowjo": 495
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 1,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 167,
+    "CD4+,CCR6- / Th1": 0,
+    "CD4+,CCR6- / Th2": 302,
+    "CD4, CD8 T": 121,
+    "CD4-,CD8- T": 159,
+    "CD8 TEMRA": 652,
+    "CD8 Tcm": 213,
+    "CD8 Tem": 367,
+    "CD8 Tn": 724,
+    "Classical Monocyte": 2620,
+    "Interm. Monocyte": 493,
+    "Monocyte Negative": 744,
+    "NK CD56 hi": 293,
+    "NK CD56 int": 1956,
+    "NKT CD3 high": 49,
+    "NKT CD3 intermediate": 235,
+    "Non-classical Monocyte": 1302,
+    "TEMRA": 75,
+    "Tcm": 4530,
+    "Tn": 12551,
+    "gd T": 759
+   },
+   "sec": 1.6029407978057861
+  },
+  "A3 6944 ALS.fcs": {
+   "experiment": 3,
+   "events": 183032,
+   "cd45": 114538,
+   "labelled": 98046,
+   "dropped": {
+    "doublet": 1701,
+    "none": 68854,
+    "two": 0,
+    "none_within": 360,
+    "excluded": 14431,
+    "excluded_in_kept_leaf": 4588
+   },
+   "worst_relative_deviation": 0.00906344410876133,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 7347,
+     "flowjo": 7341
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 7297,
+     "flowjo": 7291
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 776,
+     "flowjo": 783
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 6425,
+     "flowjo": 6414
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 63047,
+     "flowjo": 62929
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 4734,
+     "flowjo": 4721
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 2661,
+     "flowjo": 2657
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 13,
+     "flowjo": 13
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 1820,
+     "flowjo": 1816
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 32,
+     "flowjo": 32
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 796,
+     "flowjo": 796
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 776,
+     "flowjo": 744
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 5,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 836,
+    "CD4+,CCR6- / Th1": 25,
+    "CD4+,CCR6- / Th2": 544,
+    "CD4, CD8 T": 275,
+    "CD4-,CD8- T": 379,
+    "CD8 TEMRA": 1833,
+    "CD8 Tcm": 531,
+    "CD8 Tem": 1380,
+    "CD8 Tn": 6755,
+    "Classical Monocyte": 10593,
+    "Interm. Monocyte": 2433,
+    "Monocyte Negative": 3041,
+    "NK CD56 hi": 2830,
+    "NK CD56 int": 17763,
+    "NKT CD3 high": 235,
+    "NKT CD3 intermediate": 1802,
+    "Non-classical Monocyte": 4303,
+    "TEMRA": 508,
+    "Tcm": 9112,
+    "Tn": 31494,
+    "gd T": 1369
+   },
+   "sec": 3.1620736122131348
+  },
+  "A4 7195 ALS.fcs": {
+   "experiment": 3,
+   "events": 219048,
+   "cd45": 142756,
+   "labelled": 121158,
+   "dropped": {
+    "doublet": 2793,
+    "none": 77032,
+    "two": 0,
+    "none_within": 740,
+    "excluded": 18065,
+    "excluded_in_kept_leaf": 2917
+   },
+   "worst_relative_deviation": 0.09090909090909091,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 8183,
+     "flowjo": 8180
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 8148,
+     "flowjo": 8144
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 935,
+     "flowjo": 936
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 7092,
+     "flowjo": 7088
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 91471,
+     "flowjo": 91403
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 1101,
+     "flowjo": 1113
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 7222,
+     "flowjo": 7215
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 5,
+     "flowjo": 5
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 3963,
+     "flowjo": 3960
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 7,
+     "flowjo": 7
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 3247,
+     "flowjo": 3243
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 2891,
+     "flowjo": 2825
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 4,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 3320,
+    "CD4+,CCR6- / Th1": 11,
+    "CD4+,CCR6- / Th2": 2526,
+    "CD4, CD8 T": 250,
+    "CD4-,CD8- T": 786,
+    "CD8 TEMRA": 9718,
+    "CD8 Tcm": 1226,
+    "CD8 Tem": 4316,
+    "CD8 Tn": 3627,
+    "Classical Monocyte": 15507,
+    "Interm. Monocyte": 4293,
+    "Monocyte Negative": 5042,
+    "NK CD56 hi": 461,
+    "NK CD56 int": 8323,
+    "NKT CD3 high": 514,
+    "NKT CD3 intermediate": 22349,
+    "Non-classical Monocyte": 3223,
+    "TEMRA": 2492,
+    "Tcm": 16140,
+    "Tn": 13880,
+    "gd T": 3150
+   },
+   "sec": 3.275045394897461
+  },
+  "A5 6807 HC.fcs": {
+   "experiment": 3,
+   "events": 389744,
+   "cd45": 273715,
+   "labelled": 231853,
+   "dropped": {
+    "doublet": 4253,
+    "none": 116816,
+    "two": 0,
+    "none_within": 787,
+    "excluded": 36822,
+    "excluded_in_kept_leaf": 7654
+   },
+   "worst_relative_deviation": 0.030303030303030304,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 16312,
+     "flowjo": 16290
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 16270,
+     "flowjo": 16248
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 2689,
+     "flowjo": 2692
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 13371,
+     "flowjo": 13346
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 168075,
+     "flowjo": 167672
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 4282,
+     "flowjo": 4265
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 13105,
+     "flowjo": 13073
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 1027,
+     "flowjo": 1025
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 4119,
+     "flowjo": 4113
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 2709,
+     "flowjo": 2699
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 5250,
+     "flowjo": 5236
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 5800,
+     "flowjo": 5608
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 1133,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 3916,
+    "CD4+,CCR6- / Th1": 2819,
+    "CD4+,CCR6- / Th2": 2822,
+    "CD4, CD8 T": 2569,
+    "CD4-,CD8- T": 1436,
+    "CD8 TEMRA": 28923,
+    "CD8 Tcm": 2792,
+    "CD8 Tem": 10956,
+    "CD8 Tn": 4846,
+    "Classical Monocyte": 24901,
+    "Interm. Monocyte": 2118,
+    "Monocyte Negative": 5098,
+    "NK CD56 hi": 792,
+    "NK CD56 int": 37126,
+    "NKT CD3 high": 303,
+    "NKT CD3 intermediate": 2317,
+    "Non-classical Monocyte": 12620,
+    "TEMRA": 4873,
+    "Tcm": 35385,
+    "Tn": 42050,
+    "gd T": 2058
+   },
+   "sec": 5.481093168258667
+  },
+  "A6 3553 HC.fcs": {
+   "experiment": 3,
+   "events": 335800,
+   "cd45": 222890,
+   "labelled": 179019,
+   "dropped": {
+    "doublet": 5268,
+    "none": 113969,
+    "two": 0,
+    "none_within": 1059,
+    "excluded": 37544,
+    "excluded_in_kept_leaf": 7158
+   },
+   "worst_relative_deviation": 0.043478260869565216,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 24341,
+     "flowjo": 24331
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 24324,
+     "flowjo": 24314
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 3257,
+     "flowjo": 3303
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 20808,
+     "flowjo": 20731
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 139604,
+     "flowjo": 139328
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 4122,
+     "flowjo": 4180
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 6357,
+     "flowjo": 6349
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 92,
+     "flowjo": 93
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 2862,
+     "flowjo": 2859
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 584,
+     "flowjo": 583
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 2819,
+     "flowjo": 2814
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 4605,
+     "flowjo": 4476
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 80,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 2016,
+    "CD4+,CCR6- / Th1": 323,
+    "CD4+,CCR6- / Th2": 2169,
+    "CD4, CD8 T": 608,
+    "CD4-,CD8- T": 1102,
+    "CD8 TEMRA": 1699,
+    "CD8 Tcm": 530,
+    "CD8 Tem": 1881,
+    "CD8 Tn": 25157,
+    "Classical Monocyte": 17891,
+    "Interm. Monocyte": 1646,
+    "Monocyte Negative": 10456,
+    "NK CD56 hi": 2986,
+    "NK CD56 int": 14466,
+    "NKT CD3 high": 268,
+    "NKT CD3 intermediate": 1314,
+    "Non-classical Monocyte": 3001,
+    "TEMRA": 2005,
+    "Tcm": 15312,
+    "Tn": 71496,
+    "gd T": 2613
+   },
+   "sec": 4.687190294265747
+  },
+  "A7 3545 HC.fcs": {
+   "experiment": 3,
+   "events": 289464,
+   "cd45": 172764,
+   "labelled": 137142,
+   "dropped": {
+    "doublet": 3565,
+    "none": 117253,
+    "two": 0,
+    "none_within": 553,
+    "excluded": 31504,
+    "excluded_in_kept_leaf": 3930
+   },
+   "worst_relative_deviation": 0.014705882352941176,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 19563,
+     "flowjo": 19551
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 19521,
+     "flowjo": 19509
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 1562,
+     "flowjo": 1578
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 17775,
+     "flowjo": 17750
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 82824,
+     "flowjo": 82660
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 1474,
+     "flowjo": 1526
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 8260,
+     "flowjo": 8241
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 202,
+     "flowjo": 201
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 3526,
+     "flowjo": 3521
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 908,
+     "flowjo": 907
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 3624,
+     "flowjo": 3612
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 4609,
+     "flowjo": 4498
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 164,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 2024,
+    "CD4+,CCR6- / Th1": 466,
+    "CD4+,CCR6- / Th2": 1385,
+    "CD4, CD8 T": 421,
+    "CD4-,CD8- T": 1211,
+    "CD8 TEMRA": 3564,
+    "CD8 Tcm": 1044,
+    "CD8 Tem": 12286,
+    "CD8 Tn": 4980,
+    "Classical Monocyte": 29475,
+    "Interm. Monocyte": 3422,
+    "Monocyte Negative": 4813,
+    "NK CD56 hi": 1075,
+    "NK CD56 int": 19547,
+    "NKT CD3 high": 321,
+    "NKT CD3 intermediate": 1351,
+    "Non-classical Monocyte": 5635,
+    "TEMRA": 517,
+    "Tcm": 18739,
+    "Tn": 22093,
+    "gd T": 2609
+   },
+   "sec": 4.066804647445679
+  },
+  "A8 4660 HC.fcs": {
+   "experiment": 3,
+   "events": 414704,
+   "cd45": 281575,
+   "labelled": 250795,
+   "dropped": {
+    "doublet": 5038,
+    "none": 133611,
+    "two": 0,
+    "none_within": 482,
+    "excluded": 25260,
+    "excluded_in_kept_leaf": 5430
+   },
+   "worst_relative_deviation": 0.010615711252653927,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 14145,
+     "flowjo": 14118
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 14110,
+     "flowjo": 14083
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 1274,
+     "flowjo": 1259
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 12699,
+     "flowjo": 12678
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 89362,
+     "flowjo": 89208
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 2478,
+     "flowjo": 2499
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 5852,
+     "flowjo": 5841
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 7,
+     "flowjo": 7
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 4019,
+     "flowjo": 4013
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 38,
+     "flowjo": 38
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 1788,
+     "flowjo": 1783
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 3933,
+     "flowjo": 3813
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 16,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 3713,
+    "CD4+,CCR6- / Th1": 38,
+    "CD4+,CCR6- / Th2": 1752,
+    "CD4, CD8 T": 375,
+    "CD4-,CD8- T": 857,
+    "CD8 TEMRA": 2612,
+    "CD8 Tcm": 1727,
+    "CD8 Tem": 4528,
+    "CD8 Tn": 3826,
+    "Classical Monocyte": 60267,
+    "Interm. Monocyte": 11349,
+    "Monocyte Negative": 11289,
+    "NK CD56 hi": 594,
+    "NK CD56 int": 76492,
+    "NKT CD3 high": 396,
+    "NKT CD3 intermediate": 2257,
+    "Non-classical Monocyte": 12351,
+    "TEMRA": 1130,
+    "Tcm": 18746,
+    "Tn": 35975,
+    "gd T": 505
+   },
+   "sec": 5.705418825149536
+  },
+  "A1 7182 ALS.fcs": {
+   "experiment": 4,
+   "events": 539168,
+   "cd45": 465257,
+   "labelled": 377249,
+   "dropped": {
+    "doublet": 11649,
+    "none": 74725,
+    "two": 0,
+    "none_within": 814,
+    "excluded": 75545,
+    "excluded_in_kept_leaf": 7115
+   },
+   "worst_relative_deviation": 0.08333333333333333,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 38373,
+     "flowjo": 38398
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 38373,
+     "flowjo": 38398
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 5899,
+     "flowjo": 5922
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 32107,
+     "flowjo": 32160
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 300741,
+     "flowjo": 301049
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 9390,
+     "flowjo": 7173
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 30437,
+     "flowjo": 30464
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 156,
+     "flowjo": 156
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 23451,
+     "flowjo": 23471
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 1557,
+     "flowjo": 1559
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 5273,
+     "flowjo": 5278
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 7519,
+     "flowjo": 7467
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 22,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 4162,
+    "CD4+,CCR6- / Th1": 326,
+    "CD4+,CCR6- / Th2": 612,
+    "CD4, CD8 T": 2780,
+    "CD4-,CD8- T": 9781,
+    "CD8 TEMRA": 82411,
+    "CD8 Tcm": 10646,
+    "CD8 Tem": 84102,
+    "CD8 Tn": 12958,
+    "Classical Monocyte": 51879,
+    "Interm. Monocyte": 21521,
+    "Monocyte Negative": 7707,
+    "NK CD56 hi": 1276,
+    "NK CD56 int": 9067,
+    "NKT CD3 high": 52,
+    "NKT CD3 intermediate": 10184,
+    "Non-classical Monocyte": 21069,
+    "TEMRA": 1552,
+    "Tcm": 20693,
+    "Tn": 22580,
+    "gd T": 1869
+   },
+   "sec": 7.881228446960449
+  },
+  "A2 7184 ALS.fcs": {
+   "experiment": 4,
+   "events": 222600,
+   "cd45": 171633,
+   "labelled": 97375,
+   "dropped": {
+    "doublet": 9870,
+    "none": 52065,
+    "two": 0,
+    "none_within": 1098,
+    "excluded": 63290,
+    "excluded_in_kept_leaf": 2883
+   },
+   "worst_relative_deviation": 0.016129032258064516,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 44383,
+     "flowjo": 44417
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 44383,
+     "flowjo": 44417
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 10531,
+     "flowjo": 10563
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 32935,
+     "flowjo": 33092
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 76803,
+     "flowjo": 76936
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 2693,
+     "flowjo": 2493
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 16971,
+     "flowjo": 17012
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 119,
+     "flowjo": 119
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 11662,
+     "flowjo": 11692
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 1715,
+     "flowjo": 1720
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 3475,
+     "flowjo": 3481
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 2899,
+     "flowjo": 2889
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 53,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 5256,
+    "CD4+,CCR6- / Th1": 717,
+    "CD4+,CCR6- / Th2": 887,
+    "CD4, CD8 T": 130,
+    "CD4-,CD8- T": 2062,
+    "CD8 TEMRA": 8657,
+    "CD8 Tcm": 872,
+    "CD8 Tem": 8256,
+    "CD8 Tn": 2754,
+    "Classical Monocyte": 13851,
+    "Interm. Monocyte": 2108,
+    "Monocyte Negative": 3867,
+    "NK CD56 hi": 585,
+    "NK CD56 int": 7803,
+    "NKT CD3 high": 66,
+    "NKT CD3 intermediate": 3320,
+    "Non-classical Monocyte": 7153,
+    "TEMRA": 634,
+    "Tcm": 10451,
+    "Tn": 12673,
+    "gd T": 5220
+   },
+   "sec": 3.3722622394561768
+  },
+  "A3 7183 ALS.fcs": {
+   "experiment": 4,
+   "events": 226312,
+   "cd45": 172648,
+   "labelled": 147187,
+   "dropped": {
+    "doublet": 5955,
+    "none": 53987,
+    "two": 0,
+    "none_within": 323,
+    "excluded": 19183,
+    "excluded_in_kept_leaf": 3689
+   },
+   "worst_relative_deviation": 0.01875,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 11197,
+     "flowjo": 11211
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 11197,
+     "flowjo": 11211
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 2071,
+     "flowjo": 2101
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 8881,
+     "flowjo": 8898
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 93083,
+     "flowjo": 93255
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 1678,
+     "flowjo": 1490
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 4547,
+     "flowjo": 4550
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 34,
+     "flowjo": 34
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 2778,
+     "flowjo": 2780
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 765,
+     "flowjo": 765
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 970,
+     "flowjo": 971
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 2798,
+     "flowjo": 2772
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 61,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 4795,
+    "CD4+,CCR6- / Th1": 1507,
+    "CD4+,CCR6- / Th2": 1029,
+    "CD4, CD8 T": 386,
+    "CD4-,CD8- T": 1238,
+    "CD8 TEMRA": 10151,
+    "CD8 Tcm": 641,
+    "CD8 Tem": 6776,
+    "CD8 Tn": 8307,
+    "Classical Monocyte": 31611,
+    "Interm. Monocyte": 2545,
+    "Monocyte Negative": 2858,
+    "NK CD56 hi": 707,
+    "NK CD56 int": 11909,
+    "NKT CD3 high": 24,
+    "NKT CD3 intermediate": 814,
+    "Non-classical Monocyte": 10008,
+    "TEMRA": 3564,
+    "Tcm": 14211,
+    "Tn": 31271,
+    "gd T": 2774
+   },
+   "sec": 3.300072193145752
+  },
+  "A4 7207 ALS.fcs": {
+   "experiment": 4,
+   "events": 419312,
+   "cd45": 321646,
+   "labelled": 233580,
+   "dropped": {
+    "doublet": 13114,
+    "none": 98419,
+    "two": 0,
+    "none_within": 753,
+    "excluded": 74199,
+    "excluded_in_kept_leaf": 14105
+   },
+   "worst_relative_deviation": 0.013829787234042552,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 39828,
+     "flowjo": 39849
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 39828,
+     "flowjo": 39849
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 5178,
+     "flowjo": 5190
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 34136,
+     "flowjo": 34233
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 157477,
+     "flowjo": 157870
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 14298,
+     "flowjo": 13657
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 20673,
+     "flowjo": 20725
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 17,
+     "flowjo": 17
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 15998,
+     "flowjo": 16039
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 548,
+     "flowjo": 548
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 4110,
+     "flowjo": 4121
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 4292,
+     "flowjo": 4260
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 6,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 5244,
+    "CD4+,CCR6- / Th1": 227,
+    "CD4+,CCR6- / Th2": 895,
+    "CD4, CD8 T": 771,
+    "CD4-,CD8- T": 5095,
+    "CD8 TEMRA": 16476,
+    "CD8 Tcm": 1624,
+    "CD8 Tem": 14162,
+    "CD8 Tn": 12695,
+    "Classical Monocyte": 61303,
+    "Interm. Monocyte": 7826,
+    "Monocyte Negative": 11101,
+    "NK CD56 hi": 927,
+    "NK CD56 int": 9660,
+    "NKT CD3 high": 87,
+    "NKT CD3 intermediate": 6014,
+    "Non-classical Monocyte": 8881,
+    "TEMRA": 1827,
+    "Tcm": 30366,
+    "Tn": 26840,
+    "gd T": 11553
+   },
+   "sec": 5.89463472366333
+  },
+  "A5 2238 HC.fcs": {
+   "experiment": 4,
+   "events": 256920,
+   "cd45": 191270,
+   "labelled": 141169,
+   "dropped": {
+    "doublet": 11725,
+    "none": 66260,
+    "two": 0,
+    "none_within": 610,
+    "excluded": 37766,
+    "excluded_in_kept_leaf": 6775
+   },
+   "worst_relative_deviation": 0.015503875968992248,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 20161,
+     "flowjo": 20207
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 20161,
+     "flowjo": 20207
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 4606,
+     "flowjo": 5358
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 15079,
+     "flowjo": 15110
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 104839,
+     "flowjo": 105177
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 5701,
+     "flowjo": 5144
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 11308,
+     "flowjo": 11342
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 240,
+     "flowjo": 239
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 4252,
+     "flowjo": 4270
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 3262,
+     "flowjo": 3270
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 3554,
+     "flowjo": 3563
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 3858,
+     "flowjo": 3849
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 94,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 2548,
+    "CD4+,CCR6- / Th1": 1709,
+    "CD4+,CCR6- / Th2": 1202,
+    "CD4, CD8 T": 619,
+    "CD4-,CD8- T": 2554,
+    "CD8 TEMRA": 7680,
+    "CD8 Tcm": 1328,
+    "CD8 Tem": 6373,
+    "CD8 Tn": 3586,
+    "Classical Monocyte": 17775,
+    "Interm. Monocyte": 2115,
+    "Monocyte Negative": 1955,
+    "NK CD56 hi": 239,
+    "NK CD56 int": 14188,
+    "NKT CD3 high": 38,
+    "NKT CD3 intermediate": 2505,
+    "Non-classical Monocyte": 16814,
+    "TEMRA": 1644,
+    "Tcm": 30343,
+    "Tn": 24390,
+    "gd T": 1470
+   },
+   "sec": 3.665064573287964
+  },
+  "A6 4191 HC.fcs": {
+   "experiment": 4,
+   "events": 288792,
+   "cd45": 231086,
+   "labelled": 172704,
+   "dropped": {
+    "doublet": 24013,
+    "none": 58217,
+    "two": 0,
+    "none_within": 511,
+    "excluded": 33858,
+    "excluded_in_kept_leaf": 3851
+   },
+   "worst_relative_deviation": 0.03333333333333333,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 17877,
+     "flowjo": 17897
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 17877,
+     "flowjo": 17897
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 2574,
+     "flowjo": 2623
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 14997,
+     "flowjo": 15032
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 108303,
+     "flowjo": 108546
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 2215,
+     "flowjo": 1915
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 12474,
+     "flowjo": 12494
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 590,
+     "flowjo": 591
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 3068,
+     "flowjo": 3072
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 6513,
+     "flowjo": 6524
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 2303,
+     "flowjo": 2307
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 3801,
+     "flowjo": 3782
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 254,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 2284,
+    "CD4+,CCR6- / Th1": 4639,
+    "CD4+,CCR6- / Th2": 716,
+    "CD4, CD8 T": 698,
+    "CD4-,CD8- T": 756,
+    "CD8 TEMRA": 9512,
+    "CD8 Tcm": 937,
+    "CD8 Tem": 14984,
+    "CD8 Tn": 8977,
+    "Classical Monocyte": 15473,
+    "Interm. Monocyte": 2065,
+    "Monocyte Negative": 2167,
+    "NK CD56 hi": 483,
+    "NK CD56 int": 34044,
+    "NKT CD3 high": 62,
+    "NKT CD3 intermediate": 4675,
+    "Non-classical Monocyte": 23708,
+    "TEMRA": 1716,
+    "Tcm": 18019,
+    "Tn": 23559,
+    "gd T": 2976
+   },
+   "sec": 4.2726850509643555
+  },
+  "A7 2008 HC.fcs": {
+   "experiment": 4,
+   "events": 405384,
+   "cd45": 282359,
+   "labelled": 198164,
+   "dropped": {
+    "doublet": 17976,
+    "none": 123823,
+    "two": 0,
+    "none_within": 798,
+    "excluded": 65421,
+    "excluded_in_kept_leaf": 24951
+   },
+   "worst_relative_deviation": 0.03225806451612903,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 30294,
+     "flowjo": 30343
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 30294,
+     "flowjo": 30343
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 5654,
+     "flowjo": 5676
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 24048,
+     "flowjo": 24113
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 145038,
+     "flowjo": 145616
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 22579,
+     "flowjo": 22397
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 10684,
+     "flowjo": 10741
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 932,
+     "flowjo": 935
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 2179,
+     "flowjo": 2187
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 3134,
+     "flowjo": 3149
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 4439,
+     "flowjo": 4470
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 5307,
+     "flowjo": 5300
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 283,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 813,
+    "CD4+,CCR6- / Th1": 1354,
+    "CD4+,CCR6- / Th2": 1062,
+    "CD4, CD8 T": 334,
+    "CD4-,CD8- T": 2583,
+    "CD8 TEMRA": 9289,
+    "CD8 Tcm": 760,
+    "CD8 Tem": 10896,
+    "CD8 Tn": 24933,
+    "Classical Monocyte": 40179,
+    "Interm. Monocyte": 4212,
+    "Monocyte Negative": 4320,
+    "NK CD56 hi": 638,
+    "NK CD56 int": 11794,
+    "NKT CD3 high": 139,
+    "NKT CD3 intermediate": 3338,
+    "Non-classical Monocyte": 24272,
+    "TEMRA": 642,
+    "Tcm": 18919,
+    "Tn": 33731,
+    "gd T": 3673
+   },
+   "sec": 5.741205930709839
+  },
+  "A8 3551 HC.fcs": {
+   "experiment": 4,
+   "events": 181024,
+   "cd45": 139111,
+   "labelled": 92307,
+   "dropped": {
+    "doublet": 20485,
+    "none": 42268,
+    "two": 0,
+    "none_within": 355,
+    "excluded": 25964,
+    "excluded_in_kept_leaf": 5057
+   },
+   "worst_relative_deviation": 0.024,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 21024,
+     "flowjo": 21045
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 21024,
+     "flowjo": 21045
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 1923,
+     "flowjo": 1954
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 18854,
+     "flowjo": 18893
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 56201,
+     "flowjo": 56298
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 1469,
+     "flowjo": 1359
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 136,
+     "flowjo": 138
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 1,
+     "flowjo": 1
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 71,
+     "flowjo": 71
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 13,
+     "flowjo": 13
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 51,
+     "flowjo": 53
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 3651,
+     "flowjo": 3647
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 2,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 44,
+    "CD4+,CCR6- / Th1": 7,
+    "CD4+,CCR6- / Th2": 24,
+    "CD4, CD8 T": 332,
+    "CD4-,CD8- T": 1541,
+    "CD8 TEMRA": 5651,
+    "CD8 Tcm": 14,
+    "CD8 Tem": 37,
+    "CD8 Tn": 2093,
+    "Classical Monocyte": 15881,
+    "Interm. Monocyte": 2580,
+    "Monocyte Negative": 3206,
+    "NK CD56 hi": 437,
+    "NK CD56 int": 10173,
+    "NKT CD3 high": 93,
+    "NKT CD3 intermediate": 2553,
+    "Non-classical Monocyte": 8454,
+    "TEMRA": 6848,
+    "Tcm": 141,
+    "Tn": 31503,
+    "gd T": 693
+   },
+   "sec": 2.810058832168579
+  },
+  "A1 6936 ALS.fcs": {
+   "experiment": 5,
+   "events": 384320,
+   "cd45": 258833,
+   "labelled": 186319,
+   "dropped": {
+    "doublet": 4588,
+    "none": 126054,
+    "two": 14,
+    "none_within": 567,
+    "excluded": 67345,
+    "excluded_in_kept_leaf": 2609
+   },
+   "worst_relative_deviation": 0.025089605734767026,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 60111,
+     "flowjo": 60137
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 60086,
+     "flowjo": 60112
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 786,
+     "flowjo": 784
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 59305,
+     "flowjo": 59338
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 144240,
+     "flowjo": 144579
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 290,
+     "flowjo": 298
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 4784,
+     "flowjo": 4808
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 6,
+     "flowjo": 6
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 3432,
+     "flowjo": 3455
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 106,
+     "flowjo": 106
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 1240,
+     "flowjo": 1241
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 3308,
+     "flowjo": 3395
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 10,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 4124,
+    "CD4+,CCR6- / Th1": 251,
+    "CD4+,CCR6- / Th2": 1594,
+    "CD4, CD8 T": 667,
+    "CD4-,CD8- T": 1004,
+    "CD8 TEMRA": 5797,
+    "CD8 Tcm": 1074,
+    "CD8 Tem": 4081,
+    "CD8 Tn": 3389,
+    "Classical Monocyte": 20211,
+    "Interm. Monocyte": 3313,
+    "Monocyte Negative": 3838,
+    "NK CD56 hi": 2223,
+    "NK CD56 int": 10711,
+    "NKT CD3 high": 101,
+    "NKT CD3 intermediate": 1062,
+    "Non-classical Monocyte": 7931,
+    "TEMRA": 652,
+    "Tcm": 29967,
+    "Tn": 82744,
+    "gd T": 1575
+   },
+   "sec": 5.658614873886108
+  },
+  "A2 7181 ALS.fcs": {
+   "experiment": 5,
+   "events": 210824,
+   "cd45": 191714,
+   "labelled": 156517,
+   "dropped": {
+    "doublet": 3910,
+    "none": 19509,
+    "two": 2,
+    "none_within": 399,
+    "excluded": 30886,
+    "excluded_in_kept_leaf": 4374
+   },
+   "worst_relative_deviation": 0.006172839506172839,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 17706,
+     "flowjo": 17710
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 17696,
+     "flowjo": 17700
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 143,
+     "flowjo": 145
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 17551,
+     "flowjo": 17557
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 109622,
+     "flowjo": 109748
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 1345,
+     "flowjo": 1368
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 9086,
+     "flowjo": 9098
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 16,
+     "flowjo": 16
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 6508,
+     "flowjo": 6516
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 589,
+     "flowjo": 589
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 1973,
+     "flowjo": 1977
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 4725,
+     "flowjo": 4778
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 40,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 4443,
+    "CD4+,CCR6- / Th1": 773,
+    "CD4+,CCR6- / Th2": 1124,
+    "CD4, CD8 T": 1148,
+    "CD4-,CD8- T": 933,
+    "CD8 TEMRA": 4708,
+    "CD8 Tcm": 1008,
+    "CD8 Tem": 4514,
+    "CD8 Tn": 2500,
+    "Classical Monocyte": 19889,
+    "Interm. Monocyte": 8364,
+    "Monocyte Negative": 5022,
+    "NK CD56 hi": 818,
+    "NK CD56 int": 18077,
+    "NKT CD3 high": 197,
+    "NKT CD3 intermediate": 1735,
+    "Non-classical Monocyte": 4805,
+    "TEMRA": 1935,
+    "Tcm": 21025,
+    "Tn": 50106,
+    "gd T": 3353
+   },
+   "sec": 3.279428243637085
+  },
+  "A3 8830 ALS.fcs": {
+   "experiment": 5,
+   "events": 182040,
+   "cd45": 157271,
+   "labelled": 133038,
+   "dropped": {
+    "doublet": 2950,
+    "none": 25303,
+    "two": 1,
+    "none_within": 534,
+    "excluded": 20748,
+    "excluded_in_kept_leaf": 4932
+   },
+   "worst_relative_deviation": 0.011904761904761904,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 11944,
+     "flowjo": 11944
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 11936,
+     "flowjo": 11936
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 172,
+     "flowjo": 178
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 11740,
+     "flowjo": 11738
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 98593,
+     "flowjo": 98728
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 2467,
+     "flowjo": 2504
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 4246,
+     "flowjo": 4249
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 0,
+     "flowjo": 0
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 3598,
+     "flowjo": 3600
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 9,
+     "flowjo": 10
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 639,
+     "flowjo": 639
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 3230,
+     "flowjo": 3267
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 2,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 6340,
+    "CD4+,CCR6- / Th1": 56,
+    "CD4+,CCR6- / Th2": 1264,
+    "CD4, CD8 T": 293,
+    "CD4-,CD8- T": 621,
+    "CD8 TEMRA": 6777,
+    "CD8 Tcm": 552,
+    "CD8 Tem": 2469,
+    "CD8 Tn": 15979,
+    "Classical Monocyte": 22294,
+    "Interm. Monocyte": 1696,
+    "Monocyte Negative": 3974,
+    "NK CD56 hi": 311,
+    "NK CD56 int": 5470,
+    "NKT CD3 high": 192,
+    "NKT CD3 intermediate": 5657,
+    "Non-classical Monocyte": 3791,
+    "TEMRA": 839,
+    "Tcm": 14124,
+    "Tn": 34172,
+    "gd T": 6165
+   },
+   "sec": 2.934783935546875
+  },
+  "A4 8710 ALS.fcs": {
+   "experiment": 5,
+   "events": 380280,
+   "cd45": 317640,
+   "labelled": 267274,
+   "dropped": {
+    "doublet": 5365,
+    "none": 63263,
+    "two": 21,
+    "none_within": 623,
+    "excluded": 44357,
+    "excluded_in_kept_leaf": 7368
+   },
+   "worst_relative_deviation": 0.017857142857142856,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 32363,
+     "flowjo": 32392
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 32333,
+     "flowjo": 32362
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 482,
+     "flowjo": 479
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 31842,
+     "flowjo": 31879
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 168506,
+     "flowjo": 168735
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 1591,
+     "flowjo": 1609
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 5839,
+     "flowjo": 5844
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 0,
+     "flowjo": 0
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 4256,
+     "flowjo": 4259
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 7,
+     "flowjo": 7
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 1576,
+     "flowjo": 1578
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 7750,
+     "flowjo": 7842
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 3,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 6563,
+    "CD4+,CCR6- / Th1": 18,
+    "CD4+,CCR6- / Th2": 2308,
+    "CD4, CD8 T": 613,
+    "CD4-,CD8- T": 1643,
+    "CD8 TEMRA": 5840,
+    "CD8 Tcm": 1322,
+    "CD8 Tem": 4007,
+    "CD8 Tn": 9758,
+    "Classical Monocyte": 32766,
+    "Interm. Monocyte": 8302,
+    "Monocyte Negative": 9105,
+    "NK CD56 hi": 1013,
+    "NK CD56 int": 23374,
+    "NKT CD3 high": 303,
+    "NKT CD3 intermediate": 1491,
+    "Non-classical Monocyte": 12905,
+    "TEMRA": 687,
+    "Tcm": 29008,
+    "Tn": 92427,
+    "gd T": 23818
+   },
+   "sec": 5.772700786590576
+  },
+  "A5 6934 HC.fcs": {
+   "experiment": 5,
+   "events": 260280,
+   "cd45": 220453,
+   "labelled": 164498,
+   "dropped": {
+    "doublet": 7226,
+    "none": 40371,
+    "two": 6,
+    "none_within": 544,
+    "excluded": 48179,
+    "excluded_in_kept_leaf": 4253
+   },
+   "worst_relative_deviation": 0.022900763358778626,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 35442,
+     "flowjo": 35455
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 35393,
+     "flowjo": 35406
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 257,
+     "flowjo": 255
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 35123,
+     "flowjo": 35147
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 107152,
+     "flowjo": 107587
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 1884,
+     "flowjo": 1939
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 8954,
+     "flowjo": 9016
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 40,
+     "flowjo": 40
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 5930,
+     "flowjo": 5977
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 1795,
+     "flowjo": 1805
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 1189,
+     "flowjo": 1194
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 3489,
+     "flowjo": 3541
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 40,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 4869,
+    "CD4+,CCR6- / Th1": 2775,
+    "CD4+,CCR6- / Th2": 820,
+    "CD4, CD8 T": 1485,
+    "CD4-,CD8- T": 994,
+    "CD8 TEMRA": 7466,
+    "CD8 Tcm": 1683,
+    "CD8 Tem": 6080,
+    "CD8 Tn": 12069,
+    "Classical Monocyte": 25102,
+    "Interm. Monocyte": 2707,
+    "Monocyte Negative": 4097,
+    "NK CD56 hi": 656,
+    "NK CD56 int": 20828,
+    "NKT CD3 high": 144,
+    "NKT CD3 intermediate": 2752,
+    "Non-classical Monocyte": 8761,
+    "TEMRA": 2047,
+    "Tcm": 20720,
+    "Tn": 30053,
+    "gd T": 8350
+   },
+   "sec": 3.924593925476074
+  },
+  "A6 4595 HC.fcs": {
+   "experiment": 5,
+   "events": 286232,
+   "cd45": 237965,
+   "labelled": 195201,
+   "dropped": {
+    "doublet": 9285,
+    "none": 48789,
+    "two": 2,
+    "none_within": 522,
+    "excluded": 32955,
+    "excluded_in_kept_leaf": 5658
+   },
+   "worst_relative_deviation": 0.008064516129032258,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 22758,
+     "flowjo": 22817
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 22745,
+     "flowjo": 22803
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 120,
+     "flowjo": 118
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 22608,
+     "flowjo": 22669
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 106326,
+     "flowjo": 106679
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 1789,
+     "flowjo": 1833
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 5327,
+     "flowjo": 5350
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 8,
+     "flowjo": 8
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 4073,
+     "flowjo": 4093
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 609,
+     "flowjo": 609
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 637,
+     "flowjo": 640
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 5189,
+     "flowjo": 5309
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 19,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 2489,
+    "CD4+,CCR6- / Th1": 586,
+    "CD4+,CCR6- / Th2": 438,
+    "CD4, CD8 T": 506,
+    "CD4-,CD8- T": 638,
+    "CD8 TEMRA": 1694,
+    "CD8 Tcm": 503,
+    "CD8 Tem": 2268,
+    "CD8 Tn": 11607,
+    "Classical Monocyte": 40362,
+    "Interm. Monocyte": 6021,
+    "Monocyte Negative": 5358,
+    "NK CD56 hi": 1225,
+    "NK CD56 int": 29304,
+    "NKT CD3 high": 491,
+    "NKT CD3 intermediate": 1711,
+    "Non-classical Monocyte": 4149,
+    "TEMRA": 965,
+    "Tcm": 11375,
+    "Tn": 60397,
+    "gd T": 13095
+   },
+   "sec": 4.375250816345215
+  },
+  "A7 3740 HC.fcs": {
+   "experiment": 5,
+   "events": 381632,
+   "cd45": 293476,
+   "labelled": 241360,
+   "dropped": {
+    "doublet": 4737,
+    "none": 89114,
+    "two": 14,
+    "none_within": 958,
+    "excluded": 46407,
+    "excluded_in_kept_leaf": 9661
+   },
+   "worst_relative_deviation": 0.01358695652173913,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 23071,
+     "flowjo": 23094
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 23040,
+     "flowjo": 23063
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 434,
+     "flowjo": 426
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 22572,
+     "flowjo": 22604
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 178021,
+     "flowjo": 179138
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 7413,
+     "flowjo": 7621
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 14114,
+     "flowjo": 14265
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 94,
+     "flowjo": 93
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 8556,
+     "flowjo": 8649
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 4059,
+     "flowjo": 4100
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 1405,
+     "flowjo": 1423
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 3617,
+     "flowjo": 3676
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 284,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 12376,
+    "CD4+,CCR6- / Th1": 11383,
+    "CD4+,CCR6- / Th2": 1690,
+    "CD4, CD8 T": 791,
+    "CD4-,CD8- T": 2551,
+    "CD8 TEMRA": 9531,
+    "CD8 Tcm": 758,
+    "CD8 Tem": 9741,
+    "CD8 Tn": 22363,
+    "Classical Monocyte": 29187,
+    "Interm. Monocyte": 2088,
+    "Monocyte Negative": 3696,
+    "NK CD56 hi": 578,
+    "NK CD56 int": 18288,
+    "NKT CD3 high": 193,
+    "NKT CD3 intermediate": 15078,
+    "Non-classical Monocyte": 15713,
+    "TEMRA": 3607,
+    "Tcm": 19188,
+    "Tn": 44360,
+    "gd T": 17916
+   },
+   "sec": 5.6446263790130615
+  },
+  "A8 3417 HC.fcs": {
+   "experiment": 5,
+   "events": 271568,
+   "cd45": 187560,
+   "labelled": 153513,
+   "dropped": {
+    "doublet": 4078,
+    "none": 84449,
+    "two": 1,
+    "none_within": 441,
+    "excluded": 29527,
+    "excluded_in_kept_leaf": 3221
+   },
+   "worst_relative_deviation": 0.02109704641350211,
+   "misses": [],
+   "unchecked": [
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56-",
+     "flowkit": 19629,
+     "flowjo": 19647
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells",
+     "flowkit": 19597,
+     "flowjo": 19615
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Ab Secreting",
+     "flowkit": 161,
+     "flowjo": 164
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q1: Comp-BUV805-A- , Comp-BV605-A+ / CD19,CD14- / CD19+.CD14-,CD56- / B Cells / Other B",
+     "flowkit": 19367,
+     "flowjo": 19387
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd-",
+     "flowkit": 59175,
+     "flowjo": 59294
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / CD3+,TCRgd- / MAIT ",
+     "flowkit": 618,
+     "flowjo": 624
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+",
+     "flowkit": 8525,
+     "flowjo": 8548
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4+,CXCR3+",
+     "flowkit": 0,
+     "flowjo": 0
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / CCR4-, CXCR3-",
+     "flowkit": 6998,
+     "flowjo": 7020
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th1*",
+     "flowkit": 30,
+     "flowjo": 30
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tem / CD4+,CCR6+ / Th17",
+     "flowkit": 1497,
+     "flowjo": 1498
+    },
+    {
+     "gate": "FSC-H, Time subset / FSC-H, SSC-H subset / Single Cells / Single Cells II / Live, SSC-A subset / cd45+, SSC-A subset / Q3: Comp-BUV805-A+ , Comp-BV605-A- / CD3+, CD14- / NKT CD3+, CD56- / CD4 T / Tregs",
+     "flowkit": 4591,
+     "flowjo": 4661
+    }
+   ],
+   "comp": "matrix",
+   "per_population": {
+    "CD4+,CCR6- / CCR4+,CXCR3+": 3,
+    "CD4+,CCR6- / CCR4-, CXCR3-": 7252,
+    "CD4+,CCR6- / Th1": 99,
+    "CD4+,CCR6- / Th2": 1576,
+    "CD4, CD8 T": 363,
+    "CD4-,CD8- T": 725,
+    "CD8 TEMRA": 2602,
+    "CD8 Tcm": 600,
+    "CD8 Tem": 2576,
+    "CD8 Tn": 1152,
+    "Classical Monocyte": 34016,
+    "Interm. Monocyte": 7871,
+    "Monocyte Negative": 9720,
+    "NK CD56 hi": 1404,
+    "NK CD56 int": 29117,
+    "NKT CD3 high": 43,
+    "NKT CD3 intermediate": 554,
+    "Non-classical Monocyte": 11388,
+    "TEMRA": 1210,
+    "Tcm": 17160,
+    "Tn": 13122,
+    "gd T": 10960
+   },
+   "sec": 4.151735305786133
+  }
+ },
+ "failures": [],
+ "populations": [
+  "CD4+,CCR6- / CCR4+,CXCR3+",
+  "CD4+,CCR6- / CCR4-, CXCR3-",
+  "CD4+,CCR6- / Th1",
+  "CD4+,CCR6- / Th2",
+  "CD4, CD8 T",
+  "CD4-,CD8- T",
+  "CD8 TEMRA",
+  "CD8 Tcm",
+  "CD8 Tem",
+  "CD8 Tn",
+  "Classical Monocyte",
+  "Interm. Monocyte",
+  "Monocyte Negative",
+  "NK CD56 hi",
+  "NK CD56 int",
+  "NKT CD3 high",
+  "NKT CD3 intermediate",
+  "Non-classical Monocyte",
+  "TEMRA",
+  "Tcm",
+  "Tn",
+  "gd T"
+ ],
+ "a1_populations": [
+  "Ab Secreting",
+  "CD4+,CCR6+ / CCR4+,CXCR3+",
+  "CD4+,CCR6+ / CCR4-, CXCR3-",
+  "CD4+,CCR6+ / Th1*",
+  "CD4+,CCR6+ / Th17",
+  "CD4+,CCR6- / CCR4+,CXCR3+",
+  "CD4+,CCR6- / CCR4-, CXCR3-",
+  "CD4+,CCR6- / Th1",
+  "CD4+,CCR6- / Th2",
+  "CD4, CD8 T",
+  "CD4-,CD8- T",
+  "CD8 TEMRA",
+  "CD8 Tcm",
+  "CD8 Tem",
+  "CD8 Tn",
+  "Classical Monocyte",
+  "Interm. Monocyte",
+  "MAIT",
+  "Monocyte Negative",
+  "NK CD56 hi",
+  "NK CD56 int",
+  "NKT CD3 high",
+  "NKT CD3 intermediate",
+  "Non-classical Monocyte",
+  "Other B",
+  "TEMRA",
+  "Tcm",
+  "Tn",
+  "Tregs",
+  "gd T"
+ ],
+ "files": [
+  {
+   "file": "A1 6941 ALS.fcs",
+   "experiment": 3,
+   "donor": "6941",
+   "dx": "ALS"
+  },
+  {
+   "file": "A2 6936 ALS.fcs",
+   "experiment": 3,
+   "donor": "6936",
+   "dx": "ALS"
+  },
+  {
+   "file": "A3 6944 ALS.fcs",
+   "experiment": 3,
+   "donor": "6944",
+   "dx": "ALS"
+  },
+  {
+   "file": "A4 7195 ALS.fcs",
+   "experiment": 3,
+   "donor": "7195",
+   "dx": "ALS"
+  },
+  {
+   "file": "A5 6807 HC.fcs",
+   "experiment": 3,
+   "donor": "6807",
+   "dx": "HC"
+  },
+  {
+   "file": "A6 3553 HC.fcs",
+   "experiment": 3,
+   "donor": "3553",
+   "dx": "HC"
+  },
+  {
+   "file": "A7 3545 HC.fcs",
+   "experiment": 3,
+   "donor": "3545",
+   "dx": "HC"
+  },
+  {
+   "file": "A8 4660 HC.fcs",
+   "experiment": 3,
+   "donor": "4660",
+   "dx": "HC"
+  },
+  {
+   "file": "A1 7182 ALS.fcs",
+   "experiment": 4,
+   "donor": "7182",
+   "dx": "ALS"
+  },
+  {
+   "file": "A2 7184 ALS.fcs",
+   "experiment": 4,
+   "donor": "7184",
+   "dx": "ALS"
+  },
+  {
+   "file": "A3 7183 ALS.fcs",
+   "experiment": 4,
+   "donor": "7183",
+   "dx": "ALS"
+  },
+  {
+   "file": "A4 7207 ALS.fcs",
+   "experiment": 4,
+   "donor": "7207",
+   "dx": "ALS"
+  },
+  {
+   "file": "A5 2238 HC.fcs",
+   "experiment": 4,
+   "donor": "2238",
+   "dx": "HC"
+  },
+  {
+   "file": "A6 4191 HC.fcs",
+   "experiment": 4,
+   "donor": "4191",
+   "dx": "HC"
+  },
+  {
+   "file": "A7 2008 HC.fcs",
+   "experiment": 4,
+   "donor": "2008",
+   "dx": "HC"
+  },
+  {
+   "file": "A8 3551 HC.fcs",
+   "experiment": 4,
+   "donor": "3551",
+   "dx": "HC"
+  },
+  {
+   "file": "A1 6936 ALS.fcs",
+   "experiment": 5,
+   "donor": "6936",
+   "dx": "ALS"
+  },
+  {
+   "file": "A2 7181 ALS.fcs",
+   "experiment": 5,
+   "donor": "7181",
+   "dx": "ALS"
+  },
+  {
+   "file": "A3 8830 ALS.fcs",
+   "experiment": 5,
+   "donor": "8830",
+   "dx": "ALS"
+  },
+  {
+   "file": "A4 8710 ALS.fcs",
+   "experiment": 5,
+   "donor": "8710",
+   "dx": "ALS"
+  },
+  {
+   "file": "A5 6934 HC.fcs",
+   "experiment": 5,
+   "donor": "6934",
+   "dx": "HC"
+  },
+  {
+   "file": "A6 4595 HC.fcs",
+   "experiment": 5,
+   "donor": "4595",
+   "dx": "HC"
+  },
+  {
+   "file": "A7 3740 HC.fcs",
+   "experiment": 5,
+   "donor": "3740",
+   "dx": "HC"
+  },
+  {
+   "file": "A8 3417 HC.fcs",
+   "experiment": 5,
+   "donor": "3417",
+   "dx": "HC"
+  }
+ ]
+}

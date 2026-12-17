@@ -1,0 +1,26 @@
+2026-12-11 16:29: cyto_outside levine32; installed: {'phenotype_cover': True, 'hopkins_cellcover': True, 'scmer': True}
+levine32: 265627 cells, 104184 gated in 14 populations, 32 type markers, donors {'H1': 72463, 'H2': 31721}
+  levine32|0 phenotype_cover 4 markers: 1 s
+  levine32|0 phenotype_cover 6 markers: 0 s
+  levine32|0 phenotype_cover 8 markers: 0 s
+  levine32|0 phenotype_cover 12 markers: 0 s
+  levine32|0 hopkins_cellcover 4 markers: 2 s
+  levine32|0 hopkins_cellcover 6 markers: 2 s
+  levine32|0 hopkins_cellcover 8 markers: 2 s
+  levine32|0 hopkins_cellcover 12 markers: 3 s
+  levine32|0 scmer 4 markers: 504 s
+  levine32|0 scmer 6 markers: 584 s (returned 5, completed by markers)
+  levine32|0 scmer 8 markers: 603 s
+  levine32|0 scmer 12 markers: 533 s (returned 10, completed by markers)
+  levine32|1 phenotype_cover 4 markers: 0 s
+  levine32|1 phenotype_cover 6 markers: 0 s
+  levine32|1 phenotype_cover 8 markers: 0 s
+  levine32|1 phenotype_cover 12 markers: 0 s
+  levine32|1 hopkins_cellcover 4 markers: 2 s
+  levine32|1 hopkins_cellcover 6 markers: 2 s
+  levine32|1 hopkins_cellcover 8 markers: 2 s
+  levine32|1 hopkins_cellcover 12 markers: 3 s
+  levine32|1 scmer 4 markers: 332 s
+  levine32|1 scmer 6 markers: 278 s
+  levine32|1 scmer 8 markers: 367 s
+  levine32|1 scmer 12 markers: 361 s

@@ -1,0 +1,63 @@
+2026-12-13 13:03: label_als (FlowKit 1.3.2, biex continued past its top: A3); check: within max(20 events, 1%) of FlowJo's count, every gate on the path of a kept population or a doublet leaf; dropped (A3): Ab Secreting, CD4+,CCR6+ / CCR4+,CXCR3+, CD4+,CCR6+ / CCR4-, CXCR3-, CD4+,CCR6+ / Th1*, CD4+,CCR6+ / Th17, MAIT, Other B, Tregs
+  e3 A1 6941 ALS.fcs: 63144 events, CD45+ 42295, labelled 11134 (dropped: doublet 336, two 0, CD45+ in no leaf 47; excluded by A3 30778, of them in a kept leaf 249); check passed (largest deviation 3.846%); comp matrix; 1 s
+  e3 A2 6936 ALS.fcs: 81200 events, CD45+ 36324, labelled 28313 (dropped: doublet 657, two 0, CD45+ in no leaf 231; excluded by A3 7123, of them in a kept leaf 681); check passed (largest deviation 1.064%); comp matrix; 2 s
+  e3 A3 6944 ALS.fcs: 183032 events, CD45+ 114538, labelled 98046 (dropped: doublet 1701, two 0, CD45+ in no leaf 360; excluded by A3 14431, of them in a kept leaf 4588); check passed (largest deviation 0.906%); comp matrix; 3 s
+  e3 A4 7195 ALS.fcs: 219048 events, CD45+ 142756, labelled 121158 (dropped: doublet 2793, two 0, CD45+ in no leaf 740; excluded by A3 18065, of them in a kept leaf 2917); check passed (largest deviation 9.091%); comp matrix; 3 s
+  e3 A5 6807 HC.fcs: 389744 events, CD45+ 273715, labelled 231853 (dropped: doublet 4253, two 0, CD45+ in no leaf 787; excluded by A3 36822, of them in a kept leaf 7654); check passed (largest deviation 3.030%); comp matrix; 5 s
+  e3 A6 3553 HC.fcs: 335800 events, CD45+ 222890, labelled 179019 (dropped: doublet 5268, two 0, CD45+ in no leaf 1059; excluded by A3 37544, of them in a kept leaf 7158); check passed (largest deviation 4.348%); comp matrix; 5 s
+  e3 A7 3545 HC.fcs: 289464 events, CD45+ 172764, labelled 137142 (dropped: doublet 3565, two 0, CD45+ in no leaf 553; excluded by A3 31504, of them in a kept leaf 3930); check passed (largest deviation 1.471%); comp matrix; 4 s
+  e3 A8 4660 HC.fcs: 414704 events, CD45+ 281575, labelled 250795 (dropped: doublet 5038, two 0, CD45+ in no leaf 482; excluded by A3 25260, of them in a kept leaf 5430); check passed (largest deviation 1.062%); comp matrix; 6 s
+  e4 A1 7182 ALS.fcs: 539168 events, CD45+ 465257, labelled 377249 (dropped: doublet 11649, two 0, CD45+ in no leaf 814; excluded by A3 75545, of them in a kept leaf 7115); check passed (largest deviation 8.333%); comp matrix; 8 s
+  e4 A2 7184 ALS.fcs: 222600 events, CD45+ 171633, labelled 97375 (dropped: doublet 9870, two 0, CD45+ in no leaf 1098; excluded by A3 63290, of them in a kept leaf 2883); check passed (largest deviation 1.613%); comp matrix; 3 s
+  e4 A3 7183 ALS.fcs: 226312 events, CD45+ 172648, labelled 147187 (dropped: doublet 5955, two 0, CD45+ in no leaf 323; excluded by A3 19183, of them in a kept leaf 3689); check passed (largest deviation 1.875%); comp matrix; 3 s
+  e4 A4 7207 ALS.fcs: 419312 events, CD45+ 321646, labelled 233580 (dropped: doublet 13114, two 0, CD45+ in no leaf 753; excluded by A3 74199, of them in a kept leaf 14105); check passed (largest deviation 1.383%); comp matrix; 6 s
+  e4 A5 2238 HC.fcs: 256920 events, CD45+ 191270, labelled 141169 (dropped: doublet 11725, two 0, CD45+ in no leaf 610; excluded by A3 37766, of them in a kept leaf 6775); check passed (largest deviation 1.550%); comp matrix; 4 s
+  e4 A6 4191 HC.fcs: 288792 events, CD45+ 231086, labelled 172704 (dropped: doublet 24013, two 0, CD45+ in no leaf 511; excluded by A3 33858, of them in a kept leaf 3851); check passed (largest deviation 3.333%); comp matrix; 4 s
+  e4 A7 2008 HC.fcs: 405384 events, CD45+ 282359, labelled 198164 (dropped: doublet 17976, two 0, CD45+ in no leaf 798; excluded by A3 65421, of them in a kept leaf 24951); check passed (largest deviation 3.226%); comp matrix; 6 s
+  e4 A8 3551 HC.fcs: 181024 events, CD45+ 139111, labelled 92307 (dropped: doublet 20485, two 0, CD45+ in no leaf 355; excluded by A3 25964, of them in a kept leaf 5057); check passed (largest deviation 2.400%); comp matrix; 3 s
+  e5 A1 6936 ALS.fcs: 384320 events, CD45+ 258833, labelled 186319 (dropped: doublet 4588, two 14, CD45+ in no leaf 567; excluded by A3 67345, of them in a kept leaf 2609); check passed (largest deviation 2.509%); comp matrix; 6 s
+  e5 A2 7181 ALS.fcs: 210824 events, CD45+ 191714, labelled 156517 (dropped: doublet 3910, two 2, CD45+ in no leaf 399; excluded by A3 30886, of them in a kept leaf 4374); check passed (largest deviation 0.617%); comp matrix; 3 s
+  e5 A3 8830 ALS.fcs: 182040 events, CD45+ 157271, labelled 133038 (dropped: doublet 2950, two 1, CD45+ in no leaf 534; excluded by A3 20748, of them in a kept leaf 4932); check passed (largest deviation 1.190%); comp matrix; 3 s
+  e5 A4 8710 ALS.fcs: 380280 events, CD45+ 317640, labelled 267274 (dropped: doublet 5365, two 21, CD45+ in no leaf 623; excluded by A3 44357, of them in a kept leaf 7368); check passed (largest deviation 1.786%); comp matrix; 6 s
+  e5 A5 6934 HC.fcs: 260280 events, CD45+ 220453, labelled 164498 (dropped: doublet 7226, two 6, CD45+ in no leaf 544; excluded by A3 48179, of them in a kept leaf 4253); check passed (largest deviation 2.290%); comp matrix; 4 s
+  e5 A6 4595 HC.fcs: 286232 events, CD45+ 237965, labelled 195201 (dropped: doublet 9285, two 2, CD45+ in no leaf 522; excluded by A3 32955, of them in a kept leaf 5658); check passed (largest deviation 0.806%); comp matrix; 4 s
+  e5 A7 3740 HC.fcs: 381632 events, CD45+ 293476, labelled 241360 (dropped: doublet 4737, two 14, CD45+ in no leaf 958; excluded by A3 46407, of them in a kept leaf 9661); check passed (largest deviation 1.359%); comp matrix; 6 s
+  e5 A8 3417 HC.fcs: 271568 events, CD45+ 187560, labelled 153513 (dropped: doublet 4078, two 1, CD45+ in no leaf 441; excluded by A3 29527, of them in a kept leaf 3221); check passed (largest deviation 2.110%); comp matrix; 4 s
+
+unchecked gates (they lead only to dropped populations): FlowKit - FlowJo over the samples
+   CD19+.CD14-,CD56-: -59 (-0.3%, donor 4595) to +27 (+0.2%, donor 4660)
+   B Cells: -58 (-0.3%, donor 4595) to +27 (+0.2%, donor 4660)
+   Ab Secreting: -752 (-14.0%, donor 2238) to +15 (+1.2%, donor 4660)
+   Other B: -157 (-0.5%, donor 7184) to +514 (+1.7%, donor 6941)
+   CD3+,TCRgd-: -1117 (-0.6%, donor 3740) to +403 (+0.2%, donor 6807)
+   MAIT: -208 (-2.7%, donor 3740) to +2217 (+30.9%, donor 7182)
+   CD4+,CCR6+: -151 (-1.1%, donor 3740) to +32 (+0.2%, donor 6807)
+   CCR4+,CXCR3+: -3 (-0.3%, donor 2008) to +2 (+0.2%, donor 6807)
+   CCR4-, CXCR3-: -93 (-1.1%, donor 3740) to +6 (+0.1%, donor 4660)
+   Th1*: -41 (-1.0%, donor 3740) to +10 (+0.4%, donor 6807)
+   Th17: -31 (-0.7%, donor 2008) to +14 (+0.3%, donor 6807)
+   Tregs: -120 (-2.3%, donor 4595) to +192 (+3.4%, donor 6807)
+
+all 24 files passed the check; 4014915 labelled cells in 22 populations:
+   CD4+,CCR6- / CCR4+,CXCR3+: 2586
+   NKT CD3 high: 4330
+   CD4, CD8 T: 16576
+   NK CD56 hi: 22682
+   CD4+,CCR6- / Th2: 28768
+   CD4+,CCR6- / Th1: 30140
+   CD8 Tcm: 32416
+   CD4-,CD8- T: 40719
+   TEMRA: 42022
+   CD4+,CCR6- / CCR4-, CXCR3-: 89635
+   NKT CD3 intermediate: 95101
+   Interm. Monocyte: 111283
+   Monocyte Negative: 122836
+   gd T: 128578
+   CD8 Tn: 206023
+   CD8 Tem: 217153
+   Non-classical Monocyte: 232581
+   CD8 TEMRA: 243329
+   Tcm: 424356
+   NK CD56 int: 440880
+   Classical Monocyte: 634125
+   Tn: 848796

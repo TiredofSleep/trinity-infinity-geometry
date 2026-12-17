@@ -1,0 +1,5 @@
+mouse_lung: 24540 cells, 15184 genes, 30 types, 16 donors; counts from raw.X; arms P, S
+mouse_lung: 24540 cells, 15184 genes, 30 types, 16 donors; counts from raw.X; arms P, S
+mouse_lung|P|3: 28 types; pool 1989 of 2000 HVGs (ceiling 6.0; removed 11); test 4231 cells from 4 donors; frozen at 8 by greedy, proven >= 97.3% (16: 98.8%); 4515 s, peak 5.3 GB
+mouse_lung|P|3: 28 types; pool 1989 of 2000 HVGs (ceiling 6.0; removed 11); test 4231 cells from 4 donors; frozen at 8 by greedy, proven >= 97.3% (16: 98.8%); 5488 s, peak 5.3 GB
+mouse_lung|S|3: 28 types; pool 1932 of 2000 HVGs (ceiling 4.0; removed 68); test 4231 cells from 4 donors; frozen at 8 by greedy, proven >= 98.2% (16: 98.3%); 7986 s, peak 5.3 GB

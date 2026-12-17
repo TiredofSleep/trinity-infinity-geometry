@@ -1,0 +1,12 @@
+2026-12-13 18:28: check_switch_flag (orthojump 0.3.5): select(n, small="mrmr", exact_up_to=0), cut-off 6
+levine32: 265627 cells, 104184 gated in 14 populations, 32 type markers, donors {'H1': 72463, 'H2': 31721}
+  levine32|0: panel and certificate reproduced at every budget; 4: mrmr 97.52% (stored 97.52%); 6: mrmr 97.59% (stored 97.59%); 8: frozen 99.46% (stored 99.46%); 12: frozen 99.67% (stored 99.67%)
+  levine32|1: panel and certificate reproduced at every budget; 4: mrmr 97.87% (stored 97.87%); 6: mrmr 99.72% (stored 99.72%); 8: frozen 100.00% (stored 100.00%); 12: frozen 99.67% (stored 99.67%)
+samusik_all: 841644 cells, 514386 gated in 24 populations, 39 type markers, 10 mice
+  samusik_all|0: panel and certificate reproduced at every budget; 4: mrmr 97.58% (stored 97.58%); 6: mrmr 99.41% (stored 99.41%); 8: frozen 99.21% (stored 99.21%); 12: frozen 99.99% (stored 99.99%)
+  samusik_all|1: panel and certificate reproduced at every budget; 4: mrmr 94.64% (stored 94.64%); 6: mrmr 98.61% (stored 98.61%); 8: frozen 99.08% (stored 99.08%); 12: frozen 99.75% (stored 99.75%)
+als_spectral: 4014915 labelled cells in 22 populations, 21 antibodies, 24 files, 23 donors
+  als_spectral|0: panel and certificate reproduced at every budget; 4: mrmr 96.73% (stored 96.73%); 6: mrmr 100.00% (stored 100.00%); 8: frozen 100.00% (stored 100.00%); 12: frozen 100.00% (stored 100.00%)
+  als_spectral|1: panel and certificate reproduced at every budget; 4: mrmr 97.49% (stored 97.49%); 6: mrmr 100.00% (stored 100.00%); 8: frozen 100.00% (stored 100.00%); 12: frozen 100.00% (stored 100.00%)
+
+All 24 panels match the test's, and every certificate matches the stored ratio (within 1e-6).

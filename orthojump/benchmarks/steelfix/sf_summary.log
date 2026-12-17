@@ -1,0 +1,143 @@
+Steel follow-up: verdicts (PREREG_2026-12-13_steel_followup.md)
+
+Candidate A: KILLED (fresh delta -0.0059 < +0.01; Levine -0.0200 < -0.01)
+  fresh: Mice Protein -0.0059 (by budget {4: -0.0326, 6: -0.0174, 8: +0.0323}; 9 pairs), RT-IoT2022 -0.0058 (by budget {4: -0.0005, 6: -0.0164, 8: -0.0007}; 15 pairs); mean -0.0059 (needs >= +0.01)
+  non-regression: Levine LR -0.0200 (by budget {4: -0.0000, 6: -0.0073, 8: -0.0356, 12: -0.0372}), TEP RF +0.0025 (by budget {4: +0.0113, 6: -0.0048, 8: -0.0085, 12: +0.0119}) (each needs >= -0.01)
+  recorded, SVM: mice -0.0266
+  recorded, SVM: rtiot +0.0080
+
+Candidate B: KILLED (fresh delta -0.0035 < +0.01)
+  fresh: Mice Protein -0.0022 (by budget {4: +0.0000, 6: +0.0000, 8: -0.0065}; 9 pairs), RT-IoT2022 -0.0049 (by budget {4: +0.0006, 6: -0.0156, 8: +0.0003}; 15 pairs); mean -0.0035 (needs >= +0.01)
+  non-regression: Levine LR -0.0030 (by budget {4: +0.0000, 6: -0.0120, 8: -0.0000, 12: -0.0001}), TEP RF +0.0000 (by budget {4: +0.0000, 6: +0.0000, 8: +0.0000, 12: +0.0000}) (each needs >= -0.01)
+  recorded, SVM: mice +0.0067
+  recorded, SVM: rtiot +0.0282
+
+R19 (A survives, my prior 25%): MISSED
+R20 (B survives, my prior 10%): MISSED
+R21 (on steel neither candidate gains 0.052 over frozen, half of H53's 0.103 gap to mRMR): HELD: A +0.0349, B +0.0004; this rerun's gap mRMR - frozen +0.1028
+
+Recorded tables
+  mice (RF, mean over splits)        4       6       8    mean
+    sfs_lda      0.534   0.551   0.580   0.555
+    frozen       0.464   0.539   0.535   0.513
+    B            0.464   0.539   0.529   0.510
+    A            0.431   0.522   0.567   0.507
+    mutual_info  0.464   0.481   0.522   0.489
+    switch       0.415   0.461   0.530   0.469
+    anova_f      0.418   0.461   0.520   0.466
+    mrmr         0.415   0.455   0.466   0.445
+    random       0.296   0.347   0.382   0.342
+  mice (SVM, mean over splits)        4       6       8    mean
+    sfs_lda      0.535   0.572   0.642   0.583
+    B            0.468   0.516   0.583   0.522
+    frozen       0.468   0.516   0.562   0.515
+    A            0.407   0.503   0.557   0.489
+    anova_f      0.446   0.500   0.515   0.487
+    mrmr         0.413   0.425   0.563   0.467
+    mutual_info  0.434   0.453   0.502   0.463
+    switch       0.413   0.425   0.543   0.460
+    random       0.259   0.339   0.412   0.337
+    recorded: size switch - frozen (RF) -0.0440 by budget {4: -0.0487, 6: -0.0784, 8: -0.0049}
+    recorded: size switch - mrmr (RF) +0.0235 by budget {4: +0.0000, 6: +0.0060, 8: +0.0644}
+    A - frozen (RF): -0.0059 by budget {4: -0.0326, 6: -0.0174, 8: +0.0323}
+    B - frozen (RF): -0.0022 by budget {4: +0.0000, 6: +0.0000, 8: -0.0065}
+  rtiot (RF, mean over splits)        4       6       8    mean
+    sfs_lda      0.931   0.954   0.955   0.947
+    frozen       0.871   0.958   0.960   0.930
+    B            0.872   0.942   0.960   0.925
+    A            0.871   0.942   0.959   0.924
+    switch       0.871   0.871   0.959   0.900
+    mrmr         0.871   0.871   0.873   0.872
+    anova_f      0.775   0.847   0.918   0.847
+    mutual_info  0.772   0.832   0.863   0.822
+    random       0.731   0.787   0.832   0.783
+  rtiot (SVM, mean over splits)        4       6       8    mean
+    sfs_lda      0.870   0.882   0.888   0.880
+    B            0.748   0.894   0.918   0.853
+    A            0.733   0.848   0.918   0.833
+    frozen       0.678   0.892   0.906   0.825
+    switch       0.753   0.777   0.909   0.813
+    mrmr         0.752   0.778   0.793   0.774
+    anova_f      0.696   0.749   0.828   0.757
+    mutual_info  0.680   0.752   0.783   0.738
+    random       0.555   0.669   0.733   0.652
+    recorded: size switch - frozen (RF) -0.0291 by budget {4: -0.0000, 6: -0.0869, 8: -0.0003}
+    recorded: size switch - mrmr (RF) +0.0289 by budget {4: +0.0004, 6: -0.0004, 8: +0.0866}
+    A - frozen (RF): -0.0058 by budget {4: -0.0005, 6: -0.0164, 8: -0.0007}
+    B - frozen (RF): -0.0049 by budget {4: +0.0006, 6: -0.0156, 8: +0.0003}
+  steel (RF, mean over splits)        3       4       6       8    mean
+    mrmr         0.704   0.750   0.756   0.755   0.741
+    switch       0.693   0.744   0.737   0.712   0.722
+    mutual_info  0.694   0.717   0.735   0.712   0.715
+    sfs_lda      0.588   0.663   0.702   0.744   0.674
+    A            0.581   0.668   0.717   0.727   0.673
+    B            0.538   0.633   0.674   0.710   0.639
+    frozen       0.537   0.636   0.675   0.705   0.638
+    random       0.496   0.557   0.625   0.673   0.588
+    anova_f      0.479   0.512   0.545   0.566   0.525
+  steel (SVM, mean over splits)        3       4       6       8    mean
+    mrmr         0.665   0.695   0.733   0.736   0.707
+    switch       0.651   0.676   0.693   0.707   0.682
+    sfs_lda      0.549   0.642   0.695   0.740   0.656
+    mutual_info  0.613   0.646   0.672   0.681   0.653
+    A            0.513   0.620   0.687   0.727   0.637
+    B            0.411   0.564   0.643   0.703   0.580
+    frozen       0.380   0.568   0.639   0.699   0.571
+    random       0.451   0.530   0.616   0.671   0.567
+    anova_f      0.436   0.467   0.518   0.575   0.499
+    recorded: size switch - frozen (RF) +0.0834 by budget {3: +0.1560, 4: +0.1080, 6: +0.0624, 8: +0.0073}
+    recorded: size switch - mrmr (RF) -0.0194 by budget {3: -0.0108, 4: -0.0053, 6: -0.0191, 8: -0.0426}
+    A - frozen (RF): +0.0349 by budget {3: +0.0440, 4: +0.0313, 6: +0.0420, 8: +0.0225}
+    B - frozen (RF): +0.0004 by budget {3: +0.0008, 4: -0.0035, 6: -0.0010, 8: +0.0054}
+  tep (RF, mean over splits)        4       6       8      12    mean
+    A            0.507   0.597   0.639   0.699   0.610
+    B            0.496   0.602   0.647   0.687   0.608
+    frozen       0.496   0.602   0.647   0.687   0.608
+    A - frozen (RF): +0.0025 by budget {4: +0.0113, 6: -0.0048, 8: -0.0085, 12: +0.0119}
+    B - frozen (RF): +0.0000 by budget {4: +0.0000, 6: +0.0000, 8: +0.0000, 12: +0.0000}
+  levine (LR, mean over splits)        4       6       8      12    mean
+    frozen       0.655   0.804   0.894   0.982   0.834
+    B            0.655   0.792   0.894   0.982   0.831
+    A            0.655   0.796   0.859   0.945   0.814
+    A - frozen (LR): -0.0200 by budget {4: -0.0000, 6: -0.0073, 8: -0.0356, 12: -0.0372}
+    B - frozen (LR): -0.0030 by budget {4: +0.0000, 6: -0.0120, 8: -0.0000, 12: -0.0001}
+  plaque (LR, mean over splits)        8      16      32    mean
+    frozen       0.417   0.548   0.650   0.538
+    A            0.417   0.548   0.650   0.538
+    B            0.417   0.548   0.647   0.537
+    A - frozen (LR): +0.0000 by budget {8: +0.0000, 16: +0.0000, 32: +0.0000}
+    B - frozen (LR): -0.0010 by budget {8: +0.0000, 16: -0.0001, 32: -0.0029}
+  skin (LR, mean over splits)        8      16      32    mean
+    B            0.181   0.307   0.440   0.310
+    frozen       0.181   0.307   0.440   0.310
+    A            0.181   0.306   0.440   0.309
+    A - frozen (LR): -0.0007 by budget {8: +0.0000, 16: -0.0019, 32: -0.0002}
+    B - frozen (LR): +0.0000 by budget {8: +0.0000, 16: +0.0000, 32: +0.0000}
+
+Diagnostics (A's splits; B's moved weight)
+  mice 0: A split [('c-CS-m', 3, [30, 29, 31]), ('c-CS-s', 3, [26, 28, 21]), ('c-SC-s', 2, [66, 24]), ('t-CS-m', 2, [60, 30]), ('t-CS-s', 2, [27, 18]), ('t-SC-m', 3, [60, 15, 15]), ('t-SC-s', 3, [34, 15, 23])]; B size ratio 2.00, moved 0.057
+  mice 1: A split [('c-CS-m', 2, [33, 42]), ('c-CS-s', 2, [17, 58]), ('t-CS-m', 2, [37, 38]), ('t-SC-m', 2, [15, 75]), ('t-SC-s', 2, [42, 33])]; B size ratio 1.75, moved 0.048 (B = frozen)
+  mice 2: A split [('c-CS-m', 2, [45, 30]), ('c-CS-s', 4, [15, 30, 30, 15]), ('c-SC-s', 2, [29, 61]), ('t-CS-m', 4, [19, 15, 26, 15]), ('t-CS-s', 3, [15, 15, 15]), ('t-SC-m', 3, [32, 15, 43]), ('t-SC-s', 2, [35, 52])]; B size ratio 2.33, moved 0.065
+  rtiot 0: A split [('ARP_poisioning', 2, [237, 63]), ('DDOS_Slowloris', 4, [75, 75, 53, 64]), ('DOS_SYN_Hping', 3, [190, 74, 36]), ('NMAP_OS_DETECTION', 2, [284, 16]), ('NMAP_TCP_scan', 2, [237, 63]), ('NMAP_UDP_SCAN', 3, [109, 167, 24]), ('NMAP_XMAS_TREE_SCAN', 2, [281, 19]), ('Thing_Speak', 2, [134, 166])]; B size ratio 15.79, moved 0.116
+  rtiot 1: A split [('ARP_poisioning', 2, [224, 76]), ('DDOS_Slowloris', 4, [71, 71, 55, 70]), ('DOS_SYN_Hping', 3, [22, 185, 93]), ('NMAP_OS_DETECTION', 2, [34, 266]), ('NMAP_TCP_scan', 2, [252, 48]), ('NMAP_UDP_SCAN', 2, [192, 108]), ('NMAP_XMAS_TREE_SCAN', 2, [274, 26]), ('Thing_Speak', 2, [257, 43])]; B size ratio 15.79, moved 0.116
+  rtiot 2: A split [('DDOS_Slowloris', 4, [60, 65, 74, 68]), ('DOS_SYN_Hping', 3, [180, 93, 27]), ('MQTT_Publish', 3, [103, 143, 54]), ('NMAP_OS_DETECTION', 2, [268, 32]), ('NMAP_TCP_scan', 2, [251, 49]), ('NMAP_UDP_SCAN', 2, [198, 102]), ('NMAP_XMAS_TREE_SCAN', 2, [23, 277]), ('Thing_Speak', 3, [50, 144, 106])]; B size ratio 15.79, moved 0.116 (B = frozen)
+  rtiot 3: A split [('DDOS_Slowloris', 4, [47, 74, 71, 75]), ('DOS_SYN_Hping', 3, [191, 77, 32]), ('NMAP_OS_DETECTION', 2, [37, 263]), ('NMAP_TCP_scan', 2, [251, 49]), ('NMAP_XMAS_TREE_SCAN', 2, [282, 18]), ('Thing_Speak', 3, [89, 166, 45])]; B size ratio 15.79, moved 0.116 (B = frozen)
+  rtiot 4: A split [('DDOS_Slowloris', 4, [53, 69, 73, 72]), ('DOS_SYN_Hping', 3, [95, 170, 35]), ('MQTT_Publish', 3, [133, 146, 21]), ('NMAP_OS_DETECTION', 2, [32, 268]), ('NMAP_TCP_scan', 2, [52, 248]), ('NMAP_UDP_SCAN', 2, [199, 101]), ('NMAP_XMAS_TREE_SCAN', 2, [284, 16]), ('Thing_Speak', 2, [131, 169])]; B size ratio 15.79, moved 0.116
+  steel 0: A split [('1', 2, [65, 30]), ('2', 3, [50, 119, 26])]; B size ratio 10.71, moved 0.230
+  steel 1: A split [('1', 2, [24, 71]), ('2', 4, [21, 92, 65, 17])]; B size ratio 10.71, moved 0.230
+  steel 2: A split [('2', 3, [101, 70, 24])]; B size ratio 10.71, moved 0.230
+  steel 3: A split [] (A = frozen); B size ratio 10.71, moved 0.230
+  steel 4: A split [('2', 2, [137, 58])]; B size ratio 10.71, moved 0.230 (B = frozen)
+  tep 0: A split [('14', 2, [160, 140]), ('17', 2, [209, 91]), ('18', 2, [145, 155]), ('2', 2, [83, 217]), ('6', 2, [74, 226])]; B size ratio 1.00, moved 0.000 (B = frozen)
+  tep 1: A split [('14', 2, [147, 153]), ('18', 2, [150, 150]), ('2', 2, [83, 217]), ('6', 2, [70, 230])]; B size ratio 1.00, moved 0.000 (B = frozen)
+  tep 2: A split [('14', 2, [148, 152]), ('17', 2, [199, 101]), ('18', 2, [159, 141]), ('2', 2, [83, 217]), ('6', 2, [72, 228])]; B size ratio 1.00, moved 0.000 (B = frozen)
+  levine 0: A split [] (A = frozen); B size ratio 2.75, moved 0.076
+  levine 1: A split [('Basophils', 2, [234, 27]), ('Pre_B_cells', 2, [448, 52])]; B size ratio 5.75, moved 0.126 (B = frozen)
+  plaque 0: A split [] (A = frozen); B size ratio 10.87, moved 0.083
+  plaque 1: A split [] (A = frozen); B size ratio 6.49, moved 0.085
+  plaque 2: A split [] (A = frozen); B size ratio 9.26, moved 0.113
+  skin 0: A split [('Plasma', 2, [38, 462])]; B size ratio 1.00, moved 0.000 (B = frozen)
+  skin 1: A split [] (A = frozen); B size ratio 1.00, moved 0.000 (B = frozen)
+  skin 2: A split [] (A = frozen); B size ratio 1.00, moved 0.000 (B = frozen)
+
+Steel: does H53 reproduce? max |rerun - H53| per arm over splits, budgets and classifiers: anova_f 0.0000, frozen 0.0000, mrmr 0.0000, mutual_info 0.0000, random 0.0000, sfs_lda 0.0000

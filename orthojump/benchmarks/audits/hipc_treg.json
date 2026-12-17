@@ -1,0 +1,360 @@
+{
+ "n_cells": 8507,
+ "n_candidates": 224,
+ "classes": [
+  "CD4 memory",
+  "CD4 naive",
+  "Treg memory",
+  "Treg naive",
+  "other"
+ ],
+ "budget": 7,
+ "counts": {
+  "CD4 memory": 2000,
+  "CD4 naive": 2000,
+  "Treg memory": 1212,
+  "Treg naive": 1295,
+  "other": 2000
+ },
+ "cellcover": {
+  "genes": [
+   "CD4-2",
+   "CD4-1",
+   "CD25",
+   "CD45RO",
+   "CD127",
+   "CD95",
+   "CD109"
+  ],
+  "method": "exact-ILP",
+  "coverage": 0.918117852364387,
+  "ratio": 0.9999999999996209,
+  "notes": [],
+  "bacc_cv": 0.8557824343438204,
+  "pairs": [
+   {
+    "a": "Treg memory",
+    "b": "Treg naive",
+    "confusion": 0.14479457518946948,
+    "coverage": 0.7881484383959632,
+    "fix": "CD39",
+    "fix_alt": "CD45RA"
+   },
+   {
+    "a": "CD4 memory",
+    "b": "CD4 naive",
+    "confusion": 0.0815,
+    "coverage": 0.88475,
+    "fix": "CD39",
+    "fix_alt": "CD45RA"
+   },
+   {
+    "a": "CD4 memory",
+    "b": "Treg memory",
+    "confusion": 0.05603985056039851,
+    "coverage": 0.855447194719472,
+    "fix": "CD39",
+    "fix_alt": "TIGIT"
+   },
+   {
+    "a": "CD4 naive",
+    "b": "Treg naive",
+    "confusion": 0.023975720789074353,
+    "coverage": 0.9521312741312742,
+    "fix": "CD39",
+    "fix_alt": "Integrin-7"
+   },
+   {
+    "a": "CD4 memory",
+    "b": "Treg naive",
+    "confusion": 0.011532625189681336,
+    "coverage": 0.8626882239382239,
+    "fix": "CD39",
+    "fix_alt": "CD45RA"
+   },
+   {
+    "a": "CD4 memory",
+    "b": "other",
+    "confusion": 0.01125,
+    "coverage": 0.98525
+   },
+   {
+    "a": "CD4 naive",
+    "b": "Treg memory",
+    "confusion": 0.00809464508094645,
+    "coverage": 0.9147326732673268
+   },
+   {
+    "a": "Treg memory",
+    "b": "other",
+    "confusion": 0.007783312577833126,
+    "coverage": 0.9627112211221123
+   },
+   {
+    "a": "CD4 naive",
+    "b": "other",
+    "confusion": 0.00375,
+    "coverage": 0.9795
+   },
+   {
+    "a": "Treg naive",
+    "b": "other",
+    "confusion": 0.0018209408194233688,
+    "coverage": 0.9958194980694981
+   }
+  ],
+  "flagged": [
+   {
+    "a": "Treg memory",
+    "b": "Treg naive",
+    "confusion": 0.14479457518946948,
+    "coverage": 0.7881484383959632,
+    "fix": "CD39",
+    "fix_alt": "CD45RA"
+   },
+   {
+    "a": "CD4 memory",
+    "b": "CD4 naive",
+    "confusion": 0.0815,
+    "coverage": 0.88475,
+    "fix": "CD39",
+    "fix_alt": "CD45RA"
+   },
+   {
+    "a": "CD4 memory",
+    "b": "Treg memory",
+    "confusion": 0.05603985056039851,
+    "coverage": 0.855447194719472,
+    "fix": "CD39",
+    "fix_alt": "TIGIT"
+   },
+   {
+    "a": "CD4 naive",
+    "b": "Treg naive",
+    "confusion": 0.023975720789074353,
+    "coverage": 0.9521312741312742,
+    "fix": "CD39",
+    "fix_alt": "Integrin-7"
+   },
+   {
+    "a": "CD4 memory",
+    "b": "Treg naive",
+    "confusion": 0.011532625189681336,
+    "coverage": 0.8626882239382239,
+    "fix": "CD39",
+    "fix_alt": "CD45RA"
+   }
+  ],
+  "conf_mat": {
+   "CD4 memory|CD4 memory": 0.834,
+   "CD4 memory|CD4 naive": 0.103,
+   "CD4 memory|Treg memory": 0.0405,
+   "CD4 memory|Treg naive": 0.0095,
+   "CD4 memory|other": 0.013,
+   "CD4 naive|CD4 memory": 0.06,
+   "CD4 naive|CD4 naive": 0.9135,
+   "CD4 naive|Treg memory": 0.005,
+   "CD4 naive|Treg naive": 0.0195,
+   "CD4 naive|other": 0.002,
+   "Treg memory|CD4 memory": 0.08168316831683169,
+   "Treg memory|CD4 naive": 0.013201320132013201,
+   "Treg memory|Treg memory": 0.7153465346534653,
+   "Treg memory|Treg naive": 0.17574257425742573,
+   "Treg memory|other": 0.014026402640264026,
+   "Treg naive|CD4 memory": 0.014671814671814672,
+   "Treg naive|CD4 naive": 0.03088803088803089,
+   "Treg naive|Treg memory": 0.11583011583011583,
+   "Treg naive|Treg naive": 0.8370656370656371,
+   "Treg naive|other": 0.0015444015444015444,
+   "other|CD4 memory": 0.0095,
+   "other|CD4 naive": 0.0055,
+   "other|Treg memory": 0.004,
+   "other|Treg naive": 0.002,
+   "other|other": 0.979
+  }
+ },
+ "user": {
+  "genes": [
+   "CD25",
+   "CD4-1",
+   "CD194",
+   "CD127",
+   "CD45RO",
+   "CD3-1",
+   "HLA-DR"
+  ],
+  "missing": [],
+  "coverage": 0.8374780085247908,
+  "ratio": 0.8354315196805149,
+  "notes": [],
+  "swaps": [
+   {
+    "drop": "CD194",
+    "add": "CD4-2",
+    "gain": 1.8530008792877197
+   },
+   {
+    "drop": "CD3-1",
+    "add": "CD4-2",
+    "gain": 1.8530008792877197
+   },
+   {
+    "drop": "HLA-DR",
+    "add": "CD4-2",
+    "gain": 1.8530008792877197
+   },
+   {
+    "drop": "CD127",
+    "add": "CD4-2",
+    "gain": 0.1421064898487785
+   },
+   {
+    "drop": "CD45RO",
+    "add": "CD4-2",
+    "gain": 0.08350087928771899
+   }
+  ],
+  "bacc_cv": 0.8391353746957707,
+  "pairs": [
+   {
+    "a": "Treg memory",
+    "b": "Treg naive",
+    "confusion": 0.18587953729557238,
+    "coverage": 0.0,
+    "fix": "CD95",
+    "fix_alt": null
+   },
+   {
+    "a": "CD4 memory",
+    "b": "CD4 naive",
+    "confusion": 0.0795,
+    "coverage": 0.88475,
+    "fix": "CD39",
+    "fix_alt": "CD45RA"
+   },
+   {
+    "a": "CD4 memory",
+    "b": "Treg memory",
+    "confusion": 0.05603985056039851,
+    "coverage": 0.855447194719472,
+    "fix": "CD39",
+    "fix_alt": "TIGIT"
+   },
+   {
+    "a": "CD4 naive",
+    "b": "Treg naive",
+    "confusion": 0.025189681335356602,
+    "coverage": 0.9521312741312742,
+    "fix": "CD39",
+    "fix_alt": "Integrin-7"
+   },
+   {
+    "a": "CD4 naive",
+    "b": "Treg memory",
+    "confusion": 0.014009962640099627,
+    "coverage": 0.9147326732673268,
+    "fix": "CD39",
+    "fix_alt": "CD95"
+   },
+   {
+    "a": "CD4 memory",
+    "b": "Treg naive",
+    "confusion": 0.013353566009104704,
+    "coverage": 0.8626882239382239
+   },
+   {
+    "a": "CD4 memory",
+    "b": "other",
+    "confusion": 0.0075,
+    "coverage": 0.9755
+   },
+   {
+    "a": "Treg memory",
+    "b": "other",
+    "confusion": 0.0049813200498132005,
+    "coverage": 0.9627112211221123
+   },
+   {
+    "a": "CD4 naive",
+    "b": "other",
+    "confusion": 0.002,
+    "coverage": 0.971
+   },
+   {
+    "a": "Treg naive",
+    "b": "other",
+    "confusion": 0.0015174506828528073,
+    "coverage": 0.9958194980694981
+   }
+  ],
+  "flagged": [
+   {
+    "a": "Treg memory",
+    "b": "Treg naive",
+    "confusion": 0.18587953729557238,
+    "coverage": 0.0,
+    "fix": "CD95",
+    "fix_alt": null
+   },
+   {
+    "a": "CD4 memory",
+    "b": "CD4 naive",
+    "confusion": 0.0795,
+    "coverage": 0.88475,
+    "fix": "CD39",
+    "fix_alt": "CD45RA"
+   },
+   {
+    "a": "CD4 memory",
+    "b": "Treg memory",
+    "confusion": 0.05603985056039851,
+    "coverage": 0.855447194719472,
+    "fix": "CD39",
+    "fix_alt": "TIGIT"
+   },
+   {
+    "a": "CD4 naive",
+    "b": "Treg naive",
+    "confusion": 0.025189681335356602,
+    "coverage": 0.9521312741312742,
+    "fix": "CD39",
+    "fix_alt": "Integrin-7"
+   },
+   {
+    "a": "CD4 naive",
+    "b": "Treg memory",
+    "confusion": 0.014009962640099627,
+    "coverage": 0.9147326732673268,
+    "fix": "CD39",
+    "fix_alt": "CD95"
+   }
+  ],
+  "conf_mat": {
+   "CD4 memory|CD4 memory": 0.843,
+   "CD4 memory|CD4 naive": 0.099,
+   "CD4 memory|Treg memory": 0.0405,
+   "CD4 memory|Treg naive": 0.011,
+   "CD4 memory|other": 0.0065,
+   "CD4 naive|CD4 memory": 0.06,
+   "CD4 naive|CD4 naive": 0.912,
+   "CD4 naive|Treg memory": 0.0045,
+   "CD4 naive|Treg naive": 0.0205,
+   "CD4 naive|other": 0.003,
+   "Treg memory|CD4 memory": 0.08168316831683169,
+   "Treg memory|CD4 naive": 0.0297029702970297,
+   "Treg memory|Treg memory": 0.6567656765676567,
+   "Treg memory|Treg naive": 0.22112211221122113,
+   "Treg memory|other": 0.010726072607260726,
+   "Treg naive|CD4 memory": 0.01698841698841699,
+   "Treg naive|CD4 naive": 0.032432432432432434,
+   "Treg naive|Treg memory": 0.15289575289575288,
+   "Treg naive|Treg naive": 0.7969111969111969,
+   "Treg naive|other": 0.0007722007722007722,
+   "other|CD4 memory": 0.0085,
+   "other|CD4 naive": 0.001,
+   "other|Treg memory": 0.0015,
+   "other|Treg naive": 0.002,
+   "other|other": 0.987
+  }
+ }
+}

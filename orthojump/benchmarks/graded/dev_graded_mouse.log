@@ -1,0 +1,16 @@
+2026-12-12 08:23: dev_graded mouse; orthojump 0.3.2; development data
+
+zhuang|0: 34 types; 532884 items; 34 floor ordered pairs of 1122
+   8 genes: same panel as frozen; LR graded 0.445, frozen 0.445
+  16 genes: dropped ['ENSMUSG00000047507']; added ['ENSMUSG00000041378']; LR graded 0.621, frozen 0.637
+  (50 s, peak 6.3 GB)
+
+zhuang|1: 34 types; 547107 items; 34 floor ordered pairs of 1122
+   8 genes: same panel as frozen; LR graded 0.444, frozen 0.444
+  16 genes: dropped ['ENSMUSG00000047507']; added ['ENSMUSG00000070570']; LR graded 0.624, frozen 0.624
+  (50 s, peak 6.5 GB)
+
+zhuang|2: 34 types; 547470 items; 34 floor ordered pairs of 1122
+   8 genes: same panel as frozen; LR graded 0.451, frozen 0.451
+  16 genes: dropped ['ENSMUSG00000047507', 'ENSMUSG00000001504']; added ['ENSMUSG00000025094', 'ENSMUSG00000025885']; LR graded 0.659, frozen 0.682
+  (50 s, peak 6.5 GB)

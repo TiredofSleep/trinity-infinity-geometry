@@ -1,0 +1,22 @@
+sf_smoke: synthetic data only
+1a. item layout rebuilt exactly: 12 blocks, 585 items, sizes [30, 50, 70, 45]
+1b. B: every unordered pair carries total weight 1 (6 pairs); moved share on these unbalanced classes 0.107
+1c. B on balanced classes: moved share 0.0e+00, panels = frozen's at 1-8: True
+1d. A with no planted cluster: no class split ({'2': 0.1269, '3': 0.1345, '4': 0.0941} for class 0), A = frozen
+1e. A splits the planted two-cluster class only: ['0'] into [30, 30] (silhouettes {'2': 0.861, '3': 0.5024, '4': 0.1165}); 5 parts, 60 items between its parts at weight 0; the other classes stay whole
+1f. a class under 30 samples is not tried
+2. mrmr_h53 = run_hsi.mrmr without constant measurements; with one (index 10) run_hsi.mrmr picks it second ([4, 10, 0, 1]), mrmr_h53 gives [4, 0, 8, 3]
+2. sfs_h53 = run_hsi.sfs_lda without constant measurements; with one, run_hsi.sfs_lda stops with an error and sfs_h53 skips it: [4, 0, 1]
+3a. steel reader: (420, 27), classes [60, 60, 60, 40, 40, 60, 100], names read
+3b. mice reader: the column missing in 20% dropped, then 17 rows; 48 mice from MouseID; 24 measurements; read check passes
+3c. rtiot reader: identifiers ['Unnamed: 0', 'id.orig_p', 'id.resp_p'] and categories ['proto', 'service'] not counted; the class of 28 dropped; 24 measurements; read check passes
+3d. tep reader: training (1140, 52), test (920, 52) (faults from sample 161), faults 3, 9, 15 excluded
+3e. group folds: groups sorted, dealt in turn to folds 0, 1, 2
+3f. the read check fails a dataset with fewer than 20 measurements
+3g. sf_tabular --check=1 runs the read check only
+4. sf_tabular steel: ran; last line: 2026-12-14 08:18...
+4. sf_tabular mice: ran; last line: 2026-12-14 08:19...
+4. sf_tabular rtiot: ran; last line: 2026-12-14 08:20...
+4. sf_tabular tep: ran; last line: 2026-12-14 08:20...
+4. sf_summary on the synthetic runs (Levine missing, so INCOMPLETE): INCOMPLETE: no results yet for ['levine'] | Candidate A: INCOMPLETE | Candidate B: INCOMPLETE | R21 (on steel neither candidate gains 0.052 over frozen, half of H53's 0.103 gap to mRMR): HELD: A +0.0000, B +0.0008; this rerun's gap mRMR - frozen +0.0211
+smoke test passed

@@ -1,0 +1,47 @@
+2026-12-11 16:41: hipc_audit on hao2021_adt.npz
+161764 cells, 228 antibodies, donors ['P1', 'P2', 'P3', 'P4', 'P5', 'P6', 'P7', 'P8']
+
+== Treg tube: CD25, CD4, CCR4, CD127, CD45RO, CD3, HLA-DR: 5 classes ['CD4 memory', 'CD4 naive', 'Treg memory', 'Treg naive', 'other']; 224 candidate channels
+  held out P1: test 17850 cells; ProofPanel ['CD25', 'CD4-1', 'CD45RA', 'CD4-2', 'CD127', 'CD45RO', 'CD244'] (proven >= 100.0%); tube variant ['CD25', 'CD4-1', 'CD194', 'CD127', 'CD45RO', 'CD3-1', 'HLA-DR']; 4 s
+  held out P2: test 17026 cells; ProofPanel ['CD4-1', 'CD25', 'CD45RO', 'CD95', 'CD4-2', 'CD127', 'CD45RA'] (proven >= 100.0%); tube variant ['CD25', 'CD4-1', 'CD194', 'CD127', 'CD45RO', 'CD3-2', 'HLA-DR']; 4 s
+  held out P3: test 14501 cells; ProofPanel ['CD25', 'CD4-1', 'CD45RO', 'CD4-2', 'CD127', 'CD95', 'CD45RA'] (proven >= 100.0%); tube variant ['CD25', 'CD4-1', 'CD194', 'CD127', 'CD45RO', 'CD3-1', 'HLA-DR']; 4 s
+  held out P4: test 16958 cells; ProofPanel ['CD25', 'CD4-1', 'CD45RO', 'CD95', 'CD4-2', 'CD127', 'CD45RA'] (proven >= 100.0%); tube variant ['CD25', 'CD4-1', 'CD194', 'CD127', 'CD45RO', 'CD3-2', 'HLA-DR']; 4 s
+  held out P5: test 20889 cells; ProofPanel ['CD25', 'CD4-1', 'CD45RA', 'CD4-2', 'CD127', 'CD45RO', 'CD27'] (proven >= 100.0%); tube variant ['CD25', 'CD4-1', 'CD194', 'CD127', 'CD45RO', 'CD3-2', 'HLA-DR']; 4 s
+  held out P6: test 20260 cells; ProofPanel ['CD25', 'CD4-1', 'CD4-2', 'CD45RO', 'CD127', 'CD95', 'CD45RA'] (proven >= 100.0%); tube variant ['CD25', 'CD4-1', 'CD194', 'CD127', 'CD45RO', 'CD3-2', 'HLA-DR']; 4 s
+  held out P7: test 25300 cells; ProofPanel ['CD25', 'CD4-1', 'CD45RO', 'CD4-2', 'CD127', 'CD95', 'CD45RA'] (proven >= 100.0%); tube variant ['CD25', 'CD4-1', 'CD194', 'CD127', 'CD45RO', 'CD3-2', 'HLA-DR']; 4 s
+  held out P8: test 25891 cells; ProofPanel ['CD4-1', 'CD25', 'CD45RO', 'CD4-2', 'CD127', 'CD95', 'CD45RA'] (proven >= 100.0%); tube variant ['CD25', 'CD4-1', 'CD194', 'CD127', 'CD45RO', 'CD3-1', 'HLA-DR']; 4 s
+
+== B cell tube: CD24, CD19, CD27, CD38, CD20, CD3, IgD: 5 classes ['B intermediate', 'B memory', 'B naive', 'Plasmablast', 'other']; 224 candidate channels
+  held out P1: test 17871 cells; ProofPanel ['CD22', 'IgD', 'CD19', 'CD38-2', 'CD45RB', 'CD72', 'CD268'] (proven >= 99.8%); tube variant ['CD24', 'CD19', 'CD27', 'CD38-1', 'CD20', 'CD3-2', 'IgD']; 4 s
+  held out P2: test 17041 cells; ProofPanel ['CD22', 'IgD', 'CD38-2', 'CD19', 'CD45RB', 'CD72', 'CD268'] (proven >= 99.9%); tube variant ['CD24', 'CD19', 'CD27', 'CD38-1', 'CD20', 'CD3-1', 'IgD']; 4 s
+  held out P3: test 14514 cells; ProofPanel ['CD22', 'IgD', 'CD38-2', 'CD19', 'CD45RB', 'CD72', 'CD268'] (proven >= 99.9%); tube variant ['CD24', 'CD19', 'CD27', 'CD38-1', 'CD20', 'CD3-2', 'IgD']; 4 s
+  held out P4: test 16970 cells; ProofPanel ['CD22', 'IgD', 'CD19', 'CD27', 'CD38-2', 'IgM', 'CD268'] (proven >= 99.9%); tube variant ['CD24', 'CD19', 'CD27', 'CD38-1', 'CD20', 'CD3-1', 'IgD']; 4 s
+  held out P5: test 20896 cells; ProofPanel ['CD22', 'IgD', 'CD38-2', 'CD27', 'CD19', 'IgM', 'CD72'] (proven >= 100.0%); tube variant ['CD24', 'CD19', 'CD27', 'CD38-1', 'CD20', 'CD3-2', 'IgD']; 4 s
+  held out P6: test 20271 cells; ProofPanel ['CD22', 'IgD', 'CD19', 'CD27', 'CD38-2', 'CD268', 'CD72'] (proven >= 99.9%); tube variant ['CD24', 'CD19', 'CD27', 'CD38-1', 'CD20', 'CD3-1', 'IgD']; 4 s
+  held out P7: test 25322 cells; ProofPanel ['CD22', 'IgD', 'CD19', 'CD38-2', 'CD45RB', 'IgM', 'CD72'] (proven >= 100.0%); tube variant ['CD24', 'CD19', 'CD27', 'CD38-1', 'CD20', 'CD3-2', 'IgD']; 4 s
+  held out P8: test 25898 cells; ProofPanel ['CD22', 'IgD', 'CD38-2', 'CD19', 'CD45RB', 'CD72', 'IgM'] (proven >= 100.0%); tube variant ['CD24', 'CD19', 'CD27', 'CD38-1', 'CD20', 'CD3-1', 'IgD']; 4 s
+
+== DC/mono/NK tube: CD56, CD123, CD11c, CD16, CD3+CD19+CD20 dump, CD14, HLA-DR: 7 classes ['CD14 Mono', 'CD16 Mono', 'Lineage+ (T/B)', 'NK', 'NK CD56bright', 'cDC', 'pDC']; 226 candidate channels
+  held out P1: test 17558 cells; ProofPanel ['CLEC12A', 'CD31', 'CD16', 'CD56-2', 'CD305', 'CD11b-2', 'LinDump(CD3-2+CD19+CD20)'] (proven >= 99.5%); tube variant ['CD56-2', 'CD123', 'CD11c', 'CD16', 'LinDump(CD3-1+CD19+CD20)', 'CD14', 'HLA-DR']; 7 s
+  held out P2: test 16940 cells; ProofPanel ['CD31', 'CLEC12A', 'CD16', 'CD56-2', 'CD305', 'CD11b-2', 'LinDump(CD3-2+CD19+CD20)'] (proven >= 99.5%); tube variant ['CD56-2', 'CD123', 'CD11c', 'CD16', 'LinDump(CD3-1+CD19+CD20)', 'CD14', 'HLA-DR']; 7 s
+  held out P3: test 14411 cells; ProofPanel ['CD31', 'CLEC12A', 'CD16', 'CD56-2', 'CD305', 'CD11b-2', 'LinDump(CD3-2+CD19+CD20)'] (proven >= 99.4%); tube variant ['CD56-2', 'CD123', 'CD11c', 'CD16', 'LinDump(CD3-2+CD19+CD20)', 'CD14', 'HLA-DR']; 7 s
+  held out P4: test 16896 cells; ProofPanel ['CD31', 'CLEC12A', 'CD16', 'CD56-2', 'CD305', 'CD11b-2', 'LinDump(CD3-2+CD19+CD20)'] (proven >= 99.5%); tube variant ['CD56-2', 'CD123', 'CD11c', 'CD16', 'LinDump(CD3-2+CD19+CD20)', 'CD14', 'HLA-DR']; 7 s
+  held out P5: test 20719 cells; ProofPanel ['CLEC12A', 'CD31', 'CD16', 'CD56-2', 'CD305', 'CD11b-2', 'LinDump(CD3-2+CD19+CD20)'] (proven >= 99.5%); tube variant ['CD56-2', 'CD123', 'CD11c', 'CD16', 'LinDump(CD3-1+CD19+CD20)', 'CD14', 'HLA-DR']; 8 s
+  held out P6: test 20159 cells; ProofPanel ['CD31', 'CLEC12A', 'CD16', 'CD56-2', 'CD305', 'CD11b-2', 'LinDump(CD3-2+CD19+CD20)'] (proven >= 99.4%); tube variant ['CD56-2', 'CD123', 'CD11c', 'CD16', 'LinDump(CD3-2+CD19+CD20)', 'CD14', 'HLA-DR']; 8 s
+  held out P7: test 25223 cells; ProofPanel ['CD31', 'CLEC12A', 'CD16', 'CD56-2', 'CD305', 'CD244', 'CD11b-2'] (proven >= 99.1%); tube variant ['CD56-2', 'CD123', 'CD11c', 'CD16', 'LinDump(CD3-1+CD19+CD20)', 'CD14', 'HLA-DR']; 9 s
+  held out P8: test 25792 cells; ProofPanel ['CD31', 'CLEC12A', 'CD16', 'CD56-2', 'CD305', 'CD11b-2', 'LinDump(CD3-2+CD19+CD20)'] (proven >= 99.3%); tube variant ['CD56-2', 'CD123', 'CD11c', 'CD16', 'LinDump(CD3-1+CD19+CD20)', 'CD14', 'HLA-DR']; 8 s
+
+== Verdicts (LR, ProofPanel minus tube, mean over the 8 held-out donors)
+  A1 treg: +0.0173 (SE 0.0099; ProofPanel ahead on 5 of 8) -> HELD   [tube 0.8266, ProofPanel 0.8439, markers 0.8002, random 0.3948; RF tube 0.8321, ProofPanel 0.8417]
+  A1 bcell: +0.0153 (SE 0.0064; ProofPanel ahead on 7 of 8) -> HELD   [tube 0.8791, ProofPanel 0.8944, markers 0.8421, random 0.4334; RF tube 0.8856, ProofPanel 0.9012]
+  A1 dcmononk: -0.0103 (SE 0.0071; ProofPanel ahead on 2 of 8) -> MIXED   [tube 0.9457, ProofPanel 0.9354, markers 0.9387, random 0.5349; RF tube 0.9436, ProofPanel 0.9339]
+  A2 certificate: lowest 99.1% -> HELD
+  R11 (mine): Treg +0.0173 >= +0.02 -> MISSED
+  R12 (mine): B cell +0.0153, DC/mono/NK -0.0103, both within 0.02 -> HELD
+
+== Reports (orthojump.report on cells pooled over all 8 donors; expected accuracy = 3-fold CV by cell)
+  treg: report written (4 s); CV by cell: tube 0.8391, ProofPanel 0.8558 ['CD4-2', 'CD4-1', 'CD25', 'CD45RO', 'CD127', 'CD95', 'CD109']
+  bcell: report written (5 s); CV by cell: tube 0.8846, ProofPanel 0.9039 ['CD22', 'CD27', 'CD38-2', 'IgD', 'CD19', 'CD72', 'CD268']
+  dcmononk: report written (117 s); CV by cell: tube 0.9527, ProofPanel 0.9469 ['CD56-2', 'CLEC12A', 'CD123', 'CD16', 'CD304', 'CD55', 'LinDump(CD3-2+CD19+CD20)']
+
+done in 4 min

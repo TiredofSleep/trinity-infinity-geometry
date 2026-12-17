@@ -1,0 +1,7 @@
+2026-12-08 07:15: kidney|P|0; library ..\orthojump\__init__.py (version string 0.2.0); greedy(fixed=) present: True
+  pool 1998 (recorded 1998); items 205296
+  greedy(8): panel and value as recorded: True (value 1085.264601, recorded 1085.264601)
+  greedy(16): panel and value as recorded: True (value 1167.764809, recorded 1167.764809)
+  greedy(32): panel and value as recorded: True (value 1197.543903, recorded 1197.543903)
+  select(8), defaults: method greedy, panel, method and LP bound as recorded: True (bound 1101.079724, recorded 1101.079724; 1816 s)
+  ALL AS RECORDED: True

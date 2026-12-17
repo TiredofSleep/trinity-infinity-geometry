@@ -1,0 +1,64 @@
+samusik_all: folds ['samusik_all|0', 'samusik_all|1'] (train mice -> test mice: ['01', '02', '03', '04', '05'] -> ['06', '07', '08', '09', '10']; ['06', '07', '08', '09', '10'] -> ['01', '02', '03', '04', '05'])
+
+LR balanced accuracy, mean over folds (per fold in brackets)
+method                                   4                     6                     8                    12
+frozen                 0.495 [0.519 0.471]   0.660 [0.668 0.653]   0.787 [0.798 0.777]   0.911 [0.927 0.895]
+hybrid                 0.537 [0.553 0.521]   0.677 [0.697 0.658]   0.786 [0.811 0.760]   0.892 [0.913 0.872]
+markers                0.281 [0.286 0.276]   0.430 [0.435 0.424]   0.565 [0.575 0.556]   0.717 [0.730 0.704]
+sepsolve               0.455 [0.420 0.490]   0.633 [0.672 0.594]   0.788 [0.802 0.773]   0.742 [0.727 0.757]
+mrmr                   0.529 [0.546 0.513]   0.700 [0.717 0.684]   0.778 [0.803 0.752]   0.882 [0.888 0.876]
+phenotype_cover        0.456 [0.470 0.441]   0.613 [0.636 0.590]   0.729 [0.728 0.729]   0.822 [0.839 0.804]
+hopkins_cellcover      0.338 [0.351 0.325]   0.469 [0.501 0.437]   0.617 [0.617 0.617]   0.827 [0.835 0.819]
+scmer                  0.354 [0.298 0.410]   0.577 [0.571 0.584]   0.703 [0.758 0.647]   0.859 [0.866 0.852]
+random                 0.272 [0.278 0.267]   0.393 [0.397 0.390]   0.486 [0.497 0.476]   0.705 [0.720 0.690]
+
+The kills (LR, fold means, averaged over the budgets)
+  KILL_S frozen - sepsolve: +0.0588 -> HELD (not fired)
+    per budget (fold mean [per fold]): 4: +0.0396 [+0.099 -0.020]; 6: +0.0266 [-0.005 +0.058]; 8: -0.0001 [-0.004 +0.004]; 12: +0.1693 [+0.200 +0.138]
+  KILL_M frozen - mrmr: -0.0091 -> FIRED: the claim narrows to 'beats the published panel-design tools; level with mRMR'
+    per budget (fold mean [per fold]): 4: -0.0349 [-0.027 -0.042]; 6: -0.0405 [-0.050 -0.031]; 8: +0.0096 [-0.005 +0.024]; 12: +0.0295 [+0.040 +0.019]
+
+Recorded with the Levine rule (frozen minus the other method, LR, fold mean)
+  K1 frozen >= markers: HELD  (4: +0.213, 6: +0.230, 8: +0.222, 12: +0.194)
+  K2 frozen >= sepsolve: MIXED  (4: +0.040, 6: +0.027, 8: -0.000, 12: +0.169)
+  K3 frozen >= mrmr: MIXED  (4: -0.035, 6: -0.040, 8: +0.010, 12: +0.030)
+  K4 frozen >= phenotype_cover: HELD  (4: +0.039, 6: +0.047, 8: +0.059, 12: +0.090)
+  K5 frozen >= hopkins_cellcover: HELD  (4: +0.157, 6: +0.191, 8: +0.170, 12: +0.084)
+  K6 frozen >= scmer: HELD  (4: +0.141, 6: +0.083, 8: +0.085, 12: +0.052)
+  C4 certificate >= 95% everywhere: HELD (lowest 97.36% at samusik_all|1, 4 markers)
+  R16 (mine) mRMR ahead of frozen at 4 markers: HELD (frozen - mRMR -0.035)
+  R17 (mine) K >= +0.10: MISSED (K = +0.059)
+
+Recorded: hybrid - frozen (LR, fold mean [per fold])
+  4: +0.043 [+0.035 +0.050]; 6: +0.017 [+0.029 +0.006]; 8: -0.002 [+0.013 -0.016]; 12: -0.019 [-0.014 -0.023]
+
+Recorded: near-duplicate count per panel (pairs at r >= 0.8 or with the same target), mean over folds
+  frozen             4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  hybrid             4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  markers            4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  sepsolve           4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  mrmr               4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  phenotype_cover    4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  hopkins_cellcover  4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  scmer              4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  random             4: 0.0  6: 0.0  8: 0.0  12: 0.0
+
+Recorded: published-method panels that came back short (completed by the markers order) or failed
+  samusik_all|0 scmer at 4 markers: returned 2, completed by the markers order
+  samusik_all|1 scmer at 8 markers: returned 7, completed by the markers order
+
+Recorded: RF and kNN (frozen minus each method, fold mean)
+  rf vs markers: 4: +0.257, 6: +0.280, 8: +0.240, 12: +0.176
+  rf vs sepsolve: 4: +0.044, 6: +0.038, 8: -0.007, 12: +0.138
+  rf vs mrmr: 4: -0.036, 6: -0.033, 8: +0.012, 12: +0.028
+  rf vs phenotype_cover: 4: +0.051, 6: +0.066, 8: +0.063, 12: +0.082
+  rf vs hopkins_cellcover: 4: +0.182, 6: +0.232, 8: +0.179, 12: +0.066
+  rf vs scmer: 4: +0.143, 6: +0.096, 8: +0.080, 12: +0.037
+  knn vs markers: 4: +0.253, 6: +0.266, 8: +0.236, 12: +0.204
+  knn vs sepsolve: 4: +0.042, 6: +0.037, 8: +0.003, 12: +0.178
+  knn vs mrmr: 4: -0.037, 6: -0.043, 8: +0.009, 12: +0.033
+  knn vs phenotype_cover: 4: +0.045, 6: +0.051, 8: +0.052, 12: +0.077
+  knn vs hopkins_cellcover: 4: +0.182, 6: +0.223, 8: +0.189, 12: +0.083
+  knn vs scmer: 4: +0.147, 6: +0.093, 8: +0.084, 12: +0.050
+
+Verdicts: {"KILL_S": "HELD", "KILL_M": "FIRED", "K1": "HELD", "K2": "MIXED", "K3": "MIXED", "K4": "HELD", "K5": "HELD", "K6": "HELD", "C4": "HELD", "R16": "HELD", "R17": "MISSED"}

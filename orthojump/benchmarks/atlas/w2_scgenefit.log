@@ -1,0 +1,8 @@
+scGeneFit 1.0.2 (no __version__ attribute), scipy 1.18.1 (linprog default method: HiGHS), numpy 2.5.5
+CITE-seq example data: 8617 cells, 500 genes, 13 labels
+centers, redundancy 0.25, seed 0: LP 500 variables and 45 constraints (README: 500 and 45) -> PASS
+  accuracy, whole data (500 genes): 0.8661 (README 0.8661)
+  accuracy, 25 selected markers: 0.7864 (README 0.7864)
+  markers: [14, 24, 53, 91, 93, 97, 101, 108, 127, 139, 149, 153, 162, 167, 169, 172, 179, 188, 203, 215, 264, 285, 310, 319, 499]
+pairwise (recorded): LP 500 variables and 1000 constraints (README: 500 and 1000); accuracy, 25 markers: 0.7669 (README 0.7710; different random draw, see the docstring)
+W2: PASS

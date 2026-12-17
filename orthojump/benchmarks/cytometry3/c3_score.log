@@ -1,0 +1,12 @@
+2026-12-13 13:22: c3_score
+als_spectral: 4014915 labelled cells in 22 populations, 21 antibodies, 24 files, 23 donors
+  als_spectral|0 4 markers, LR: frozen 0.475, hybrid 0.415, markers 0.357, mrmr 0.501, random 0.291, sepsolve 0.504; 848 s; peak 5.2 GB
+  als_spectral|0 6 markers, LR: frozen 0.712, hybrid 0.597, markers 0.567, mrmr 0.712, random 0.331, sepsolve 0.712; 1023 s; peak 5.2 GB
+  als_spectral|0 8 markers, LR: frozen 0.776, hybrid 0.776, markers 0.663, mrmr 0.775, random 0.455, sepsolve 0.657; 1538 s; peak 5.2 GB
+  als_spectral|0 12 markers, LR: frozen 0.884, hybrid 0.887, markers 0.703, mrmr 0.856, random 0.586, sepsolve 0.861; 3705 s; peak 5.2 GB
+als_spectral|0: 42581 training cells, 1933217 test cells; 7115 s
+  als_spectral|1 4 markers, LR: frozen 0.462, hybrid 0.462, markers 0.302, mrmr 0.502, random 0.286, sepsolve 0.506; 890 s; peak 5.2 GB
+  als_spectral|1 6 markers, LR: frozen 0.707, hybrid 0.707, markers 0.399, mrmr 0.707, random 0.324, sepsolve 0.707; 1081 s; peak 5.2 GB
+  als_spectral|1 8 markers, LR: frozen 0.769, hybrid 0.769, markers 0.605, mrmr 0.767, random 0.457, sepsolve 0.803; 1604 s; peak 5.2 GB
+  als_spectral|1 12 markers, LR: frozen 0.879, hybrid 0.880, markers 0.702, mrmr 0.856, random 0.590, sepsolve 0.853; 4058 s; peak 5.2 GB
+als_spectral|1: 44000 training cells, 2081698 test cells; 7633 s

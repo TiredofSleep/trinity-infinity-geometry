@@ -1,0 +1,135 @@
+mouse_lung|P|0: pool 1990 genes, subsample 8208 cells
+mouse_lung|S|0: pool 1932 genes, subsample 8208 cells
+mouse_lung|U|0: pool 2000 genes, subsample 8208 cells
+mouse_lung|P|0|8|spapros: ok; 1197 s
+mouse_lung|P|0|16|spapros: ok; 1212 s
+mouse_lung|P|0|32|spapros: ok; 1219 s
+mouse_lung|P|0|8|scgenefit: ok; 4 s; LP [1990, 191]
+mouse_lung|P|0|16|scgenefit: ok; 3 s; LP [1990, 191]
+mouse_lung|P|0|32|scgenefit: ok; 4 s; LP [1990, 191]
+mouse_lung|P|0|8|scgenefit_pw: ok; 7 s; LP [1990, 1000]
+mouse_lung|P|0|16|scgenefit_pw: ok; 8 s; LP [1990, 1000]
+mouse_lung|P|0|32|scgenefit_pw: ok; 7 s; LP [1990, 1000]
+mouse_lung|S|0|8|spapros: ok; 1178 s
+mouse_lung|S|0|16|spapros: ok; 1179 s
+mouse_lung|S|0|32|spapros: ok; 1177 s
+mouse_lung|S|0|8|scgenefit: ok; 4 s; LP [1932, 191]
+mouse_lung|S|0|16|scgenefit: ok; 4 s; LP [1932, 191]
+mouse_lung|S|0|32|scgenefit: ok; 4 s; LP [1932, 191]
+mouse_lung|S|0|8|scgenefit_pw: ok; 7 s; LP [1932, 1000]
+mouse_lung|S|0|16|scgenefit_pw: ok; 8 s; LP [1932, 1000]
+mouse_lung|S|0|32|scgenefit_pw: ok; 8 s; LP [1932, 1000]
+mouse_lung|U|0|8|scgenefit: ok; 4 s; LP [2000, 191]
+mouse_lung|U|0|16|scgenefit: ok; 4 s; LP [2000, 191]
+mouse_lung|U|0|32|scgenefit: ok; 4 s; LP [2000, 191]
+mouse_lung|U|0|8|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+mouse_lung|U|0|16|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+mouse_lung|U|0|32|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+mouse_lung|P|1: pool 1990 genes, subsample 7852 cells
+mouse_lung|S|1: pool 1933 genes, subsample 7852 cells
+mouse_lung|U|1: pool 2000 genes, subsample 7852 cells
+mouse_lung|P|1|8|spapros: ok; 1165 s
+mouse_lung|P|1|16|spapros: ok; 1170 s
+mouse_lung|P|1|32|spapros: ok; 1178 s
+mouse_lung|P|1|8|scgenefit: ok; 4 s; LP [1990, 175]
+mouse_lung|P|1|16|scgenefit: ok; 4 s; LP [1990, 175]
+mouse_lung|P|1|32|scgenefit: ok; 4 s; LP [1990, 175]
+mouse_lung|P|1|8|scgenefit_pw: ok; 7 s; LP [1990, 1000]
+mouse_lung|P|1|16|scgenefit_pw: ok; 7 s; LP [1990, 1000]
+mouse_lung|P|1|32|scgenefit_pw: ok; 7 s; LP [1990, 1000]
+mouse_lung|S|1|8|spapros: ok; 1096 s
+mouse_lung|S|1|16|spapros: ok; 1115 s
+mouse_lung|S|1|32|spapros: ok; 1100 s
+mouse_lung|S|1|8|scgenefit: ok; 4 s; LP [1933, 175]
+mouse_lung|S|1|16|scgenefit: ok; 5 s; LP [1933, 175]
+mouse_lung|S|1|32|scgenefit: ok; 4 s; LP [1933, 175]
+mouse_lung|S|1|8|scgenefit_pw: ok; 7 s; LP [1933, 1000]
+mouse_lung|S|1|16|scgenefit_pw: ok; 8 s; LP [1933, 1000]
+mouse_lung|S|1|32|scgenefit_pw: ok; 8 s; LP [1933, 1000]
+mouse_lung|U|1|8|scgenefit: ok; 4 s; LP [2000, 175]
+mouse_lung|U|1|16|scgenefit: ok; 4 s; LP [2000, 175]
+mouse_lung|U|1|32|scgenefit: ok; 4 s; LP [2000, 175]
+mouse_lung|U|1|8|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+mouse_lung|U|1|16|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+mouse_lung|U|1|32|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+mouse_lung|P|2: pool 1989 genes, subsample 7973 cells
+mouse_lung|S|2: pool 1935 genes, subsample 7973 cells
+mouse_lung|U|2: pool 2000 genes, subsample 7973 cells
+mouse_lung|P|2|8|spapros: ok; 913 s
+mouse_lung|P|2|16|spapros: ok; 911 s
+mouse_lung|P|2|32|spapros: ok; 907 s
+mouse_lung|P|2|8|scgenefit: ok; 4 s; LP [1989, 176]
+mouse_lung|P|2|16|scgenefit: ok; 4 s; LP [1989, 176]
+mouse_lung|P|2|32|scgenefit: ok; 4 s; LP [1989, 176]
+mouse_lung|P|2|8|scgenefit_pw: ok; 7 s; LP [1989, 1000]
+mouse_lung|P|2|16|scgenefit_pw: ok; 7 s; LP [1989, 1000]
+mouse_lung|P|2|32|scgenefit_pw: ok; 7 s; LP [1989, 1000]
+mouse_lung|S|2|8|spapros: ok; 1093 s
+mouse_lung|S|2|16|spapros: ok; 1093 s
+mouse_lung|S|2|32|spapros: ok; 1095 s
+mouse_lung|S|2|8|scgenefit: ok; 4 s; LP [1935, 176]
+mouse_lung|S|2|16|scgenefit: ok; 4 s; LP [1935, 176]
+mouse_lung|S|2|32|scgenefit: ok; 4 s; LP [1935, 176]
+mouse_lung|S|2|8|scgenefit_pw: ok; 7 s; LP [1935, 1000]
+mouse_lung|S|2|16|scgenefit_pw: ok; 7 s; LP [1935, 1000]
+mouse_lung|S|2|32|scgenefit_pw: ok; 7 s; LP [1935, 1000]
+mouse_lung|U|2|8|scgenefit: ok; 4 s; LP [2000, 176]
+mouse_lung|U|2|16|scgenefit: ok; 3 s; LP [2000, 176]
+mouse_lung|U|2|32|scgenefit: ok; 4 s; LP [2000, 176]
+mouse_lung|U|2|8|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+mouse_lung|U|2|16|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+mouse_lung|U|2|32|scgenefit_pw: ok; 8 s; LP [2000, 1000]
+mouse_lung|P|3: pool 1989 genes, subsample 7880 cells
+mouse_lung|S|3: pool 1932 genes, subsample 7880 cells
+mouse_lung|U|3: pool 2000 genes, subsample 7880 cells
+mouse_lung|P|3|8|spapros: ok; 1144 s
+mouse_lung|P|3|16|spapros: ok; 1149 s
+mouse_lung|P|3|32|spapros: ok; 1163 s
+mouse_lung|P|3|8|scgenefit: ok; 4 s; LP [1989, 194]
+mouse_lung|P|3|16|scgenefit: ok; 4 s; LP [1989, 194]
+mouse_lung|P|3|32|scgenefit: ok; 4 s; LP [1989, 194]
+mouse_lung|P|3|8|scgenefit_pw: ok; 8 s; LP [1989, 1000]
+mouse_lung|P|3|16|scgenefit_pw: ok; 8 s; LP [1989, 1000]
+mouse_lung|P|3|32|scgenefit_pw: ok; 8 s; LP [1989, 1000]
+mouse_lung|S|3|8|spapros: ok; 1087 s
+mouse_lung|S|3|16|spapros: ok; 1088 s
+mouse_lung|S|3|32|spapros: ok; 1094 s
+mouse_lung|S|3|8|scgenefit: ok; 4 s; LP [1932, 194]
+mouse_lung|S|3|16|scgenefit: ok; 4 s; LP [1932, 194]
+mouse_lung|S|3|32|scgenefit: ok; 4 s; LP [1932, 194]
+mouse_lung|S|3|8|scgenefit_pw: ok; 7 s; LP [1932, 1000]
+mouse_lung|S|3|16|scgenefit_pw: ok; 7 s; LP [1932, 1000]
+mouse_lung|S|3|32|scgenefit_pw: ok; 7 s; LP [1932, 1000]
+mouse_lung|U|3|8|scgenefit: ok; 4 s; LP [2000, 194]
+mouse_lung|U|3|16|scgenefit: ok; 4 s; LP [2000, 194]
+mouse_lung|U|3|32|scgenefit: ok; 4 s; LP [2000, 194]
+mouse_lung|U|3|8|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+mouse_lung|U|3|16|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+mouse_lung|U|3|32|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+mouse_lung|P|4: pool 1992 genes, subsample 7997 cells
+mouse_lung|S|4: pool 1934 genes, subsample 7997 cells
+mouse_lung|U|4: pool 2000 genes, subsample 7997 cells
+mouse_lung|P|4|8|spapros: ok; 1455 s
+mouse_lung|P|4|16|spapros: ok; 1461 s
+mouse_lung|P|4|32|spapros: ok; 1460 s
+mouse_lung|P|4|8|scgenefit: ok; 4 s; LP [1992, 184]
+mouse_lung|P|4|16|scgenefit: ok; 4 s; LP [1992, 184]
+mouse_lung|P|4|32|scgenefit: ok; 4 s; LP [1992, 184]
+mouse_lung|P|4|8|scgenefit_pw: ok; 8 s; LP [1992, 1000]
+mouse_lung|P|4|16|scgenefit_pw: ok; 7 s; LP [1992, 1000]
+mouse_lung|P|4|32|scgenefit_pw: ok; 7 s; LP [1992, 1000]
+mouse_lung|S|4|8|spapros: ok; 1172 s
+mouse_lung|S|4|16|spapros: ok; 1171 s
+mouse_lung|S|4|32|spapros: ok; 1172 s
+mouse_lung|S|4|8|scgenefit: ok; 4 s; LP [1934, 184]
+mouse_lung|S|4|16|scgenefit: ok; 4 s; LP [1934, 184]
+mouse_lung|S|4|32|scgenefit: ok; 3 s; LP [1934, 184]
+mouse_lung|S|4|8|scgenefit_pw: ok; 7 s; LP [1934, 1000]
+mouse_lung|S|4|16|scgenefit_pw: ok; 7 s; LP [1934, 1000]
+mouse_lung|S|4|32|scgenefit_pw: ok; 7 s; LP [1934, 1000]
+mouse_lung|U|4|8|scgenefit: ok; 4 s; LP [2000, 184]
+mouse_lung|U|4|16|scgenefit: ok; 4 s; LP [2000, 184]
+mouse_lung|U|4|32|scgenefit: ok; 4 s; LP [2000, 184]
+mouse_lung|U|4|8|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+mouse_lung|U|4|16|scgenefit_pw: ok; 7 s; LP [2000, 1000]
+mouse_lung|U|4|32|scgenefit_pw: ok; 7 s; LP [2000, 1000]

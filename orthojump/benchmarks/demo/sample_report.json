@@ -1,0 +1,940 @@
+{
+ "n_cells": 2125,
+ "n_candidates": 2002,
+ "classes": [
+  "acinar",
+  "activated_stellate",
+  "alpha",
+  "beta",
+  "delta",
+  "ductal",
+  "endothelial",
+  "gamma",
+  "macrophage",
+  "quiescent_stellate"
+ ],
+ "budget": 8,
+ "counts": {
+  "acinar": 231,
+  "activated_stellate": 72,
+  "alpha": 577,
+  "beta": 623,
+  "delta": 144,
+  "ductal": 290,
+  "endothelial": 62,
+  "gamma": 67,
+  "macrophage": 18,
+  "quiescent_stellate": 41
+ },
+ "cellcover": {
+  "genes": [
+   "COL6A3",
+   "IGFBP4",
+   "IL32",
+   "INS",
+   "PECAM1",
+   "PPY",
+   "SST",
+   "TTR"
+  ],
+  "method": "exact-ILP",
+  "coverage": 0.9732352176665638,
+  "ratio": 0.9999999999993614,
+  "bacc_cv": 0.8262897225546375,
+  "pairs": [
+   {
+    "a": "acinar",
+    "b": "ductal",
+    "confusion": 0.28982725527831094,
+    "coverage": 0.0,
+    "fix": "CELA3A",
+    "fix_alt": "PNLIPRP1"
+   },
+   {
+    "a": "activated_stellate",
+    "b": "quiescent_stellate",
+    "confusion": 0.07079646017699115,
+    "coverage": 0.9043021680216803,
+    "fix": "SFRP2",
+    "fix_alt": "RGS5"
+   },
+   {
+    "a": "endothelial",
+    "b": "macrophage",
+    "confusion": 0.025,
+    "coverage": 0.9919354838709677,
+    "fix": "ACP5",
+    "fix_alt": "TYROBP"
+   },
+   {
+    "a": "gamma",
+    "b": "macrophage",
+    "confusion": 0.023529411764705882,
+    "coverage": 1.0,
+    "fix": "A2M",
+    "fix_alt": "TYROBP"
+   },
+   {
+    "a": "macrophage",
+    "b": "quiescent_stellate",
+    "confusion": 0.01694915254237288,
+    "coverage": 0.9722222222222222,
+    "fix": "ACP5",
+    "fix_alt": "TYROBP"
+   },
+   {
+    "a": "activated_stellate",
+    "b": "endothelial",
+    "confusion": 0.014925373134328358,
+    "coverage": 0.9919354838709677
+   },
+   {
+    "a": "beta",
+    "b": "ductal",
+    "confusion": 0.013143483023001095,
+    "coverage": 0.9982758620689656
+   },
+   {
+    "a": "beta",
+    "b": "delta",
+    "confusion": 0.01303780964797914,
+    "coverage": 0.9855704922418405
+   },
+   {
+    "a": "ductal",
+    "b": "quiescent_stellate",
+    "confusion": 0.012084592145015106,
+    "coverage": 0.993103448275862
+   },
+   {
+    "a": "delta",
+    "b": "quiescent_stellate",
+    "confusion": 0.010810810810810811,
+    "coverage": 0.9965277777777778
+   },
+   {
+    "a": "endothelial",
+    "b": "quiescent_stellate",
+    "confusion": 0.009708737864077669,
+    "coverage": 0.9919354838709677
+   },
+   {
+    "a": "gamma",
+    "b": "quiescent_stellate",
+    "confusion": 0.009259259259259259,
+    "coverage": 1.0
+   },
+   {
+    "a": "alpha",
+    "b": "beta",
+    "confusion": 0.008333333333333333,
+    "coverage": 0.9974003466204506
+   },
+   {
+    "a": "activated_stellate",
+    "b": "ductal",
+    "confusion": 0.008287292817679558,
+    "coverage": 0.9930555555555556
+   },
+   {
+    "a": "delta",
+    "b": "ductal",
+    "confusion": 0.0069124423963133645,
+    "coverage": 0.9930795019157088
+   },
+   {
+    "a": "acinar",
+    "b": "endothelial",
+    "confusion": 0.006825938566552901,
+    "coverage": 0.9978354978354979
+   },
+   {
+    "a": "beta",
+    "b": "quiescent_stellate",
+    "confusion": 0.006024096385542169,
+    "coverage": 0.9983948635634029
+   },
+   {
+    "a": "alpha",
+    "b": "macrophage",
+    "confusion": 0.005042016806722689,
+    "coverage": 1.0
+   },
+   {
+    "a": "alpha",
+    "b": "ductal",
+    "confusion": 0.00461361014994233,
+    "coverage": 0.9982758620689656
+   },
+   {
+    "a": "activated_stellate",
+    "b": "beta",
+    "confusion": 0.004316546762589928,
+    "coverage": 1.0
+   },
+   {
+    "a": "ductal",
+    "b": "macrophage",
+    "confusion": 0.003246753246753247,
+    "coverage": 1.0
+   },
+   {
+    "a": "beta",
+    "b": "macrophage",
+    "confusion": 0.0031201248049922,
+    "coverage": 1.0
+   },
+   {
+    "a": "alpha",
+    "b": "quiescent_stellate",
+    "confusion": 0.0016181229773462784,
+    "coverage": 1.0
+   },
+   {
+    "a": "alpha",
+    "b": "gamma",
+    "confusion": 0.0015527950310559005,
+    "coverage": 0.9925373134328358
+   },
+   {
+    "a": "beta",
+    "b": "endothelial",
+    "confusion": 0.00145985401459854,
+    "coverage": 1.0
+   },
+   {
+    "a": "beta",
+    "b": "gamma",
+    "confusion": 0.0014492753623188406,
+    "coverage": 0.9991974317817014
+   },
+   {
+    "a": "acinar",
+    "b": "activated_stellate",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "acinar",
+    "b": "alpha",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "acinar",
+    "b": "beta",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "acinar",
+    "b": "delta",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "acinar",
+    "b": "gamma",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "acinar",
+    "b": "macrophage",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "acinar",
+    "b": "quiescent_stellate",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "activated_stellate",
+    "b": "alpha",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "activated_stellate",
+    "b": "delta",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "activated_stellate",
+    "b": "gamma",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "activated_stellate",
+    "b": "macrophage",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "alpha",
+    "b": "delta",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "alpha",
+    "b": "endothelial",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "delta",
+    "b": "endothelial",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "delta",
+    "b": "gamma",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "delta",
+    "b": "macrophage",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "ductal",
+    "b": "endothelial",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "ductal",
+    "b": "gamma",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "endothelial",
+    "b": "gamma",
+    "confusion": 0.0,
+    "coverage": 1.0
+   }
+  ],
+  "flagged": [
+   {
+    "a": "acinar",
+    "b": "ductal",
+    "confusion": 0.28982725527831094,
+    "coverage": 0.0,
+    "fix": "CELA3A",
+    "fix_alt": "PNLIPRP1"
+   },
+   {
+    "a": "activated_stellate",
+    "b": "quiescent_stellate",
+    "confusion": 0.07079646017699115,
+    "coverage": 0.9043021680216803,
+    "fix": "SFRP2",
+    "fix_alt": "RGS5"
+   },
+   {
+    "a": "endothelial",
+    "b": "macrophage",
+    "confusion": 0.025,
+    "coverage": 0.9919354838709677,
+    "fix": "ACP5",
+    "fix_alt": "TYROBP"
+   },
+   {
+    "a": "gamma",
+    "b": "macrophage",
+    "confusion": 0.023529411764705882,
+    "coverage": 1.0,
+    "fix": "A2M",
+    "fix_alt": "TYROBP"
+   },
+   {
+    "a": "macrophage",
+    "b": "quiescent_stellate",
+    "confusion": 0.01694915254237288,
+    "coverage": 0.9722222222222222,
+    "fix": "ACP5",
+    "fix_alt": "TYROBP"
+   }
+  ],
+  "conf_mat": {
+   "acinar|acinar": 0.6753246753246753,
+   "acinar|activated_stellate": 0.0,
+   "acinar|alpha": 0.0,
+   "acinar|beta": 0.0,
+   "acinar|delta": 0.0,
+   "acinar|ductal": 0.3203463203463203,
+   "acinar|endothelial": 0.004329004329004329,
+   "acinar|gamma": 0.0,
+   "acinar|macrophage": 0.0,
+   "acinar|quiescent_stellate": 0.0,
+   "activated_stellate|acinar": 0.0,
+   "activated_stellate|activated_stellate": 0.875,
+   "activated_stellate|alpha": 0.0,
+   "activated_stellate|beta": 0.041666666666666664,
+   "activated_stellate|delta": 0.0,
+   "activated_stellate|ductal": 0.041666666666666664,
+   "activated_stellate|endothelial": 0.0,
+   "activated_stellate|gamma": 0.0,
+   "activated_stellate|macrophage": 0.0,
+   "activated_stellate|quiescent_stellate": 0.041666666666666664,
+   "alpha|acinar": 0.0,
+   "alpha|activated_stellate": 0.0,
+   "alpha|alpha": 0.9913344887348353,
+   "alpha|beta": 0.005199306759098787,
+   "alpha|delta": 0.0,
+   "alpha|ductal": 0.0017331022530329288,
+   "alpha|endothelial": 0.0,
+   "alpha|gamma": 0.0,
+   "alpha|macrophage": 0.0017331022530329288,
+   "alpha|quiescent_stellate": 0.0,
+   "beta|acinar": 0.0,
+   "beta|activated_stellate": 0.0,
+   "beta|alpha": 0.011235955056179775,
+   "beta|beta": 0.9727126805778491,
+   "beta|delta": 0.009630818619582664,
+   "beta|ductal": 0.0032102728731942215,
+   "beta|endothelial": 0.0,
+   "beta|gamma": 0.0016051364365971107,
+   "beta|macrophage": 0.0,
+   "beta|quiescent_stellate": 0.0016051364365971107,
+   "delta|acinar": 0.0,
+   "delta|activated_stellate": 0.0,
+   "delta|alpha": 0.0,
+   "delta|beta": 0.027777777777777776,
+   "delta|delta": 0.9444444444444444,
+   "delta|ductal": 0.013888888888888888,
+   "delta|endothelial": 0.0,
+   "delta|gamma": 0.0,
+   "delta|macrophage": 0.0,
+   "delta|quiescent_stellate": 0.013888888888888888,
+   "ductal|acinar": 0.2655172413793103,
+   "ductal|activated_stellate": 0.0,
+   "ductal|alpha": 0.010344827586206896,
+   "ductal|beta": 0.034482758620689655,
+   "ductal|delta": 0.0034482758620689655,
+   "ductal|ductal": 0.6827586206896552,
+   "ductal|endothelial": 0.0,
+   "ductal|gamma": 0.0,
+   "ductal|macrophage": 0.0,
+   "ductal|quiescent_stellate": 0.0034482758620689655,
+   "endothelial|acinar": 0.016129032258064516,
+   "endothelial|activated_stellate": 0.03225806451612903,
+   "endothelial|alpha": 0.0,
+   "endothelial|beta": 0.016129032258064516,
+   "endothelial|delta": 0.0,
+   "endothelial|ductal": 0.0,
+   "endothelial|endothelial": 0.9032258064516129,
+   "endothelial|gamma": 0.0,
+   "endothelial|macrophage": 0.016129032258064516,
+   "endothelial|quiescent_stellate": 0.016129032258064516,
+   "gamma|acinar": 0.0,
+   "gamma|activated_stellate": 0.0,
+   "gamma|alpha": 0.014925373134328358,
+   "gamma|beta": 0.0,
+   "gamma|delta": 0.0,
+   "gamma|ductal": 0.0,
+   "gamma|endothelial": 0.0,
+   "gamma|gamma": 0.9552238805970149,
+   "gamma|macrophage": 0.014925373134328358,
+   "gamma|quiescent_stellate": 0.014925373134328358,
+   "macrophage|acinar": 0.0,
+   "macrophage|activated_stellate": 0.0,
+   "macrophage|alpha": 0.1111111111111111,
+   "macrophage|beta": 0.1111111111111111,
+   "macrophage|delta": 0.0,
+   "macrophage|ductal": 0.05555555555555555,
+   "macrophage|endothelial": 0.05555555555555555,
+   "macrophage|gamma": 0.05555555555555555,
+   "macrophage|macrophage": 0.5555555555555556,
+   "macrophage|quiescent_stellate": 0.05555555555555555,
+   "quiescent_stellate|acinar": 0.0,
+   "quiescent_stellate|activated_stellate": 0.12195121951219512,
+   "quiescent_stellate|alpha": 0.024390243902439025,
+   "quiescent_stellate|beta": 0.07317073170731707,
+   "quiescent_stellate|delta": 0.0,
+   "quiescent_stellate|ductal": 0.07317073170731707,
+   "quiescent_stellate|endothelial": 0.0,
+   "quiescent_stellate|gamma": 0.0,
+   "quiescent_stellate|macrophage": 0.0,
+   "quiescent_stellate|quiescent_stellate": 0.7073170731707317
+  }
+ },
+ "user": {
+  "genes": [
+   "INS",
+   "GCG",
+   "SST",
+   "PPY",
+   "KRT19",
+   "PRSS1",
+   "PECAM1",
+   "COL1A1"
+  ],
+  "missing": [],
+  "coverage": 0.9457754013872244,
+  "ratio": 0.9160719922391931,
+  "swaps": [
+   {
+    "drop": "COL1A1",
+    "add": "IGFBP4",
+    "gain": 7.97924501503033
+   },
+   {
+    "drop": "KRT19",
+    "add": "IGFBP4",
+    "gain": 2.766062349910257
+   },
+   {
+    "drop": "GCG",
+    "add": "IGFBP4",
+    "gain": 2.2796183657992515
+   },
+   {
+    "drop": "PPY",
+    "add": "IGFBP4",
+    "gain": 2.200393577862883
+   },
+   {
+    "drop": "PRSS1",
+    "add": "IGFBP4",
+    "gain": 2.1956538380682247
+   }
+  ],
+  "bacc_cv": 0.7949943503804411,
+  "pairs": [
+   {
+    "a": "activated_stellate",
+    "b": "quiescent_stellate",
+    "confusion": 0.1504424778761062,
+    "coverage": 0.0,
+    "fix": "VCAN",
+    "fix_alt": "RGS5"
+   },
+   {
+    "a": "endothelial",
+    "b": "macrophage",
+    "confusion": 0.1,
+    "coverage": 0.0,
+    "fix": "TYROBP",
+    "fix_alt": null
+   },
+   {
+    "a": "acinar",
+    "b": "ductal",
+    "confusion": 0.04798464491362764,
+    "coverage": 0.9741006120316466,
+    "fix": "FOXD2",
+    "fix_alt": "PNLIPRP1"
+   },
+   {
+    "a": "ductal",
+    "b": "quiescent_stellate",
+    "confusion": 0.02416918429003021,
+    "coverage": 0.9152649285113541,
+    "fix": "COL1A2",
+    "fix_alt": "IL24"
+   },
+   {
+    "a": "alpha",
+    "b": "ductal",
+    "confusion": 0.014994232987312572,
+    "coverage": 0.9974093109424491,
+    "fix": "CD24",
+    "fix_alt": "TACSTD2"
+   },
+   {
+    "a": "activated_stellate",
+    "b": "endothelial",
+    "confusion": 0.014925373134328358,
+    "coverage": 0.9919354838709677
+   },
+   {
+    "a": "gamma",
+    "b": "macrophage",
+    "confusion": 0.011764705882352941,
+    "coverage": 0.9722222222222222
+   },
+   {
+    "a": "beta",
+    "b": "delta",
+    "confusion": 0.010430247718383311,
+    "coverage": 0.9855704922418405
+   },
+   {
+    "a": "delta",
+    "b": "ductal",
+    "confusion": 0.009216589861751152,
+    "coverage": 0.9965277777777778
+   },
+   {
+    "a": "beta",
+    "b": "quiescent_stellate",
+    "confusion": 0.009036144578313253,
+    "coverage": 0.9765689229926007
+   },
+   {
+    "a": "endothelial",
+    "b": "gamma",
+    "confusion": 0.007751937984496124,
+    "coverage": 1.0
+   },
+   {
+    "a": "alpha",
+    "b": "beta",
+    "confusion": 0.006666666666666667,
+    "coverage": 0.9991334488734835
+   },
+   {
+    "a": "beta",
+    "b": "ductal",
+    "confusion": 0.0065717415115005475,
+    "coverage": 0.996551724137931
+   },
+   {
+    "a": "ductal",
+    "b": "macrophage",
+    "confusion": 0.006493506493506494,
+    "coverage": 1.0
+   },
+   {
+    "a": "activated_stellate",
+    "b": "beta",
+    "confusion": 0.0057553956834532375,
+    "coverage": 0.9861111111111112
+   },
+   {
+    "a": "ductal",
+    "b": "endothelial",
+    "confusion": 0.005681818181818182,
+    "coverage": 1.0
+   },
+   {
+    "a": "activated_stellate",
+    "b": "ductal",
+    "confusion": 0.0055248618784530384,
+    "coverage": 1.0
+   },
+   {
+    "a": "delta",
+    "b": "quiescent_stellate",
+    "confusion": 0.005405405405405406,
+    "coverage": 0.9704437669376693
+   },
+   {
+    "a": "alpha",
+    "b": "macrophage",
+    "confusion": 0.005042016806722689,
+    "coverage": 1.0
+   },
+   {
+    "a": "alpha",
+    "b": "quiescent_stellate",
+    "confusion": 0.0048543689320388345,
+    "coverage": 0.9826055712896817
+   },
+   {
+    "a": "beta",
+    "b": "endothelial",
+    "confusion": 0.00291970802919708,
+    "coverage": 0.9919354838709677
+   },
+   {
+    "a": "acinar",
+    "b": "beta",
+    "confusion": 0.00234192037470726,
+    "coverage": 1.0
+   },
+   {
+    "a": "alpha",
+    "b": "endothelial",
+    "confusion": 0.001564945226917058,
+    "coverage": 1.0
+   },
+   {
+    "a": "beta",
+    "b": "macrophage",
+    "confusion": 0.0015600624024961,
+    "coverage": 1.0
+   },
+   {
+    "a": "alpha",
+    "b": "gamma",
+    "confusion": 0.0015527950310559005,
+    "coverage": 0.9925373134328358
+   },
+   {
+    "a": "beta",
+    "b": "gamma",
+    "confusion": 0.0014492753623188406,
+    "coverage": 0.9991974317817014
+   },
+   {
+    "a": "acinar",
+    "b": "activated_stellate",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "acinar",
+    "b": "alpha",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "acinar",
+    "b": "delta",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "acinar",
+    "b": "endothelial",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "acinar",
+    "b": "gamma",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "acinar",
+    "b": "macrophage",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "acinar",
+    "b": "quiescent_stellate",
+    "confusion": 0.0,
+    "coverage": 0.9956709956709957
+   },
+   {
+    "a": "activated_stellate",
+    "b": "alpha",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "activated_stellate",
+    "b": "delta",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "activated_stellate",
+    "b": "gamma",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "activated_stellate",
+    "b": "macrophage",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "alpha",
+    "b": "delta",
+    "confusion": 0.0,
+    "coverage": 0.9991334488734835
+   },
+   {
+    "a": "delta",
+    "b": "endothelial",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "delta",
+    "b": "gamma",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "delta",
+    "b": "macrophage",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "ductal",
+    "b": "gamma",
+    "confusion": 0.0,
+    "coverage": 1.0
+   },
+   {
+    "a": "endothelial",
+    "b": "quiescent_stellate",
+    "confusion": 0.0,
+    "coverage": 0.967741935483871
+   },
+   {
+    "a": "gamma",
+    "b": "quiescent_stellate",
+    "confusion": 0.0,
+    "coverage": 0.9803421914816163
+   },
+   {
+    "a": "macrophage",
+    "b": "quiescent_stellate",
+    "confusion": 0.0,
+    "coverage": 0.8888888888888888
+   }
+  ],
+  "flagged": [
+   {
+    "a": "activated_stellate",
+    "b": "quiescent_stellate",
+    "confusion": 0.1504424778761062,
+    "coverage": 0.0,
+    "fix": "VCAN",
+    "fix_alt": "RGS5"
+   },
+   {
+    "a": "endothelial",
+    "b": "macrophage",
+    "confusion": 0.1,
+    "coverage": 0.0,
+    "fix": "TYROBP",
+    "fix_alt": null
+   },
+   {
+    "a": "acinar",
+    "b": "ductal",
+    "confusion": 0.04798464491362764,
+    "coverage": 0.9741006120316466,
+    "fix": "FOXD2",
+    "fix_alt": "PNLIPRP1"
+   },
+   {
+    "a": "ductal",
+    "b": "quiescent_stellate",
+    "confusion": 0.02416918429003021,
+    "coverage": 0.9152649285113541,
+    "fix": "COL1A2",
+    "fix_alt": "IL24"
+   },
+   {
+    "a": "alpha",
+    "b": "ductal",
+    "confusion": 0.014994232987312572,
+    "coverage": 0.9974093109424491,
+    "fix": "CD24",
+    "fix_alt": "TACSTD2"
+   }
+  ],
+  "conf_mat": {
+   "acinar|acinar": 0.9653679653679653,
+   "acinar|activated_stellate": 0.0,
+   "acinar|alpha": 0.0,
+   "acinar|beta": 0.0,
+   "acinar|delta": 0.0,
+   "acinar|ductal": 0.03463203463203463,
+   "acinar|endothelial": 0.0,
+   "acinar|gamma": 0.0,
+   "acinar|macrophage": 0.0,
+   "acinar|quiescent_stellate": 0.0,
+   "activated_stellate|acinar": 0.0,
+   "activated_stellate|activated_stellate": 0.8611111111111112,
+   "activated_stellate|alpha": 0.0,
+   "activated_stellate|beta": 0.05555555555555555,
+   "activated_stellate|delta": 0.0,
+   "activated_stellate|ductal": 0.013888888888888888,
+   "activated_stellate|endothelial": 0.0,
+   "activated_stellate|gamma": 0.0,
+   "activated_stellate|macrophage": 0.0,
+   "activated_stellate|quiescent_stellate": 0.06944444444444445,
+   "alpha|acinar": 0.0,
+   "alpha|activated_stellate": 0.0,
+   "alpha|alpha": 0.9826689774696707,
+   "alpha|beta": 0.006932409012131715,
+   "alpha|delta": 0.0,
+   "alpha|ductal": 0.008665511265164644,
+   "alpha|endothelial": 0.0017331022530329288,
+   "alpha|gamma": 0.0,
+   "alpha|macrophage": 0.0,
+   "alpha|quiescent_stellate": 0.0,
+   "beta|acinar": 0.0032102728731942215,
+   "beta|activated_stellate": 0.0,
+   "beta|alpha": 0.006420545746388443,
+   "beta|beta": 0.9775280898876404,
+   "beta|delta": 0.008025682182985553,
+   "beta|ductal": 0.0032102728731942215,
+   "beta|endothelial": 0.0,
+   "beta|gamma": 0.0016051364365971107,
+   "beta|macrophage": 0.0,
+   "beta|quiescent_stellate": 0.0,
+   "delta|acinar": 0.0,
+   "delta|activated_stellate": 0.0,
+   "delta|alpha": 0.0,
+   "delta|beta": 0.020833333333333332,
+   "delta|delta": 0.9652777777777778,
+   "delta|ductal": 0.013888888888888888,
+   "delta|endothelial": 0.0,
+   "delta|gamma": 0.0,
+   "delta|macrophage": 0.0,
+   "delta|quiescent_stellate": 0.0,
+   "ductal|acinar": 0.05862068965517241,
+   "ductal|activated_stellate": 0.0034482758620689655,
+   "ductal|alpha": 0.027586206896551724,
+   "ductal|beta": 0.013793103448275862,
+   "ductal|delta": 0.006896551724137931,
+   "ductal|ductal": 0.8896551724137931,
+   "ductal|endothelial": 0.0,
+   "ductal|gamma": 0.0,
+   "ductal|macrophage": 0.0,
+   "ductal|quiescent_stellate": 0.0,
+   "endothelial|acinar": 0.0,
+   "endothelial|activated_stellate": 0.03225806451612903,
+   "endothelial|alpha": 0.0,
+   "endothelial|beta": 0.03225806451612903,
+   "endothelial|delta": 0.0,
+   "endothelial|ductal": 0.03225806451612903,
+   "endothelial|endothelial": 0.9032258064516129,
+   "endothelial|gamma": 0.0,
+   "endothelial|macrophage": 0.0,
+   "endothelial|quiescent_stellate": 0.0,
+   "gamma|acinar": 0.0,
+   "gamma|activated_stellate": 0.0,
+   "gamma|alpha": 0.014925373134328358,
+   "gamma|beta": 0.0,
+   "gamma|delta": 0.0,
+   "gamma|ductal": 0.0,
+   "gamma|endothelial": 0.014925373134328358,
+   "gamma|gamma": 0.9701492537313433,
+   "gamma|macrophage": 0.0,
+   "gamma|quiescent_stellate": 0.0,
+   "macrophage|acinar": 0.0,
+   "macrophage|activated_stellate": 0.0,
+   "macrophage|alpha": 0.16666666666666666,
+   "macrophage|beta": 0.05555555555555555,
+   "macrophage|delta": 0.0,
+   "macrophage|ductal": 0.1111111111111111,
+   "macrophage|endothelial": 0.4444444444444444,
+   "macrophage|gamma": 0.05555555555555555,
+   "macrophage|macrophage": 0.16666666666666666,
+   "macrophage|quiescent_stellate": 0.0,
+   "quiescent_stellate|acinar": 0.0,
+   "quiescent_stellate|activated_stellate": 0.2926829268292683,
+   "quiescent_stellate|alpha": 0.07317073170731707,
+   "quiescent_stellate|beta": 0.14634146341463414,
+   "quiescent_stellate|delta": 0.024390243902439025,
+   "quiescent_stellate|ductal": 0.1951219512195122,
+   "quiescent_stellate|endothelial": 0.0,
+   "quiescent_stellate|gamma": 0.0,
+   "quiescent_stellate|macrophage": 0.0,
+   "quiescent_stellate|quiescent_stellate": 0.2682926829268293
+  }
+ }
+}

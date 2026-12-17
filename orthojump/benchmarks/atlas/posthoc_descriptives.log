@@ -1,0 +1,50 @@
+
+== kidney: held-out donors per fold (development stage, sex, cells) and LR balanced accuracy at 8 genes
+  fold 0: TTx: 12-year-old stage, female, 15065 cells
+          frozen 0.480, markers 0.311, hybrid 0.479, ck_tree 0.286, spapros 0.312
+  fold 1: TxK2: 44-year-old stage, female, 164 cells; TxK4: 72-year-old stage, male, 5793 cells
+          frozen 0.566, markers 0.265, hybrid 0.511, ck_tree 0.303, spapros 0.340
+  fold 2: RCC1: 67-year-old stage, male, 3546 cells; TxK1: 53-year-old stage, female, 1678 cells; Wilms1: 4-year-old stage, male, 1948 cells
+          frozen 0.486, markers 0.235, hybrid 0.456, ck_tree 0.305, spapros 0.351
+  fold 3: RCC2: 63-year-old stage, female, 3269 cells; RCC3: 72-year-old stage, male, 2277 cells; Wilms2: 19-month-old stage, female, 586 cells
+          frozen 0.344, markers 0.179, hybrid 0.390, ck_tree 0.273, spapros 0.310
+  fold 4: TxK3: 64-year-old stage, male, 324 cells; VHL: 49-year-old stage, female, 3231 cells; Wilms3: 2-year-old stage, female, 2325 cells; pRCC: 70-year-old stage, male, 62 cells
+          frozen 0.459, markers 0.238, hybrid 0.408, ck_tree 0.357, spapros 0.266
+
+== kidney: what the panels are made of (median over chosen genes; all 40268 cells, raw counts)
+   all genes: median detection 0.002, median UMIs/cell 0.002
+   8 genes  frozen   detection 0.37, UMIs/cell   2.73, rank    168 | IGFBP7×5, B2M×5, CD74×5, FCER1G×4, AIF1×3, HLA-DRA×2, CD24×2, S100A6×2
+   8 genes  markers  detection 0.05, UMIs/cell   0.15, rank   2560 | CD79A×5, IL7R×5, GZMK×5, LYZ×5, FCER1A×5, PLVAP×4, SOST×3, UGT2B7×3
+   8 genes  hybrid   detection 0.36, UMIs/cell   2.70, rank    170 | IGFBP7×5, FCER1G×4, HLA-DRA×3, CD74×3, S100A6×3, CD24×2, B2M×2, TMSB4X×2
+   8 genes  ck_tree  detection 0.09, UMIs/cell   0.59, rank    716 | B2M×4, TIMP3×4, SNCG×4, DCN×3, PODXL×2, MYL9×2, LUM×2, TMSB4X×2
+   8 genes  spapros  detection 0.09, UMIs/cell   0.70, rank    604 | RGS5×3, GZMB×3, PSCA×2, MALAT1×2, LYZ×2, IFITM2×2, DEFB1×2, FCER1G×1
+  16 genes  frozen   detection 0.20, UMIs/cell   1.42, rank    313 | HLA-DRA×5, IGFBP7×5, B2M×5, CD74×5, FCER1G×5, AIF1×5, ATP6V1G3×4, IGFBP5×4
+  16 genes  markers  detection 0.02, UMIs/cell   0.15, rank   2560 | CD79A×5, IL7R×5, GZMK×5, LYZ×5, FCER1A×5, CALB1×5, DUSP9×5, C1QC×5
+  16 genes  hybrid   detection 0.14, UMIs/cell   0.85, rank    498 | IGFBP7×5, FCER1G×5, GNLY×5, DNASE1L3×5, FCGR3A×5, CD74×4, TMSB4X×4, HLA-DRA×3
+  16 genes  ck_tree  detection 0.06, UMIs/cell   0.49, rank    846 | B2M×4, TIMP3×4, LUM×4, SNCG×4, DCN×3, RGS5×3, KRT19×3, TMSB4X×3
+  16 genes  spapros  detection 0.11, UMIs/cell   0.87, rank    494 | ATP6V1G3×5, IGFBP7×4, NKG7×4, RGS5×3, GZMB×3, DEFB1×3, TIMP3×3, HLA-DPA1×3
+
+== mouse_lung: held-out donors per fold (development stage, sex, cells) and LR balanced accuracy at 8 genes
+  fold 0: 30-M-2: 20-month-old stage and over, male, 8014 cells
+          frozen 0.229, markers 0.252, hybrid 0.297, ck_tree 0.303, spapros 0.374
+  fold 1: 1-M-62: 4-week-old stage, male, 1078 cells; 18-F-51: 18-month-old stage, female, 1159 cells; 3-F-56: 3-month-old stage, female, 362 cells; 3-M-7/8: 3-month-old stage, male, 1662 cells
+          frozen 0.551, markers 0.259, hybrid 0.541, ck_tree 0.355, spapros 0.320
+  fold 2: 18-M-53: 18-month-old stage, male, 1283 cells; 3-F-57: 3-month-old stage, female, 1001 cells; 30-M-3: 20-month-old stage and over, male, 1638 cells
+          frozen 0.550, markers 0.261, hybrid 0.507, ck_tree 0.283, spapros 0.299
+  fold 3: 18-F-50: 18-month-old stage, female, 331 cells; 18-M-52: 18-month-old stage, male, 1603 cells; 21-F-54: 20-month-old stage and over, female, 1367 cells; 30-M-4: 20-month-old stage and over, male, 936 cells
+          frozen 0.540, markers 0.260, hybrid 0.535, ck_tree 0.335, spapros 0.359
+  fold 4: 1-M-63: 4-week-old stage, male, 1430 cells; 21-F-55: 20-month-old stage and over, female, 1584 cells; 3-M-5/6: 3-month-old stage, male, 587 cells; 30-M-5: 20-month-old stage and over, male, 505 cells
+          frozen 0.569, markers 0.264, hybrid 0.517, ck_tree 0.285, spapros 0.345
+
+== mouse_lung: what the panels are made of (median over chosen genes; all 24540 cells, raw counts)
+   all genes: median detection 0.021, median UMIs/cell 0.025
+   8 genes  frozen   detection 0.69, UMIs/cell  13.45, rank     70 | Cst3×5, Fth1×5, Cd74×5, Tmsb4x×3, Cd9×3, Crip2×2, Lyz1×2, Hdc×2
+   8 genes  markers  detection 0.06, UMIs/cell   0.30, rank   2058 | Cd79a×5, Cd8b1×5, Dcn×5, Clec1a×5, Cd28×4, Atp6v0d2×4, Fcer1a×4, Actn2×3
+   8 genes  hybrid   detection 0.66, UMIs/cell  12.45, rank     78 | Fth1×5, Cd74×5, Ccl5×5, Cst3×4, Tmem176a×3, Tmsb4x×2, Cd9×2, Tyrobp×1
+   8 genes  ck_tree  detection 0.19, UMIs/cell   0.84, rank    736 | Ms4a4b×5, Cldn5×5, Cbr2×3, Hdc×3, Wfdc2×3, Sftpb×2, Cd24a×2, Ftl1×2
+   8 genes  spapros  detection 0.18, UMIs/cell   1.52, rank    403 | Hhip×4, Sftpa1×3, H2-Aa×3, Prss23×2, Ccl5×2, Sftpc×2, S100a9×2, Cd81×2
+  16 genes  frozen   detection 0.53, UMIs/cell   9.12, rank    104 | Cst3×5, Fth1×5, Cd74×5, Ccl5×5, Cd9×5, Cd63×4, Lyz1×4, Tmsb4x×3
+  16 genes  markers  detection 0.06, UMIs/cell   0.27, rank   2249 | Cd79a×5, Cd8b1×5, Dcn×5, Clec1a×5, Apol7c×5, Mmrn1×5, Npnt×5, C1qa×5
+  16 genes  hybrid   detection 0.43, UMIs/cell   2.99, rank    220 | Fth1×5, Cd74×5, Ccl5×5, Slc6a2×5, Tmem176a×5, Gzmb×4, Cst3×4, Serpinf1×3
+  16 genes  ck_tree  detection 0.19, UMIs/cell   0.85, rank    719 | Ms4a4b×5, Cldn5×5, Higd1b×5, Mmrn1×5, AW112010×4, Hdc×4, Sftpb×3, Cbr2×3
+  16 genes  spapros  detection 0.18, UMIs/cell   1.52, rank    403 | Inmt×5, Hhip×4, Ccl3×4, Ccl5×4, Vwf×4, Sftpa1×3, H2-Aa×3, S100a9×3

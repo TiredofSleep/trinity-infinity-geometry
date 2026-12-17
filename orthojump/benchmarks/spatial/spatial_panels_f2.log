@@ -1,0 +1,10 @@
+# note added by hand, 2026-12-09 08:49: fold 2 runs in its own process and file (spatial_panels.py --folds=2 --out=spatial_panels_f2.json) beside folds 0 and 1, so the run ends sooner; same script and the same load.
+  Zhuang-ABCA-1: {'annotated': 2846908, 'high_quality': 2846908, 'rule': 'high_quality_transfer', 'drawn': 94183, 'classes': 34, 'sections': 147, 'matrix_cells': 4167870, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-2: {'annotated': 1227408, 'high_quality': 1227408, 'rule': 'high_quality_transfer', 'drawn': 89354, 'classes': 34, 'sections': 66, 'matrix_cells': 1915594, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-3: {'annotated': 1585843, 'high_quality': 1585843, 'rule': 'high_quality_transfer', 'drawn': 87370, 'classes': 34, 'sections': 23, 'matrix_cells': 2081549, 'genes_matched_by': 'gene_identifier'}
+  Zhuang-ABCA-4: {'annotated': 162578, 'high_quality': 162578, 'rule': 'high_quality_transfer', 'drawn': 36085, 'classes': 25, 'sections': 3, 'matrix_cells': 215278, 'genes_matched_by': 'gene_identifier'}
+zhuang: 306992 cells drawn, 1122 genes, 34 types, 4 animals, 239 sections; loaded in 162 s, peak 2.0 GB
+  zhuang|2 8 genes: frozen greedy, proven >= 100.0%; 10431 s, peak 7.6 GB
+  zhuang|2 16 genes: frozen greedy, proven >= 100.0%; 6227 s, peak 7.6 GB
+  zhuang|2 32 genes: frozen greedy; 3 s, peak 7.6 GB
+zhuang|2: 34 types; 1122 genes; 547470 items (cover density 0.009); test 87370 cells from Zhuang-ABCA-3; frozen proven >= 100.0% at 8, 100.0% at 16; 16665 s, peak 7.6 GB

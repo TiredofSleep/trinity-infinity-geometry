@@ -1,0 +1,26 @@
+fetal_gut: 62849 cells, 25641 genes, 21 types, 9 donors; counts from raw.X; arms U, P, S
+fetal_gut|U|0: 21 types; pool 2000 of 2000 HVGs (ceiling None; removed 0); test 11104 cells from 1 donors; frozen at 8 by greedy, proven >= 98.1% (16: 99.1%); 4694 s, peak 10.4 GB
+fetal_gut|P|0: 21 types; pool 1995 of 2000 HVGs (ceiling 6.0; removed 5); test 11104 cells from 1 donors; frozen at 8 by greedy, proven >= 98.1% (16: 99.1%); 6624 s, peak 10.4 GB
+fetal_gut|S|0: 21 types; pool 1964 of 2000 HVGs (ceiling 4.0; removed 36); test 11104 cells from 1 donors; frozen at 8 by greedy, proven >= 98.5% (16: 99.0%); 4001 s, peak 10.4 GB
+fetal_gut|U|1: 21 types; pool 2000 of 2000 HVGs (ceiling None; removed 0); test 14663 cells from 2 donors; frozen at 8 by greedy, proven >= 99.0% (16: 99.1%); 3704 s, peak 10.4 GB
+fetal_gut|P|1: 21 types; pool 1996 of 2000 HVGs (ceiling 6.0; removed 4); test 14663 cells from 2 donors; frozen at 8 by greedy, proven >= 99.0% (16: 99.1%); 3635 s, peak 10.4 GB
+fetal_gut|S|1: 21 types; pool 1962 of 2000 HVGs (ceiling 4.0; removed 38); test 14663 cells from 2 donors; frozen at 8 by greedy, proven >= 98.3% (16: 99.2%); 4737 s, peak 10.4 GB
+fetal_gut|U|2: 21 types; pool 2000 of 2000 HVGs (ceiling None; removed 0); test 12035 cells from 2 donors; frozen at 8 by greedy, proven >= 99.1% (16: 99.1%); 3259 s, peak 10.4 GB
+fetal_gut|P|2: 21 types; pool 1994 of 2000 HVGs (ceiling 6.0; removed 6); test 12035 cells from 2 donors; frozen at 8 by greedy, proven >= 99.1% (16: 99.1%); 3304 s, peak 10.4 GB
+fetal_gut|S|2: 21 types; pool 1965 of 2000 HVGs (ceiling 4.0; removed 35); test 12035 cells from 2 donors; frozen at 8 by greedy, proven >= 98.1% (16: 98.9%); 4450 s, peak 10.4 GB
+time budget of 10.00 h reached; stopping cleanly
+fetal_gut: 62849 cells, 25641 genes, 21 types, 9 donors; counts from raw.X; arms U, P, S
+fetal_gut|U|3: 21 types; pool 2000 of 2000 HVGs (ceiling None; removed 0); test 12038 cells from 2 donors; frozen at 8 by greedy, proven >= 98.9% (16: 99.2%); 9125 s, peak 7.3 GB
+fetal_gut|P|3: 21 types; pool 1994 of 2000 HVGs (ceiling 6.0; removed 6); test 12038 cells from 2 donors; frozen at 8 by greedy, proven >= 98.9% (16: 99.2%); 5804 s, peak 7.3 GB
+fetal_gut|S|3: 21 types; pool 1971 of 2000 HVGs (ceiling 4.0; removed 29); test 12038 cells from 2 donors; frozen at 8 by greedy, proven >= 98.7% (16: 98.9%); 4828 s, peak 7.3 GB
+fetal_gut|U|4: 21 types; pool 2000 of 2000 HVGs (ceiling None; removed 0); test 13009 cells from 2 donors; frozen at 8 by greedy, proven >= 99.1% (16: 98.9%); 4506 s, peak 7.9 GB
+fetal_gut|P|4: 21 types; pool 1995 of 2000 HVGs (ceiling 6.0; removed 5); test 13009 cells from 2 donors; frozen at 8 by greedy, proven >= 99.1% (16: 98.9%); 4678 s, peak 7.9 GB
+fetal_gut|S|4: 21 types; pool 1962 of 2000 HVGs (ceiling 4.0; removed 38); test 13009 cells from 2 donors; frozen at 8 by greedy, proven >= 98.8% (16: 98.6%); 5864 s, peak 7.9 GB
+mouse_lung: 24540 cells, 15184 genes, 30 types, 16 donors; counts from raw.X; arms P, S
+mouse_lung|P|0: 28 types; pool 1990 of 2000 HVGs (ceiling 6.0; removed 10); test 8013 cells from 1 donors; frozen at 8 by greedy, proven >= 98.6% (16: 98.5%); 3377 s, peak 9.6 GB
+time budget of 10.00 h reached; stopping cleanly
+mouse_lung: 24540 cells, 15184 genes, 30 types, 16 donors; counts from raw.X; arms P, S
+mouse_lung|S|0: 28 types; pool 1932 of 2000 HVGs (ceiling 4.0; removed 68); test 8013 cells from 1 donors; frozen at 8 by greedy, proven >= 98.5% (16: 98.9%); 16414 s, peak 5.4 GB
+mouse_lung|P|1: 28 types; pool 1990 of 2000 HVGs (ceiling 6.0; removed 10); test 4257 cells from 4 donors; frozen at 8 by greedy, proven >= 99.0% (16: 98.9%); 3565 s, peak 5.4 GB
+mouse_lung|S|1: 28 types; pool 1933 of 2000 HVGs (ceiling 4.0; removed 67); test 4257 cells from 4 donors; frozen at 8 by greedy, proven >= 97.3% (16: 98.5%); 8041 s, peak 5.4 GB
+mouse_lung|P|2: 28 types; pool 1989 of 2000 HVGs (ceiling 6.0; removed 11); test 3920 cells from 3 donors; frozen at 8 by greedy, proven >= 98.2% (16: 98.5%); 4819 s, peak 5.5 GB

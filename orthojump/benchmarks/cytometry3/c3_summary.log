@@ -1,0 +1,57 @@
+als_spectral: folds als_spectral|0: train ['2008', '3417', '3545', '3551', '4595', '4660', '6936', '6944', '7182', '7184', '8710'] -> test ['2238', '3553', '3740', '4191', '6807', '6934', '6941', '7181', '7183', '7195', '7207', '8830']; als_spectral|1: train ['2238', '3553', '3740', '4191', '6807', '6934', '6941', '7181', '7183', '7195', '7207', '8830'] -> test ['2008', '3417', '3545', '3551', '4595', '4660', '6936', '6944', '7182', '7184', '8710']
+cells: als_spectral|0 42581 training, 1933217 test; als_spectral|1 44000 training, 2081698 test
+
+LR balanced accuracy, mean over folds [per fold]; the switch takes mRMR's panel at <= 6 markers, frozen's above
+arm                                   4                       6                       8                      12
+switch              0.501 [0.501 0.502]     0.709 [0.712 0.707]     0.772 [0.776 0.769]     0.881 [0.884 0.879]
+frozen              0.468 [0.475 0.462]     0.709 [0.712 0.707]     0.772 [0.776 0.769]     0.881 [0.884 0.879]
+mrmr                0.501 [0.501 0.502]     0.709 [0.712 0.707]     0.771 [0.775 0.767]     0.856 [0.856 0.856]
+sepsolve            0.505 [0.504 0.506]     0.709 [0.712 0.707]     0.730 [0.657 0.803]     0.857 [0.861 0.853]
+hybrid              0.439 [0.415 0.462]     0.652 [0.597 0.707]     0.772 [0.776 0.769]     0.883 [0.887 0.880]
+markers             0.330 [0.357 0.302]     0.483 [0.567 0.399]     0.634 [0.663 0.605]     0.702 [0.703 0.702]
+random              0.289 [0.291 0.286]     0.327 [0.331 0.324]     0.456 [0.455 0.457]     0.588 [0.586 0.590]
+hybrid_switch       0.439 [0.415 0.462]     0.652 [0.597 0.707]     0.772 [0.776 0.769]     0.881 [0.884 0.879]
+
+The crossover: frozen - mRMR (LR), fold mean [per fold], beside the two earlier datasets
+  ALS (this test): 4: -0.0331 [-0.026 -0.040]; 6: -0.0001 [-0.000 -0.000]; 8: +0.0015 [+0.001 +0.002]; 12: +0.0254 [+0.028 +0.023]
+  Levine_32dim: 4: -0.063; 6: -0.009; 8: +0.043; 12: +0.066
+  Samusik_all: 4: -0.035; 6: -0.040; 8: +0.010; 12: +0.030
+
+KILL: the switch must beat both frozen and mRMR on average over 4, 6, 8 and 12 markers (LR, fold means)
+  D_F = mean(switch - frozen) = +0.0083   per budget: 4: +0.0331 [+0.026 +0.040]; 6: +0.0001 [+0.000 +0.000]; 8: +0.0000 [+0.000 +0.000]; 12: +0.0000 [+0.000 +0.000]
+  D_M = mean(switch - mRMR)   = +0.0067   per budget: 4: +0.0000 [+0.000 +0.000]; 6: +0.0000 [+0.000 +0.000]; 8: +0.0015 [+0.001 +0.002]; 12: +0.0254 [+0.028 +0.023]
+  -> SURVIVES (not killed)
+  R18 (mine) the switch survives: HELD
+
+Recorded: switch - SepSolve with the Levine rule (LR, fold mean [per fold])
+  MIXED; mean +0.0157; 4: -0.0037 [-0.004 -0.004]; 6: +0.0001 [+0.000 +0.000]; 8: +0.0420 [+0.118 -0.034]; 12: +0.0246 [+0.023 +0.026]
+
+Recorded: RF and kNN (fold means)
+  rf: D_F +0.0110, D_M +0.0089; frozen - mRMR 4: -0.044, 6: -0.001, 8: +0.016, 12: +0.019; switch - SepSolve 4: -0.014, 6: +0.000, 8: -0.002, 12: +0.025
+  knn: D_F +0.0077, D_M +0.0004; frozen - mRMR 4: -0.031, 6: +0.000, 8: +0.001, 12: +0.001; switch - SepSolve 4: -0.017, 6: +0.000, 8: +0.001, 12: +0.013
+
+Recorded: certificate of every arm (proven share of the best possible coverage at that size, rounded down), mean over folds [per fold]; * = the switch's chosen panel
+arm                                 4                     6                     8                    12
+frozen           100.0% [100.0 100.0]  100.0% [100.0 100.0] *100.0% [100.0 100.0] *100.0% [100.0 100.0]
+mrmr               *97.1% [96.7 97.4] *100.0% [100.0 100.0]     97.6% [96.4 98.7]     97.4% [96.8 98.0]
+sepsolve            94.1% [89.6 98.6]  100.0% [100.0 100.0]     93.3% [87.1 99.5]     98.9% [98.8 99.0]
+hybrid             97.3% [94.6 100.0]    99.5% [99.1 100.0]  100.0% [100.0 100.0]    99.9% [99.8 100.0]
+markers             74.4% [85.8 63.0]     82.8% [95.3 70.2]     88.3% [93.1 83.6]     91.8% [91.3 92.3]
+random              57.8% [58.8 56.9]     54.4% [56.5 52.4]     70.0% [70.9 69.0]     79.9% [81.1 78.7]
+  the switch's chosen panel: 4: 97.1%; 6: 100.0%; 8: 100.0%; 12: 100.0%
+
+Recorded: hybrid and the hybrid switch (hybrid at <= 6 markers, frozen above), LR, fold mean [per fold]
+  hybrid - frozen: 4: -0.0297 [-0.059 +0.000]; 6: -0.0574 [-0.115 +0.000]; 8: +0.0000 [+0.000 -0.000]; 12: +0.0021 [+0.004 +0.001]
+  hybrid switch: mean - frozen -0.0218, mean - mRMR -0.0233
+
+Recorded: near-duplicate count per panel (pairs at r >= 0.8 or with the same target), mean over folds
+  frozen     4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  mrmr       4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  sepsolve   4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  hybrid     4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  markers    4: 0.0  6: 0.0  8: 0.0  12: 0.0
+  random     4: 0.0  6: 0.0  8: 0.0  12: 0.0
+
+Recorded: SepSolve panels of the wrong size (completed by the markers order or cut): none
+
+Verdicts: {"KILL": "SURVIVES", "R18": "HELD", "switch_vs_sepsolve": "MIXED"}
