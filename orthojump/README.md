@@ -16,6 +16,33 @@ each panel's coverage, and the losses: [SCOREBOARD.md](SCOREBOARD.md).
 
 Built from the orthogonal-jump rule in the TIG joint-injectivity work (J06, CL-5): a new measurement is only worth adding if it splits pairs that every current measurement still lumps together. The theory behind it is the separating-systems problem in combinatorics; the J06 theorems are included as a check (`examples/zn_lenses.py`).
 
+## Related projects on GitHub
+
+ProofPanel was tested against these panel-design methods. The results, losses included, are in
+[SCOREBOARD.md](SCOREBOARD.md), and how each method was run is in [REFERENCES.md](REFERENCES.md).
+- [SepSolve](https://github.com/bborozan/SepSolve): optimal marker genes for c-separated cell types (Borozan et al.,
+  Genome Research 2025).
+- [PhenotypeCover](https://github.com/euxhenh/phenotype-cover): multiset multicover methods for discriminative marker
+  selection (Hasanaj et al., Cell Reports Methods 2022).
+- [scGeneFit](https://github.com/solevillar/scGeneFit-python): optimal marker gene selection for cell type
+  discrimination (Dumitrascu et al., Nature Communications 2021).
+- [SCMER](https://github.com/KChen-lab/SCMER): manifold-preserving feature selection for rare cell populations (Liang
+  et al., Nature Computational Science 2021).
+- [SpaPROS](https://github.com/theislab/spapros): probe set selection for targeted spatial transcriptomics (Kuemmerle
+  et al., Nature Methods 2024).
+- [CellCover](https://pypi.org/project/CellCover/) (Johns Hopkins; the R version is
+  [lanlanji/CoveringPackage](https://github.com/lanlanji/CoveringPackage)): marker gene panels capturing developmental
+  progression (Ji et al., eLife 2026).
+
+It was also compared with mRMR, forward selection with LDA and standard filters, and it audited six published blood
+panels: OMIP-015, OMIP-037, OMIP-064, OMIP-094, the HIPC T cell tube and the EuroFlow SCID-RTE tube
+([benchmarks/panel_audits/](benchmarks/panel_audits/)). The library runs on [NumPy](https://github.com/numpy/numpy)
+and [SciPy](https://github.com/scipy/scipy) with the [HiGHS](https://github.com/ERGO-Code/HiGHS) solver. The
+benchmarks also use [scikit-learn](https://github.com/scikit-learn/scikit-learn),
+[scanpy](https://github.com/scverse/scanpy) and [anndata](https://github.com/scverse/anndata), and the spectral flow
+test read FlowJo workspaces with [FlowKit](https://github.com/whitews/FlowKit). The versions that produced the results
+are in [requirements.txt](requirements.txt).
+
 ## Use
 
 ```python

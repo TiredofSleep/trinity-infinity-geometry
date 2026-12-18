@@ -8,6 +8,9 @@ Everything was checked online on 15 December 2026:
 - code licences, against GitHub and PyPI;
 - data licences, against each dataset's own record.
 
+The six audited blood panels and the code links in the software table were added on 18 December 2026 and checked
+the same way, against Crossref and GitHub.
+
 Anything that could not be checked is marked *(not checked)*. If your work is used here and is missing or credited
 wrongly, please write to the address in the [README](README.md).
 
@@ -63,6 +66,22 @@ wrongly, please write to the address in the [README](README.md).
   - The tubes as audited are Table 1 of Finak G, et al. Standardizing flow cytometry immunophenotyping analysis from
     the Human ImmunoPhenotyping Consortium. *Scientific Reports* 6:20686 (2016). https://doi.org/10.1038/srep20686
   - Here: `benchmarks/audits/hipc_audit.py`.
+- **Six published blood panels**, audited on held-out donors on 16 December 2026 (`benchmarks/panel_audits/`).
+  The HIPC T cell tube is cited in the entry above.
+  - Mahnke YD, Beddall MH, Roederer M. OMIP-015: Human regulatory and activated T-cells without intracellular
+    staining. *Cytometry A* 83(2):179–181 (2013). https://doi.org/10.1002/cyto.a.22230
+  - Belkina AC, Snyder-Cappione JE. OMIP-037: 16-color panel to measure inhibitory receptor signatures from multiple
+    human immune cell subsets. *Cytometry A* 91(2):175–179 (2017). https://doi.org/10.1002/cyto.a.22983
+  - Hertoghs N, Schwedhelm KV, Stuart KD, McElrath MJ, De Rosa SC. OMIP-064: A 27-color flow cytometry panel to
+    detect and characterize human NK cells and other innate lymphoid cell subsets, MAIT cells, and γδ T cells.
+    *Cytometry A* 97(10):1019–1023 (2020). https://doi.org/10.1002/cyto.a.24031 (read in the author manuscript,
+    PMC8485754)
+  - Pierzchalski A, Zenclussen AC, Herberth G. OMIP-94: Twenty-four-color (thirty-marker) panel for deep
+    immunophenotyping of immune cells in human peripheral blood. *Cytometry A* 103(9):695–702 (2023).
+    https://doi.org/10.1002/cyto.a.24766
+  - The EuroFlow SCID-RTE tube: van Dongen JJM, et al. *Frontiers in Immunology* 10:1271 (2019).
+    https://doi.org/10.3389/fimmu.2019.01271; with Kalina T, et al. *Frontiers in Immunology* 11:371 (2020).
+    https://doi.org/10.3389/fimmu.2020.00371
 
 **Considered, not run.** Both are named in `benchmarks/cytometry/CANDIDATES_2026-12-10.md`.
 - MiniMarS: Parikh D, et al. bioRxiv (2025). https://doi.org/10.1101/2025.07.14.664825
@@ -145,8 +164,8 @@ terms, and report results only.
 ### Cytometry and protein
 
 - **Levine_32dim.** Levine JH, et al. *Cell* 162(1):184–197 (2015). https://doi.org/10.1016/j.cell.2015.05.047
-  - Obtained through HDCytoData (MIT; ExperimentHub EH2240), cited as its README asks: Weber LM, Soneson C.
-    *F1000Research* 8:1459 (2019). https://doi.org/10.12688/f1000research.20210.2
+  - Obtained through HDCytoData (https://github.com/lmweber/HDCytoData; MIT; ExperimentHub EH2240), cited as its
+    README asks: Weber LM, Soneson C. *F1000Research* 8:1459 (2019). https://doi.org/10.12688/f1000research.20210.2
   - See also Weber LM, Robinson MD. *Cytometry A* 89(12):1084–1096 (2016). https://doi.org/10.1002/cyto.a.23030
   - Here: `benchmarks/cytometry/fetch_levine.py`.
 - **Samusik_all.** Samusik N, et al. *Nature Methods* 13(6):493–496 (2016). https://doi.org/10.1038/nmeth.3863
@@ -224,22 +243,22 @@ The UCI datasets are CC BY 4.0, and each is cited with its UCI DOI.
 
 ## Software
 
-| Package | Citation | Licence |
-|---|---|---|
-| NumPy | Harris CR, et al. *Nature* 585:357–362 (2020). https://doi.org/10.1038/s41586-020-2649-2 | BSD |
-| SciPy (`linprog`, `milp`) | Virtanen P, et al. *Nature Methods* 17:261–272 (2020). https://doi.org/10.1038/s41592-019-0686-2 | BSD-3 |
-| HiGHS (the solver inside SciPy) | Huangfu Q, Hall JAJ. *Mathematical Programming Computation* 10(1):119–142 (2018). https://doi.org/10.1007/s12532-017-0130-5 | MIT |
-| scikit-learn | Pedregosa F, et al. *Journal of Machine Learning Research* 12:2825–2830 (2011). https://jmlr.org/papers/v12/pedregosa11a.html | BSD-3 |
-| pandas | McKinney W. Proceedings of the 9th Python in Science Conference (2010). https://doi.org/10.25080/Majora-92bf1922-00a | BSD-3 |
-| anndata | Virshup I, et al. *Journal of Open Source Software* 9(101):4371 (2024). https://doi.org/10.21105/joss.04371 | BSD-3 |
-| scanpy | Wolf FA, Angerer P, Theis FJ. *Genome Biology* 19:15 (2018). https://doi.org/10.1186/s13059-017-1382-0 | BSD-3 |
-| Leiden clustering (one exploratory script) | Traag VA, Waltman L, van Eck NJ. *Scientific Reports* 9:5233 (2019). https://doi.org/10.1038/s41598-019-41695-z | GPL (leidenalg, python-igraph) |
-| h5py | (no citation given by the project) | BSD-3 |
-| rdata | Ramos-Carreño C, Rossi T. *Journal of Open Source Software* 9(104) (2024). https://doi.org/10.21105/joss.07540 | MIT |
-| xarray | Hoyer S, Hamman J. *Journal of Open Research Software* 5(1):10 (2017). https://doi.org/10.5334/jors.148 | Apache-2.0 |
-| FlowKit (with FlowIO, FlowUtils) | White S, et al. *Frontiers in Immunology* 12:768541 (2021). https://doi.org/10.3389/fimmu.2021.768541 | BSD-3 |
-| PyTorch (needed by SCMER) | Paszke A, et al. NeurIPS (2019). https://doi.org/10.48550/arXiv.1912.01703 | BSD |
-| Gurobi (needed by the Johns Hopkins CellCover) | Gurobi Optimization, LLC. Gurobi Optimizer Reference Manual. https://www.gurobi.com | proprietary |
+| Package | Citation | Licence | Code |
+|---|---|---|---|
+| NumPy | Harris CR, et al. *Nature* 585:357–362 (2020). https://doi.org/10.1038/s41586-020-2649-2 | BSD | https://github.com/numpy/numpy |
+| SciPy (`linprog`, `milp`) | Virtanen P, et al. *Nature Methods* 17:261–272 (2020). https://doi.org/10.1038/s41592-019-0686-2 | BSD-3 | https://github.com/scipy/scipy |
+| HiGHS (the solver inside SciPy) | Huangfu Q, Hall JAJ. *Mathematical Programming Computation* 10(1):119–142 (2018). https://doi.org/10.1007/s12532-017-0130-5 | MIT | https://github.com/ERGO-Code/HiGHS |
+| scikit-learn | Pedregosa F, et al. *Journal of Machine Learning Research* 12:2825–2830 (2011). https://jmlr.org/papers/v12/pedregosa11a.html | BSD-3 | https://github.com/scikit-learn/scikit-learn |
+| pandas | McKinney W. Proceedings of the 9th Python in Science Conference (2010). https://doi.org/10.25080/Majora-92bf1922-00a | BSD-3 | https://github.com/pandas-dev/pandas |
+| anndata | Virshup I, et al. *Journal of Open Source Software* 9(101):4371 (2024). https://doi.org/10.21105/joss.04371 | BSD-3 | https://github.com/scverse/anndata |
+| scanpy | Wolf FA, Angerer P, Theis FJ. *Genome Biology* 19:15 (2018). https://doi.org/10.1186/s13059-017-1382-0 | BSD-3 | https://github.com/scverse/scanpy |
+| Leiden clustering (one exploratory script) | Traag VA, Waltman L, van Eck NJ. *Scientific Reports* 9:5233 (2019). https://doi.org/10.1038/s41598-019-41695-z | GPL (leidenalg, python-igraph) | https://github.com/vtraag/leidenalg, https://github.com/igraph/python-igraph |
+| h5py | (no citation given by the project) | BSD-3 | https://github.com/h5py/h5py |
+| rdata | Ramos-Carreño C, Rossi T. *Journal of Open Source Software* 9(104) (2024). https://doi.org/10.21105/joss.07540 | MIT | https://github.com/vnmabus/rdata |
+| xarray | Hoyer S, Hamman J. *Journal of Open Research Software* 5(1):10 (2017). https://doi.org/10.5334/jors.148 | Apache-2.0 | https://github.com/pydata/xarray |
+| FlowKit (with FlowIO, FlowUtils) | White S, et al. *Frontiers in Immunology* 12:768541 (2021). https://doi.org/10.3389/fimmu.2021.768541 | BSD-3 | https://github.com/whitews/FlowKit, https://github.com/whitews/FlowIO, https://github.com/whitews/FlowUtils |
+| PyTorch (needed by SCMER) | Paszke A, et al. NeurIPS (2019). https://doi.org/10.48550/arXiv.1912.01703 | BSD | https://github.com/pytorch/pytorch |
+| Gurobi (needed by the Johns Hopkins CellCover) | Gurobi Optimization, LLC. Gurobi Optimizer Reference Manual. https://www.gurobi.com | proprietary | closed source |
 
 ## Prior work the method builds on
 
