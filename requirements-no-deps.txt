@@ -1,0 +1,4 @@
+# scGeneFit 1.0.2 declares the retired `sklearn` PyPI package as a dependency, so it is installed without
+# dependencies. What it needs (numpy, scipy, scikit-learn, matplotlib) comes from requirements.txt.
+#   pip install --no-deps -r requirements-no-deps.txt
+scGeneFit==1.0.2

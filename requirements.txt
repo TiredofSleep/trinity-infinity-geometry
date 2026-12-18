@@ -1,0 +1,32 @@
+# orthojump: the packages the library and the benchmarks import, pinned at the versions that produced the recorded
+# results (Python 3.12.10, December 2026). Only direct imports are pinned.
+#   pip install -r requirements.txt
+#   pip install --no-deps -r requirements-no-deps.txt
+# The library itself needs only numpy and scipy. The spectral flow test read its FlowJo workspaces in a separate
+# environment, listed in benchmarks/cytometry3/flowkit_env.txt.
+
+# The library
+numpy==2.5.5
+scipy==1.18.1
+
+# Benchmarks: classifiers, data readers and tables
+scikit-learn==1.9.1
+pandas==2.3.3
+anndata==0.13.5
+scanpy==1.12.6
+h5py==3.16.0
+rdata==1.1.0
+xarray==2026.9.0
+leidenalg==0.12.0
+igraph==1.0.0
+
+# Benchmarks: published methods, run through their own packages (REFERENCES.md says how each was run)
+spapros==0.1.6
+scmer==0.1.3
+# PyTorch is needed by SCMER
+torch==2.15.0
+phenotype_cover==0.9
+multiset_multicover==1.0
+# The Johns Hopkins CellCover needs Gurobi; large problems need a Gurobi licence
+CellCover==0.1.9
+gurobipy==14.0.0
