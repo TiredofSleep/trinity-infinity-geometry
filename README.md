@@ -285,8 +285,13 @@ A side project, closed on 16 December 2026, under its own license: all rights re
 ([`orthojump/LICENSE`](orthojump/LICENSE)). It picks the fewest (or cheapest) measurements that tell states apart
 and shows exactly what is still confused. Its ProofPanel picks gene and antibody panels with a certificate: how close
 each panel comes to the best possible coverage. Every test on its [scoreboard](orthojump/SCOREBOARD.md) was
-preregistered, and the losses are reported beside the wins. Its full history is merged in, so the commits its
-registrations cite are in this repository's log.
+preregistered, and the losses are reported beside the wins. It was tested against
+[SepSolve](https://github.com/bborozan/SepSolve), [PhenotypeCover](https://github.com/euxhenh/phenotype-cover),
+[scGeneFit](https://github.com/solevillar/scGeneFit-python), [SCMER](https://github.com/KChen-lab/SCMER),
+[SpaPROS](https://github.com/theislab/spapros), the Johns Hopkins [CellCover](https://pypi.org/project/CellCover/)
+and mRMR, and against six published blood panels: OMIP-015, OMIP-037, OMIP-064, OMIP-094, the HIPC T cell tube and
+the EuroFlow SCID-RTE tube. Its full history is merged in, so the commits its registrations cite are in this
+repository's log.
 
 ## Citation
 
