@@ -1,0 +1,14 @@
+edge_check.py, 18 December 2026: which bright CD45+ cells FlowKit 1.3.2 keeps, in the two samples of the CD45 test.
+
+A8 3417 HC.fcs: WSPBiexTransform(width: -1000.0, neg: 0.0, pos: 4.0, top: 100000.0); table top 108411.6
+  CD45+: FlowKit 164081, biex continued 187560, FlowJo 187751
+  above the setting's top (100000): 34959, FlowKit keeps 11480
+    past the table's top (clipped): 23479, FlowKit keeps 0, inside with the biex continued 23479
+    between the two tops (not clipped): 11480, FlowKit keeps 11480
+  cells not clipped whose membership differs between FlowKit and the continued biex: 0
+A5 2238 HC.fcs: WSPBiexTransform(width: -1.0, neg: 0.0, pos: 2.1, top: 100000.0); table top 99875.7
+  CD45+: FlowKit 156882, biex continued 191270, FlowJo 191736
+  above the setting's top (100000): 34142, FlowKit keeps 0
+    past the table's top (clipped): 34388, FlowKit keeps 0, inside with the biex continued 34388
+    between the two tops (not clipped): 0, FlowKit keeps 0
+  cells not clipped whose membership differs between FlowKit and the continued biex: 0

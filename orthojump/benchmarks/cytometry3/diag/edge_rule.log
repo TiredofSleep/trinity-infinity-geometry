@@ -1,0 +1,20 @@
+edge_rule.py, 18 December 2026: the two rules behind the CD45+ undercount (no data).
+
+FlowKit 1.3.2, FlowUtils 1.2.2
+
+== 1. The biex lookup table's range, and values past it
+experiment 3: WSPBiexTransform(width: -1, neg: 0, pos: 4, top: 10000000.0): table covers [0.0, 9977544.5] -> [0, 4096]
+experiment 4: WSPBiexTransform(width: -1, neg: 0, pos: 2.1, top: 100000.0): table covers [0.0, 99875.7] -> [0, 4096]
+experiment 5: WSPBiexTransform(width: -1000, neg: 0, pos: 4, top: 100000.0): table covers [-15868.5, 108411.6] -> [0, 4096]
+experiment 4 setting: events at 200,000 and 1,000,000 and a vertex at 24,653,129 -> [4096. 4096. 4096.]
+
+== 2. Points on the edges of a unit square: left, right, bottom, top
+polygon, counter-clockwise: [ True False  True False]
+polygon, clockwise: [ True False  True False]
+rectangle gate: [ True False  True False]
+
+== 3. The CD45+ gate (experiment 4 setting), CD45 on x through the biex, SSC-A on y left raw
+events at CD45 50,000, 200,000, 1,000,000, 200,000:
+  vertices and events clipped (FlowKit): [ True False False False]
+  vertices and events continued: [ True  True  True  True]
+  events clipped, vertices continued: [ True  True  True  True]
