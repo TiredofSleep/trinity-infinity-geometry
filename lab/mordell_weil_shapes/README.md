@@ -55,8 +55,31 @@ trends and splits by conductor, torsion, isogeny and real components; rank 3 aga
 - **The contrast:** Bhargava and Harron (*Compositio* 2016) proved that the lattice shapes of rings of integers in
   Sₙ number fields of degree 3, 4 and 5 *are* equidistributed. Mordell–Weil lattices, by Watkins's data and
   Cremona's, are not.
-- **Not yet read:** Park, Poonen, Voight and Wood's model, and Delaunay's heuristics. Both concern ranks and Sha
-  rather than shapes.
+- **Not yet read on 24 November:** Park, Poonen, Voight and Wood's model, and Delaunay's heuristics.
+
+**A second pass (23 December 2026, for the handoff of that day; citations and abstracts, not full readings).**
+- **On the distribution of shapes over Q:** again nothing was found beyond Watkins.
+- **Ranks, Sha and sizes, not shapes:**
+  - Park, Poonen, Voight and Wood ("A heuristic for boundedness of ranks of elliptic curves", arXiv 1602.01431)
+    model ranks and Sha with random alternating integer matrices. As the abstract describes the model, no height
+    enters it, so it predicts no shape.
+  - Delaunay ("Heuristics on Tate–Shafarevitch groups of elliptic curves defined over Q", *Experiment. Math.* 10,
+    2001) concerns Sha. Delaunay and Roblot ("Regulators of rank one quadratic twists", *J. Théor. Nombres
+    Bordeaux* 20) concern rank one, where the regulator is a single height and there is no shape.
+- **Other questions about the same lattice:**
+  - Balakrishnan, Çiperiani, Mazur and Rubin ("Shadow line distributions", arXiv 2409.00891; the handoff lists it
+    under Mazur and Rubin) study a p-adic line in E(K) ⊗ ℤ_p for rank-2 curves, not the shape of the real lattice.
+  - Choi ("Additive rigidity for x-coordinates of rational points on elliptic curves", arXiv 2510.03828) uses
+    spherical codes in the Mordell–Weil lattice to bound the points whose x-coordinates lie in an arithmetic
+    progression.
+  - Shioda ("Mordell–Weil lattices and sphere packings", *Amer. J. Math.* 113, 1991), like Elkies above, works over
+    function fields, where the lattices are built to be dense.
+- **Already in the first pass:** Lang's conjecture with Silverman and Hindry–Silverman; Bhargava and Harron
+  (*Compositio* 152, 2016, 1111–1120).
+- **Not found:** Watkins's "A discursus on 21 as a bound for ranks…". The address in the handoff no longer opens.
+- **So what may be new stands, at this depth.** That is the conductor trend inside Cremona's range, the order by
+  torsion and isogeny, the packing density, the effects of the period lattice and of the closed component, and
+  rank 3 against its dual. None of the items above touches them. A full reading still could.
 
 ## The tension with Watkins, resolved by round 10 ([`registered/REGISTERED_2026-11-24_the_watkins_tension.md`](registered/REGISTERED_2026-11-24_the_watkins_tension.md))
 
@@ -80,12 +103,26 @@ trends and splits by conductor, torsion, isogeny and real components; rank 3 aga
   - From 5 × 10⁴ to 10¹⁰ the thin share is flat at 8–10%.
   - The curves' period lattices do not change shape with conductor either.
 - **Unknown:** the cause of the published figures. Doubling or halving the pairing's off-diagonal does not produce
-  them.
+  them. One pattern was seen after the run and has not been tested. His shares at elongation 4 and 16 (9.4%, 0.2%)
+  are close to ours at 2 and 4 (9.2%, 0.1%), as if y had been squared somewhere.
 - **What died with it:** the reconciliation this page offered on 21 November. It said Watkins's curves might have
   more elongated period lattices; there was nothing to reconcile.
-- **One part of Watkins's report does reproduce: the horizontal skew.** For all of Cremona's curves with y ≥ 1, the
-  share in each tenth of x rises from 0.087 to 0.101–0.104, against his 0.090 to 0.105. The prime-conductor sample of
-  round 10 is too small to show it.
+- **The horizontal skew matches, but on other curves.** For all of Cremona's curves with y ≥ 1, the share in each
+  tenth of x rises from 0.087 to 0.101–0.104, against his 0.090 to 0.105. His curves are of prime conductor, and
+  round 10's sample of them shows no clear lean: 0.107 to 0.093, with a standard error near 0.005.
+- **The handoff of 23 December asked for this comparison first.** Round 10 had made it a month before. The
+  handoff's table needs three corrections.
+  - Watkins's figures are published, but they do not reproduce. On his own curves the thin share is 9.2%.
+  - Its 21.9% is for conductors below 10⁵ (45 496 curves, in the handoff of 20 November). Below 5 × 10⁵ the share is
+    19.9%, and 1.9% reach elongation 4.
+  - None of its three readings survives.
+    - Family: prime-conductor curves, all with trivial torsion and no isogeny, are far rounder (10.1% thin) than
+      trivial-torsion curves in general (22.2%).
+    - Selection: Watkins's own curves are round, so there is nothing for it to explain.
+    - Reversal: for prime conductors the share stays at 8–10% out to 10¹⁰. It does not rise, and it does not keep
+      falling either.
+  - **So the conductor trend is a finding inside Cremona's range only.** For all conductors above 5 × 10⁵ it is
+    untested.
 
 ## Reproduced here ([`analyse.log`](analyse.log))
 
@@ -144,8 +181,12 @@ classes, which no script had read for shape.
 
 ## Open, for the author
 
-- **Fresh data beyond Cremona's tables.** The Stein–Watkins tables are now in hand: prime conductors to 10¹⁰ and all
-  conductors to 10⁸, though not complete. Round 10 used the prime tables. The torsion and isogeny rounds could be run
+- **The cause of Watkins's figures.** The squared pattern above is untested. A test would be a new round. It needs a
+  registration, and it needs the Stein–Watkins tables again, which are no longer on this computer.
+
+- **Fresh data beyond Cremona's tables.** The Stein–Watkins tables were in hand in November: prime conductors to
+  10¹⁰ and all conductors to 10⁸, though not complete. They are no longer on this computer (23 December), so a new
+  round would fetch them again. Round 10 used the prime tables. The torsion and isogeny rounds could be run
   again on the all-conductor tables.
 - **Rounds that round 9 names:**
   - in classes of three or more curves, is the stretch factor the isogeny's degree?
