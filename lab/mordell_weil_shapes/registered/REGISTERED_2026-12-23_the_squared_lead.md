@@ -84,3 +84,61 @@ independent points.
   turns his population into his figures. Only he can say what his program did.
 - **If R1 dies,** the lead goes to the graveyard with its numbers, and the email loses its sentence about squaring.
 - **If R1 is undecided,** the numbers are reported as they are, and the email says only what they show.
+
+# Outcome
+
+The registration was committed and pushed in `4621405`, and the run came after it.
+- The tables were downloaded again, and their SHA-256 matched SageMath's.
+- The sample log is byte-identical to round 10's ([`../watkins_squared_sample.log`](../watkins_squared_sample.log)).
+- The computation took 65 seconds on 2 workers, for 11 052 curves. As in round 10, 75 lacked two independent points
+  ([`../watkins_squared_compute.log`](../watkins_squared_compute.log)).
+- The scores are in [`../watkins_squared.log`](../watkins_squared.log).
+
+| share with y′ at least | 1 | 2 | 4 | 8 | 16 |
+|---|---|---|---|---|---|
+| Watkins (2006), as published | 0.935 | 0.354 | 0.094 | 0.017 | 0.002 |
+| **S: heights as lengths, z′ = \|z\|·z** | **0.9352** | **0.3543** | **0.0930** | **0.0146** | **0.0010** |
+| T: heights as lengths, x kept | 0.9383 | 0.3621 | 0.0945 | 0.0146 | 0.0013 |
+| Q: y′ = y², x kept (rival) | 0.8906 | 0.3415 | 0.0917 | 0.0144 | 0.0010 |
+| I: the true shapes (round 10) | 0.8906 | 0.0917 | 0.0010 | 0 | 0 |
+
+The table is for stratum U, n = 3 968. In standard errors from Watkins, S lies at +0.1, +0.0, −0.2, −1.2 and −1.4;
+T at +0.8, +1.1, +0.1, −1.2 and −1.0; the true shapes at −11.3, −34.5, −20.1, −8.3 and −2.8.
+
+Round 10's page, [`REGISTERED_2026-11-24_the_watkins_tension.md`](REGISTERED_2026-11-24_the_watkins_tension.md),
+holds the checks on the true shapes. Below 5 × 10⁵ they agree with Cremona's tables to 4 × 10⁻¹⁶, and for 220 of 220
+curves out to 10¹⁰ the BSD formula gives a perfect square for Sha.
+
+- **R0 passes.** Every stratum reproduces round 10 exactly, A to D and U: 364 of 3 968 are thin.
+- **R1 holds.** Under S, 0.3543 have y′ ≥ 2 (+0.0 s.e. from 0.354) and 0.0146 have y′ ≥ 8 (−1.2 s.e. from 0.017).
+- **R2 holds.** At y′ ≥ 1, 4 and 16 the shares are 0.9352, 0.0930 and 0.0010, at +0.1, −0.2 and −1.4 s.e.
+- **R3 holds, but too strongly.** Under S, 0.579 of the curves with y′ ≥ 1 have x′ ≥ ¼, so 2p − 1 = +0.159
+  (+9.8 s.e.). The true shapes give 0.4997. Watkins's Table 1 gives 0.517, a far weaker lean than S's.
+- **R4, as known.** The rival Q leaves 0.8906 with y ≥ 1, 11.3 s.e. below 93.5%. It matches the other four shares
+  about as well as S does, so it is the share at 1 that rules it out.
+
+**The decisive prediction held: Watkins's §6.4 figures are his population's true shapes, computed with heights
+used as lengths.**
+
+## Read after the run (not registered)
+
+- **The horizontal table picks T.** Against Watkins's Table 1, the ten bins of x for y′ ≥ 1, the chi-square on
+  9 degrees of freedom is:
+  - 12.5 for T (p = 0.19);
+  - 113.6 for S (p = 3 × 10⁻²⁰);
+  - 22.9 for the true shapes (p = 0.006).
+  T's bins run 0.101, 0.098, 0.100, 0.088, 0.096, 0.100, 0.098, 0.106, 0.111, 0.103, against his 0.090 to 0.106.
+- **T is the plainest form of the slip.** For a reduced basis with height pairing [[a, b], [b, c]]:
+  - the true shape is x = b/a and y = √(c/a − x²);
+  - T computes x = b/a, the same, and y′ = √((c/a)² − x²).
+  So T takes the ratio of heights c/a for the ratio of lengths, which is √(c/a), and does everything else right. With
+  x right, the result stays in the fundamental domain, so it needs no second reduction.
+- **The lean in his Table 1 is part of the same slip.** Under T, the curves admitted to y′ ≥ 1 include part of
+  the sliver below y = 1, and that sliver is widest near x = ½. The true shapes with y ≥ 1 show no lean.
+- **T was registered as secondary, with no criterion.** Choosing it over S after the run is a reading, not a
+  registered result. The registered result is R1 under S, and both forms reproduce the five vertical figures.
+- **What stands.**
+  - Watkins's population is what round 10 measured: 9.2% thin, against the uniform law's 47.7%.
+  - His conclusion, that these lattices are rounder than the uniform law, holds, and more strongly than his figures
+    showed.
+  - Only he can say what his program did. The email to him (unsent) can now say what reproduces his figures.

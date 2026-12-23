@@ -4,8 +4,8 @@
 >
 > *1 lab* — the author, 21 November 2026, on where this work lives
 
-This folder holds Part F of the lens handoff of 20 November 2026, made exact, checked, and extended by one registered
-round. It is a statistic of the objects the Birch and Swinnerton-Dyer conjecture is about, and it is not progress on
+This folder holds Part F of the lens handoff of 20 November 2026, made exact, checked, and extended by registered
+rounds. It is a statistic of the objects the Birch and Swinnerton-Dyer conjecture is about, and it is not progress on
 that conjecture.
 
 ## The object
@@ -30,8 +30,10 @@ Watkins, "Some heuristics about elliptic curves" (arXiv math/0608766, 2006), §6
 - He placed their lattices in the same coordinates and compared them with the same uniform law.
 - He found them rounder than the uniform law: 35.4% thin, against 47.7%. He also found x skewed toward ½. He left open
   whether this is an artefact of small discriminants or a sign that the uniform law is simply wrong.
-- **His figures do not reproduce (round 10, below).** On his own population, with generators checked by the BSD
-  formula, 9.2% are thin, not 35.4%.
+- **His figures do not reproduce as true shapes (round 10, below).** On his own population, with generators checked
+  by the BSD formula, 9.2% are thin, not 35.4%.
+- **They do reproduce with heights used as lengths (round 11, below).** Computed that way, the same shapes give his
+  five figures to within sampling error, and the lean of x toward ½ as well. Only he can say what his program did.
 
 The handoff's "nobody we could find has asked" was wrong, and it is in the graveyard.
 
@@ -81,13 +83,15 @@ trends and splits by conductor, torsion, isogeny and real components; rank 3 aga
   torsion and isogeny, the packing density, the effects of the period lattice and of the closed component, and
   rank 3 against its dual. None of the items above touches them. A full reading still could.
 
-## The tension with Watkins, resolved by round 10 ([`registered/REGISTERED_2026-11-24_the_watkins_tension.md`](registered/REGISTERED_2026-11-24_the_watkins_tension.md))
+## The tension with Watkins, resolved by rounds 10 and 11 ([`registered/REGISTERED_2026-11-24_the_watkins_tension.md`](registered/REGISTERED_2026-11-24_the_watkins_tension.md))
 
 | share with elongation at least | 1 | 2 | 4 | 8 | 16 |
 |---|---|---|---|---|---|
 | uniform law, (3/π)/Y | 0.955 | 0.477 | 0.239 | 0.119 | 0.060 |
 | Watkins (2006): prime conductor below 10¹⁰, as published | 0.935 | 0.354 | 0.094 | 0.017 | 0.002 |
 | **the same population, recomputed here (4 000 at random)** | **0.891** | **0.092** | **0.001** | **0** | **0** |
+| the same shapes with heights used as lengths, z′ = \|z\|·z (round 11, registered) | 0.935 | 0.354 | 0.093 | 0.015 | 0.001 |
+| the same shapes with heights used as lengths, x kept (round 11, secondary) | 0.938 | 0.362 | 0.095 | 0.015 | 0.001 |
 | Cremona: prime conductor below 5 × 10⁵ (1 052 curves) | 0.885 | 0.101 | 0.003 | 0 | 0 |
 | Cremona: every conductor below 5 × 10⁵ (279 056 curves) | 0.928 | 0.199 | 0.019 | 0.0002 | 0 |
 
@@ -102,17 +106,30 @@ trends and splits by conductor, torsion, isogeny and real components; rank 3 aga
   reports 1.7%.
   - From 5 × 10⁴ to 10¹⁰ the thin share is flat at 8–10%.
   - The curves' period lattices do not change shape with conductor either.
-- **Unknown:** the cause of the published figures. Doubling or halving the pairing's off-diagonal does not produce
-  them. One pattern was seen after the run and has not been tested. His shares at elongation 4 and 16 (9.4%, 0.2%)
-  are close to ours at 2 and 4 (9.2%, 0.1%), as if y had been squared somewhere.
+- **What produces the published figures: round 11**
+  ([`registered/REGISTERED_2026-12-23_the_squared_lead.md`](registered/REGISTERED_2026-12-23_the_squared_lead.md)).
+  - **The lead.** After round 10, his shares at elongation 4 and 16 (9.4%, 0.2%) were seen to be close to ours at 2
+    and 4 (9.2%, 0.1%), as if y had been squared.
+  - **The proposed slip.** A height is a squared length, but the slip uses the ratio of heights ĥ(Q)/ĥ(P) as the
+    ratio of lengths.
+  - **Registered and pushed before any shape was computed.** The same sample was recomputed and reproduced round 10
+    exactly. With the slip, its shares at y′ ≥ 1, 2, 4, 8 and 16 are 0.935, 0.354, 0.093, 0.015 and 0.001. His are
+    0.935, 0.354, 0.094, 0.017 and 0.002.
+  - **Read after the run.** In its plainest form the slip computes x = b/a correctly and y′ = √((c/a)² − x²), where
+    the true value is √(c/a − x²). That form also matches his horizontal table: a chi-square of 12.5 on 9 degrees of
+    freedom (p = 0.19), where the true shapes give 22.9. The lean toward ½ comes from the slip, because it admits
+    part of the sliver below y = 1, which is widest near x = ½.
+  - **Ruled out earlier:** doubling or halving the pairing's off-diagonal does not produce his figures.
 - **What died with it:** the reconciliation this page offered on 21 November. It said Watkins's curves might have
   more elongated period lattices; there was nothing to reconcile.
 - **The horizontal skew matches, but on other curves.** For all of Cremona's curves with y ≥ 1, the share in each
   tenth of x rises from 0.087 to 0.101–0.104, against his 0.090 to 0.105. His curves are of prime conductor, and
-  round 10's sample of them shows no clear lean: 0.107 to 0.093, with a standard error near 0.005.
+  round 10's sample of them shows no clear lean: 0.107 to 0.093, with a standard error near 0.005. On his curves the
+  lean comes from the slip (round 11).
 - **The handoff of 23 December asked for this comparison first.** Round 10 had made it a month before. The
   handoff's table needs three corrections.
-  - Watkins's figures are published, but they do not reproduce. On his own curves the thin share is 9.2%.
+  - Watkins's figures are published, but they are not his curves' true shapes. On his own curves the thin share is
+    9.2%. His figures are what those shapes give with heights used as lengths (round 11).
   - Its 21.9% is for conductors below 10⁵ (45 496 curves, in the handoff of 20 November). Below 5 × 10⁵ the share is
     19.9%, and 1.9% reach elongation 4.
   - None of its three readings survives.
@@ -168,6 +185,7 @@ positive discriminant. So 6 curves were probably dropped there.
 | 8 | Nov 20 | at rank 3 a lattice and its dual pack differently (Claude, two-sided) | pass, 15.6 s.e.; Claude's direction was wrong |
 | 9 | Nov 21 | "every loop fails a little, none fails badly" (the author) | strict **miss**; graded pass, 19.7 s.e.; Claude's rival died |
 | 10 | Nov 24 | on the Stein–Watkins tables: Watkins's 35.4% reproduced (Claude); thin lattices keep getting rarer out to 10¹⁰ (the author's sentence of rounds 1 and 2) | Watkins's figure **does not reproduce** (9.2%); the author's sentence is not decided (flat at 8–10%); Claude's rival and W3 died |
+| 11 | Dec 23 | Watkins's figures are the true shapes computed with heights used as lengths (Claude, from a pattern seen after round 10; the author: "chase the lead") | **holds**: 0.935, 0.354, 0.093, 0.015, 0.001 against his 0.935, 0.354, 0.094, 0.017, 0.002; round 10 reproduced exactly; his horizontal table matched after the run |
 
 **Round 9** ([`REGISTERED_2026-11-21_every_loop_fails_a_little.md`](registered/REGISTERED_2026-11-21_every_loop_fails_a_little.md))
 was registered and pushed before any shape was computed. It ran on the 69 616 non-optimal curves of the rank-2
@@ -181,12 +199,10 @@ classes, which no script had read for shape.
 
 ## Open, for the author
 
-- **The cause of Watkins's figures.** The squared pattern above is untested. A test would be a new round. It needs a
-  registration, and it needs the Stein–Watkins tables again, which are no longer on this computer.
-
-- **Fresh data beyond Cremona's tables.** The Stein–Watkins tables were in hand in November: prime conductors to
-  10¹⁰ and all conductors to 10⁸, though not complete. They are no longer on this computer (23 December), so a new
-  round would fetch them again. Round 10 used the prime tables. The torsion and isogeny rounds could be run
+- **Watkins's confirmation.** Round 11 shows what reproduces his figures. Only he can say whether his program did it.
+- **Fresh data beyond Cremona's tables.** The Stein–Watkins tables are in hand again (23 December, checked against
+  SageMath's SHA-256): prime conductors to 10¹⁰ and all conductors to 10⁸, though not complete. Rounds 10 and 11
+  used the prime tables. The torsion and isogeny rounds could be run
   again on the all-conductor tables.
 - **Rounds that round 9 names:**
   - in classes of three or more curves, is the stretch factor the isogeny's degree?
@@ -208,6 +224,12 @@ python -I every_loop.py selftest                 # round 9: synthetic lattices a
 python -I every_loop.py compute DATA_DIR PARTS_DIR 4
 python -I every_loop.py score PARTS_DIR
 python -I every_loop_after.py PARTS_DIR
+
+# rounds 10 and 11: the prime tables p.00.bz2 ... p.99.bz2 from SageMath's database_stein_watkins-20110713.tar.gz
+python -I watkins_round.py sample SW_DIR SAMPLE.json          # byte-identical log in both rounds
+python -I watkins_round.py compute SAMPLE.json RESULTS.json 2 # 11 052 curves, about a minute on 2 workers
+python -I watkins_squared.py selftest                         # round 11: synthetic lattices only
+python -I watkins_squared.py score RESULTS.json
 ```
 
 ## Sources
@@ -215,5 +237,8 @@ python -I every_loop_after.py PARTS_DIR
 - J. E. Cremona, *Algorithms for Modular Elliptic Curves* (2nd ed., 1997), and the `ecdata` tables
   (github.com/JohnCremona/ecdata): the `allgens` files, conductor below 500 000.
 - M. Watkins, "Some heuristics about elliptic curves", *Experiment. Math.* 17 (2008); arXiv math/0608766 (2006), §6.4.
+- W. A. Stein and M. Watkins, "A database of elliptic curves — first report", *Algorithmic Number Theory (ANTS V)*,
+  Lecture Notes in Computer Science 2369 (2002), 267–275; the tables as packaged by SageMath
+  (`database_stein_watkins-20110713`).
 - C. L. Siegel, on the invariant measure on spaces of lattices (cited by Watkins for the uniform law).
 - The PARI Group, PARI/GP 2.15.4, through the `cypari` binding (2.5.7).

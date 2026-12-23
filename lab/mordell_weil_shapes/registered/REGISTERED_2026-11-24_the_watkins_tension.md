@@ -141,3 +141,6 @@ The registration was committed in `4ca6f7d`, and the run came after it. The logs
   10⁷: the thin share is flat out to 10¹⁰. By the registered rule that is "not decided", not a miss.
 - **Watkins's §6.4 is a published figure that does not reproduce.** Whether to tell him is the author's call. The
   evidence above is the whole case.
+
+**Later (23 December 2026).** Round 11 found what produces the published figures: these same shapes, computed with
+heights used as lengths. See [`REGISTERED_2026-12-23_the_squared_lead.md`](REGISTERED_2026-12-23_the_squared_lead.md).
