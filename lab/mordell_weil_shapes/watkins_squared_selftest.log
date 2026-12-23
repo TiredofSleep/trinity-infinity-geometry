@@ -1,0 +1,14 @@
+1. Haar sample, 200 000 synthetic shapes: share with y >= Y against (3/pi)/Y
+   Y =  1: 0.9546 against 0.9549 (-0.6 s.e.) ok
+   Y =  2: 0.4778 against 0.4775 (+0.3 s.e.) ok
+   Y =  4: 0.2382 against 0.2387 (-0.6 s.e.) ok
+   Y =  8: 0.1191 against 0.1194 (-0.4 s.e.) ok
+   Y = 16: 0.0595 against 0.0597 (-0.4 s.e.) ok
+2. S against the literal mechanism on 20 000 random lattices: largest difference 1.7e-15 ok
+3. range checks on 50 000 shapes x 4 transforms: 0 violations ok
+4. for information, the transforms on Haar shapes (no criterion):
+   I  y>=1: 0.9546  y>=2: 0.4778  y>=4: 0.2382  y>=8: 0.1191  y>=16: 0.0595   true shapes (round 10's quantity)
+   S  y>=1: 0.9748  y>=2: 0.6833  y>=4: 0.4803  y>=8: 0.3391  y>=16: 0.2385   heights as lengths, z' = |z| z, reduced (primary)
+   T  y>=1: 0.9765  y>=2: 0.6871  y>=4: 0.4825  y>=8: 0.3399  y>=16: 0.2389   x kept, |z'| = |z|^2 (secondary)
+   Q  y>=1: 0.9546  y>=2: 0.6759  y>=4: 0.4778  y>=8: 0.3381  y>=16: 0.2382   y' = y^2, x kept (rival)
+SELFTEST PASS
