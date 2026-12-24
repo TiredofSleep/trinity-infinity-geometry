@@ -1,0 +1,26 @@
+T4. 1000 free-fall triples, ds = 0.001, up to 200 T_cr (T_cr = 5.511), 4 workers, 386 s
+energy error |dE/E|, worst seen at any check (every 200 steps): median 1.6e-07, 99th percentile 1.1e-01, largest 1.4e+00; runs above 1e-6: 367
+energy error |dE/E|, at the end of the run: median 2.9e-11, 99th percentile 6.7e-06, largest 5.7e-05; runs above 1e-6: 48
+closest approach of any two bodies (initial size about 1): runs closer than 1e-3, 1e-5, 1e-7, 1e-9: 825, 335, 39, 1
+  worst energy error above 1e-6: 15% of runs that never came closer than 1e-5, 79% of runs that did
+broke into a pair plus one by 200 T_cr: 910 of 1000 (91.0%)
+  by  10 T_cr:  23.8%
+  by  30 T_cr:  48.7%
+  by 100 T_cr:  80.2%
+  by 200 T_cr:  91.0%
+breakup time (T_cr): quartiles 9.6, 26.7, 57.4; 90th percentile 105.3
+pair left behind: median semi-major axis 0.379, median eccentricity 0.800
+growth rate, all runs lasting >= 2 T_cr (914 runs): quartiles 0.66, 1.01, 1.33 per T_cr; positive in 100.0%; e-fold time 0.99 T_cr
+growth rate, of those, energy error <= 1e-6 (554 runs): quartiles 0.76, 1.13, 1.44 per T_cr; positive in 100.0%; e-fold time 0.89 T_cr
+the same statistics on subsets (a check that near-collisions do not drive them):
+  subset                                runs   broke by 200 T_cr   median breakup   growth-rate quartiles
+  all                                   1000       91.0%           26.7        0.66 1.01 1.33
+  closest approach never below 1e-5      665       94.0%           21.1        0.76 1.13 1.42
+  worst energy error <= 1e-6             633       94.2%           20.4        0.76 1.13 1.44
+median ln(growth) of runs still intact, by time:
+  t/T_cr      1      2      5     10     20     50    100
+  ln        2.0    3.2    6.4   11.0   19.0   35.7   47.3
+  intact    989    914    852    762    624    357    198
+control, two bodies (B5's pair, no softening; positions, as B5): ln(growth) at t/T_cr = 10, 50, 200: 2.74, 4.72, 5.92; rate at 200 T_cr = 0.0296 per T_cr; energy error 3.6e-13
+control, B5's three bodies without softening (positions, as B5): growth factor at t = 5, 10, 20, 40, 60: 99.6, 1.75e+05, 7.33e+05, 1.43e+06, 2.23e+06 (B5 softened: 1.15e7 at 60); energy error 1.1e-05; closest approach 8.4e-05
+  B5's start breaks into a pair plus one at t = 8.7 (escaper 2, pair a = 0.130, e = 0.999)

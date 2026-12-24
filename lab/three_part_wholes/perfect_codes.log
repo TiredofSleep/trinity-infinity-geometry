@@ -1,0 +1,25 @@
+perfect three-qutrit codes: rigid in the safe set? locally equivalent to the code?
+
+the code itself: safe directions 33 (singular values up to 3e-16, then 0.47), orbit 33 -> rigid
+start  1: defect 6e-31, leak -1e-15; safe directions 33 (singular values up to 6e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start  2: defect 6e-31, leak -4e-16; safe directions 33 (singular values up to 5e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start  3: defect 7e-31, leak 1e-16; safe directions 33 (singular values up to 6e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start  4: defect 8e-31, leak -4e-16; safe directions 33 (singular values up to 6e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start  5: defect 4e-31, leak -3e-16; safe directions 33 (singular values up to 4e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start  6: defect 5e-31, leak -1e-16; safe directions 33 (singular values up to 5e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start  7: defect 6e-31, leak -7e-16; safe directions 33 (singular values up to 5e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start  8: defect 7e-31, leak -3e-16; safe directions 33 (singular values up to 6e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start  9: defect 5e-31, leak -8e-16; safe directions 33 (singular values up to 5e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start 10: defect 6e-31, leak -6e-16; safe directions 33 (singular values up to 5e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start 11: defect 2e-31, leak -7e-16; safe directions 33 (singular values up to 4e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start 12: defect 2e-31, leak -7e-16; safe directions 33 (singular values up to 4e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start 13: defect 2e-31, leak 0e+00; safe directions 33 (singular values up to 4e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start 14: defect 6e-31, leak 0e+00; safe directions 33 (singular values up to 5e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start 15: defect 4e-31, leak -4e-16; safe directions 33 (singular values up to 5e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start 16: defect 3e-31, leak -1e-15; safe directions 33 (singular values up to 4e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start 17: defect 2e-31, leak -1e-16; safe directions 33 (singular values up to 4e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start 18: defect 3e-31, leak -6e-16; safe directions 33 (singular values up to 4e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start 19: defect 8e-31, leak -8e-16; safe directions 33 (singular values up to 6e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+start 20: defect 3e-31, leak -8e-16; safe directions 33 (singular values up to 4e-16, then 0.47), orbit 33 -> rigid; best overlap with the code under local unitaries 1.0000000000
+
+20 perfect codes found: 20 rigid, 20 locally equivalent to the code (overlap > 1 - 1e-8)

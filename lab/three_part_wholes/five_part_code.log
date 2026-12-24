@@ -1,0 +1,35 @@
+===== five-qubit code (message = one 2-level system, parts = five 2-level systems) =====
+every two parts: share between +0.0e+00 and +4.4e-16   (10 pairs)
+every three parts: share between 1.000000 and 1.000000   (10 triples)
+p     simulated   formula(5)   three-part   lone
+0.0   1.000000    1.000000     1.000000     1.000
+0.1   0.991440    0.991440     0.972000     0.900
+0.2   0.942080    0.942080     0.896000     0.800
+0.3   0.836920    0.836920     0.784000     0.700
+0.4   0.682560    0.682560     0.648000     0.600
+0.5   0.500000    0.500000     0.500000     0.500
+0.6   0.317440    0.317440     0.352000     0.400
+0.7   0.163080    0.163080     0.216000     0.300
+0.8   0.057920    0.057920     0.104000     0.200
+0.9   0.008560    0.008560     0.028000     0.100
+1.0   0.000000    0.000000     0.000000     0.000
+largest |simulated - formula| = 7.9e-16
+
+===== five-qutrit code (message = one 3-level system, parts = five 3-level systems) =====
+every two parts: share between -5.6e-16 and +0.0e+00   (10 pairs)
+every three parts: share between 1.000000 and 1.000000   (10 triples)
+p     simulated   formula(5)   three-part   lone
+0.0   1.000000    1.000000     1.000000     1.000
+0.1   0.991440    0.991440     0.972000     0.900
+0.2   0.942080    0.942080     0.896000     0.800
+0.3   0.836920    0.836920     0.784000     0.700
+0.4   0.682560    0.682560     0.648000     0.600
+0.5   0.500000    0.500000     0.500000     0.500
+0.6   0.317440    0.317440     0.352000     0.400
+0.7   0.163080    0.163080     0.216000     0.300
+0.8   0.057920    0.057920     0.104000     0.200
+0.9   0.008560    0.008560     0.028000     0.100
+1.0   0.000000    0.000000     0.000000     0.000
+largest |simulated - formula| = 2.3e-15
+
+At p = 1/2 all four curves equal 1/2; below it more parts protect better, above it worse.

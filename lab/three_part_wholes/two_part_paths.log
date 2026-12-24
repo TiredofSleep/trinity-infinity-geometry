@@ -1,0 +1,29 @@
+T5. fragility = max(I(R:B), I(R:C)) / (2 log 3) along paths from 'message in A' to the code
+
+1. B3's path (one 27 x 27 unitary, three-part terms included):
+   largest I(R:B) share 0.091 at t = 0.48; largest I(R:C) share 0.096 at t = 0.48  -> fragility 0.096
+
+2. a circuit of two-part gates, each run continuously along its principal logarithm:
+   make B a Fourier state (one part)                  largest fragility 0.0000
+   pair B with C: C += B                              largest fragility 0.0000
+   B += A                                             largest fragility 0.0000
+   C += 2A                                            largest fragility 0.0000
+   reflect A: a -> -a (one part)                      largest fragility 0.0000
+   A += B (removes the copy of the message from A)    largest fragility 0.2341 at t = 0.50
+   end state = the code exactly? smallest overlap 1.000000000000; single-part shares A, B, C below 4e-16
+   ending instead with 'A += C' (no reflection needed; reaches the code, overlap 1.000000000000): loss of B stays at 0.0000, loss of C peaks at 0.2341
+
+3. is the code isolated among safe states? (exact rational arithmetic)
+   safe against losing B and against losing C: linearised safe directions = 33, local-unitary orbit = 33 (orbit directions satisfy the equations to 0e+00)  -> ISOLATED
+   safe against losing B only: linearised safe directions = 89, local-unitary orbit = 33 (orbit directions satisfy the equations to 0e+00)  -> larger than the orbit (no conclusion from this count; part 2's 'A += C' path shows it is not isolated)
+
+4. search for the least fragile path built from two-part interactions (segments of AB + AC + BC couplings, all at once)
+   start from the circuit (6 segments): largest fragility 0.2341, single-part shares at end -1.5e-15
+   circuit, then optimised                  largest fragility 0.0137, single-part shares at end 2.6e-07
+   random start, 4 segments, run 1          largest fragility 0.0246, single-part shares at end 5.5e-07
+   random start, 4 segments, run 2          largest fragility 0.0385, single-part shares at end 4.2e-07
+   random start, 6 segments, run 1          largest fragility 0.0364, single-part shares at end 8.9e-08
+   random start, 6 segments, run 2          largest fragility 0.0410, single-part shares at end 4.4e-08
+   random start, 8 segments, run 1          largest fragility 0.0436, single-part shares at end 1.5e-07
+   random start, 8 segments, run 2          largest fragility 0.0415, single-part shares at end 1.7e-07
+   smallest largest-fragility among paths that reach the code: 0.0137 (an upper estimate of the floor; part 3 proves the floor is above zero)

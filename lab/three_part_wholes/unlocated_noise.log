@@ -1,0 +1,87 @@
+T3. Unlocated noise on each part. Columns give one part alone, then the three-part code.
+
+Self-check at T = inf (replace = depolarising): best recovery found vs exact enumeration
+  lam 0.03: found 0.94746667, certified bound 0.94746683, exact 0.94746667;  lone part exact 1 - 8 lam/9 = 0.97333333
+  lam 0.10: found 0.83111111, certified bound 0.83111124, exact 0.83111111;  lone part exact 1 - 8 lam/9 = 0.91111111
+  lam 0.30: found 0.54666667, certified bound 0.54666675, exact 0.54666667;  lone part exact 1 - 8 lam/9 = 0.73333333
+
+replace, T/gap = 0  
+                  [lone code]          [lone code]          [lone code]     [clean-run F]
+  lam 0.01  F* 0.9911 0.9899   Ic +0.9449 +0.9863   MI 0.9724 0.9931   det 0.9736 0.999970   gap 1e-07
+  lam 0.03  F* 0.9733 0.9694   Ic +0.8611 +0.9528   MI 0.9306 0.9764   det 0.9224 0.999711   gap 9e-08
+  lam 0.10  F* 0.9111 0.8945   Ic +0.6315 +0.7944   MI 0.8158 0.8972   det 0.7593 0.996098   gap 6e-08
+  lam 0.20  F* 0.8222 0.7809   Ic +0.3677 +0.5073   MI 0.6838 0.7536   det 0.5680 0.979134   gap 5e-08
+  lam 0.30  F* 0.7333 0.6635   Ic +0.1401 +0.1957   MI 0.5701 0.5979   det 0.4220 0.936809   gap 4e-08
+  lam 0.50  F* 0.5556 0.4349   Ic -0.2527 -0.3803   MI 0.3736 0.3098   det 0.2500 0.703704   gap 3e-08
+
+replace, T/gap = 1  
+                  [lone code]          [lone code]          [lone code]     [clean-run F]
+  lam 0.01  F* 0.9911 0.9860   Ic +0.9388 +0.9758   MI 0.9694 0.9879   det 0.9736 0.999970   gap 2e-06
+  lam 0.03  F* 0.9733 0.9580   Ic +0.8431 +0.9223   MI 0.9216 0.9611   det 0.9224 0.999716   gap 6e-07
+  lam 0.10  F* 0.9111 0.8613   Ic +0.5756 +0.7024   MI 0.7878 0.8512   det 0.7591 0.996332   gap 9e-08
+  lam 0.20  F* 0.8222 0.7279   Ic +0.2670 +0.3492   MI 0.6335 0.6746   det 0.5664 0.981595   gap 1e-07
+  lam 0.30  F* 0.7333 0.6019   Ic +0.0053 -0.0032   MI 0.5027 0.4984   det 0.4166 0.947553   gap 7e-08
+  lam 0.50  F* 0.5556 0.3809   Ic -0.4239 -0.5856   MI 0.2881 0.2072   det 0.2249 0.769824   gap 9e-08
+
+replace, T/gap = inf
+                  [lone code]          [lone code]          [lone code]     [clean-run F]
+  lam 0.01  F* 0.9911 0.9823   Ic +0.9369 +0.9722   MI 0.9685 0.9861   det 0.9736 0.999970   gap 1e-07
+  lam 0.03  F* 0.9733 0.9475   Ic +0.8376 +0.9117   MI 0.9188 0.9559   det 0.9224 0.999717   gap 2e-07
+  lam 0.10  F* 0.9111 0.8311   Ic +0.5587 +0.6718   MI 0.7794 0.8359   det 0.7591 0.996357   gap 1e-07
+  lam 0.20  F* 0.8222 0.6800   Ic +0.2375 +0.2998   MI 0.6188 0.6499   det 0.5662 0.981859   gap 1e-07
+  lam 0.30  F* 0.7333 0.5467   Ic -0.0326 -0.0613   MI 0.4837 0.4694   det 0.4160 0.948718   gap 8e-08
+  lam 0.50  F* 0.5556 0.3333   Ic -0.4665 -0.6358   MI 0.2667 0.1821   det 0.2222 0.777778   gap 8e-08
+
+damp, T/gap = 0  
+                  [lone code]          [lone code]          [lone code]     [clean-run F]
+  gt  0.01  F* 0.9901 0.9885   Ic +0.9491 +0.9846   MI 0.9745 0.9923   det 0.9705 0.999999   gap 2e-06
+  gt  0.03  F* 0.9706 0.9662   Ic +0.8774 +0.9540   MI 0.9387 0.9770   det 0.9144 0.999973   gap 1e-06
+  gt  0.10  F* 0.9063 0.8955   Ic +0.7002 +0.8484   MI 0.8501 0.9242   det 0.7454 0.999013   gap 2e-07
+  gt  0.20  F* 0.8242 0.8095   Ic +0.5204 +0.6961   MI 0.7602 0.8480   det 0.5649 0.992392   gap 7e-08
+  gt  0.30  F* 0.7520 0.7354   Ic +0.3804 +0.5428   MI 0.6902 0.7714   det 0.4379 0.975276   gap 8e-07
+  gt  0.50  F* 0.6322 0.6109   Ic +0.1631 +0.2488   MI 0.5816 0.6244   det 0.2873 0.896288   gap 2e-06
+
+damp, T/gap = 1  
+                  [lone code]          [lone code]          [lone code]     [clean-run F]
+  gt  0.01  F* 0.9901 0.9883   Ic +0.9439 +0.9835   MI 0.9719 0.9917   det 0.9706 0.999943   gap 2e-06
+  gt  0.03  F* 0.9707 0.9652   Ic +0.8624 +0.9468   MI 0.9312 0.9734   det 0.9151 0.999480   gap 1e-06
+  gt  0.10  F* 0.9072 0.8870   Ic +0.6557 +0.8017   MI 0.8278 0.9008   det 0.7512 0.994026   gap 2e-06
+  gt  0.20  F* 0.8272 0.7854   Ic +0.4437 +0.5849   MI 0.7219 0.7924   det 0.5808 0.975426   gap 3e-06
+  gt  0.30  F* 0.7580 0.6972   Ic +0.2798 +0.3788   MI 0.6399 0.6894   det 0.4623 0.944360   gap 2e-06
+  gt  0.50  F* 0.6453 0.5573   Ic +0.0310 +0.0250   MI 0.5155 0.5125   det 0.3184 0.852216   gap 2e-06
+
+damp, T/gap = inf
+                  [lone code]          [lone code]          [lone code]     [clean-run F]
+  gt  0.01  F* 0.9901 0.9883   Ic +0.9429 +0.9833   MI 0.9714 0.9917   det 0.9706 0.999928   gap 2e-06
+  gt  0.03  F* 0.9707 0.9653   Ic +0.8596 +0.9457   MI 0.9298 0.9728   det 0.9152 0.999348   gap 2e-06
+  gt  0.10  F* 0.9074 0.8874   Ic +0.6475 +0.7938   MI 0.8238 0.8969   det 0.7527 0.992747   gap 3e-06
+  gt  0.20  F* 0.8280 0.7857   Ic +0.4299 +0.5647   MI 0.7150 0.7823   det 0.5847 0.971349   gap 2e-06
+  gt  0.30  F* 0.7596 0.6960   Ic +0.2617 +0.3481   MI 0.6308 0.6740   det 0.4682 0.937353   gap 1e-06
+  gt  0.50  F* 0.6485 0.5509   Ic +0.0060 -0.0186   MI 0.5030 0.4907   det 0.3257 0.842428   gap 2e-06
+
+B4's temperature scale, unflagged: lam = exp(-gap/T) and tau = thermal at T (replace channel)
+                  [lone code]          [lone code]          [lone code]     [clean-run F]
+  T 0.20    F* 0.9940 0.9932   Ic +0.9605 +0.9907   MI 0.9803 0.9954   det 0.9822 0.999986   gap 2e-06
+  T 0.40    F* 0.9270 0.9073   Ic +0.6673 +0.8121   MI 0.8336 0.9061   det 0.7987 0.997546   gap 3e-06
+  T 0.60    F* 0.8321 0.7658   Ic +0.3288 +0.4390   MI 0.6644 0.7195   det 0.5860 0.983426   gap 3e-07
+  T 0.80    F* 0.7453 0.6304   Ic +0.0538 +0.0666   MI 0.5269 0.5333   det 0.4349 0.952818   gap 1e-07
+  T 1.00    F* 0.6730 0.5218   Ic -0.1529 -0.2247   MI 0.4235 0.3877   det 0.3367 0.907291   gap 8e-08
+  T 1.20    F* 0.6137 0.4393   Ic -0.3070 -0.4351   MI 0.3465 0.2825   det 0.2728 0.851045   gap 7e-08
+  T 1.44    F* 0.5561 0.3668   Ic -0.4429 -0.6080   MI 0.2786 0.1960   det 0.2235 0.776215   gap 7e-08
+  T 1.70    F* 0.5064 0.3110   Ic -0.5493 -0.7301   MI 0.2253 0.1349   det 0.1899 0.694081   gap 4e-08
+  T 2.00    F* 0.4609 0.2658   Ic -0.6378 -0.8193   MI 0.1811 0.0904   det 0.1657 0.605791   gap 3e-08
+  T 2.50    F* 0.4042 0.2179   Ic -0.7358 -0.9012   MI 0.1321 0.0494   det 0.1432 0.484226   gap 3e-08
+  T 3.00    F* 0.3631 0.1890   Ic -0.7982 -0.9421   MI 0.1009 0.0289   det 0.1315 0.394780   gap 1e-08
+
+For comparison, B4's flagged loss with the best recovery (exact):
+  lam 0.01: lone 0.9911  code 0.9997
+  lam 0.03: lone 0.9733  code 0.9976
+  lam 0.10: lone 0.9111  code 0.9751
+  lam 0.20: lone 0.8222  code 0.9076
+  lam 0.30: lone 0.7333  code 0.8080
+  lam 0.50: lone 0.5556  code 0.5556
+
+Where does the code beat one part alone? (F*, Ic, MI), over the 36 (channel, T, strength) cells:
+  best one-shot recovery F*: code ahead in 0 of 36
+  coherent information Ic: code ahead in 29 of 36
+  mutual information MI: code ahead in 29 of 36

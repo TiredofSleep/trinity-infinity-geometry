@@ -1,0 +1,25 @@
+T1. Two parts versus three. share(S) = I(R:S)/(2 log d); message = one qutrit.
+
+(a) random encodings into two parts, nothing thrown away (2000 each)
+    parts 3x3: max |share(A)+share(B)-1| = 4.4e-16;  best min(share(A), share(B)) found = 0.5000
+    parts 9x9: max |share(A)+share(B)-1| = 1.1e-15;  best min(share(A), share(B)) found = 0.5000
+    parts 3x27: max |share(A)+share(B)-1| = 8.9e-16;  best min(share(A), share(B)) found = 0.1058
+
+(b) random encodings into two parts plus a discarded environment E (2000 each)
+    parts 3x3, E = 3: largest share(A)+share(B) = 0.4871  (bound 1)
+    parts 3x3, E = 9: largest share(A)+share(B) = 0.1707  (bound 1)
+    parts 9x9, E = 3: largest share(A)+share(B) = 0.4401  (bound 1)
+
+(c) repetition |m> -> |m>|m>: share(A) = 0.5000, share(B) = 0.5000, share(AB) = 1.0000
+(d) same encoding, classical message: I(M:A)/log d = 1.0000, I(M:B)/log d = 1.0000  -> a classical symbol survives the loss of either part; a quantum one cannot
+
+(e) the three-qutrit code (message = slope j, part x holds k + j*x, k in superposition)
+    single parts A, B, C: 0.0000 0.0000 0.0000
+    the other two (BC, AC, AB): 1.0000 1.0000 1.0000    sums: 1.0000 1.0000 1.0000
+
+(f) random three-part encodings into qutrits (2000): share(X) + share(other two) = 1 for each X
+    max deviation = 1.3e-15  (so other two = 1 exactly when X = 0)
+
+(g) is there a three-part code with q-level parts? minimise the single-part leak, 12 random starts
+    q = 2: smallest leak found = 2.50e-01; its largest single-part share = 0.1808 -> no code found (some single part always keeps a share)
+    q = 3: smallest leak found = 6.51e-18; its largest single-part share = 0.0000 -> a code exists (every single part is noise)
