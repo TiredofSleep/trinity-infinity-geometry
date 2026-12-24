@@ -1,0 +1,24 @@
+POST-HOC part 2, exploratory (177747 curves; log|minimal discriminant| from the a-invariants, exact integers)
+
+Spearman correlations inside conductor tenths (averaged):
+  smallest height  vs log|disc|  -0.153
+  smallest height  vs period     -0.004
+  regulator        vs log|disc|  -0.136
+  regulator        vs period     -0.044
+  period           vs log|disc|  -0.905
+  leading value    vs period     -0.174
+
+S1, elongation at fixed regulator, with size or period also held:
+  * y | conductor, regulator (5)  [registered strata, 500 shuffles]  observed 0.1151  null 0.0500 +- 0.0107  z    6.1  p 0.0020  (50 strata)
+    y | conductor, regulator (10), log|disc| (10)                    observed 0.1240  null 0.0496 +- 0.0107  z    6.9  p 0.0020  (990 strata)
+    y | conductor, regulator (10), period (10)                       observed 0.1238  null 0.0489 +- 0.0106  z    7.0  p 0.0020  (997 strata)
+
+R3, regulator at fixed leading value, with size or period also held:
+  * regulator | conductor, leading value (5)  [registered strata, 500 shuffles] observed 0.3421  null 0.0481 +- 0.0107  z   27.4  p 0.0020  (50 strata)
+    regulator | conductor, leading value (10), log|disc| (10)        observed 0.3195  null 0.0489 +- 0.0105  z   25.7  p 0.0020  (1000 strata)
+    regulator | conductor, leading value (10), period (10)           observed 0.3071  null 0.0475 +- 0.0102  z   25.5  p 0.0020  (1000 strata)
+
+For scale: size and period themselves, at fixed regulator and leading value:
+    log|disc| | conductor, regulator (5), leading value (5)          observed 0.1464  null 0.0484 +- 0.0110  z    8.9  p 0.0020  (250 strata)
+    period | conductor, regulator (5), leading value (5)             observed 0.1310  null 0.0481 +- 0.0108  z    7.7  p 0.0020  (250 strata)
+exit 0

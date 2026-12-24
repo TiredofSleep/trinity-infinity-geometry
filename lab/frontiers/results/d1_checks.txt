@@ -1,0 +1,13 @@
+(1) brute-force check: 150/150 traces agree
+(2) pooled profile, conductor 100-150k vs 150-200k: correlation across bins 0.995
+    100-150k  -2.03  -1.20  -1.04  -0.62  -0.57  -0.17  -1.24  -1.65  -0.57  -2.35  -2.29  -2.53  -2.43  -3.12  -2.64
+    150-200k  -1.98  -1.17  -0.94  -0.59  -0.67  -0.12  -1.11  -1.43  -0.68  -2.27  -2.31  -2.41  -2.49  -3.11  -2.69
+(3) profile by regulator third (thirds taken inside conductor tenths):
+    small   -1.95  -0.99  -1.23  -0.88  -0.97  -0.30  -1.67  -2.09  -1.02  -2.64  -2.74  -2.97  -2.67  -2.75  -1.86
+    middle  -2.08  -1.35  -1.02  -0.46  -0.38   0.02  -0.91  -1.27  -0.35  -2.18  -2.18  -2.26  -2.29  -3.23  -2.83
+    large   -1.98  -1.21  -0.72  -0.47  -0.51  -0.16  -0.95  -1.25  -0.50  -2.12  -1.98  -2.19  -2.43  -3.36  -3.30
+    large minus small  -0.04  -0.23   0.51   0.41   0.45   0.14   0.72   0.84   0.52   0.52   0.76   0.78   0.24  -0.61  -1.44
+(4) 100-150k: large minus small, mean over bins 0.262, bins positive 11/15
+(4) 150-200k: large minus small, mean over bins 0.217, bins positive 11/15
+    correlation of the difference curve between the two halves: 0.979
+    median regulator by third: 0.397, 1.215, 3.797

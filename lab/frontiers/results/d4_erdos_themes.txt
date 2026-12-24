@@ -1,0 +1,253 @@
+problems with Lean files: 1110; metadata entries: 1221
+
+=== three-part sums (x+y=z, x+z=2y, three unit fractions): 19 open
+  # 168 open         prize     no posts   9 claims  0 OEIS A004059,A057561,A094708,A38643 additive combinatorics
+        # Erdős Problem 168 What is the limit $F(N)/N$ as $N \to \infty$? Writing each positive integer as $u2^a3^b$ with $\gcd(u,6)=1$ splits the problem into independent components. For the increasing sequence of $3$-smooth numbers $d_j
+  # 197 open         prize     no posts   1 claims  0 OEIS                                arithmetic progressions
+        # Erdős Problem 197 Can $\mathbb{N}$ be partitioned into two sets, each of which can be permuted to avoid monotone 3-term arithmetic progressions?
+  # 201 open         prize     no posts   0 claims  0 OEIS A003002,A003003,A003004,A00300 additive combinatorics, arithmetic progressio
+        # Erdős Problem 201 Let $G_k(N)$ be such that any set of $N$ integers contains a subset of size at least $G_k(N)$ which does not contain a $k$-term arithmetic progression. Determine the size of $G_k(N)$. How does it relate to $R_k
+  # 340 open         prize     no posts   0 claims  0 OEIS A080200,A005282,A394212        number theory, additive combinatorics, sidon 
+        # Erdős Problem 340 Let $A = \{1, 2, 4, 8, 13, 21, 31, 45, 66, 81, 97, \ldots\}$ be the greedy Sidon sequence: we begin with $1$ and iteratively include the next smallest integer that preserves the Sidon property (i.e. there are n
+  # 367 open         prize     no posts   7 claims  0 OEIS A057521                        number theory, powerful
+        # Erdős Problem 367 Let $B_2(n)$ be the $2$-full part of $n$ (that is, $B_2(n)=n/n'$ where $n'$ is the product of all primes that divide $n$ exactly once). Is it true that, for every fixed $k \geq 1$, $\prod_{n \leq m < n+k} B_2(m
+  # 483 open         prize     no posts   4 claims  0 OEIS A030126                        number theory, additive combinatorics, ramsey
+        # Erdős Problem 483 Let $f(k)$ be the minimal $N$ such that if $\{1,\ldots,N\}$ is $k$-coloured then there is a monochromatic solution to $a+b=c$. Estimate $f(k)$. In particular, is it true that $f(k) < c^k$ for some constant $c>0
+  # 657 open         prize     no posts   7 claims  0 OEIS                                geometry, distances
+        # Erdős Problem 657 Is it true that if $A\subset \mathbb{R}^2$ is a set of $n$ points such that every subset of $3$ points determines $3$ distinct distances (that is, $A$ has no isosceles triangles, degenerate ones included) then 
+  # 683 open         prize     no posts   6 claims  0 OEIS A006530,A074399,A121359        number theory, primes, binomial coefficients
+        # Erdős Problem 683 Let $P(n, k)$ be the largest prime factor of $\binom{n}{k}$. Let $P(n, k)$ be the largest prime factor of $\binom{n}{k}$. There exists $c > 0$ such that $P(n, k) \ge \min(n - k + 1, k^{1 + c})$ for all $0 < k \
+  # 787 open         prize     no posts   5 claims  0 OEIS A403678                        additive combinatorics
+        # Erdős Problem 787 For `G = ℝ` or `G = ℤ`, the set of such `m` contains `0` and is bounded by `n`, so `sSup` is its maximum, not a junk value. `Disjoint B.restrictedSumset A` says that $b_1 + b_2 \notin A$ for all distinct $b_1, 
+  # 790 open         prize     no posts   1 claims  2 OEIS                                additive combinatorics
+        # Erdős Problem 790 Let $l(n)$ be maximal such that if $A\subset\mathbb{Z}$ with $\lvert A\rvert=n$ then there exists a sum-free $B\subseteq A$ with $\lvert B\rvert \geq l(n)$ - that is, $B$ is such that there are no solutions to 
+  # 792 open         prize     no posts   3 claims  2 OEIS A403580                        additive combinatorics
+        # Erdős Problem 792 Let $f(n)$ be maximal such that in any $A\subset \mathbb{Z}$ with $\lvert A\rvert=n$ there exists some sum-free subset $B\subseteq A$ with $\lvert B\rvert \geq f(n)$, so that there are no solutions to $$a+b=c$$
+  # 876 open         prize     no posts   1 claims  3 OEIS                                additive combinatorics
+        # Erdős Problem 876 For an infinite set `A = {a₁ < a₂ < ⋯}`, `Nat.nth (· ∈ A) k` is $a_{k+1}$, because the enumeration starts at index `0`. Hence `gap A n` is $a_{n+1}-a_n$ for $n\geq 1$. The value at `n = 0` is junk and is never 
+  # 938 open         prize     no posts   2 claims  0 OEIS A001694,A076446                number theory, powerful
+        # Erdős Problem 938 Let $A=\{n_1 < n_2 < \cdots\}$ be the sequence of powerful numbers (if $p\mid n$ then $p^2\mid n$). Are there only finitely many three-term progressions of consecutive terms $n_k,n_{k+1},n_{k+2}$?
+  # 939 open         prize     no posts   9 claims  0 OEIS A297867,A036966                number theory, powerful
+        # Erdős Problem 939 If $r≥4$ then can the sum of $r-2$ coprime $r$-powerful numbers ever be itself $r$-powerful? If $r≥4$, are there at most finitely many sums of $r-2$ coprime $r$-powerful numbers that are themselves $r$-powerful
+  # 949 open         prize     no posts   8 claims  0 OEIS                                ramsey theory
+        # Erdős Problem 949 Let $S \subseteq \mathbb{R}$ be a set containing no solutions to $a + b = c$. Must there be a set $A \subseteq \mathbb{R} \setminus S$ of cardinality continuum such that $A + A \subseteq \mathbb{R}\setminus S$?
+  # 961 open         prize     no posts   1 claims  0 OEIS A213253                        number theory
+        # Erdős Problem 961 For $k$, let $f(k)$ be the minimal $n$ such that every set of $n$ consecutive integers $>k$ contains an integer divisible by a prime $>k$, i.e. not $(k+1)$-smooth. For $k > 0$ such an $n$ exists by `erdos_961.v
+  # 973 open (Lean)  prize     no posts   6 claims  2 OEIS                                analysis
+        # Erdős Problem 973 Does there exist a constant $C>1$ such that, for every $n\geq 2$, there exists a sequence $z_i\in \mathbb{C}$ with $z_1=1$ and $\lvert z_i\rvert \geq 1$ for all $1\leq i\leq n$ with $\max_{2\leq k\leq n+1}\left
+  #1097 open (Lean)  prize     no posts  17 claims  0 OEIS                                number theory, additive combinatorics
+        # Erdős Problem 1097 *References:* - [erdosproblems.com/1097](https://www.erdosproblems.com/1097) - [Bo99] Bourgain, J., On the dimension of {K}akeya sets and related maximal inequalities. Geom. Funct. Anal. (1999), 256--282 - [Ka
+  #1186 open         prize     no posts   0 claims  1 OEIS A121385                        additive combinatorics, arithmetic progressio
+        # Erdős Problem 1186 If it converges, `δ k` is its limit. Any $2$-colouring gives an upper bound for `minMonoCount`. In $\{1,\ldots,5\}$ the $3$-term progressions are $\{a,a+1,a+2\}$ for $a \in \{1,2,3\}$ and $\{1,3,5\}$. Let $\de
+
+=== triangles and isosceles: 42 open
+  #  80 open         prize     no posts   1 claims  0 OEIS                                graph theory, ramsey theory
+        # Erdős Problem 80 Let $c>0$ and let $f_c(n)$ be the maximal $m$ such that every graph $G$ with $n$ vertices and at least $cn^2$ edges, where each edge is contained in at least one triangle, must contain a book of size $m$, that i
+  #  91 open         prize     no posts   7 claims  0 OEIS A186704                        geometry, distances
+        # Erdős Problem 91 Suppose $A\subset \mathbb{R}^2$ has $\lvert A\rvert=n$ and minimises the number of distinct distances between points in $A$. Prove that for large $n$ there are at least two (and probably many) such $A$ which are
+  #  99 open         prize   $100 posts   0 claims  0 OEIS                                geometry, distances
+        # Erdős Problem 99 For sufficiently large n, is it the case that any set of n points with minimum distance $1$ that minimizes diameter must contain an equilateral triangle of side length 1?
+  # 132 open (Lean)  prize   $100 posts   6 claims  3 OEIS                                distances
+        # Erdős Problem 132 Let $A\subset \mathbb{R}^2$ be a set of $n$ points. Must there be two distances which occur at least once but between at most $n$ pairs of points? Note: we restrict to $n \geq 5$ following [Er84c]; the statemen
+  # 165 open         prize   $250 posts   5 claims  0 OEIS A000791                        graph theory, ramsey theory
+        # Erdős Problem 165 Does the normalised Ramsey number converge to a positive constant? The triangle-free process lower bound, proved independently by Bohman–Keevash [BoKe21] and Fiz Pontiveros–Griffiths–Morris [PGM20]: $$\liminf_{
+  # 173 open (Lean)  prize     no posts   1 claims  0 OEIS                                geometry, ramsey theory
+        # Erdős Problem 173 *References:* - [erdosproblems.com/173](https://www.erdosproblems.com/173) - [Sh76] Shader, L. E., *All right triangles are Ramsey in $E^2$!*. J. Combin. Theory Ser. A (1976), 385-389. - [Pl26] Plasma AI, *Ever
+  # 174 open         prize     no posts   5 claims  0 OEIS                                geometry, ramsey theory
+        # Erdős Problem 174 *References:* - [erdosproblems.com/174](https://www.erdosproblems.com/174) - [EGMRSS73] Erdős, P. and Graham, R. L. and Montgomery, P. and Rothschild, B. L. and Spencer, J. and Straus, E. G., *Euclidean Ramsey 
+  # 352 open         prize     no posts  17 claims  0 OEIS                                geometry
+        # Erdős Problem 352 Is there some $c > 0$ such that every measurable $A \subseteq \mathbb{R}^2$ of measure $\geq c$ contains the vertices of a triangle of area 1?
+  # 503 open         prize     no posts  16 claims  0 OEIS A175769                        geometry, distances
+        # Erdős Problem 503 What is the size of the largest $A \subseteq \mathbb{R}^n$ such that every three points from $A$ determine an isosceles triangle? That is, for any three points $x$, $y$, $z$ from $A$, at least two of the distan
+  # 507 open         prize     no posts   0 claims  0 OEIS                                geometry
+        # Erdős Problem 507 Let $\alpha(n)$ be such that every set of $n$ points in the unit disk contains three points which determine a triangle of area at most $\alpha(n)$. Estimate $\alpha(n)$. Estimate a lower bound for$\alpha(n)$. O
+  # 508 open         prize     no posts   1 claims  0 OEIS                                geometry, ramsey theory
+        # Erdős Problem 508 How many colors are required to color the plane such that no two points at distance 1 from each other have the same color? It is known that $6 \leq \chi(\mathbb{R}^2) \leq 7$; see `HadwigerNelsonAtLeastSix` and
+  # 554 open         prize     no posts   4 claims  0 OEIS A003323                        graph theory, ramsey theory
+        # Erdős Problem 554 Let $R_k(G)$ denote the minimal $m$ such that if the edges of $K_m$ are $k$-coloured then there is a monochromatic copy of $G$. Show that $$\lim_{k\to \infty}\frac{R_k(C_{2n+1})}{R_k(K_3)}=0$$ for any $n\geq 2$
+  # 573 open (Lean)  prize     no posts   1 claims  0 OEIS A006856                        graph theory, turan number
+        # Erdős Problem 573 Is it true that $$\mathrm{ex}(n;\{C_3,C_4\})\sim (n/2)^{3/2}?$$ A problem of Erdős and Simonovits. This problem is asking whether the threshold is the same as for forbidding $C_4$ and all odd cycles (see `erdos
+  # 588 open (Lean)  prize   $100 posts   0 claims  0 OEIS A006065,A008997                geometry
+        # Erdős Problem 588 Let $f_k(n)$ be minimal such that if $n$ points in $\mathbb{R}^2$ have no $k+1$ points on a line then there must be at most $f_k(n)$ many lines containing at least $k$ points. Is it true that $$f_k(n) = o(n^2)$
+  # 596 open         prize     no posts   1 claims  0 OEIS                                graph theory, ramsey theory, set theory
+        # Erdős Problem 596 For which finite graph pairs $(G_1, G_2)$ is it true that (1) for every $n \geq 1$ there is a graph $H$ without a $G_1$ such that any $n$-colouring of $H$'s edges contains a monochromatic $G_2$, and yet (2) for
+  # 597 open         prize     no posts   0 claims  1 OEIS                                graph theory, ramsey theory, set theory
+        # Erdős Problem 597 Let $G$ be a graph on at most $\aleph_1$ vertices which contains no $K_4$ and no $K_{\aleph_0,\aleph_0}$ (the complete bipartite graph with $\aleph_0$ vertices in each class). Is it true that $$\omega_1^2 \to (
+  # 600 open         prize     no posts   1 claims  0 OEIS A400028                        graph theory
+        # Erdős Problem 600 Let $e(n,r)$ be minimal such that every graph on $n$ vertices with at least $e(n,r)$ edges, each edge contained in at least one triangle, must have an edge contained in at least $r$ triangles. Let $r \geq 2$. I
+  # 611 open         prize     no posts   0 claims  0 OEIS                                graph theory
+        # Erdős Problem 611 For large $n$ only $k \geq 2$ matters, since some triangle-free graph has $\tau(G) \geq (1 - c)n$; so ignoring maximal cliques on one vertex does not change $k_c(n)$ asymptotically. For a graph $G$ let $\tau(G)
+  # 620 open (Lean)  prize     no posts   2 claims  0 OEIS A403071                        graph theory
+        # Erdős Problem 620 How large must the largest induced triangle-free subgraph of a $K_4$-free graph on $n$ vertices be? Determine the order of growth of $f(n)$. Morris, Sahasrabudhe, and Verstraëte [MSV26] proved $f(n) = \Theta(\s
+  # 634 open         prize    $25 posts   0 claims  2 OEIS A005792                        geometry
+        Erdős Problem 634 Find all positive integers $n$ such that there exists a triangle that can be cut into $n$ congruent triangles.
+  # 657 open         prize     no posts   7 claims  0 OEIS                                geometry, distances
+        # Erdős Problem 657 Is it true that if $A\subset \mathbb{R}^2$ is a set of $n$ points such that every subset of $3$ points determines $3$ distinct distances (that is, $A$ has no isosceles triangles, degenerate ones included) then 
+  # 667 open         prize     no posts   1 claims  0 OEIS                                graph theory, ramsey theory
+        # Erdős Problem 667 A problem of Erdős, Faudree, Rousseau, and Schelp on the growth exponent of the largest clique that is guaranteed inside a locally dense graph. Let $p, q \geq 1$ be fixed integers. Define $H(n) = H(n; p, q)$ to
+  # 668 open         prize     no posts   3 claims  0 OEIS A385657                        geometry, distances
+        # Erdős Problem 668 Is it true that the number of incongruent sets of $n$ points in $\mathbb{R}^2$ which maximise the number of unit distances tends to infinity as $n\to\infty$? The actual maximal number of unit distances is the s
+  # 719 open         prize     no posts   1 claims  1 OEIS                                graph theory, hypergraphs
+        # Erdős Problem 719 Let $r\geq 2$, and let $\mathrm{ex}_r(n;K_{r+1}^r)$ be the maximum number of $r$-edges that can be placed on $n$ vertices without forming a $K_{r+1}^r$ (the $r$-uniform complete graph on $r+1$ vertices). Is eve
+  # 738 open         prize     no posts   1 claims  0 OEIS                                graph theory, chromatic number
+        # Erdős Problem 738 If $G$ has infinite chromatic number and is triangle-free (contains no $K_3$) then must $G$ contain every tree as an induced subgraph? A conjecture of Gyárfás. The graph $G$ may be infinite; infinite chromatic 
+  # 802 open         prize     no posts   1 claims  0 OEIS                                graph theory
+        # Erdős Problem 802 Is it true that any $K_r$-free graph on $n$ vertices with average degree $t$ contains an independent set on $$\gg_r \frac{\log t}{t}n$$ many vertices? A conjecture of Ajtai, Erdős, Komlós, and Szemerédi [AEKS81
+  # 813 open         prize     no posts   0 claims  0 OEIS                                graph theory
+        # Erdős Problem 813 For $n < 7$ there is no such set, so the condition is vacuous. `h n` is $h(n)$: the smallest clique number of a graph on $n$ vertices in which every set of $7$ vertices contains a triangle. The complete graph s
+  # 827 open         prize     no posts   7 claims  0 OEIS                                geometry
+        # Erdős Problem 827 For a set with no three collinear points, every triple lies on exactly one circle, so this says that the $\binom{|S|}{3}$ circumradii are pairwise different. $n_k$: the least $m$ such that every set of $m$ poin
+  # 831 open         prize     no posts   2 claims  0 OEIS                                geometry
+        # Erdős Problem 831 For a finite `P` this set is finite, since three distinct points lie on at most one circle. The number of circles of different radii passing through three points of `P`. `h n` is the minimum, over all sets `P` 
+  # 934 open         prize     no posts   6 claims  2 OEIS                                graph theory
+        # Erdős Problem 934 For `1 ≤ t` the two edges are automatically distinct (indeed vertex-disjoint): `t = 1` means vertex-disjoint edges and `t = 2` means an induced `2K₂`. Only `1 ≤ t` is intended. `h t d` is $h_t(d)$: the least `m
+  #1011 open         prize     no posts  10 claims  0 OEIS                                graph theory
+        # Erdős Problem 1011 Let $f_r(n)$ be minimal such that every graph on $n$ vertices with $\geq f_r(n)$ edges and chromatic number $\geq r$ contains a triangle. Determine $f_r(n)$. If $r>n$, no $n$-vertex graph has chromatic number 
+  #1013 open         prize     no posts  15 claims  0 OEIS A292528                        graph theory, chromatic number
+        # Erdős Problem 1013 Let $h_3(k)$ be the minimal $n$ such that there exists a triangle-free graph on $n$ vertices with chromatic number $k$. Find an asymptotic for $h_3(k)$, and also prove $$\lim_{k\to \infty}\frac{h_3(k+1)}{h_3(k
+  #1017 open (Lean)  prize     no posts   3 claims  0 OEIS                                graph theory
+        # Erdős Problem 1017 For infeasible parameters the value is zero. Partitioning into individual edges gives the bound $f(n,k) \le k$. The infimum defining $f$ is an attained uniform bound. A graph with no edges needs no cliques in 
+  #1033 open (Lean)  prize     no posts   9 claims  0 OEIS                                graph theory
+        # Erdős Problem 1033 Let $h(n)$ be such that every graph on $n$ vertices with $>n^2/4$ many edges contains a triangle whose vertices have degrees summing to at least $h(n)$. Estimate $h(n)$. In particular, is it true that $$h(n)\g
+  #1086 open         prize     no posts   0 claims  0 OEIS                                geometry, distances
+        # Erdős Problem 1086 Let $g(n)$ be minimal such that any set of $n$ points in $\mathbb{R}^2$ contains the vertices of at most $g(n)$ many triangles with the same area. Estimate $g(n)$. Only triangles of positive area are counted. 
+  #1104 open         prize     no posts   2 claims  0 OEIS A292528                        graph theory, chromatic number
+        # Erdős Problem 1104 *Reference:* https://www.erdosproblems.com/1104 Maximum chromatic number of a triangle-free graph on `n` vertices. Lower bound (Hefty–Horn–King–Pfender 2025). $$ (1 - o(1)) \sqrt{\frac{n}{\log n}} \le f(n), $$
+  #1111 open (Lean)  prize     no posts   2 claims  0 OEIS                                graph theory
+        # Erdős Problem 1111 If $G$ is a finite graph and $A,B$ are disjoint sets of vertices then we call $A,B$ anticomplete if there are no edges between $A$ and $B$. If $t,c\geq 1$ then there exists $d\geq 1$ such that if $\chi(G)\geq 
+  #1155 open         prize     no posts   1 claims  0 OEIS                                graph theory
+        # Erdős Problem 1155 If $f(n)$ is the number of edges remaining, is it true that $\mathbb{E}[f(n)] \asymp n^{3/2}$ and that $f(n) \ll n^{3/2}$ almost surely? A problem of Bollobás and Erdős [Bo98, p.231][Va99, 3.61]. Bohman, Friez
+  #1175 open         prize     no posts   1 claims  0 OEIS                                set theory, chromatic number
+        # Erdős Problem 1175 Let $\kappa$ be an uncountable cardinal. Must there exist a cardinal $\lambda$ such that every graph with chromatic number $\lambda$ contains a triangle-free subgraph with chromatic number $\kappa$? Shelah pro
+  #1178 open         prize     no posts   1 claims  0 OEIS                                graph theory, hypergraphs
+        # Erdős Problem 1178 For $r\geq 3$ let $d_r(e)$ be the minimal $d$ such that $$\mathrm{ex}_r(n,\mathcal{F})=o(n^2),$$ where $\mathcal{F}$ is the family of $r$-uniform hypergraphs on $d$ vertices with $e$ edges. Prove that $$d_r(e)
+  #1182 open (Lean)  prize     no posts   4 claims  2 OEIS A403237,A403238                graph theory, ramsey theory
+        # Erdős Problem 1182 For connected `G` one always has $R(K_3,G)\ge 2n-1$ (see `erdos_1182.variants.ramsey_ge`), so this says that the Ramsey number attains its lower bound. [Er78, p. 33] states the problem for arbitrary graphs $G(
+  #1207 open         prize     no posts   1 claims  0 OEIS                                geometry, distances
+        # Erdős Problem 1207 Let $P_d(n)$ be such that in any set of $n$ points in $\mathbb{R}^d$ there exist at least $P_d(n)$ many points which do not contain an isosceles triangle. Estimate $P_d(n)$ - in particular, is it true that $$P
+
+=== lattices: 8 open
+  # 160 open         prize     no posts   2 claims  4 OEIS A402186                        additive combinatorics, arithmetic progressio
+        # Erdős Problem 160 Let $h(n)$ be the smallest $k$ such that $\{1,\ldots,n\}$ can be coloured with $k$ colours so that every four-term arithmetic progression must contain at least three distinct colours. On [Mathoverflow](https://
+  # 168 open         prize     no posts   9 claims  0 OEIS A004059,A057561,A094708,A38643 additive combinatorics
+        # Erdős Problem 168 What is the limit $F(N)/N$ as $N \to \infty$? Writing each positive integer as $u2^a3^b$ with $\gcd(u,6)=1$ splits the problem into independent components. For the increasing sequence of $3$-smooth numbers $d_j
+  # 529 open         prize     no posts   2 claims  0 OEIS                                geometry, probability
+        # Erdős Problem 529 Let $d_k(n)$ denote the expected Euclidean distance from the origin of the endpoint of a uniformly random $n$-step self-avoiding walk on $\mathbb{Z}^k$. The problem asks whether $d_2(n)/\sqrt{n} \to \infty$ (Pa
+  # 782 open         prize     no posts   1 claims  0 OEIS                                number theory
+        # Erdős Problem 782 Do the squares contain arbitrarily long quasi-progressions? That is, does there exist some constant $C>0$ such that, for any $k$, the squares contain a sequence $x_1,\ldots,x_k$ where, for some $d$ and all $1\l
+  # 829 open         prize     no posts   2 claims  0 OEIS A025455,A025468                number theory
+        # Erdős Problem 829 Let $A \subseteq \mathbb{N}$ be the set of perfect cubes. Is it true that $(1_A \ast 1_A)(n) \ll (\log n)^{O(1)}$? That is, does there exist a natural number $C$ such that the number of representations of $n$ a
+  #1084 open         prize     no posts   5 claims  0 OEIS A045945,A047932                geometry, distances
+        # Erdős Problem 1084 Let `f_2(n)` be the maximum number of pairs of points at distance exactly `1` among any set of `n` points in `ℝ²`, under the condition that all pairwise distances are at least `1`. Estimate the growth of `f_2(
+  #1183 open         prize     no posts  11 claims  1 OEIS                                combinatorics, ramsey theory
+        # Erdős Problem 1183 Let $f(n)$ be maximal such that in any $2$-colouring of the subsets of $\{1,\ldots,n\}$ there is always a monochromatic family of at least $f(n)$ sets which is closed under taking unions and intersections. Est
+  #1212 open (Lean)  prize     no posts   3 claims  1 OEIS                                number theory, primes
+        # Erdős Problem 1212 Let $G$ be the graph with vertex set those pairs $(x,y)\in \mathbb{N}^2$ with $\mathrm{gcd}(x,y)=1$, in which we join two vertices if the differ in only one coordinate, and there by $\pm 1$. Is there a path go
+
+=== collinear points and cubic curves: 18 open
+  #  98 open         prize     no posts   5 claims  0 OEIS                                geometry, distances
+        # Erdős Problem 98 Let $h(n)$ be such that any $n$ points in $\mathbb{R}^2$, with no three on a line and no four on a circle, determine at least $h(n)$ distinct distances. Does $h(n)/n\to \infty$? Erdős could not even prove $h(n)\
+  # 101 open         prize   $100 posts   0 claims  0 OEIS A006065                        geometry
+        # Erdős Problem 101 *Reference:* [erdosproblems.com/101](https://www.erdosproblems.com/101) The maximum number of lines containing exactly $4$ points among all sets $S$ of $n$ points in $\mathbb{R}^2$ satisfying the condition that
+  # 102 open         prize     no posts   0 claims  0 OEIS                                geometry
+        # Erdős Problem 102 Let $c > 0$ and let $h_c(n)$ be such that for any $n$ points in $\mathbb{R}^2$ with at least $cn^2$ lines that each contain more than three of the points, some line contains $h_c(n)$ of the points. Is it true t
+  # 130 open (Lean)  prize     no posts   1 claims  2 OEIS                                graph theory, chromatic number
+        # Erdős Problem 130 Let $A\subset\mathbb{R}^2$ be an infinite set which contains no three points on a line and no four points on a circle. Consider the graph with vertices the points in $A$, where two vertices are joined by an edg
+  # 213 open         prize     no posts   1 claims  0 OEIS                                geometry, distances
+        # Erdős Problem 213 Let $n \geq 4$. Are there $n$ points in $\mathbb{R}^2$, no three on a line and no four on a circle, such that all pairwise distances are integers? The best construction to date, due to Kreisel and Kurz, has $n 
+  # 217 open         prize     no posts   3 claims  0 OEIS                                geometry, distances
+        # Erdős Problem 217 For which $n$ do there exist $n$ points in $\mathbb{R}^2$, no three on a line and no four on a circle, that determine $n-1$ distinct distances whose multiplicities are $1,2,\ldots,n-1$? The condition $n>0$ excl
+  # 507 open         prize     no posts   0 claims  0 OEIS                                geometry
+        # Erdős Problem 507 Let $\alpha(n)$ be such that every set of $n$ points in the unit disk contains three points which determine a triangle of area at most $\alpha(n)$. Estimate $\alpha(n)$. Estimate a lower bound for$\alpha(n)$. O
+  # 588 open (Lean)  prize   $100 posts   0 claims  0 OEIS A006065,A008997                geometry
+        # Erdős Problem 588 Let $f_k(n)$ be minimal such that if $n$ points in $\mathbb{R}^2$ have no $k+1$ points on a line then there must be at most $f_k(n)$ many lines containing at least $k$ points. Is it true that $$f_k(n) = o(n^2)$
+  # 589 open         prize     no posts   1 claims  0 OEIS                                geometry
+        # Erdős Problem 589 Let $g(n)$ be maximal such that in any set of $n$ points in $\mathbb{R}^2$ with no four points on a line there exists a subset on $g(n)$ points with no three points on a line. Estimate $g(n)$. This asks for an 
+  # 654 open         prize     no posts   2 claims  0 OEIS                                geometry, distances
+        # Erdős Problem 654 Let $f(n)$ be such that, given any $x_1,\ldots,x_n\in \mathbb{R}^2$ with no four points on a circle, there exists some $x_i$ with at least $f(n)$ many distinct distances to the other $x_j$. Is it true that $f(n
+  # 655 open (Lean)  prize     no posts   5 claims  0 OEIS                                geometry, distances
+        # Erdős Problem 655 Let $x_1,\ldots,x_n\in \mathbb{R}^2$ be such that no circle whose centre is one of the $x_i$ contains three other points. Are there at least $$(1+c)\frac{n}{2}$$ distinct distances determined between the $x_i$,
+  # 657 open         prize     no posts   7 claims  0 OEIS                                geometry, distances
+        # Erdős Problem 657 Is it true that if $A\subset \mathbb{R}^2$ is a set of $n$ points such that every subset of $3$ points determines $3$ distinct distances (that is, $A$ has no isosceles triangles, degenerate ones included) then 
+  # 669 open         prize     no posts   0 claims  0 OEIS A003035,A006065,A008997        geometry
+        # Erdős Problem 669 Let $F_k(n)$ be minimal such that for any $n$ points in $\mathbb{R}^2$ there exist at most $F_k(n)$ many distinct lines passing through at least $k$ of the points, and $f_k(n)$ similarly but with lines passing 
+  # 827 open         prize     no posts   7 claims  0 OEIS                                geometry
+        # Erdős Problem 827 For a set with no three collinear points, every triple lies on exactly one circle, so this says that the $\binom{|S|}{3}$ circumradii are pairwise different. $n_k$: the least $m$ such that every set of $m$ poin
+  # 831 open         prize     no posts   2 claims  0 OEIS                                geometry
+        # Erdős Problem 831 For a finite `P` this set is finite, since three distinct points lie on at most one circle. The number of circles of different radii passing through three points of `P`. `h n` is the minimum, over all sets `P` 
+  # 838 open         prize     no posts   3 claims  0 OEIS                                geometry, convex
+        # Erdős Problem 838 Let $f(n)$ be maximal such that any $n$ points in $\mathbb{R}^2$, with no three on a line, determine at least $f(n)$ different convex subsets. Estimate $f(n)$ - in particular, does there exist a constant $c$ su
+  #1086 open         prize     no posts   0 claims  0 OEIS                                geometry, distances
+        # Erdős Problem 1086 Let $g(n)$ be minimal such that any set of $n$ points in $\mathbb{R}^2$ contains the vertices of at most $g(n)$ many triangles with the same area. Estimate $g(n)$. Only triangles of positive area are counted. 
+  #1207 open         prize     no posts   1 claims  0 OEIS                                geometry, distances
+        # Erdős Problem 1207 Let $P_d(n)$ be such that in any set of $n$ points in $\mathbb{R}^d$ there exist at least $P_d(n)$ many points which do not contain an isosceles triangle. Estimate $P_d(n)$ - in particular, is it true that $$P
+
+=== digits and bases: 12 open
+  # 124 open         prize     no posts  15 claims  0 OEIS                                number theory, base representations, complete
+        # Erdős Problem 124 Let $3 \le d_1 < d_2 < \dots < d_r$ be integers such that $$\sum_{1 \le i \le r}\frac 1{d_i - 1} \ge 1.$$ Can all sufficiently large integers be written as a sum of the shape $\sum_i c_ia_i$ where $c_i \in \{0,
+  # 168 open         prize     no posts   9 claims  0 OEIS A004059,A057561,A094708,A38643 additive combinatorics
+        # Erdős Problem 168 What is the limit $F(N)/N$ as $N \to \infty$? Writing each positive integer as $u2^a3^b$ with $\gcd(u,6)=1$ splits the problem into independent components. For the increasing sequence of $3$-smooth numbers $d_j
+  # 291 open         prize     no posts   3 claims  0 OEIS A110566                        number theory, unit fractions
+        # Erdős Problem 291 Let $n\geq 1$ and define $L_n$ to be the least common multiple of $\{1,\ldots,n\}$ and $a_n$ by $\sum_{1\leq k\leq n}\frac{1}{k}=\frac{a_n}{L_n}$. Is it true that $(a_n,L_n)=1$ occurs for infinitely many $n$? F
+  # 338 open         prize     no posts   4 claims  1 OEIS                                number theory, additive basis
+        # Erdős Problem 338 What are necessary and sufficient conditions that this exists? A solution must fill in `Erdos338.erdos_338.answer` with the condition and prove the equivalence. Whether a condition is a satisfactory answer is u
+  # 349 open         prize     no posts  12 claims  2 OEIS                                number theory, complete sequences
+        # Erdős Problem 349 For what values of $t,\alpha \in (0,\infty)$ is the sequence $\lfloor t\alpha^n\rfloor$ complete? For what values of $t,\alpha \in (0,\infty)$ is the sequence $\lfloor t\alpha^n\rfloor$ complete (that is, all s
+  # 406 open         prize     no posts   5 claims  0 OEIS                                number theory, base representations
+        # Erdős Problem 406 Is it true that there are only finitely many powers of $2$ which have only the digits $0$ and $1$ when written in base $3$? If we only allow the digits $1$ and $2$ then $2^{15}$ seems to be the largest such pow
+  # 524 open (Lean)  prize     no posts  11 claims  0 OEIS                                analysis, probability, polynomials
+        # Erdős Problem 524 For $t \in (0, 1)$ let $t = \sum_{k \ge 1} \epsilon_k(t) 2^{-k}$ with $\epsilon_k(t) \in \{0, 1\}$, and let $$M_n(t) = \max_{x \in [-1, 1]} \left| \sum_{1 \le k \le n} (-1)^{\epsilon_k(t)} x^k \right|.$$ What i
+  # 676 open         prize     no posts   9 claims  1 OEIS A390181                        number theory
+        # Erdős Problem 676 Is every sufficiently large integer of the form $ap^2+b$ for some prime $p$ and integers $a \geq 1$ and $0 \leq b < p$? What if the condition that $p$ is prime is omitted? Selfridge and Wagstaff made a 'prelimi
+  # 805 open         prize     no posts   0 claims  0 OEIS                                graph theory
+        # Erdős Problem 805 If every set of `m` vertices contains a clique and an independent set of size `k`, so does every set of `m' ≥ m` vertices. Thus "every induced subgraph on exactly `m` vertices" and "every set of at least `m` ve
+  # 940 open         prize     no posts   8 claims  1 OEIS                                number theory, powerful
+        # Erdős Problem 940 Let $r \ge 3$. Is it true that the set of integers which are the sum of at most $r$ $r$-powerful numbers has density $0$? The set of integers which are the sum of at most two $2$-powerful numbers has density $0
+  #1107 open         prize     no posts   1 claims  0 OEIS A056828,A392342,A392343,A40147 number theory, powerful
+        # Erdős Problem 1107 Let $r \ge 2$. Is every large integer the sum of at most $r + 1$ many $r$-powerful numbers? Heath-Brown [He88] proved every large integer the sum of at most three $2$-powerful numbers.
+  #1162 open         prize     no posts   0 claims  2 OEIS A005432                        group theory
+        # Erdős Problem 1162 Is there a statistical theorem on their order? A problem of Erdős and Turán [Va99, 5.73]. We state the first question: `erdos_1162.answer` is a function asymptotically equivalent to the number $f(n)$ of subgro
+
+=== magic squares, Hadamard, determinants: 1 open
+  # 840 open         prize     no posts   0 claims  0 OEIS                                additive combinatorics, sidon sets
+        # Erdős Problem 840 Let $f(N)$ be the size of the largest quasi-Sidon subset $A\subset\{1,\ldots,N\}$, where we say that $A$ is quasi-Sidon if $$\lvert A+A\rvert=(1+o(1))\binom{\lvert A\rvert}{2}.$$ How does $f(N)$ grow? Following
+
+=== Steiner triple systems and designs: 11 open
+  # 291 open         prize     no posts   3 claims  0 OEIS A110566                        number theory, unit fractions
+        # Erdős Problem 291 Let $n\geq 1$ and define $L_n$ to be the least common multiple of $\{1,\ldots,n\}$ and $a_n$ by $\sum_{1\leq k\leq n}\frac{1}{k}=\frac{a_n}{L_n}$. Is it true that $(a_n,L_n)=1$ occurs for infinitely many $n$? F
+  # 411 open         prize     no posts   6 claims  1 OEIS A383044                        number theory, iterated functions
+        # Erdős Problem 411 Let $g_1=g(n)=n+\phi(n)$ and $g_k(n)=g(g_{k-1}(n))$. For which $n$ and $r$ is it true that $g_{k+r}(n)=2g_k(n)$ for all large $k$? Here `g^[k]` is the $k$-fold iterate of `g`. The known solutions with $r = 2$ i
+  # 589 open         prize     no posts   1 claims  0 OEIS                                geometry
+        # Erdős Problem 589 Let $g(n)$ be maximal such that in any set of $n$ points in $\mathbb{R}^2$ with no four points on a line there exists a subset on $g(n)$ points with no three points on a line. Estimate $g(n)$. This asks for an 
+  # 596 open         prize     no posts   1 claims  0 OEIS                                graph theory, ramsey theory, set theory
+        # Erdős Problem 596 For which finite graph pairs $(G_1, G_2)$ is it true that (1) for every $n \geq 1$ there is a graph $H$ without a $G_1$ such that any $n$-colouring of $H$'s edges contains a monochromatic $G_2$, and yet (2) for
+  # 600 open         prize     no posts   1 claims  0 OEIS A400028                        graph theory
+        # Erdős Problem 600 Let $e(n,r)$ be minimal such that every graph on $n$ vertices with at least $e(n,r)$ edges, each edge contained in at least one triangle, must have an edge contained in at least $r$ triangles. Let $r \geq 2$. I
+  # 665 open         prize     no posts   1 claims  0 OEIS                                combinatorics
+        # Erdős Problem 665 Is there a constant $C>0$ and, for all large $n$, a pairwise balanced design such that $$\lvert A_i\rvert > n^{1/2}-C$$ for all $1\leq i\leq m$?
+  # 734 open         prize     no posts   3 claims  0 OEIS                                combinatorics
+        # Erdős Problem 734 *References:* - [erdosproblems.com/734](https://www.erdosproblems.com/734) - [Er81] Erdős, P., On the combinatorial problems which I would most like to see solved. Combinatorica (1981), 25-42. - [dBEr48] de Bru
+  # 933 open         prize     no posts   5 claims  0 OEIS A401022                        number theory
+        # Erdős Problem 933 If $n(n+1)=2^k3^lm$, where $(m,6)=1$, then is it true that $\limsup_{n\to \infty} \frac{2^k3^l}{n\log n}=\infty$? Mahler proved (a more general result that implies in particular) that $2^k3^l<n^{1+o(1)}$. Erdős
+  # 944 open (Lean)  prize     no posts   4 claims  2 OEIS                                graph theory, chromatic number
+        # Erdős Problem 944 Let $k \ge 4$ and $r\ge 1$. Must there exist a graph $G$ with chromatic number $k$ such that every vertex is critical, yet every critical set of edges has size $>r$? Let $k \ge 4$. Must there exist a graph $G$ 
+  #1177 open         prize     no posts   2 claims  1 OEIS                                set theory, chromatic number, hypergraphs
+        # Erdős Problem 1177 Let $G$ be a finite $3$-uniform hypergraph, and let $F_G(\kappa)$ denote the collection of $3$-uniform hypergraphs with chromatic number $\kappa$ not containing $G$. If $F_G(\aleph_1)$ is non-empty, then it co
+  #1178 open         prize     no posts   1 claims  0 OEIS                                graph theory, hypergraphs
+        # Erdős Problem 1178 For $r\geq 3$ let $d_r(e)$ be the minimal $d$ such that $$\mathrm{ex}_r(n,\mathcal{F})=o(n^2),$$ where $\mathcal{F}$ is the family of $r$-uniform hypergraphs on $d$ vertices with $e$ edges. Prove that $$d_r(e)
+
+=== spheres, packing, contact: 7 open
+  #  91 open         prize     no posts   7 claims  0 OEIS A186704                        geometry, distances
+        # Erdős Problem 91 Suppose $A\subset \mathbb{R}^2$ has $\lvert A\rvert=n$ and minimises the number of distinct distances between points in $A$. Prove that for large $n$ there are at least two (and probably many) such $A$ which are
+  # 174 open         prize     no posts   5 claims  0 OEIS                                geometry, ramsey theory
+        # Erdős Problem 174 *References:* - [erdosproblems.com/174](https://www.erdosproblems.com/174) - [EGMRSS73] Erdős, P. and Graham, R. L. and Montgomery, P. and Rothschild, B. L. and Spencer, J. and Straus, E. G., *Euclidean Ramsey 
+  # 184 open (Lean)  prize     no posts   1 claims  2 OEIS                                graph theory, cycles
+        # Erdős Problem 184 *References:* - [erdosproblems.com/184](https://www.erdosproblems.com/184) - [BM22] Bucić, M. and Montgomery, R., Towards the Erdős-Gallai Cycle Decomposition Conjecture. arXiv:2211.07689 (2022). - [CFS14] Conl
+  # 831 open         prize     no posts   2 claims  0 OEIS                                geometry
+        # Erdős Problem 831 For a finite `P` this set is finite, since three distinct points lie on at most one circle. The number of circles of different radii passing through three points of `P`. `h n` is the minimum, over all sets `P` 
+  #1066 open         prize     no posts   4 claims  0 OEIS                                graph theory, planar graphs
+        # Erdős Problem 1066 For every admissible point set `X`, $g(|X|)$ is at most the independence number of its unit distance graph. $g_d(n)$: the largest $m$ such that every set $X$ of $n$ points of $\mathbb{R}^d$ with any two distin
+  #1083 open         prize     no posts   2 claims  0 OEIS A186704                        geometry, distances
+        # Erdős Problem 1083 Let $d\geq 3$, and let $f_d(n)$ be the minimal $m$ such that every set of $n$ points in $\mathbb{R}^d$ determines at least $m$ distinct distances. Estimate $f_d(n)$ - in particular, is it true that $$f_d(n)=n^
+  #1155 open         prize     no posts   1 claims  0 OEIS                                graph theory
+        # Erdős Problem 1155 If $f(n)$ is the number of edges remaining, is it true that $\mathbb{E}[f(n)] \asymp n^{3/2}$ and that $f(n) \ll n^{3/2}$ almost surely? A problem of Bollobás and Erdős [Bo98, p.231][Va99, 3.61]. Bohman, Friez

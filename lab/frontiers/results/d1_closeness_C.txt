@@ -1,0 +1,30 @@
+Set C: 177747 rank-2 class representatives, conductors 200007-499998; log|disc| from exact a-invariants, range 12.2-79.9
+  Spearman inside conductor tenths (mean): log y vs log kappa -0.543; log A vs log log|disc| -0.153
+  S1 difference curve on C (top - bottom y tercile, conductor 10 x regulator 5): +0.049 -0.017 -0.071 -0.125 -0.234 -0.124 -0.070 +0.045 +0.158 +0.189 +0.094 -0.011 +0.084 +0.112 -0.095
+
+S1c (claudechat's check: S1 with no bins)
+  S1c  log y | s(log N), s(log Reg)                                        observed 0.0537  null 0.0201 +- 0.0045  z    7.5  p 0.0005   [Wald chi2(15)    172.5, z  11.1; residual sd 0.354 of 0.363]
+  S1c' log y | s(log N), s(log Reg), s(log L*)                             observed 0.0501  null 0.0196 +- 0.0043  z    7.1  p 0.0005   [Wald chi2(15)    128.1, z   9.1; residual sd 0.354 of 0.363]
+    curve per sd of log y (first): +0.026 -0.020 -0.037 -0.039 -0.088 -0.074 -0.020 +0.026 +0.085 +0.084 +0.050 +0.019 +0.001 +0.044 -0.078
+    correlation with the binned S1 curve: +0.944 (first), +0.863 (with L*)
+
+C1 (decides half 2: at fixed closeness, raw elongation adds nothing)
+  C1   log y | s(log N), s(log Reg), s(log kappa)                          observed 0.1145  null 0.0199 +- 0.0044  z   21.6  p 0.0005   [Wald chi2(15)    786.4, z  26.7; residual sd 0.205 of 0.363]
+  C1s  y | conductor (10), regulator (5), kappa (10)                 observed 0.2488  null 0.0493 +- 0.0108  z   18.5  p 0.0005  (455 strata)
+    C1 curve per sd: -0.050 -0.086 -0.022 +0.026 +0.032 +0.006 +0.084 +0.157 +0.137 +0.189 +0.150 +0.109 +0.169 +0.171 +0.078; correlation with S1 curve +0.596
+
+C2 (decides half 1: the effect tracks closeness)
+  C2   log kappa | s(log N), s(log Reg), s(log y)                          observed 0.1369  null 0.0200 +- 0.0043  z   27.2  p 0.0005   [Wald chi2(15)   1588.8, z  37.0; residual sd 0.307 of 0.871]
+  C2s  kappa | conductor (10), regulator (5), y (10)                 observed 0.3400  null 0.0488 +- 0.0106  z   27.5  p 0.0005  (500 strata)
+    C2 curve per sd: -0.085 -0.116 -0.018 +0.042 +0.103 +0.034 +0.123 +0.169 +0.092 +0.176 +0.161 +0.115 +0.212 +0.209 +0.187; correlation with S1 curve +0.297 (half 1 needs <= -0.5)
+
+C1b, C2b (recorded): the same with s(log L*) and s(log Omega) added
+  C1b  log y | s(log N, log Reg, log kappa, log L*, log Omega)             observed 0.0680  null 0.0197 +- 0.0043  z   11.1  p 0.0005   [Wald chi2(15)    196.3, z  12.0; residual sd 0.102 of 0.363]
+  C2b  log kappa | s(log N, log Reg, log y, log L*, log Omega)             observed 0.0839  null 0.0198 +- 0.0045  z   14.2  p 0.0005   [Wald chi2(15)    295.8, z  15.4; residual sd 0.121 of 0.871]
+    C2b curve correlation with S1 curve -0.379
+
+rho (recorded): log A and log log|disc| together, controls s(log N), s(log Reg); projections on the S1 curve
+  log A part -0.5866, log log|disc| part -0.3582  ->  rho = -0.611, 95% bootstrap interval [-0.872, -0.404]  (1 = pure closeness, 0 = pure elongation)
+
+DECISIONS (as registered): half 2 FAILS (z >= 3); half 1 FAILS (z >= 3 but the curve does not match S1's); reading: it is raw elongation, not closeness.
+S1c reading (registered): the binning worry is answered (z >= 5 both ways).

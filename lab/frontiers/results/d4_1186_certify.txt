@@ -1,0 +1,16 @@
+paper's L = 128 certificate: positive definite, proved exactly: True (margin 4.31e-05); floor = 1675/32768 (paper: 1675/32768)
+paper exit 0
+    L sweeps    min d proved    margin  floor (exact) floor/ceiling  time
+  128    175   0.5861   True  1.00e-02    0.051105692       0.95747    0.1s
+  256    200   0.7675   True  9.99e-03    0.051615450       0.96702    0.2s
+  512    225   1.0699   True  9.97e-03    0.051868175       0.97175    0.7s
+ 1024    225   2.1835   True  9.93e-03    0.051993519       0.97410    2.5s
+ 2048    250   4.1627   True  9.79e-03    0.052055981       0.97527   13.4s
+for comparison: 1675/32768 = 0.051116943 (2008 floor), 117/2192 = 0.053375912 (best colouring)
+certify exit 0
+L = 512: positive definite, proved exactly: True (diagonal-dominance margin 9.97e-03); floor = 0.051868175; floor/ceiling = 0.97175; 0.1s
+verify 512 exit 0
+L = 1024: positive definite, proved exactly: True (diagonal-dominance margin 9.93e-03); floor = 0.051993519; floor/ceiling = 0.97410; 0.6s
+verify 1024 exit 0
+L = 2048: positive definite, proved exactly: True (diagonal-dominance margin 9.79e-03); floor = 0.052055981; floor/ceiling = 0.97527; 5.6s
+verify 2048 exit 0

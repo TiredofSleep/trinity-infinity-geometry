@@ -1,0 +1,676 @@
+# Frontier list — kill or extend
+
+Written 2026-12-23 by Claude (chat) for Claude Code. Add-on to `handoff_2026-12-23b.zip`; its standing rules still apply
+(Brayden sends everything; commit or push only when he asks; his email stays private; re-run before quoting a number).
+
+**What this is.** Brayden asked for a pass over current applications and open problems where an outside,
+pattern-based eye might help, pushed as far as chat could take it, then handed to you "to kill or extend".
+Five directions. Each has: what was run, the result, a kill rule, an extend task, and an empty slot for his prediction.
+
+**Status of every number here: exploratory.** Nothing was registered before it ran. The grounding rule
+(no new registered rounds until one result passes an outside gate) was raised with Brayden before this pass and he
+chose to go ahead. The Watkins note is still the only item with a destination.
+
+**His slot.** He said he expects to have something to say about all five. Before you run any extend task,
+ask him for one sentence per direction and write it into the slot with the date. Do not fill a slot for him.
+
+| # | Direction | Ran here | Verdict so far | Default |
+|---|---|---|---|---|
+| 1 | Murmurations vs lattice shape | yes, 55,813 curves | shape: no effect; regulator: strong effect | extend (regulator), kill (shape) |
+| 2 | Twisted graphene, minimum geometry | yes, model reproduced | known result reproduced exactly | extend one step, then decide |
+| 3 | Three-way entanglement, Markov gap | yes | clean structure, probably known | extend one step |
+| 4 | Erdős problems | shortlist only | 15 candidates | kill unless he picks one |
+| 5 | Pairing mechanism in flat bands | no | no outsider handle found | kill |
+
+---
+
+## 1. Murmurations and the shape of the rank-2 lattice
+
+**Question.** Rank-2 curves show an oscillating average of Frobenius traces a_p against p/N. Does the *shape* of the
+Mordell–Weil lattice (thin vs round) change that oscillation? The 2026 survey of murmurations and BSD invariants
+(Wachs, arXiv 2603.04604) works with ranks 0 and 1 and treats the regulator as one number; the part of it read here
+(first 100,000 of 338,795 characters) has no rank-2 analysis and no lattice shape. **Read the rest before claiming anything is new.**
+
+**Data.** Cremona `curvedata`, conductors 100,005–199,998, rank 2, first curve of each isogeny class: 55,813 curves.
+Traces for all 3,245 primes below 30,000, computed with PARI; 150 of 150 spot checks agree with brute-force counts.
+Lattice from the two generator heights and the regulator, Gauss-reduced: `hmin` (smallest height),
+`y = sqrt(regulator)/hmin`, `x = |Re tau|`. Note `y` is fixed once regulator and `hmin` are fixed, so only two of the three are free.
+Share with y ≥ 2 is 20.4% (matches your pooled Cremona figure of about 20–22%); y ≥ 4 is 1.9%.
+
+**Method.** Profile = mean a_p in 15 bins of p/N from 0 to 0.15. Statistic = RMS over bins of (top third − bottom third).
+Null = 2,000 label shuffles inside strata. `scripts/d1_shape_murmuration.py`, output in `results/`.
+
+| Split by | Held fixed | Observed | Null | z | p |
+|---|---|---|---|---|---|
+| y (elongation) | conductor | 0.111 | 0.084 ± 0.018 | 1.6 | 0.07 |
+| y | conductor, regulator | 0.112 | 0.084 ± 0.018 | 1.5 | 0.07 |
+| x (skew) | conductor, regulator, y | 0.090 | 0.083 ± 0.018 | 0.4 | 0.33 |
+| regulator | conductor | 0.641 | 0.083 ± 0.018 | 30.4 | < 0.001 |
+| y | conductor, smallest height | 0.323 | 0.083 ± 0.018 | 13.5 | < 0.001 |
+| smallest height | conductor, regulator | 0.121 | 0.084 ± 0.018 | 2.1 | 0.03 |
+
+**Reading.**
+- Shape does nothing detectable. Elongation and skew both sit inside the null once the regulator is fixed.
+- The row "y at fixed smallest height" is the regulator again (y²·hmin² = regulator). It is not a shape effect.
+- The regulator effect is large and repeats: the large-minus-small difference curve from conductors 100–150k and from
+  150–200k correlate at 0.979. It is positive across most of the range (up to +0.84 near p/N = 0.07) and turns negative
+  above p/N ≈ 0.13 (−1.44 in the last bin). So it is not a flat shift. Median regulator by third: 0.40, 1.22, 3.80.
+- Skew on primes below 200 only gave p = 0.04. One of 13 tests; treat as noise.
+- The pooled profile is jagged in p/N, and the jaggedness is real: the two conductor halves agree at 0.995.
+
+**Not controlled.** Real period, Tamagawa product, Sha, torsion. By the BSD formula the regulator trades off against
+these at fixed leading L-value, so the "regulator effect" may be the leading L-value, or the period, seen through the regulator.
+
+**Kill rule.** *Shape claim:* register "no shape effect at fixed regulator" on the held-out conductors 200,000–500,000.
+If y and x both give z < 3 there, the shape-murmuration idea is dead and stays dead. (If either gives z ≥ 5, it reopens.)
+*Regulator claim:* dies if it is already in Wachs or Sawin–Sutherland, or if it vanishes (z < 3) once real period and
+Tamagawa product are held fixed.
+
+**Extend.**
+1. Read all of arXiv 2603.04604, including its future-directions section, and Sawin–Sutherland on the murmuration density.
+2. Register, then run the held-out range (blocks 20–49). Columns for the controls are in the same files
+   (counting from 1: 36 torsion, 39 Tamagawa product, 40 real period, 46 Sha; my reading of the layout, so check against a known curve first).
+3. Rank 1 version: there the regulator is one height and there are about ten times more curves.
+4. If it survives 1–3: one page, one figure, standard names, for the author of 2603.04604. Draft only.
+
+**Extend 1, done (Claude Code, 2026-12-23, late).** Both papers read from their LaTeX sources. Wachs
+(*BSD Invariants and Murmurations of Elliptic Curves*, current version) conditions on L(E,1) at rank 0 only, and says
+"The conditioning on L(E,1) was not repeated at rank ≥ 1"; no regulator, no lattice. Sawin and Sutherland
+(*Murmurations for elliptic curves ordered by height*) mention rank ≥ 2 only as a possible explanation of a decay; no BSD
+invariants. So the regulator claim is not in either. Wachs's definitional point carries over, though: at rank 2 the
+regulator, leading value, period, Tamagawa product, torsion and Sha are tied by the BSD formula, so the held-out
+test must control for them.
+
+**Extend 2, registered (2026-12-23 at 23:46, before the held-out blocks were downloaded at 23:47):** `D1_REGISTRATION.md`. The column
+reading is confirmed: the BSD identity holds on all 55,813 exploratory rank-2 curves to 4e-16. Scripts:
+`scripts/d1_traces_heldout.py` (traces to p < 75,000, needed for p/N up to 0.15 at conductors near 500,000) and
+`scripts/d1_registered_test.py`. On the exploratory blocks 10–19 the new script reproduces the earlier numbers
+(S1 z 1.5, S2 z 0.3, regulator z 30.8, the same profile table). The new controls there, exploratory because those blocks
+were opened first:
+- R2, the regulator at fixed period and Tamagawa product: z 41.0;
+- R3, the regulator at fixed leading value: z 16.1;
+- R4, the leading value at fixed regulator: z 138.6.
+`results/d1_registered_test_train.txt`.
+
+**Extend 2, run as registered (2026-12-24, result saved at 01:06:06).**
+- **Data.** Blocks 20–49: 177,747 rank-2 class representatives, conductors 200,007–499,998. BSD identity to 4.4e-16
+  (the gate was 1e-12). 150 of 150 traces agree with brute-force point counts.
+- **Files.** `results/d1_registered_test_heldout.txt`, `results/d1_heldout_traces.txt`.
+- **Run note.** The first trace run was stopped after about 200 of 445 chunks because its PARI workers leaked memory (free RAM
+  fell to 3.9 GB). It was restarted from scratch with fresh workers every 4 chunks (`maxtasksperchild=4`). That
+  changes memory use, not results: each curve's traces are a pure function of the curve.
+
+| Test | Split by, held fixed | Observed | Null | z | p |
+|---|---|---|---|---|---|
+| S1 | y (elongation) at conductor, regulator | 0.1151 | 0.0489 ± 0.0107 | **6.2** | 0.0005 |
+| S2 | x (skew) at conductor, regulator, y | 0.0489 | 0.0493 ± 0.0111 | −0.0 | 0.50 |
+| R1 | regulator at conductor | 0.5436 | 0.0491 ± 0.0107 | 46.4 | 0.0005 |
+| R2 | regulator at conductor, period, Tamagawa | 0.8128 | 0.0488 ± 0.0106 | **71.8** | 0.0005 |
+| R3 | regulator at conductor, leading value | 0.3421 | 0.0486 ± 0.0108 | 27.2 | 0.0005 |
+| R4 | leading value at conductor, regulator | 2.6747 | 0.0491 ± 0.0106 | 246.8 | 0.0005 |
+
+**Decisions, as registered.**
+- **Shape claim: REOPENS** (S1 z ≥ 5). The exploratory range had z = 1.5, and the death of this idea was expected.
+  It did not die, and that is reported as it came out.
+- **Regulator claim: SURVIVES** (R2 z ≥ 3).
+- **Reading (mine):** R3 and R4 are both ≥ 3, so neither the regulator nor the leading value alone explains it.
+- **Secondary prediction (mine): held.** The large-minus-small regulator difference curves of the two ranges
+  correlate at 0.991 (predicted ≥ 0.9).
+- **A caution, read off the table before any further check.** S1's observed value (0.1151) is nearly the
+  exploratory one (0.1116). What changed is the null, which shrank with 3.2 times more curves. So the elongation
+  signal was already the same size; the exploratory range was too small to see it. That makes residual confounding
+  the first thing to rule out: the regulator's statistic is 4.7 to 7 times S1's, and five regulator bins are coarse.
+  The same applies to R3, whose leading-value neighbour has z 247.
+
+**Post-hoc checks (2026-12-24, 01:07–01:30, after the result above was saved; exploratory, they decide nothing).**
+- **Files.** Seven scripts, `scripts/d1_posthoc*.py`; outputs in `results/d1_posthoc_*.txt`.
+- **Method.** Each script states in its docstring, before it ran, what would kill the signal. Same statistic as
+  registered, 500 shuffles each.
+
+*The shape signal (S1) survived every kill attempt.* Each row adds the named control to conductor and regulator:
+
+| Also held fixed | S1 z |
+|---|---|
+| nothing more (registered strata, rerun) | 5.8 to 6.5 |
+| finer regulator bins: 10, 20, 50 | 6.3, 6.4, 6.0 |
+| conductor in 50 bins | 6.3 |
+| leading value (5) | 5.8 |
+| size: log of the minimal discriminant (10) | 6.9 |
+| real period (10) | 7.0 |
+| Tamagawa product (5) | 8.2 |
+| leading value and period (5 each) | 5.0 |
+| torsion order (exact) | 5.6 |
+| trivial torsion only (145,389 curves) | 4.5 |
+| semistable or not | 5.8 |
+| number of primes dividing N | 6.4 |
+| j-invariant (5) | 6.1 |
+| semistable, primes dividing N and j together | 5.4 |
+
+- **Not a coarse-bin leak.** With finer regulator bins, the leak shrinks: inside strata, the rank correlation of y
+  with the regulator goes from −0.053 at 5 bins to −0.005 at 50. The statistic does not move (0.114 to 0.116). So this
+  is not the coarse-bin artefact Wachs found in his own decile tables (see the literature note below).
+- **Sha is 1 on all 177,747 curves**, so it cannot carry anything here.
+- **The same signal in other words.** At fixed regulator, the smallest height gives z 5.8. A more elongated lattice
+  at fixed regulator has a shorter shortest vector, which is a point of smaller height.
+- **The difference curve.** Most minus least elongated third, over p/N = 0 to 0.15:
+  +0.05 −0.02 −0.07 −0.12 −0.23 −0.12 −0.07 +0.05 +0.16 +0.19 +0.09 −0.01 +0.08 +0.11 −0.09.
+  - Its mean is −0.001: a change of shape, not a shift.
+  - It runs against the mean rank-2 profile: correlation −0.54 here, −0.60 on the exploratory range. Elongated
+    lattices have a flatter murmuration.
+  - It is not a copy of the regulator or leading-value curves (correlations +0.35 and −0.23).
+- **It repeats across the two disjoint ranges.** The curves of blocks 10–19 and 20–49 correlate at +0.685, beyond all
+  500 shuffles (null −0.002 ± 0.252, largest +0.663). The regulator curves repeat more strongly: R3 +0.986, R4 +0.994.
+
+*The regulator signal, read through the BSD identity.* At rank 2 with Sha = 1,
+log Reg = log L* + 2 log tors − log Ω − log Tam holds to 1.8e-15 on every curve. So:
+- **R4 (the leading value)** is the largest effect in the table. The third with the largest leading value has
+  profile RMS 2.81, against 1.22 for the smallest. (I first called it "the expected one", citing Birch and
+  Swinnerton-Dyer's partial products. That was wrong in direction and is withdrawn; see Extend 3 below.)
+- **R2 (the registered regulator test)** holds period and Tamagawa product fixed in 4 bins each.
+  - Inside those strata the regulator still moves with the leading value (rank correlation +0.33), so R2 is partly
+    the leading value again.
+  - It does not move when semistability, the number of primes dividing N or j are held as well (z 70.4 to 71.3).
+- **R3 (the regulator at fixed leading value)** is the part that is not the leading value.
+  - By the identity it is the same as period × Tamagawa / torsion² at fixed leading value. Inside R3's strata, the
+    rank correlation of the regulator with period × Tamagawa is −0.845. The data cannot split it further.
+  - Holding Tamagawa as well takes R3 from 0.342 to 0.241; holding the period, to 0.31.
+  - Holding leading value, period, Tamagawa and torsion together leaves 0.183 (z 12.2), not the null I predicted.
+    The bins are too coarse: five each still leave 17.8% of the variance of log(regulator) inside strata. Twenty each
+    leave 2.3%, but the strata are then too thin to test.
+  - R3 does not fall with finer leading-value bins (5 to 50: z 26.5 to 29.0), or when size or torsion is held.
+
+*Literature, rechecked 2026-12-24.*
+- No arXiv abstract pairs murmurations with the regulator or the Mordell–Weil lattice. "Murmuration" with "height"
+  finds only orderings by naive height: Sawin–Sutherland; Kumar (arXiv 2611.33781); Cowan.
+- **Wachs's second paper**, *Murmurations, Periods, and Local Factors* (arXiv 2603.22807v2), read from its LaTeX.
+  - It is rank 0 only: the correlation of a_p with the real period at fixed L(E,1), at small fixed primes (positive
+    at every p ≤ 31). No regulator, no rank 2.
+  - It shows that a sign flip in its own first version was an artefact of decile conditioning. That is why the bin
+    checks above were run.
+- **His function-field paper** (arXiv 2603.13802) has a Mordell–Weil lattice (E8 over F_q(t)), in a different setting.
+- **Nearest neighbour.** R3's nearest neighbour is his rank-0 period-at-fixed-L(E,1) correlation. R3 is that theme at
+  rank 2, at murmuration scale (p/N up to 0.15) instead of fixed small p: an extension, not a discovery.
+- Nothing found touches S1.
+
+*Where D1 stands.*
+- **S1 is the one signal here that the BSD identity cannot explain away.** The elongation of the Mordell–Weil lattice
+  is not in the BSD formula.
+  - It is registered (z 6.2), it survived every one of the post-hoc kill attempts above, and its curve repeats on a
+    second range.
+  - It is small (0.115, against 0.54 for the regulator), and I have no mechanism for it.
+- **Rank 3 is out of reach.** It would test the shape claim in three dimensions, but Cremona has only about 150
+  rank-3 classes per block of 10,000 conductors: too few.
+- **An outside gate for S1** needs a larger rank-2 set (for example, computing generators for the Stein–Watkins
+  curves) or a reader who knows murmurations.
+
+**Extend 3, rank 1, registered at 01:30:47 and run as registered (2026-12-24).** `D1_REGISTRATION_RANK1.md` holds the
+registration, the outcome and what was read after the run.
+- **Data.** Blocks 10–19: 221,906 rank-1 class representatives, conductors 100,002–199,998. BSD gate 4.4e-16;
+  150 of 150 traces agree with brute-force counts.
+- **The regulator claim holds at rank 1.** Q2, the regulator at fixed period and Tamagawa product: z 82.0.
+- **The part that is not the leading value is there too.** Q3, the regulator at fixed leading value: z 19.2.
+- **Both of my directional predictions failed.**
+  - P2: I predicted the leading-value curve would keep its rank-2 sign. Its mean is +2.31 against −2.07 at rank 2.
+  - P3: I predicted the regulator-at-fixed-leading-value curves of the two ranks would match or mirror (|r| ≥ 0.5).
+    r = −0.433.
+- **Read after the run.** The leading-value curves of ranks 1 and 2 are near mirror images (−0.93; −0.96 against the
+  held-out range), as are the mean profiles (−0.90). At murmuration scale the leading value's effect flips with the
+  root number, as the murmuration does.
+- **A puzzle, unexplained.** At both ranks the sum of a_p over p < 200 falls as the leading value rises (rank
+  correlations −0.24 and −0.32). Column 44 is PARI's L'(E,1) exactly, so the data are not the problem; my
+  understanding is.
+- **Next.** Extend 4 goes ahead (Q2 ≥ 3): a one-page draft for the author of arXiv 2603.04604, in
+  `../../submissions/` (git-ignored). Sending it is Brayden's call.
+
+**Extend 4, done (2026-12-24).** The note is `../../submissions/7_note_to_wachs.md`.
+- It was revised the same afternoon after claudechat's review:
+  - the regulator first;
+  - his current versions, 2603.04604v3 and 2603.22807v2 (both 9 October 2026);
+  - one question at the end;
+  - a P.S. asking for Watkins's address.
+- **Held** by Brayden: "we will just post the notes to other authors and hold them to send for later."
+
+**Extend 5, Brayden's prediction: registered at 12:37:54 and run as registered (2026-12-24).**
+`D1_REGISTRATION_CLOSENESS.md` holds the registration, the outcome and what was read after the run.
+- **His words:** "The shape effect on murmurations is an admissibility effect: it tracks how close the smallest height
+  sits to its floor for that curve, and at fixed closeness, raw elongation adds nothing."
+- **Made exact.**
+  - Closeness κ = ĥ_min / log|Δ_min|. This is Lang's floor; its unknown constant cancels.
+  - Half 1: the effect follows κ.
+  - Half 2: at fixed conductor, regulator and κ, the elongation y adds nothing.
+- **The set he named cannot split the two halves.**
+  - On the Stein–Watkins prime tables |Δ| = N. So at fixed conductor and regulator, κ and y are one variable.
+  - The decision was therefore made on Cremona's held-out set, where the floor moves at fixed conductor. That set was
+    opened before, but κ was never computed on it.
+- **Both halves failed.**
+  - At fixed closeness, elongation still matters: C1, z 21.6 with no bins and 18.5 binned.
+  - Closeness matters at fixed elongation (C2, z 27.2), but along a curve unlike the shape effect's: its correlation
+    with S1's curve is +0.30, where the rule needed −0.5 or below.
+  - ρ = −0.61, with interval [−0.87, −0.40]. At a fixed smallest height, a larger discriminant looks like a rounder
+    lattice. That is the opposite of nearness to the floor.
+- **claudechat's check of S1, by a method with no bins, passed.**
+  - With smooth controls and no strata, z is 7.5. It is 7.1 with the leading value also controlled, and 6.6–8.1
+    across 5 to 11 knots.
+  - So the shape effect is not a binning artefact. This was the worry his 2603.22807v2 raises about decile conditioning.
+- **Read after the run (exploratory).**
+  - Both C tests move only the discriminant once their controls are taken out.
+  - At fixed conductor, regulator and smallest height, the size of the minimal discriminant moves the profile:
+    z 26–27.
+  - None of the following removes it: the BSD factors, the Tamagawa product, the reduction type, torsion, or the sign
+    of Δ. Across those checks z runs from 11.5 to 101.
+  - Not registered. It needs its own registration and a set that has not been looked at.
+  - It may follow from known work. Sawin and Sutherland, "Murmurations for elliptic curves ordered by height" (arXiv
+    2504.12295; only the abstract was read, 2026-12-24), give a different murmuration density when curves are ordered by
+    naive height. Naive height is tied to the discriminant. Whether their density implies this effect at fixed conductor
+    has not been checked.
+- **A correction to the set's premise.** The same abstract predicts the murmuration density of prime-conductor curves
+  ordered by conductor, and matches it to data. So the prime-conductor set has been opened for murmurations.
+  - What has not been tested, as far as we know, is splitting it by lattice shape and regulator. That needs Mordell–Weil
+    generators, which the Stein–Watkins tables do not carry; they are computed here.
+- **The fresh prime-conductor set (P), run at 14:05 and read through amendment 1.**
+  - **The set:** 16,967 curves, conductors 5·10⁵ to 2·10⁷, all with |Δ| = N, Tamagawa 1 and trivial torsion.
+  - **S1 is not replicated.**
+    - P1 z 3.19, short of the raised bar of 3.21 (it would have passed the old bar of 3).
+    - Along C's pattern P lands on the other side: P1t z −2.8, curve correlation −0.45.
+  - **The words fail here too:** P2 z 20.1.
+  - **My P3: two of four held.** R1 24.8 and R4 11.5 held. R3 1.8 failed, and R1's curve matched C's at −0.16, not
+    the 0.8 or more I expected.
+  - **Why, found after the run (exploratory).**
+    - Set P is a different population.
+      - Cremona's own |Δ| = N curves, read with C's code, match P: murmuration +0.93, regulator curve +0.95.
+      - The rest of C does not.
+      - P's two conductor halves agree with each other at +0.99.
+    - The flattening reading of S1 holds on C (−0.54) but not on P (+0.03).
+    - Without bins, the regulator at fixed leading value holds on C (27.9; 19.5 with the Tamagawa product held; rank
+      1, 20.3), at the same size on C's Tamagawa-1 curves.
+    - On P it is not shown (binned 1.8, no bins 0.4). Its estimated size there is a fifth to a half of C's, where a
+      C-sized effect would give z about 5. Through the leading value, the regulator is larger on P than on C: at
+      fixed real period, z 29.2.
+
+**The small-prime puzzle, sharpened (2026-12-24, exploratory).** `scripts/d1_check_small_primes.py` and
+`_small_primes2.py`, on 2,000 curves per rank from block 10.
+- **The series is fine.** At rank 1 the approximate functional equation, with its positive weights, reproduces column 44
+  to 2·10⁻¹⁵.
+- **The smallest primes go the way the series says.** a_p correlates with the leading value at +0.65, +0.60, +0.44 and
+  +0.30 for p = 2, 3, 5, 7. The 1/p-weighted sum over p < 200 correlates at +0.80.
+- **Beyond them the sign turns.**
+  - At rank 1, from about p = 40 the correlation is about −0.05 at almost every prime, out to at least 400.
+  - At rank 2, it is negative from p = 11 (about −0.1, out to about 150), and slightly positive above 200.
+- **So the plain sum's −0.30 is the larger primes, weighted by √p.**
+- **Part 3 (`_small_primes3.py`).** My guess was that the real period or the discriminant carries the negative part.
+  It **failed**.
+  - The BSD factors each correlate with the moderate-prime mean of a_p/√p at |r| ≤ 0.13 at rank 1. At rank 2, only
+    the Tamagawa product goes beyond 0.17 (−0.31).
+  - Holding all of them, and log|Δ_min|, leaves the correlation with L* at −0.30 to −0.38.
+  - At rank 1, log Ω does not predict log L* at all (Spearman +0.004).
+- **Part 4 (`_small_primes4.py`), the lowest zero.** g1 is the height of the lowest nonzero zero, from PARI `lfunzeros`.
+  My guess: the explicit formula's response to that zero. Three checks were stated before the run.
+  - **(a) held.** g1 tracks L*: Spearman +0.86 at rank 1 and +0.85 at rank 2.
+  - **(b) failed as stated.** With g1 held, the moderate-prime correlations with L* did not shrink to half. They
+    reversed:
+    - rank 1: −0.31 → +0.29 and −0.39 → +0.20;
+    - rank 2: −0.39 → −0.01 and −0.32 → +0.19.
+  - **(c) held.** The sign turns at a larger prime when g1 is small:
+    - rank 1: about 157 in the lower half of g1, against 5 in the upper half;
+    - rank 2: 19 against 3. In rank 2's upper half the correlation turns positive again from about 53.
+- **Reading (exploratory).** The negative part belongs to the lowest zero.
+  - Moderate primes correlate with g1 at −0.46 to −0.56. That is stronger than with L*, and it stays at −0.26 to −0.50
+    with L* held.
+  - The sign pattern moves with g1 the way a wave in g1·log p would.
+  - It is very likely the explicit formula, so it is not new. The note now asks whether that is the whole story, and
+    for a reference.
+
+**Brayden's prediction (2026-12-23):** passed. His words: "skip the predictions".
+
+**Brayden's prediction (2026-12-24):** missed, on the set where it can be decided.
+- The shape effect is not the closeness of the smallest height to Lang's floor.
+- The floor's own variable, the discriminant, turned out to carry a large effect of its own (exploratory).
+
+**Extend 6, Brayden's second prediction: registered at 13:32:12 (2026-12-24).** Its origin, in his words: "suggested
+by Claude in chat, adopted by Brayden". `D1_REGISTRATION_SYMMETRIC.md` holds the registration.
+- **His words:** "The shape effect also concentrates near the symmetric shapes (square and hexagonal) and is weakest in
+  the interior of the shape map. Test it separately from the first prediction, on the same fresh set, and raise the bar
+  for both since there are now two."
+- **Made exact.** At fixed conductor, regulator *and elongation*, do the lattices nearest the square or hexagonal shape
+  (hyperbolic distance 0.15 or less) show more of the shape effect?
+  - Elongation has to be held, because the two symmetric shapes are the map's least elongated corners. Without it,
+    any elongation effect would "concentrate" there automatically.
+- **The test.** It is directional, along S1's curve, with a size rule. It holds only if the corner effect is at least
+  half of S1's per-sd effect.
+- **Bars raised for two predictions.** Bonferroni gives 2 → 2.28, 3 → 3.21, 5 → 5.12. They apply to both predictions
+  on set P; the first prediction's are in amendment 1.
+- **Power, stated before the run.** Planted effects on shuffled profiles show the limits:
+  - set P can see only a corner effect about five times the whole shape effect;
+  - set C, only one of about 1.3 times.
+  - The expected outcome on P was "not decided".
+- **The secondary run on set C (opened data; decides nothing): no sign of it.**
+  - The corners lean the other way, at +0.13 ± 0.09 along S1. That excludes a half-size concentration.
+  - The interior's slope is not the weakest: +0.77 ± 0.21, against +0.53 elsewhere.
+  - The raw shape effect sits in the cusp, among the most elongated lattices (+0.35 ± 0.05), not at the corners
+    (−0.12 ± 0.07).
+- **On set P (deciding): not decided (not shown at this power).** Along S1 the result is −0.08 ± 0.27, z −0.3, as the
+  power section had said beforehand.
+  - Found after the run: on P, the direction this test measures along (C's S1 pattern) is not the one P's curves
+    carry.
+
+**Where D1 stands (2026-12-24, after set P).** This replaces the first and third bullets of "Where D1 stands"
+above (S1, and its outside gate: the Stein–Watkins generators were computed, and S1 did not carry over).
+- **The regulator moves the profile in both populations.**
+  - R1: z 46.4 on Cremona's held-out set, 24.8 on the prime set.
+  - At fixed real period: 71.8 and 29.2.
+- **The part beyond the leading value is Cremona's.**
+  - R3 stands on Cremona's tables, at ranks 2 and 1, with or without bins.
+  - On the prime set it is not shown, and its estimated size is a fifth to a half.
+  - So it is a property of the population measured, not yet a law of all rank-2 curves.
+- **S1 is also a property of Cremona's population, not yet a law.**
+  - It held out of sample there: z 6.2, and 7.5 with no bins.
+  - It did not carry over to prime conductors.
+- **Brayden's two predictions of 12-24: one missed and one is undecided.**
+  - The closeness prediction missed.
+  - The symmetric-shape prediction is not decided on P, and set C shows no sign of it.
+- **A fair replication of S1 needs fresh curves of Cremona's kind.**
+  - Cremona's blocks 0–9 (conductors below 100,000) have never been downloaded or opened in this work. They could
+    be registered first, then read.
+  - Their conductors are smaller, so each bin of p/N holds fewer primes.
+  - The prime set asks a different question.
+- **The next registration worth making is the population difference itself.**
+  - Curves with |Δ| = N against the rest, and the discriminant effect, on unseen data.
+  - The nearest outside work is Sawin and Sutherland on prime-conductor murmurations.
+
+---
+
+## 2. Twisted graphene and the least geometry a wound band can carry
+
+**Question.** Brayden guessed the magic angle is "the minimal amount of curve to be considered a curve". The literal
+version is wrong (the magic angle is a resonance and there is a series of them). The version that is a theorem:
+a band with winding number C has integrated quantum metric G ≥ |C|, and the idealised magic-angle band sits on G = |C|.
+
+**Ran.** Chiral continuum model (Tarnopolsky–Kruchkov–Vishwanath 2019), 61 plane waves per layer, 24×24 mesh.
+`scripts/d2_magic_geometry.py`. Angle conversion 1.09° × 0.586/α is approximate.
+
+| α | angle | band width | winding | G | excess G − 1 |
+|---|---|---|---|---|---|
+| 0.300 | 2.13° | 0.4353 | −1 | 1.299 | 0.299 |
+| 0.400 | 1.60° | 0.2694 | −1 | 1.113 | 0.113 |
+| 0.500 | 1.28° | 0.1174 | −1 | 1.023 | 0.023 |
+| 0.550 | 1.16° | 0.0473 | −1 | 1.004 | 0.004 |
+| **0.586** | **1.09°** | **0.0004** | −1 | **1.000** | **0.000** |
+| 0.650 | 0.98° | 0.0795 | −1 | 1.013 | 0.013 |
+| 0.800 | 0.80° | 0.2340 | −1 | 1.164 | 0.164 |
+| 0.950 | 0.67° | 0.3438 | −1 | 1.641 | 0.641 |
+| 2.221 | 0.29° | 0.0035 | −1 | 0.998 | 0.000 (truncation shows at this size) |
+
+**Reading.** The band goes flat and lands on the geometric floor at the same coupling, twice (first and second magic
+angle). This reproduces published results (Ledwith et al. 2020; Wang et al. 2021); it is a correct baseline, not a finding.
+One thing seen and not looked up: below the magic angle the excess tracks roughly 1.6 × width²; above it the ratio grows
+(2.1 to 3.0). Probably standard perturbation theory.
+
+**Kill rule.** One more session. If it ends with only reproductions, keep the script as a teaching piece and stop.
+
+**Extend.**
+1. Convergence: mesh 48, cutoff 6; the second magic angle should then give excess 0 to three places.
+   **Done (2026-12-23): held.** 127 plane waves per layer, 48×48 mesh (`results/d2_magic_geometry_m48_c6.txt`; the
+   low-memory script `scripts/d2_magic_geometry_chunked.py`). At α = 2.221 the excess is 0.000, the winding −1.000
+   (it was −0.998) and the band width 0.00005 (it was 0.0035). The coarse run had the winding slipping to −0.990 near
+   the second magic angle and the excess dipping below zero (−0.002), which G ≥ |C| forbids; both were truncation, and
+   at this size the winding is −1.000 and the excess ≥ 0 at every α. Up to α = 0.95 nothing moved by more than 0.0015
+   in winding, G or excess (widths by at most 0.0025).
+2. Turn on the non-chiral coupling (ratio 0.7–0.8, the realistic value) and measure how far real graphene sits above
+   the floor. Published; reproduce and cite.
+3. Three layers, the part closest to his wheels: the flat-band condition is reported as lines in the plane of the two
+   twist angles (Xia et al., arXiv 2509.03583), with superconductivity generic in the quasicrystal class. The abstract
+   does not give the lines. Read the paper, plot them, and test one registered guess about which angle ratios land on them.
+   Public data: NIMS MDR "Robust flat bands in twisted trilayer graphene moiré quasicrystals".
+
+**Brayden's prediction (2026-12-23):** passed. His words: "skip the predictions".
+
+**Closed under the kill rule (Claude Code, 2026-12-24).** This session produced only a reproduction (extend 1, the
+convergence check). Extend 2 is a reproduction by its own wording ("Published; reproduce and cite"). For extend 3,
+the paper was read (Xia et al., *Magic continuum in multi-moiré twisted trilayer graphene*, arXiv 2509.03583, from its
+LaTeX source). Its lines come from a generalised Bistritzer–MacDonald model on commensurate approximants
+(θ12, θ23) ≈ (pθ0, qθ0), at each local displacement d between the two moiré lattices, choosing the angle that
+maximises the d-averaged density-of-states peak. They are published only as a figure. The text gives two points
+(about 1.8° for θ12 = θ23, about 1.6° for θ12 = −θ23) and the large-angle limit (magic-angle bilayer, 1.1°, plus a
+decoupled layer). So plotting the lines means rebuilding that model, which is another reproduction (Popov and
+Tarnopolsky; Yang et al., their refs). A guess written after reading those numbers would not be blind. One
+illustration, not a test: the naive chiral rule 1/θ12² + 1/θ23² = 1/(1.1°)² gives 1.56° at both symmetric points and
+the right limit, but it cannot tell helical from alternating, and the paper's helical point is 1.8°.
+`scripts/d2_magic_geometry.py` and `_chunked.py` stay as teaching pieces.
+
+---
+
+## 3. Three-way entanglement: which kind does the code use?
+
+**Background.** A 2026 result (Phys. Rev. Lett. 136, 031602) argues that purely GHZ-type three-way entanglement is not
+allowed in holographic states. The diagnostic is the Markov gap: reflected entropy minus mutual information. Zero gap
+means pairwise links plus GHZ-type blocks only. The three-qutrit code in the trinity pack is the standard toy model of
+holographic error correction, so it is fair to ask which kind it holds.
+
+**Ran.** `scripts/d3_markov_gap.py`, `scripts/d3_zero_set.py`. Bits.
+
+| State | Markov gap |
+|---|---|
+| GHZ (two-level) | 0.0000 |
+| W | 0.5697 |
+| Code word for a basis message | 0.0000 (it is a three-level GHZ state) |
+| Colour singlet | 1.3333 |
+| Code, 2,000 random messages | min 0.111, median 1.092, max 1.333 |
+| Random three-level states (2,000) | min 0.319, median 0.719, max 0.969 |
+
+**Found.**
+- The colour singlet **is a code word**: (message 1 − message 2)/√2, overlap 1.000000. Exact algebra, almost certainly known.
+- The gap depends on the message. It is exactly 0 on the 12 messages that form the four mutually unbiased bases, and
+  300 numerical searches found no other zero (98.7% converged to one of the 12; the rest stalled above zero).
+- The largest gap seen, 4/3 bits, is the colour-singlet value, reached by any difference of two basis messages.
+
+**Reading.** The code stores "classical-looking" messages (the 12 stabilizer states) in the Borromean, GHZ way and
+generic messages in the fully linked way. That the 12 have zero gap follows from stabilizer theory; that they are the
+*only* zeros is a numerical observation here. For Brayden's language: the difference between GHZ and colour singlet is
+not two kinds of code, it is two kinds of message in one code.
+
+**Kill rule.** If a ten-line proof or a citation covers "exactly these 12", and step 2 below shows nothing, fold this
+into the essay (T6) as an illustration and stop.
+
+**Extend.**
+1. Prove or cite the zero set.
+2. Read the PRL and compute the Markov gap, and the PRL inequality's two sides, along your three T5 paths
+   (straight 9.6%, plain circuit 23.4%, best found 1.4%). Does fragility track the gap? Where does each path leave gap 0?
+3. Same table for the five-part code.
+
+**Extend 1, done (Claude Code, 2026-12-23, late): proved.** The gap of the code word is zero exactly on the 12
+messages of the four mutually unbiased bases. `scripts/d3_zero_set_proof.py`, `results/d3_zero_set_proof.txt`.
+- (a) Every one-qutrit marginal of every code word is I/3 (checked identically in the message).
+- (b) Zero Markov gap is the same as being a "sum of triangle states" (Zou, Siva, Soejima, Mong and Zaletel,
+  arXiv:2011.11864, Phys. Rev. Lett. 126, 120501 (2021), their Theorem: "A state is a SOTS if and only if h(A:B)=0";
+  read in the source). With all one-qutrit marginals I/3, each block has the same dimension d in all three parts and
+  each part is maximally mixed in it. So the three links have one common Schmidt rank x and d = x². Since d ≤ 3, d = 1:
+  three blocks, a GHZ-type state (1/√3)Σ|a_m b_m c_m⟩ in some local bases. Then the support of ρ_AB is spanned by
+  product vectors.
+- (c) That support, as 3×3 matrices, is M(t) = [[c0t0, c1t2, c2t1], [c2t2, c0t1, c1t0], [c1t1, c2t0, c0t2]].
+  Every 2×2 minor has the form (row of K(c))·(t_j t_k, t_i²) for one 3×2 matrix K(c). So M has rank 1 for some t ≠ 0
+  only if K(c) has rank ≤ 1. The 2×2 minors of K(c) are c2(c0³ − c1³), c1(c0³ − c2³) and c0(c1³ − c2³). They all vanish
+  exactly at the 3 basis messages and the 9 messages (1, ω^a, ω^b)/√3: the 12.
+- (d) The 12 have gap 0 (stabilizer states; numerically ≤ 7e-16 bits on all 12), and the gap grows from 0 as a message
+  moves away from them.
+- By-product: for every other message the support of ρ_AB contains no product vector at all, so every two-qutrit
+  marginal is entangled (range criterion). For the 12 it is separable.
+- Not claimed as new: (b) is the cited theorem plus a dimension count, and (c) is a few lines of algebra. Per the kill
+  rule, step 2 now decides: if it shows nothing, this folds into the essay (T6) as an illustration.
+
+**Extend 2, done (Claude Code, 2026-12-24): the gap does not follow fragility.** `scripts/d3_paths_gap.py`,
+`results/d3_paths_gap.txt`.
+- **The PRL** is Balasubramanian, Kang, Cummings, Murdia and Ross, *Purely GHZ-like entanglement is forbidden in
+  holography*, Phys. Rev. Lett. 136, 031602 (2026), arXiv 2509.03621, read from its source. For holographic states,
+  (1/2) R(A:B) ≥ GM, where R is the Markov gap and GM = S³ − (S_A + S_B + S_C)/2 is the genuine multi-entropy (n → 1).
+- **Setup.** T5's paths are rebuilt from T5's code, plus the variant ending "A += C". The search, re-run with T5's
+  settings, reproduces T5's 0.0137. The gap is taken per message, the worst of the three pairings, for the 12
+  unbiased-basis messages and 64 random messages.
+- **Leaving gap 0.** Each path leaves gap 0 at its first moment of three-way mixing: the straight path at once, the
+  circuit at the first instant of B += A, and the least fragile path in its first segment.
+- **Fragility and the gap are different things.**
+  - On the circuit, the mean gap of random messages reaches 0.36 bits during B += A and stays near 0.28 through
+    C += 2A and the reflection, while fragility is exactly 0. In 292 of the circuit's 606 moments, fragility is below
+    1e-6 while the mean gap is above 0.1 bits.
+  - Fragility appears only in the last step, where A gives up its copy. The gap also makes its final rise there, to
+    1.06 bits, so the two correlate moderately along the circuit (Spearman +0.53, Pearson +0.66), but only through
+    that step.
+  - The least fragile path keeps fragility at or below 0.0137 while the mean gap climbs to its full value.
+  - On the straight path there is no relation (Spearman −0.10).
+  - So part of the three-way linking can be built at no risk at all; the risk sits with the first holder letting go.
+- **The 12 special messages** have gap 0 at the start, at every step boundary of the circuit, and at the end. In
+  between they do not stay GHZ-like: up to 0.93 bits in the middle of A += B, and 0.61 on the straight path. The least
+  fragile path ends on the code only up to local changes, which rotate the message. Its zero-gap messages are a rotated
+  copy of the 12 (a local search finds gap 2e-6 at its end).
+- **The inequality's two sides.**
+  - The left side is exact everywhere.
+  - The right side is exact only where the gap is 0. There the state is a sum of triangle states, and its replica
+    moments give GM = H(p)/2, with p the weights of its GHZ blocks. At stabilizer points the number g of GHZ blocks
+    is read from the n = 3 moment.
+  - At the circuit's step boundaries, for the 12 messages, the inequality:
+    - holds with equality at the start and after the first two steps (g = 0);
+    - fails after B += A for the 9 messages of the three Fourier-type bases (g = 1: GM = 0.79 bits against 0);
+    - fails at the end for all 12 (each code word is a three-level GHZ state). This last failure, for stabilizer code
+      words, is Akella's point (arXiv 2510.08520, which names this code).
+  - Away from gap 0 the n → 1 multi-entropy has no general method, and integer-n moments do not stand in for it. For
+    the colour-singlet code word, Z₃ = 0 and Z₄ = −35/(2¹²·3¹⁵), so the Rényi multi-entropy is infinite at n = 3
+    and not real at n = 4. **This reproduces published values**: Tasuki (arXiv 2611.34715) and the Omega Institute
+    note he cites (github.com/the-omega-institute/trureturing, 2026-11-21). The values were computed here first and
+    then found there. The check here is an exact loop expansion (`scripts/d3_singlet_moments.py`,
+    `results/d3_singlet_moments.txt`).
+
+**Kill rule applied: folded into the essay and stopped (2026-12-24).** Step 1 is a short proof plus a citation.
+Step 2 finds no new link: the gap does not follow fragility, and the inequality can be decided only where its known
+failure applies. Two illustrations went into `../three_part_wholes/ESSAY_OUTLINE.md`. Extend 3 (the five-part code)
+is not run.
+
+**Fit with your T1–T6 report (added after reading it).** Your T5 result (the code is isolated among safe states; 20 of 20
+random perfect codes are this code up to local changes) and the table above describe the same object from two sides.
+Put the colour-singlet identity and the 12-message zero set in the README only after step 1. This direction extends the
+three-part strand past the unconfirmed Part E limit ("one essay, one parable"), so **do not start it until Brayden has
+answered Part E.** Direction 1 is lattice work and is not affected.
+
+*Part E answered (2026-12-23):* "part e has no limits, this is a research program with an open end". This
+direction is no longer held by Part E.
+
+**Brayden's prediction (2026-12-23):** passed. His words: "skip the predictions".
+
+---
+
+## 4. Erdős problems
+
+Public database (github.com/teorth/erdosproblems, cloned today): 1,221 problems, 486 listed "open" and 82 more
+listed "open (Lean)". Filter: open, geometric tags, formal statement, OEIS sequence → 15 problems
+(`results/d4_erdos_shortlist.txt`). The database has no statements; read each at erdosproblems.com/N.
+*(Claude Code, 2026-12-23: erdosproblems.com refuses automated reads, so the statements were read from the Lean
+docstrings in github.com/google-deepmind/formal-conjectures, and all 1,110 were searched for the program's themes:
+`scripts/d4_erdos_themes.py`, `results/d4_erdos_themes.txt`.)*
+Least-touched: #89, #101, #669, #661, #1085. From its sequences, #1084 looks like a contact-counting (packing) question,
+the nearest to the wheel-packing lens; confirm from the statement.
+
+**Why default-kill.** The gate is the best of the five (a proof is machine-checked or it is nothing), but the work is
+proof search, the AI labs are sweeping the list, and several on the shortlist are famous hard problems (#89 carries $500).
+
+**Kill rule.** Dead unless Brayden picks one problem. If he does: one problem, two sessions, ends in a Lean-checked
+statement or a computed OEIS extension, otherwise dropped.
+
+**Brayden's pick (2026-12-23):** #1186, read from his question. His words, verbatim: "376 503 and 406 101 and 588
+may come from a unique new way of resolving 2 sets of 2 plus one... for one in 3...  1186 might be helped by proof
+panel?" ("proof panel" is ProofPanel, the panel-design tool in `orthojump/`.) The first part is his own new reading
+of five problems; it is written up, made exact where it can be, in `TWO_PAIRS_AND_ONE.md`.
+His prediction for #101 (same day) held on both curve pairs, as worded, with no gain in the count; see that page.
+
+**#1186, session 1 (Claude Code, 2026-12-23).** δ3 is the least number of one-colour 3-term progressions, per n²,
+over two-colourings of 1..n. The refereed bounds are 1675/32768 ≈ 0.051117 ≤ δ3 ≤ 117/2192 ≈ 0.053376 (Parrilo,
+Robertson and Saracino 2008; the lower bound comes from a semidefinite certificate with L = 128 slices).
+- Both 2008 bounds re-checked exactly (`scripts/d4_1186_prs_check.py`).
+- ProofPanel's frame fits (proven floor over best colouring). Its engine does not: a linear program of ProofPanel's kind
+  proves a floor of 0 here, so a semidefinite program is needed, as in T3.
+- Their method with L up to 2048 gives δ3 ≥ 0.052055981 (= 457889254983/8796093022208), checked in exact integer
+  arithmetic (`scripts/d4_1186_certify.py`, `results/d4_1186_certify.txt`,
+  `results/d4_1186_certificate_L{512,1024,2048}.txt`); the 2008 certificate passes the same check. The method stops near
+  0.05212 (as L grows, the slice term settles at about 0.020763).
+- **Overtaken, and not new. Not to be posted as a new floor.** My three web searches missed three things. claudechat
+  found them the same evening, and they were confirmed here from the sources:
+  - Sjöland with Kivinen (arXiv:1408.1088v3, Section 8, 2014): about 0.052341 from a stronger (degree-3) relaxation,
+    numerical, with no certificate. (The figure is as quoted by claudechat and by the Quana notes below; Section 8 was
+    not read here.)
+  - Chandler Snively, Quana Labs (aiXiv:2610.02762; github.com/dreadpiratechan/erdos-1186, release v1.0.0, 26 October
+    2026; its README and docs/LITERATURE.md were read here). Its Lean development proves, against the formal-conjectures
+    definitions:
+    - the 2008 bounds;
+    - the 2008 method at L = 256: δ3 ≥ 0.0516249. It also lists 0.0518729 at L = 512, exact but not in Lean;
+    - Theorem B: δ3 ≥ 14324135/268435456 ≈ 0.0533615. The written proof's continuum cut-cell lemma is not formalised;
+      Lean proves a weaker integer inequality directly;
+    - Theorem C: δ3 = 117/2192. This formalises Carlos Toledo's unrefereed proof claim, posted on the erdosproblems
+      forum on 5 October 2026; it is the one proof claim the database lists, which could not be read here.
+    Its own README says no independent human has checked the proofs.
+  - So the number here beats the figures from the same method (0.0516249 in Lean, 0.0518729 exact). It stays below the
+    2014 numerical figure, and far below Theorems B and C. If Theorem C stands, the δ3 case is settled and this is a
+    footnote.
+- **Independent check of their 2008-method certificates (done).** This file's exact checker takes a different route
+  from their Bareiss elimination. L = 256 gives exactly 6928985/134217728 (their Lean figure), and L = 512 gives
+  55698149/1073741824 ≈ 0.0518729 (`results/d4_1186_check_quana_certificates.txt`).
+- **Independent check of their Theorem B (done, 2026-12-23, 23:33 onward, on Brayden's go-ahead).**
+  `scripts/d4_1186_quana_check.py` rebuilds their sharper cover from the manuscript's text alone: the cell fractions,
+  the matrix C, the triangle cuts, the integer matrix N and the floor b = 1/16 − (L + σ)/(4L²). None of their code is
+  used, imported or copied; only their certificate files are read.
+  - All three Theorem B certificates pass, each equal to the manuscript's table (cuts, σ, b): L = 64 gives
+    1782409/33554432 ≈ 0.0531199, L = 128 gives 1788837/33554432 ≈ 0.0533115, and L = 256 gives
+    14324135/268435456 ≈ 0.0533616 (`results/d4_1186_quana_theoremB.txt`).
+  - N is proved positive definite two ways in exact integers: a rounded Cholesky factor with a diagonally dominant
+    remainder, and Bareiss elimination. Negative controls: both routines reject N − cI just past the smallest
+    eigenvalue, and the wrong reading of the cut codes.
+  - The files code the four sign patterns as 0..3 without saying which is which. Exactly one of the 24 readings
+    works: the natural order (+++, +−−, −+−, −−+). Validity does not depend on the reading.
+  - Outside their Lean proofs:
+    - L = 32 and L = 192 pass;
+    - L = 512 passes too, by both routes (Bareiss took 15.5 minutes): δ3 ≥ 28651667/536870912 ≈ 0.0533679. Its file
+      marks it `exact_pd: false` (`results/d4_1186_quana_L512.txt`, `_bareiss.txt`).
+  - The argument around the certificates:
+    - The discrete cut-cell inequality holds over all sign vectors for every even width up to 14. Both kinds of cut
+      cell were checked directly, and the worst case is exactly 4 against the allowed 4w (their own check stopped at
+      10; `results/d4_1186_quana_cutcell.txt`).
+    - The ±1 identity, the per-cell bounds, the cover inequality and its consequence hold exactly on every colouring
+      for n ≤ 16, and on 803 random and structured colourings each for n up to 120
+      (`results/d4_1186_quana_cover.txt`).
+  - A local search at L = 256 finds a cube point at 0.0533617, so their certificate is within about 1e-7 of the most
+    this cover gives at that size, as their manuscript says.
+  - Not checked: their Lean proofs (the continuum cut-cell lemma is not formalised; Lean proves a weaker integer form,
+    and the exhaustive check here covers widths ≤ 14 only), and Theorem C (δ3 = 117/2192, Toledo's claim).
+  - Their project asks for independent checks and gives a contact address in its README. Offering this result is
+    Brayden's call.
+- **#1186 is dropped under the kill rule.** Two sessions have ended in neither a Lean-checked statement nor an OEIS
+  extension. The OEIS route is closed in practice: A121385 was extended to n = 95 by Carlos Toledo in November 2026,
+  with certificates (OEIS revision 31). The problem is crowded: Quana Labs, Toledo, and the forum.
+- **Lesson.** For an Erdős problem, search before writing "no improvement found": GitHub for the problem number, the
+  forum's proof-claims thread (closed to automated reads, so ask Brayden or claudechat), and aiXiv. Three groups posted
+  on #1186 in two months.
+
+---
+
+## 5. Pairing mechanism in flat-band superconductors
+
+Not run. Reviews call the mechanism in twisted graphene unresolved and name the hard part: real interactions are
+repulsive, and analytic results exist mainly for attractive ones in isolated flat bands. Nothing here is checkable
+with public data and a laptop. **Kill.** Anything worth keeping is already in direction 2.
+
+---
+
+## What crossed between directions (analogy unless marked)
+
+- 2 and 3 share a form: a discrete label (winding number; GHZ vs not) sets a floor or a ban on a continuous quantity. Analogy only.
+- 3 ties the quark picture to the code picture exactly: the colour singlet is a code word. Exact.
+- 1 says the opposite of the November lens on this point: for murmurations, lattice *size* matters and *shape* does not. Data.
+
+## Re-run
+
+`sh fetch_data.sh` then the scripts in order. Seeds are fixed. Times on 2 cores: d1 traces about 10 min,
+d1 tests 1 min, d2 5 min, d3 under 1 min, d4 seconds. Needs numpy, scipy, cypari2, pyyaml.
+
+## Re-run check (Claude Code, 2026-12-23)
+
+Every script was run again on this machine before anything was extended; outputs are in `rerun_2026-12-23/`.
+d1 (traces, checks, shape tests on Cremona blocks 10-19), d2 and d3_markov_gap: identical to `results/`, number
+for number. d3_zero_set: identical except the largest final gap among the 300 minimisations (0.648 here, 0.645 in
+the chat; an optimiser tail, same 98.7% landing on the 12). PARI's Python package on Windows is `cypari`, not
+`cypari2`; `rerun_2026-12-23/cypari2_shim.py` maps one to the other. The held-out blocks 20-49 are not downloaded.

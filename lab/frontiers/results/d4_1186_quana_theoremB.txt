@@ -1,0 +1,60 @@
+== sdp_model2cuts_L32.json: L = 32, Q = 4096, 127 cuts
+   (0) K4 closed form == brute-force cell counts of R_n for w = [2, 4, 6]: True
+   (1) indices 1 <= i < j < k <= L: True; codes in 0..3: True; every mn >= 1: True; no cut repeated: True; every dn >= 0: True; patterns with product +1 valid at all 8 vertices: True; control: product -1 patterns fail: True
+       codes used: {np.int64(0): np.int64(37), np.int64(1): np.int64(23), np.int64(2): np.int64(43), np.int64(3): np.int64(24)}; mn from 1 to 891; dn from 1 to 4635
+   (2) readings of the codes with N positive definite in floating point: 1 of 24; best min eigenvalue of M = N/(16Q): 2.066e-04 for codes 0..3 = [(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)]; next best: -1.835e-01
+   (2a) rounded Cholesky, exact remainder: N positive definite, proved: True (scale 2^20; min row margin 0.0001032 in units of M)
+   (2b) Bareiss: all 32 leading principal minors > 0: True (0.0s)
+   controls: exact remainder test rejects N - 14I with N's own factor: True; Bareiss rejects N - 14I: True; Bareiss rejects the second-best reading: True
+   (3) sigma = 5021/512 = 9.806641 (file: 5021/512; equal: True); b = 109667/2097152 = 0.052293301 (file: 109667/2097152; equal: True)
+       sanity (floating local search): min x^T C x found = -9.7994; + sigma = 0.0072 (must be >= 0); the floor from that point would be 0.0522951
+   RESULT for L = 32: PASS: delta_3 >= 109667/2097152 = 0.052293301 (0.1s)
+== sdp_model2cuts_L64.json: L = 64, Q = 4096, 845 cuts
+   (0) K4 closed form == brute-force cell counts of R_n for w = [2, 4, 6]: True
+   (1) indices 1 <= i < j < k <= L: True; codes in 0..3: True; every mn >= 1: True; no cut repeated: True; every dn >= 0: True; patterns with product +1 valid at all 8 vertices: True; control: product -1 patterns fail: True
+       codes used: {np.int64(0): np.int64(243), np.int64(1): np.int64(181), np.int64(2): np.int64(216), np.int64(3): np.int64(205)}; mn from 1 to 1701; dn from 1 to 14721
+   (2) readings of the codes with N positive definite in floating point: 1 of 24; best min eigenvalue of M = N/(16Q): 2.358e-05 for codes 0..3 = [(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)]; next best: -7.783e-01
+   (2a) rounded Cholesky, exact remainder: N positive definite, proved: True (scale 2^20; min row margin 1.16e-05 in units of M)
+   (2b) Bareiss: all 64 leading principal minors > 0: True (0.0s)
+   controls: exact remainder test rejects N - 2I with N's own factor: True; Bareiss rejects N - 2I: True; Bareiss rejects the second-best reading: True
+   (3) sigma = 183671/2048 = 89.683105 (file: 183671/2048; equal: True); b = 1782409/33554432 = 0.053119928 (file: 1782409/33554432; equal: True)
+       manuscript table: 845 cuts, sigma 183671/2048, b 1782409/33554432; all equal: True
+       sanity (floating local search): min x^T C x found = -89.6790; + sigma = 0.0041 (must be >= 0); the floor from that point would be 0.0531202
+   RESULT for L = 64: PASS: delta_3 >= 1782409/33554432 = 0.053119928 (0.3s)
+== sdp_model2cuts_L128.json: L = 128, Q = 4096, 3586 cuts
+   (0) K4 closed form == brute-force cell counts of R_n for w = [2, 4, 6]: True
+   (1) indices 1 <= i < j < k <= L: True; codes in 0..3: True; every mn >= 1: True; no cut repeated: True; every dn >= 0: True; patterns with product +1 valid at all 8 vertices: True; control: product -1 patterns fail: True
+       codes used: {np.int64(0): np.int64(977), np.int64(1): np.int64(802), np.int64(2): np.int64(1060), np.int64(3): np.int64(747)}; mn from 1 to 3499; dn from 1 to 32864
+   (2) readings of the codes with N positive definite in floating point: 1 of 24; best min eigenvalue of M = N/(16Q): 1.901e-04 for codes 0..3 = [(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)]; next best: -2.072e+00
+   (2a) rounded Cholesky, exact remainder: N positive definite, proved: True (scale 2^20; min row margin 9.47e-05 in units of M)
+   (2b) Bareiss: all 128 leading principal minors > 0: True (1.1s)
+   controls: exact remainder test rejects N - 13I with N's own factor: True; Bareiss rejects N - 13I: True; Bareiss rejects the second-best reading: True
+   (3) sigma = 242779/512 = 474.177734 (file: 242779/512; equal: True); b = 1788837/33554432 = 0.053311497 (file: 1788837/33554432; equal: True)
+       manuscript table: 3586 cuts, sigma 242779/512, b 1788837/33554432; all equal: True
+       sanity (floating local search): min x^T C x found = -474.1526; + sigma = 0.0252 (must be >= 0); the floor from that point would be 0.0533119
+   RESULT for L = 128: PASS: delta_3 >= 1788837/33554432 = 0.053311497 (2.8s)
+== sdp_model2cuts_L192.json: L = 192, Q = 4096, 5783 cuts
+   (0) K4 closed form == brute-force cell counts of R_n for w = [2, 4, 6]: True
+   (1) indices 1 <= i < j < k <= L: True; codes in 0..3: True; every mn >= 1: True; no cut repeated: True; every dn >= 0: True; patterns with product +1 valid at all 8 vertices: True; control: product -1 patterns fail: True
+       codes used: {np.int64(0): np.int64(1590), np.int64(1): np.int64(1356), np.int64(2): np.int64(1517), np.int64(3): np.int64(1320)}; mn from 1 to 10668; dn from 1 to 51898
+   (2) readings of the codes with N positive definite in floating point: 1 of 24; best min eigenvalue of M = N/(16Q): 1.226e-04 for codes 0..3 = [(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)]; next best: -3.118e+00
+   (2a) rounded Cholesky, exact remainder: N positive definite, proved: True (scale 2^20; min row margin 6.05e-05 in units of M)
+   (2b) Bareiss: all 192 leading principal minors > 0: True (8.1s)
+   controls: exact remainder test rejects N - 9I with N's own factor: True; Bareiss rejects N - 9I: True; Bareiss rejects the second-best reading: True
+   (3) sigma = 592667/512 = 1157.552734 (file: 592667/512; equal: True); b = 4027621/75497472 = 0.053347760 (file: 4027621/75497472; equal: True)
+       sanity (floating local search): min x^T C x found = -1157.5275; + sigma = 0.0253 (must be >= 0); the floor from that point would be 0.0533479
+   RESULT for L = 192: PASS: delta_3 >= 4027621/75497472 = 0.053347760 (17.2s)
+== sdp_model2cuts_L256.json: L = 256, Q = 4096, 11931 cuts
+   (0) K4 closed form == brute-force cell counts of R_n for w = [2, 4, 6]: True
+   (1) indices 1 <= i < j < k <= L: True; codes in 0..3: True; every mn >= 1: True; no cut repeated: True; every dn >= 0: True; patterns with product +1 valid at all 8 vertices: True; control: product -1 patterns fail: True
+       codes used: {np.int64(0): np.int64(3019), np.int64(1): np.int64(2807), np.int64(2): np.int64(3201), np.int64(3): np.int64(2904)}; mn from 1 to 13021; dn from 1 to 69977
+   (2) readings of the codes with N positive definite in floating point: 1 of 24; best min eigenvalue of M = N/(16Q): 1.064e-04 for codes 0..3 = [(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)]; next best: -4.474e+00
+   (2a) rounded Cholesky, exact remainder: N positive definite, proved: True (scale 2^20; min row margin 5.22e-05 in units of M)
+   (2b) Bareiss: all 256 leading principal minors > 0: True (32.7s)
+   controls: exact remainder test rejects N - 7I with N's own factor: True; Bareiss rejects N - 7I: True; Bareiss rejects the second-best reading: True
+   (3) sigma = 2190937/1024 = 2139.586914 (file: 2190937/1024; equal: True); b = 14324135/268435456 = 0.053361561 (file: 14324135/268435456; equal: True)
+       manuscript table: 11931 cuts, sigma 2190937/1024, b 14324135/268435456; all equal: True
+       sanity (floating local search): min x^T C x found = -2139.5546; + sigma = 0.0323 (must be >= 0); the floor from that point would be 0.0533617
+   RESULT for L = 256: PASS: delta_3 >= 14324135/268435456 = 0.053361561 (66.3s)
+ALL FILES: PASS (5 of 5)
+exit 0

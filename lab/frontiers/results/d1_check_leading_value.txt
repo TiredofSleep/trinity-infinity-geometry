@@ -1,0 +1,8 @@
+200 random rank-1 curves of block 10: max |col44 / PARI L'(1) - 1| = 0.00e+00
+Spearman(sum_(p<200) a_p, L'(1) from PARI) = -0.277
+   L'(1)    1.168   sum a_p (p<200)  -85
+   L'(1)    1.424   sum a_p (p<200)  -84
+   L'(1)    1.897   sum a_p (p<200)  -84
+   L'(1)   16.672   sum a_p (p<200)  -31
+   L'(1)   17.557   sum a_p (p<200)  -20
+   L'(1)   18.650   sum a_p (p<200)  -31

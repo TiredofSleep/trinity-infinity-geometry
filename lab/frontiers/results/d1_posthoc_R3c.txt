@@ -1,0 +1,11 @@
+rank 2, set C held-out: 177747 curves; Tamagawa 1 and trivial torsion: 6114
+  R3c  log Reg | s(log N), s(log L*)            [C]                        observed 0.1412  null 0.0198 +- 0.0043  z   27.9  p 0.0005   [Wald chi2(15)   1105.5, z  32.1; residual sd 1.147 of 1.179]
+  R3c' log Reg | s(log N), s(log L*), s(log Tam)  [C]                      observed 0.1037  null 0.0198 +- 0.0043  z   19.5  p 0.0005   [Wald chi2(15)    555.5, z  22.1; residual sd 0.868 of 1.179]
+  R3c  log Reg | s(log N), s(log L*)  [C: Tamagawa 1, trivial torsion]     observed 0.1845  null 0.1070 +- 0.0236  z    3.3  p 0.0015   [Wald chi2(15)     37.6, z   3.1; residual sd 0.579 of 0.792]
+  R3c  log Reg | s(log N), s(log L*)  [C: Tamagawa > 1 or torsion > 1]     observed 0.1468  null 0.0200 +- 0.0044  z   29.0  p 0.0005   [Wald chi2(15)   1116.9, z  32.3; residual sd 1.133 of 1.165]
+  R2c  log Reg | s(log N), s(log Omega), s(log Tam)  [C]                   observed 0.4411  null 0.0201 +- 0.0044  z   96.4  p 0.0005   [Wald chi2(15)  14020.9, z  37.0; residual sd 0.645 of 1.179]
+rank 1, blocks 10-19: 221906 curves
+  Q3c  log Reg | s(log N), s(log L*)            [rank 1]                   observed 0.0944  null 0.0171 +- 0.0038  z   20.3  p 0.0005   [Wald chi2(15)   1095.3, z  31.9; residual sd 1.195 of 1.204]
+  Q2c  log Reg | s(log N), s(log Omega), s(log Tam)  [rank 1]              observed 0.4638  null 0.0172 +- 0.0038  z  118.6  p 0.0005   [Wald chi2(15)  22765.9, z  37.0; residual sd 0.742 of 1.204]
+rank 2, set P: 16967 curves (all Tamagawa 1, trivial torsion)
+  R3c  log Reg | s(log N), s(log L*)            [P]                        observed 0.0799  null 0.0737 +- 0.0158  z    0.4  p 0.3328   [Wald chi2(15)     17.2, z   0.5; residual sd 0.419 of 0.749]

@@ -7,7 +7,7 @@ The frame "terminal versus eternal information" is Brayden's.*
 
 Working title: **One message in three parts: what a quantum code can and cannot say about the Trinity**
 
-Target length for the essay: about 3,000 words. This outline is under 1,500.
+Target length for the essay: about 3,000 words. This outline is about 1,500.
 
 ---
 
@@ -50,6 +50,8 @@ Target length for the essay: about 3,000 words. This outline is under 1,500.
   project, may already be known, and no expert has checked it yet. The cost can be confined to the last
   step, in which the first holder lets go. It can be moved onto either new holder, or spread thin (the
   best path found never risks more than about 1.4% of the message), but it cannot be removed.
+  - Illustration (added 2026-12-24, `lab/frontiers`, direction 3): on the step-by-step path, much of the three-way
+    linking forms while nothing is at risk. The risk comes only when the first holder lets go.
 
 ## 3. Where it fails, in detail (about 500 words)
 
@@ -109,6 +111,9 @@ State these plainly. They are the disanalogies a theologian will raise first.
 - Two other kinds of wholeness, briefly: the three-quark colour singlet, where only all three together
   are colourless, and the Borromean pattern, where removing any one ring frees the other two. Mention them as further images, not
   as arguments.
+  - Both images sit inside this code (`lab/frontiers`, direction 3; proved, not new). The colour singlet is one of its
+    messages. Twelve "classical-looking" messages are held the Borromean way: drop one part and the other two share
+    no entanglement. Every other message leaves every pair entangled. Two kinds of message, one code.
 - Augustine's account of evil as privation (*Confessions* VII; *Enchiridion* 11) is a separate line of thought.
   Keep it separate.
 

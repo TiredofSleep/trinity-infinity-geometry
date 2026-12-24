@@ -1,0 +1,23 @@
+rank 1: 221906 class representatives, conductors 100002-199998
+  Sha orders: 1: 221187, 4: 653, 9: 62, 16: 3, 25: 1
+  torsion orders: 1: 160802, 2: 54635, 3: 4073, 4: 2009, 5: 132, 6: 244, 7: 3, 8: 4, 9: 3, 10: 1
+  mean rank-1 profile (15 bins of p/N): -0.61 -1.30 -1.67 -1.76 -1.72 -1.56 -1.34 -1.08 -0.77 -0.41 -0.11 +0.21 +0.56 +0.92 +1.14
+  mean rank-2 profile, same conductors: -2.00 -1.18 -0.99 -0.61 -0.62 -0.15 -1.18 -1.54 -0.62 -2.31 -2.30 -2.47 -2.46 -3.11 -2.66
+
+  Q1  regulator | conductor                                          observed 0.1347  null 0.0424 +- 0.0093  z    9.9  p 0.0005  (10 strata)
+  Q2  regulator | conductor, real period (4), Tamagawa product (4)   observed 0.7851  null 0.0423 +- 0.0091  z   82.0  p 0.0005  (160 strata)
+  Q3  regulator | conductor, leading value (5)                       observed 0.2137  null 0.0421 +- 0.0089  z   19.2  p 0.0005  (50 strata)
+  Q4  leading value | conductor, regulator (5)                       observed 2.7693  null 0.0421 +- 0.0089  z  308.1  p 0.0005  (50 strata)
+
+DECISIONS (as registered):
+  regulator claim at rank 1: HOLDS (Q2 z >= 3)
+  the part that is not the leading value: present at rank 1 (Q3 z >= 3)
+PREDICTIONS (mine):
+  P1 (Q2 >= 3 and Q3 >= 3): held
+  P2 (Q4 difference curve has negative mean): mean +2.309 -> FAILED
+     Q4 curve: -1.56 -0.51 +0.86 +1.84 +2.62 +3.09 +3.54 +3.64 +3.21 +3.58 +3.44 +3.41 +2.97 +2.74 +1.76
+  P3 (|corr| of rank-1 Q3 curve with rank-2 R3 curve >= 0.5): r = -0.433 -> FAILED: the two ranks differ
+     rank-1 Q3 curve: -0.03 +0.23 +0.14 +0.11 +0.10 -0.03 -0.18 -0.25 -0.10 -0.14 -0.31 -0.43 -0.42 -0.05 +0.02
+     rank-2 R3 curve: +0.12 -0.26 +0.24 -0.06 -0.01 -0.29 +0.18 +0.47 +0.25 +0.26 +0.43 +0.36 -0.09 -0.53 -0.96
+WHAT FOLLOWS: Extend 4 draft goes ahead (Q2 >= 3)
+exit 0

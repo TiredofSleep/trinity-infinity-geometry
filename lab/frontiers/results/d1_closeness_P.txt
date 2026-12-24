@@ -1,0 +1,21 @@
+Set P: 16973 classes; without two independent points 6; |disc| != N 0; Sha not within 1e-3 of a square 0; Sha values [np.int64(1), np.int64(4)]
+  gates passed; 16967 curves used, conductors 500393-19997837; largest |log|disc| - log N| 0.0e+00
+
+P1, P1t (fresh replication of S1; expected z about 1 and 1.7 at C's effect size)
+  P1   y | conductor (10), regulator (5)                             observed 0.3061  null 0.1808 +- 0.0393  z    3.2  p 0.0030  (50 strata)
+  P1t  P1's curve projected on C's S1 curve                          observed -0.5253  null -0.0011 +- 0.1879  z   -2.8  p 0.9970
+    P's S1 curve: +0.147 +0.271 +0.364 +0.515 +0.162 +0.249 -0.184 -0.155 -0.260 +0.161 -0.636 -0.309 -0.324 -0.111 -0.239
+    C's S1 curve: +0.049 -0.017 -0.071 -0.125 -0.234 -0.124 -0.070 +0.045 +0.158 +0.189 +0.094 -0.011 +0.084 +0.112 -0.095
+    correlation -0.445
+
+P2 (the words, with the regulator free; the words predict z < 2, I expected z >= 3)
+  P2s  y | conductor (10), kappa (10)                                observed 0.8535  null 0.1811 +- 0.0390  z   17.2  p 0.0005  (100 strata)
+  P2   log y | s(log N), s(log kappa)                                      observed 0.4037  null 0.0749 +- 0.0164  z   20.1  p 0.0005   [Wald chi2(15)   2664.3, z  37.0; residual sd 0.230 of 0.274]
+
+P3 (mine: fresh replication of the regulator results)
+  R1   regulator | conductor                                         observed 1.1585  null 0.1841 +- 0.0393  z   24.8  p 0.0005  (10 strata)
+  R3   regulator | conductor, leading value (5)                      observed 0.2539  null 0.1812 +- 0.0402  z    1.8  p 0.0455  (50 strata)
+  R4   leading value | conductor, regulator (5)                      observed 0.6331  null 0.1816 +- 0.0394  z   11.5  p 0.0005  (50 strata)
+    R1 difference curve, correlation P vs C: -0.159 (I expected >= 0.8)
+
+RECORDED (as registered): S1 on fresh prime conductors REPLICATES; P2 z 20.1 continuous, 17.2 binned (the words: < 2); P3 R1 24.8, R3 1.8, R4 11.5 (expected >= 5, >= 3, >= 5), curve r -0.159.

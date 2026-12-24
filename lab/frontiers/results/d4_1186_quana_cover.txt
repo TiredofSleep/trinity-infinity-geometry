@@ -1,0 +1,15 @@
+Cover inequality on colourings (exact integers). Slacks must be >= 0.
+    L  w   n  colourings              full/empty cells  identity  min cell slack  min cover slack  min final slack
+    4  2   8  all 256                 True              True                   4               64              192
+    6  2  12  all 4096                True              True                   4               96              288
+    8  2  16  all 65536               True              True                   4              128              384
+    4  4  16  all 65536               True              True                  12              128              256
+    4  6  24  803 random+structured   True              True                  20              192              320
+    8  4  32  803 random+structured   True              True                  12              256              512
+   12  4  48  803 random+structured   True              True                  12              384              768
+   16  4  64  803 random+structured   True              True                  12              512             1024
+    8  8  64  803 random+structured   True              True                  28              512              768
+   16  6  96  803 random+structured   True              True                  20              768             1280
+   24  4  96  803 random+structured   True              True                  12              768             1536
+   12 10 120  803 random+structured   True              True                  36              960             1344
+RESULT: PASS (cell slack >= 4w - 4 would mean the cut-cell error 4w is loose by all but 4)

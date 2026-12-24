@@ -1,0 +1,41 @@
+PASS base 3: mirror fixes [0], pairs [(1, 2)], carry-free digits [0, 1] = 0 + low side of each pair
+PASS base 3: Kummer test against exact C(2n,n) for n <= 2000 (mismatches: 0)
+PASS base 5: mirror fixes [0], pairs [(1, 4), (2, 3)], carry-free digits [0, 1, 2] = 0 + low side of each pair
+PASS base 5: Kummer test against exact C(2n,n) for n <= 2000 (mismatches: 0)
+PASS base 7: mirror fixes [0], pairs [(1, 6), (2, 5), (3, 4)], carry-free digits [0, 1, 2, 3] = 0 + low side of each pair
+PASS base 7: Kummer test against exact C(2n,n) for n <= 2000 (mismatches: 0)
+PASS #376 set up to 10^4 is [0, 1, 10, 756, 757, 3160, 3186, 3187, 3250, 7560, 7561, 7651] (OEIS A030979 starts 0,1,10,756,757,3160,3186,3187,3250,7560,7561,7651)
+   expected count up to x grows like x^e, e = sum over primes of log((p+1)/2)/log p, minus (number of primes - 1):
+     primes (3,): e = +0.63093
+     primes (3, 5): e = +0.31354
+     primes (3, 5, 7): e = +0.02595
+     primes (3, 5, 7, 11): e = -0.22683
+   #406 heuristic: chance that 2^k has only base-3 digits 0,1 is about (2/3)^(k log2/log3), a convergent sum; expected number with k >= 9: 0.44, with k >= 100: 3.4e-11 (finite side)
+PASS #406: '2^k uses only digits 0,1 in base 3' equals '3 does not divide C(2^(k+1), 2^k)', exact for k <= 12
+PASS #406: k <= 3000 with 2^k in digits 0,1 only: [0, 2, 8]
+PASS #406 variant: largest k <= 3000 with 2^k in digits 1,2 only: 15 (statement: 2^15)
+PASS #503: all 20 triples of pentagon + centre are isosceles
+PASS #503: each mirror of the pentagon fixes one vertex and swaps two pairs
+PASS #101: on y = x^2 and y = x^2 + c, x1+x2 = x3+x4 and (x3-x1)(x4-x1) = c (1000 random lines, worst error 6.7e-15)
+PASS #101: on xy = 1 and xy = c, the line through two points of the first meets the second where t1+t2 = s1+s2 and t1*t2 = c*s1*s2 (worst error 1.2e-15)
+PASS #101: divisor count equals brute force (m = 6, 11, 20; c < 200)
+   2m points with whole-number x on two parabolas, best gap c: four-point lines   (A006065 where listed)
+     n =     8  lines =      1  (c =     2)   best known 2
+     n =    10  lines =      2  (c =     2)   best known 5
+     n =    12  lines =      3  (c =     2)   best known 7
+     n =    14  lines =      4  (c =     2)   best known 10
+     n =    16  lines =      5  (c =     2)   best known 15
+     n =    18  lines =      6  (c =     6)   best known 18
+     n =    20  lines =      8  (c =     6)   best known 23
+     n =    40  lines =     32  (c =    12)   growth exponent since previous row 2.00
+     n =    80  lines =    100  (c =    24)   growth exponent since previous row 1.64
+     n =   160  lines =    321  (c =   120)   growth exponent since previous row 1.68
+     n =   320  lines =    973  (c =   360)   growth exponent since previous row 1.60
+     n =   640  lines =   2863  (c =   840)   growth exponent since previous row 1.56
+     n =  1280  lines =   8706  (c =  2520)   growth exponent since previous row 1.60
+     n =  2560  lines =  24462  (c =  5040)   growth exponent since previous row 1.49
+PASS #101: at n <= 20 these configurations stay at or below the best known counts
+   bound: lines <= (m/2) * d(c) with c < m^2/4 (span of 0, t, u, t+u is at least 2*sqrt(c)), and the divisor
+   count d(c) grows slower than any power, so for these point sets the count is n^(1+o(1)), far below n^2.
+
+ALL CHECKS PASS

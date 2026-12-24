@@ -1,0 +1,10 @@
+Discrete cut-cell inequality over all sign vectors s, t in {-1,+1}^w (exact integers).
+Excess = 8D - 2XY - [(w^2 - X^2) + 3(w^2 - Y^2)], which the lemma bounds by 4w; same for the m = -1 cell.
+  w =  2: largest excess (m = 0 kind) = 4, (m = -1 kind) = 4; bound 4w = 8 (0.0s)
+  w =  4: largest excess (m = 0 kind) = 4, (m = -1 kind) = 4; bound 4w = 16 (0.0s)
+  w =  6: largest excess (m = 0 kind) = 4, (m = -1 kind) = 4; bound 4w = 24 (0.0s)
+  w =  8: largest excess (m = 0 kind) = 4, (m = -1 kind) = 4; bound 4w = 32 (0.0s)
+  w = 10: largest excess (m = 0 kind) = 4, (m = -1 kind) = 4; bound 4w = 40 (0.0s)
+  w = 12: largest excess (m = 0 kind) = 4, (m = -1 kind) = 4; bound 4w = 48 (0.5s)
+  w = 14: largest excess (m = 0 kind) = 4, (m = -1 kind) = 4; bound 4w = 56 (7.8s)
+RESULT: PASS

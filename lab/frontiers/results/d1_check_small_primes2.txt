@@ -1,0 +1,22 @@
+rank 1: 2000 curves, median conductor 104829, sqrt(N)/(2 pi) = 52
+   primes in [  2,  10): mean Spearman(a_p, leading value) +0.494  (positive at 4 of 4)
+   primes in [ 10,  30): mean Spearman(a_p, leading value) +0.073  (positive at 6 of 6)
+   primes in [ 30,  60): mean Spearman(a_p, leading value) -0.041  (positive at 1 of 7)
+   primes in [ 60, 100): mean Spearman(a_p, leading value) -0.058  (positive at 0 of 8)
+   primes in [100, 150): mean Spearman(a_p, leading value) -0.061  (positive at 0 of 10)
+   primes in [150, 200): mean Spearman(a_p, leading value) -0.054  (positive at 1 of 11)
+   primes in [200, 300): mean Spearman(a_p, leading value) -0.052  (positive at 0 of 16)
+   primes in [300, 400): mean Spearman(a_p, leading value) -0.053  (positive at 0 of 16)
+   first prime after which five in a row are negative: 41
+   by prime: 2:+0.65 3:+0.60 5:+0.44 7:+0.30 11:+0.17 13:+0.13 17:+0.04 19:+0.08 23:+0.00 29:+0.01 31:-0.03 37:+0.01 41:-0.02 43:-0.05 47:-0.06 53:-0.07 59:-0.07 61:-0.01 67:-0.08 71:-0.09 73:-0.05 79:-0.04 83:-0.05 89:-0.06 97:-0.07
+rank 2: 2000 curves, median conductor 105011, sqrt(N)/(2 pi) = 52
+   primes in [  2,  10): mean Spearman(a_p, leading value) +0.348  (positive at 4 of 4)
+   primes in [ 10,  30): mean Spearman(a_p, leading value) -0.108  (positive at 0 of 6)
+   primes in [ 30,  60): mean Spearman(a_p, leading value) -0.108  (positive at 0 of 7)
+   primes in [ 60, 100): mean Spearman(a_p, leading value) -0.066  (positive at 0 of 8)
+   primes in [100, 150): mean Spearman(a_p, leading value) -0.026  (positive at 1 of 10)
+   primes in [150, 200): mean Spearman(a_p, leading value) -0.009  (positive at 3 of 11)
+   primes in [200, 300): mean Spearman(a_p, leading value) +0.022  (positive at 14 of 16)
+   primes in [300, 400): mean Spearman(a_p, leading value) +0.031  (positive at 15 of 16)
+   first prime after which five in a row are negative: 11
+   by prime: 2:+0.65 3:+0.48 5:+0.20 7:+0.06 11:-0.07 13:-0.10 17:-0.12 19:-0.12 23:-0.10 29:-0.13 31:-0.10 37:-0.13 41:-0.13 43:-0.13 47:-0.14 53:-0.06 59:-0.06 61:-0.10 67:-0.04 71:-0.08 73:-0.08 79:-0.07 83:-0.07 89:-0.07 97:-0.03

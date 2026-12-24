@@ -1,0 +1,10 @@
+(a) 2000 rank-1 curves: the AFE reproduces column 44 (L'(1)) to a largest relative error of 2.0e-15
+    the AFE weights 2 E1(2 pi n / sqrt N) are positive for every n (E1 > 0 on (0, inf))
+(b) Spearman correlations with L'(1):
+    sum of a_p, p < 200, all primes                      -0.301
+      good primes only                                   -0.311
+      bad primes only                                    +0.404
+    sum of a_p / p, p < 200                              +0.801
+    a_2                                                  +0.609
+    number of bad primes below 200                       +0.096
+    the AFE's first 199 terms (all n < 200, weighted)    +1.000

@@ -1,0 +1,5 @@
+gap on the 12 unbiased-basis messages: max 6.66e-16
+colour singlet = (message 1 - message 2)/sqrt2 : overlap 1.000000
+300 minimisations: final gap max 6.48e-01 ; share landing on one of the 12 (overlap > 0.999): 0.987
+lowest overlap with the 12 among runs that reached gap < 1e-6: 1.0000
+gap on difference-of-two messages: 1.3333 bits (colour singlet value 1.3333)

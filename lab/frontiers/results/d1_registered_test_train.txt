@@ -1,0 +1,15 @@
+blocks 10-19 (exploratory, opened before registration): 55813 rank-2 class representatives, conductors 100005-199998
+  S1  y (elongation) | conductor, regulator                          observed 0.1116  null 0.0844 +- 0.0183  z    1.5  p 0.0760  (50 strata)
+  S2  x (skew) | conductor, regulator, y                             observed 0.0900  null 0.0843 +- 0.0184  z    0.3  p 0.3598  (160 strata)
+  R1  regulator | conductor                                          observed 0.6410  null 0.0845 +- 0.0181  z   30.8  p 0.0005  (10 strata)
+  R2  regulator | conductor, real period, Tamagawa product           observed 0.8324  null 0.0826 +- 0.0183  z   41.0  p 0.0005  (160 strata)
+  R3  regulator | conductor, leading value                           observed 0.3778  null 0.0832 +- 0.0183  z   16.1  p 0.0005  (50 strata)
+  R4  leading value | conductor, regulator                           observed 2.6599  null 0.0841 +- 0.0186  z  138.6  p 0.0005  (50 strata)
+DECISIONS (as registered): shape claim DEAD (S1 and S2 both z < 3); regulator claim SURVIVES (R2 z >= 3); reading: R3 and R4 both >= 3: neither variable alone explains it
+  profile by regulator third (thirds inside conductor tenths), mean a_p per bin of p/N:
+    p/N      0.00   0.01   0.02   0.03   0.04   0.05   0.06   0.07   0.08   0.09   0.10   0.11   0.12   0.13   0.14
+    small   -1.95  -0.99  -1.23  -0.88  -0.97  -0.30  -1.67  -2.09  -1.02  -2.64  -2.74  -2.97  -2.67  -2.75  -1.86
+    middle  -2.08  -1.35  -1.02  -0.46  -0.38   0.02  -0.91  -1.27  -0.35  -2.18  -2.18  -2.26  -2.29  -3.23  -2.83
+    large   -1.98  -1.21  -0.72  -0.47  -0.51  -0.16  -0.95  -1.25  -0.50  -2.12  -1.98  -2.19  -2.43  -3.36  -3.30
+    large-small  -0.04  -0.23   0.51   0.41   0.45   0.14   0.72   0.84   0.52   0.52   0.76   0.78   0.24  -0.61  -1.44
+    median regulator by third: 0.397, 1.215, 3.797

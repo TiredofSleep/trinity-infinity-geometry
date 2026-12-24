@@ -1,0 +1,50 @@
+self-test on C's 177747 shapes, profiles shuffled; NEAR 16085, INTERIOR 51438; seed 20261247
+  per-curve noise of one profile bin (sd over curves, mean of the 15 bins): 8.02
+  c0 (C's real S1c curve per residual sd of log y, along u) = 0.1963; concentration size = 0.0981
+  world: none                                                    along S1: -0.0403 +- 0.0863  z   -0.5   |  all directions: z  -0.3, curve vs S1 -0.129
+      planted NEAR-minus-rest along S1 +0.0000;  decision: NOT DECIDED (not shown at this power)
+  world: linear in log y, S1-sized                               along S1: -0.0403 +- 0.0889  z   -0.5   |  all directions: z  -0.3, curve vs S1 -0.129
+      planted NEAR-minus-rest along S1 -0.2269;  decision: NOT DECIDED (not shown at this power)
+  world: steep in y alone at the bottom of the map, 2x           along S1: -0.0404 +- 0.0853  z   -0.5   |  all directions: z  -0.4, curve vs S1 -0.129
+      planted NEAR-minus-rest along S1 +0.0776;  decision: NOT DECIDED (not shown at this power)
+     the same, 11 knots                                          along S1: -0.0212 +- 0.0893  z   -0.2   |  all directions: z  -0.0, curve vs S1 -0.062
+  world: corners, k = 1                                          along S1: -0.0875 +- 0.0879  z   -1.0   |  all directions: z  -0.2, curve vs S1 -0.271
+      planted NEAR-minus-rest along S1 -0.0675;  decision: NOT DECIDED (not shown at this power)
+  world: corners, k = 2                                          along S1: -0.1348 +- 0.0854  z   -1.6   |  all directions: z   0.0, curve vs S1 -0.398
+      planted NEAR-minus-rest along S1 -0.1350;  decision: NOT DECIDED (not shown at this power)
+  world: corners, k = 3                                          along S1: -0.1820 +- 0.0865  z   -2.2   |  all directions: z   0.4, curve vs S1 -0.506
+      planted NEAR-minus-rest along S1 -0.2026;  decision: NOT DECIDED (not shown at this power)
+  world: corners, k = 10                                         along S1: -0.5127 +- 0.0875  z   -5.8   |  all directions: z   3.6, curve vs S1 -0.856
+      planted NEAR-minus-rest along S1 -0.6752;  decision: HOLDS
+  power on a set of P's size (random subsamples of 16,973 of C's curves; the same planted worlds):
+  P-sized subsample, corners k = 0 (draw 1)                      along S1: +0.4362 +- 0.2905  z   +1.5   |  all directions: z  -0.7, curve vs S1 +0.469
+      planted along S1 +0.0000;  decision: NOT DECIDED (not shown at this power)
+  P-sized subsample, corners k = 0 (draw 2)                      along S1: -0.2429 +- 0.2867  z   -0.9   |  all directions: z  -0.7, curve vs S1 -0.275
+      planted along S1 +0.0000;  decision: NOT DECIDED (not shown at this power)
+  P-sized subsample, corners k = 2 (draw 1)                      along S1: -0.4289 +- 0.2794  z   -1.5   |  all directions: z   1.1, curve vs S1 -0.320
+      planted along S1 -0.1351;  decision: NOT DECIDED (not shown at this power)
+  P-sized subsample, corners k = 2 (draw 2)                      along S1: +0.0604 +- 0.2802  z   +0.2   |  all directions: z   0.8, curve vs S1 +0.048
+      planted along S1 -0.1331;  decision: NOT DECIDED (not shown at this power)
+  P-sized subsample, corners k = 3 (draw 1)                      along S1: -0.2190 +- 0.2811  z   -0.8   |  all directions: z   0.4, curve vs S1 -0.186
+      planted along S1 -0.2031;  decision: NOT DECIDED (not shown at this power)
+  P-sized subsample, corners k = 3 (draw 2)                      along S1: -0.7009 +- 0.2932  z   -2.4   |  all directions: z   0.2, curve vs S1 -0.619
+      planted along S1 -0.2039;  decision: NOT DECIDED (not shown at this power)
+  P-sized subsample, corners k = 10 (draw 1)                     along S1: -0.3201 +- 0.2840  z   -1.1   |  all directions: z  -1.0, curve vs S1 -0.391
+      planted along S1 -0.6814;  decision: NOT DECIDED (not shown at this power)
+  P-sized subsample, corners k = 10 (draw 2)                     along S1: -0.3196 +- 0.2766  z   -1.2   |  all directions: z  -0.6, curve vs S1 -0.350
+      planted along S1 -0.6617;  decision: NOT DECIDED (not shown at this power)
+  the recorded parts (Q2, Q3) on the shuffled profiles with no planted effect, to exercise the code:
+  Q2 [self-test, no effect] (recorded, decides nothing): slope of the S1-projected score on log y, by region
+    NEAR        16085 curves  mean delta 0.101  mean b 0.033  y 1.016 (median), sd log y 0.071   slope -0.0397 +- 0.9136
+    INTERIOR    51438 curves  mean delta 0.391  mean b 0.136  y 1.303 (median), sd log y 0.184   slope +0.1461 +- 0.2033
+    rest       110224 curves  mean delta 0.575  mean b 0.049  y 1.549 (median), sd log y 0.400   slope -0.0628 +- 0.0668
+    all        177747 curves  mean delta 0.479  mean b 0.073  y 1.367 (median), sd log y 0.363   slope -0.0495 +- 0.0562
+    ratio NEAR / INTERIOR -0.27  (95% bootstrap -47.75 to +42.31; the words predict above 1)
+    mean score net of s(log y): NEAR      -0.0237 +- 0.0672
+    mean score net of s(log y): INTERIOR  +0.0267 +- 0.0377
+    mean score net of s(log y): rest      -0.0090 +- 0.0257
+  Q3 [self-test, no effect] (recorded, decides nothing): the raw shape effect by region = mean S1-projected score minus its overall mean (net of conductor and regulator only, NOT of y). The words, read raw, put NEAR's size first and INTERIOR's last; a pure linear effect of log y puts CUSP's first.
+    NEAR                16085 curves  median y 1.016  deviation -0.0016 +- 0.0672
+    INTERIOR            51438 curves  median y 1.303  deviation +0.0314 +- 0.0377
+    CUSP (y >= 2)       32286 curves  median y 2.566  deviation -0.0201 +- 0.0476
+    SIDES (the rest)    77938 curves  median y 1.321  deviation -0.0121 +- 0.0306

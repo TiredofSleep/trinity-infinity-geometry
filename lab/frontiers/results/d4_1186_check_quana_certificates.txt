@@ -1,0 +1,4 @@
+sdp_dn_L256.json: L = 256, all d_i > 0: True; positive definite, proved exactly: True (margin 2.45e-04); floor = 6928985/134217728 = 0.051624961; 0.0s
+exit 0
+sdp_dn_L512.json: L = 512, all d_i > 0: True; positive definite, proved exactly: True (margin 1.97e-04); floor = 55698149/1073741824 = 0.051872944; 0.1s
+exit 0

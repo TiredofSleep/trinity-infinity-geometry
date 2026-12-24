@@ -1,0 +1,3 @@
+set P: 16967 curves; Tamagawa 1 on 100.0%
+  R2P  regulator | conductor (10), real period (4)                   observed 1.3107  null 0.1808 +- 0.0387  z   29.2  p 0.0005  (40 strata)
+  R2Pc log Reg | s(log N), s(log Omega)  [P]                               observed 0.5296  null 0.0740 +- 0.0160  z   28.5  p 0.0005   [Wald chi2(15)   4104.1, z  37.0; residual sd 0.589 of 0.749]

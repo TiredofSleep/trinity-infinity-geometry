@@ -1,0 +1,50 @@
+T5 search re-run from the circuit: largest fragility 0.0137 (T5: 0.0137), single-part shares at end 2.6e-07  [248s]
+
+Per path: fragility, and the Markov gap h (bits; max over the three orientations) for the 12 messages of the
+unbiased bases and for 64 random messages. 'leaves 0' = first moment where the random-message mean exceeds 1e-6.
+
+B3 straight path  [252s]
+  fragility: largest 0.0956 (one unitary, t = 0.48)
+  random messages: mean gap at the end 1.0565; largest mean gap on the way 1.0565 (one unitary, t = 1.00); smallest gap of any random message at the end 0.5772
+  leaves gap 0 at: one unitary, t = 0.01 (fragility there 0.0001)
+  the 12 unbiased-basis messages: largest gap anywhere on the path 6.07e-01 (at one unitary, t = 0.59); at the end 6.7e-16
+  fragility against the mean gap along the path: Spearman -0.102, Pearson -0.017; moments with fragility below 1e-6 but mean gap above 0.1 bits: 1 of 201
+
+plain circuit  [264s]
+  fragility: largest 0.2341 (A += B, t = 0.50)
+  random messages: mean gap at the end 1.0565; largest mean gap on the way 1.0565 (A += B, t = 1.00); smallest gap of any random message at the end 0.5772
+  leaves gap 0 at: B += A, t = 0.01 (fragility there 0.0000)
+  the 12 unbiased-basis messages: largest gap anywhere on the path 9.28e-01 (at A += B, t = 0.50); at the end 4.4e-16
+  fragility against the mean gap along the path: Spearman +0.531, Pearson +0.658; moments with fragility below 1e-6 but mean gap above 0.1 bits: 292 of 606
+  by segment (largest values): make B a Fourier state: frag 0.0000, mean gap 0.0000 | pair B with C: C += B: frag 0.0000, mean gap 0.0000 | B += A: frag 0.0000, mean gap 0.3636 | C += 2A: frag 0.0000, mean gap 0.2812 | reflect A: frag 0.0000, mean gap 0.2714 | A += B: frag 0.2341, mean gap 1.0565
+
+circuit ending 'A += C'  [274s]
+  fragility: largest 0.2341 (A += C, t = 0.50)
+  random messages: mean gap at the end 1.0565; largest mean gap on the way 1.0565 (A += C, t = 1.00); smallest gap of any random message at the end 0.5772
+  leaves gap 0 at: B += A, t = 0.01 (fragility there 0.0000)
+  the 12 unbiased-basis messages: largest gap anywhere on the path 9.28e-01 (at A += C, t = 0.50); at the end 4.4e-16
+  fragility against the mean gap along the path: Spearman +0.580, Pearson +0.671; moments with fragility below 1e-6 but mean gap above 0.1 bits: 191 of 505
+  by segment (largest values): make B a Fourier state: frag 0.0000, mean gap 0.0000 | pair B with C: C += B: frag 0.0000, mean gap 0.0000 | B += A: frag 0.0000, mean gap 0.3636 | C += 2A: frag 0.0000, mean gap 0.2812 | A += C: frag 0.2341, mean gap 1.0565
+
+least fragile path found  [286s]
+  fragility: largest 0.0137 (segment 5, t = 0.55)
+  random messages: mean gap at the end 1.0529; largest mean gap on the way 1.0544 (segment 6, t = 0.39); smallest gap of any random message at the end 0.4231
+  leaves gap 0 at: segment 1, t = 0.02 (fragility there 0.0000)
+  the 12 unbiased-basis messages: largest gap anywhere on the path 1.20e+00 (at segment 6, t = 0.35); at the end 8.8e-01
+  fragility against the mean gap along the path: Spearman +0.716, Pearson +0.590; moments with fragility below 1e-6 but mean gap above 0.1 bits: 1 of 606
+  by segment (largest values): segment 1: frag 0.0005, mean gap 0.0026 | segment 2: frag 0.0010, mean gap 0.0780 | segment 3: frag 0.0028, mean gap 0.3909 | segment 4: frag 0.0056, mean gap 0.5959 | segment 5: frag 0.0137, mean gap 1.0322 | segment 6: frag 0.0052, mean gap 1.0544
+
+least fragile path, end state: smallest gap over messages found by 12 local searches 2.1e-06 (median of the 12 searches 3.1e-06): a message with gap ~0 exists, as for the code up to local changes on R, A, B, C (which can rotate the message)
+
+GHZ-forbidding inequality at the circuit's step boundaries (Clifford gates, so the 12 messages give stabilizer
+states there; h = 0 is checked, then g = number of GHZ blocks from the n = 3 moment, GM = (g/2) log2 3 bits):
+  start (message in A)             largest h over the 12: 8.0e-16; g values [0.0]; inequality (0 >= g/2 log2 3) fails for 0 of 12
+  after 'make B a Fourier state'   largest h over the 12: 3.0e-15; g values [0.0]; inequality (0 >= g/2 log2 3) fails for 0 of 12
+  after 'pair B with C: C += B'    largest h over the 12: 1.8e-15; g values [0.0]; inequality (0 >= g/2 log2 3) fails for 0 of 12
+  after 'B += A'                   largest h over the 12: 8.9e-16; g values [0.0, 1.0]; inequality (0 >= g/2 log2 3) fails for 9 of 12
+  after 'C += 2A'                  largest h over the 12: 8.9e-16; g values [0.0, 1.0]; inequality (0 >= g/2 log2 3) fails for 9 of 12
+  after 'reflect A'                largest h over the 12: 8.9e-16; g values [0.0, 1.0]; inequality (0 >= g/2 log2 3) fails for 9 of 12
+  after 'A += B'                   largest h over the 12: 4.4e-16; g values [1.0]; inequality (0 >= g/2 log2 3) fails for 12 of 12
+
+total 295s
+exit 0

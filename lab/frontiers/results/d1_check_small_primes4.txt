@@ -1,0 +1,32 @@
+   rank 1: 10 curves, 0s
+   rank 1: 500 curves, 2s
+   rank 1: 1000 curves, 4s
+   rank 1: 1500 curves, 7s
+   rank 1: 2000 curves, 9s
+rank 1: 2000 curves; lowest nonzero zero found below height 3 for 2000; median g1 0.887
+   (a) Spearman(log g1, log L*) = +0.858   [guess: >= +0.5]
+                                         [  2, 11)  [ 11, 41)  [ 41,150)  [150,401)
+   corr(mean a_p/sqrt p, log L*)            +0.594     +0.133     -0.311     -0.393
+     the same, holding log g1               +0.106     -0.322     +0.285     +0.202
+   corr(mean a_p/sqrt p, log g1)            +0.643     +0.336     -0.509     -0.559
+     the same, holding log L*               +0.321     +0.437     -0.497     -0.469
+   (b) moderate bands shrink to at most half when log g1 is held: False
+   (c) first sign turn of corr(a_p, L*): all curves 23; lower-g1 half 157; upper-g1 half 5  [guess: lower half later]: True
+      lower-g1 half: 2:+0.62 3:+0.39 5:+0.25 7:+0.05 11:+0.03 13:+0.08 17:+0.05 19:+0.07 23:+0.03 29:+0.04 31:+0.04 37:+0.11 41:+0.05 43:+0.02 47:+0.05 53:-0.02 59:+0.06 61:+0.07 67:+0.05 71:+0.06 73:+0.04 79:+0.04 83:+0.04 89:+0.01 97:+0.01 101:+0.04 103:+0.11 107:+0.03 109:+0.02 113:+0.00
+      upper-g1 half: 2:+0.88 3:+0.56 5:+0.18 7:-0.03 11:-0.08 13:-0.14 17:-0.13 19:-0.07 23:-0.10 29:-0.15 31:-0.07 37:-0.04 41:-0.10 43:-0.09 47:-0.04 53:-0.06 59:-0.06 61:+0.00 67:-0.07 71:-0.12 73:-0.06 79:-0.03 83:-0.06 89:-0.01 97:-0.01 101:-0.06 103:-0.03 107:-0.04 109:-0.01 113:-0.01
+   rank 2: 10 curves, 0s
+   rank 2: 500 curves, 2s
+   rank 2: 1000 curves, 4s
+   rank 2: 1500 curves, 7s
+   rank 2: 2000 curves, 9s
+rank 2: 2000 curves; lowest nonzero zero found below height 3 for 2000; median g1 1.260
+   (a) Spearman(log g1, log L*) = +0.850   [guess: >= +0.5]
+                                         [  2, 11)  [ 11, 41)  [ 41,150)  [150,401)
+   corr(mean a_p/sqrt p, log L*)            +0.298     -0.392     -0.318     +0.124
+     the same, holding log g1               -0.184     -0.006     +0.186     -0.286
+   corr(mean a_p/sqrt p, log g1)            +0.454     -0.458     -0.476     +0.314
+     the same, holding log L*               +0.398     -0.258     -0.412     +0.399
+   (b) moderate bands shrink to at most half when log g1 is held: False
+   (c) first sign turn of corr(a_p, L*): all curves 5; lower-g1 half 19; upper-g1 half 3  [guess: lower half later]: True
+      lower-g1 half: 2:+0.65 3:+0.27 5:+0.03 7:-0.01 11:+0.03 13:-0.01 17:-0.01 19:-0.00 23:+0.05 29:-0.03 31:-0.00 37:-0.04 41:-0.01 43:-0.02 47:-0.03 53:+0.03 59:-0.02 61:-0.04 67:-0.03 71:-0.06 73:-0.02 79:-0.02 83:-0.08 89:-0.02 97:-0.04 101:-0.08 103:-0.04 107:-0.07 109:-0.03 113:-0.03
+      upper-g1 half: 2:+0.88 3:+0.28 5:-0.22 7:-0.23 11:-0.28 13:-0.22 17:-0.09 19:-0.11 23:-0.11 29:-0.04 31:+0.00 37:-0.02 41:-0.01 43:+0.02 47:-0.06 53:+0.04 59:+0.06 61:-0.01 67:+0.09 71:+0.05 73:+0.01 79:+0.01 83:+0.03 89:+0.02 97:+0.03 101:+0.10 103:+0.06 107:+0.03 109:+0.03 113:+0.02

@@ -1,0 +1,6 @@
+  S1c  log y | s(log N), s(log Reg)          [5 interior knots]            observed 0.0537  null 0.0199 +- 0.0044  z    7.7  p 0.0020   [Wald chi2(15)    172.4, z  11.1; residual sd 0.354 of 0.363]
+  S1c' log y | s(log N), s(log Reg), s(log L*) [5 interior knots]          observed 0.0501  null 0.0196 +- 0.0042  z    7.2  p 0.0020   [Wald chi2(15)    128.0, z   9.1; residual sd 0.354 of 0.363]
+  S1c  log y | s(log N), s(log Reg)          [7 interior knots]            observed 0.0537  null 0.0198 +- 0.0043  z    7.8  p 0.0020   [Wald chi2(15)    172.5, z  11.1; residual sd 0.354 of 0.363]
+  S1c' log y | s(log N), s(log Reg), s(log L*) [7 interior knots]          observed 0.0501  null 0.0198 +- 0.0045  z    6.7  p 0.0020   [Wald chi2(15)    128.1, z   9.1; residual sd 0.354 of 0.363]
+  S1c  log y | s(log N), s(log Reg)          [11 interior knots]           observed 0.0536  null 0.0199 +- 0.0042  z    8.1  p 0.0020   [Wald chi2(15)    172.7, z  11.1; residual sd 0.354 of 0.363]
+  S1c' log y | s(log N), s(log Reg), s(log L*) [11 interior knots]         observed 0.0501  null 0.0197 +- 0.0046  z    6.6  p 0.0020   [Wald chi2(15)    127.8, z   9.1; residual sd 0.354 of 0.363]

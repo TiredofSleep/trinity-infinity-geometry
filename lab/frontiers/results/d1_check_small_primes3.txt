@@ -1,0 +1,48 @@
+rank 1: 2000 curves; BSD identity to 4.4e-16; trivial torsion 1426
+   Spearman of mean a_p/sqrt(p) over good primes in each band with:
+                                       [  2, 11)  [ 11, 41)  [ 41,150)  [150,401)
+   log L*                                 +0.527     +0.133     -0.311     -0.393
+   log Omega                              -0.025     +0.004     +0.039     +0.031
+   log Reg                                +0.207     +0.081     -0.039     -0.058
+   log Tam                                +0.058     -0.018     -0.109     -0.126
+   log Sha                                -0.018     +0.038     -0.010     -0.028
+   log tors                               +0.044     +0.024     -0.050     -0.033
+   log |Delta|                            +0.080     -0.006     -0.047     -0.041
+   with log L*, holding (partial Spearman):
+     log Omega                            +0.528     +0.133     -0.311     -0.394
+     log |Delta|                          +0.526     +0.133     -0.310     -0.392
+     log Tam                              +0.534     +0.144     -0.293     -0.376
+     log tors                             +0.527     +0.132     -0.310     -0.393
+     log Reg                              +0.527     +0.128     -0.309     -0.391
+     Omega, |Delta|                       +0.523     +0.133     -0.310     -0.393
+     Omega, |Delta|, Tam, tors, Sha       +0.553     +0.148     -0.297     -0.375
+     trivial torsion only (no hold)       +0.566     +0.110     -0.292     -0.369
+   with log Omega, holding log L* (partial Spearman):
+     log L*                               -0.032     +0.004     +0.042     +0.036
+     log L*, log |Delta|                  +0.054     -0.011     +0.020     +0.024
+   Spearman(log Omega, log |Delta|) = -0.860;  Spearman(log L*, log Omega) = +0.004
+rank 2: 2000 curves; BSD identity to 4.4e-16; trivial torsion 1664
+   Spearman of mean a_p/sqrt(p) over good primes in each band with:
+                                       [  2, 11)  [ 11, 41)  [ 41,150)  [150,401)
+   log L*                                 +0.310     -0.392     -0.318     +0.124
+   log Omega                              -0.009     +0.124     +0.134     -0.058
+   log Reg                                +0.337     +0.176     +0.031     -0.019
+   log Tam                                -0.165     -0.307     -0.204     +0.069
+   log Sha                                +0.011     +0.021     -0.014     +0.006
+   log tors                               +0.019     -0.032     -0.053     +0.011
+   log |Delta|                            -0.027     -0.158     -0.162     +0.066
+   with log L*, holding (partial Spearman):
+     log Omega                            +0.312     -0.381     -0.305     +0.117
+     log |Delta|                          +0.322     -0.373     -0.296     +0.113
+     log Tam                              +0.432     -0.301     -0.260     +0.104
+     log tors                             +0.310     -0.392     -0.318     +0.124
+     log Reg                              +0.394     -0.374     -0.318     +0.122
+     Omega, |Delta|                       +0.329     -0.371     -0.295     +0.114
+     Omega, |Delta|, Tam, tors, Sha       +0.467     -0.292     -0.271     +0.110
+     trivial torsion only (no hold)       +0.315     -0.382     -0.328     +0.123
+   with log Omega, holding log L* (partial Spearman):
+     log L*                               +0.039     +0.073     +0.093     -0.041
+     log L*, log |Delta|                  -0.105     -0.018     -0.008     -0.006
+   Spearman(log Omega, log |Delta|) = -0.901;  Spearman(log L*, log Omega) = -0.146
+
+(note added after the run: two numpy warnings were removed from this copy. They came from curves whose conductor is divisible by 2, 3, 5 and 7, which leaves the band [2, 11) without a good prime; in part 3 such curves ranked last in that band only.)

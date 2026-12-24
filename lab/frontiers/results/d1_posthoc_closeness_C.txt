@@ -1,0 +1,17 @@
+POST-HOC, exploratory (177747 curves of set C). Semistable share 0.332; omega(N) values [1, 2, 3, 4, 5, 6]
+
+(1) The joint fit's two curves (log A and log log|disc| tested together; controls s(log N), s(log Reg))
+  log A curve (per sd):          -0.017 +0.032 +0.038 +0.035 +0.078 +0.070 +0.007 -0.043 -0.093 -0.102 -0.066 -0.031 -0.023 -0.065 +0.059
+  log log|disc| curve (per sd):  +0.086 +0.116 +0.019 -0.042 -0.103 -0.035 -0.122 -0.169 -0.087 -0.176 -0.163 -0.113 -0.217 -0.211 -0.189
+  correlation of the two curves +0.394; with the S1 curve: log A -0.943, log log|disc| -0.293
+  (one closeness variable needs the two curves proportional: correlation near +1 or -1)
+
+(2) The discriminant effect: log log|disc| tested at fixed conductor, regulator and smallest height
+  log log|disc| | s(log N), s(log Reg), s(log A)                                 observed 0.1374  null 0.0198 +- 0.0045  z   26.2  [residual sd 0.307 of 0.327]
+    + log Tamagawa (linear)                                                      observed 0.4267  null 0.0198 +- 0.0044  z   93.3  [residual sd 0.185 of 0.327]
+    + s(log Tamagawa)                                                            observed 0.4488  null 0.0199 +- 0.0042  z  101.5  [residual sd 0.179 of 0.327]
+    + s(log L*), s(log Omega)                                                    observed 0.0838  null 0.0196 +- 0.0044  z   14.5  [residual sd 0.121 of 0.327]
+    + s(log L*), s(log Omega), log Tamagawa                                      observed 0.0908  null 0.0195 +- 0.0043  z   16.7  [residual sd 0.115 of 0.327]
+    + semistable, omega(N) indicators                                            observed 0.0814  null 0.0200 +- 0.0045  z   13.7  [residual sd 0.276 of 0.327]
+    + all of the above                                                           observed 0.0924  null 0.0200 +- 0.0042  z   17.3  [residual sd 0.114 of 0.327]
+    semistable curves only (no other change)                                     observed 0.1394  null 0.0352 +- 0.0074  z   14.0  [residual sd 0.309 of 0.346]

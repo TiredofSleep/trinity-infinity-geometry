@@ -1,0 +1,24 @@
+177747 rank-2 classes in blocks 20..49
+BSD identity on 177747 curves: largest relative error 4.40e-16
+brute-force check: 150/150 traces agree
+  chunk 1/445  15s
+  chunk 26/445  76s
+  chunk 51/445  142s
+  chunk 76/445  213s
+  chunk 101/445  299s
+  chunk 126/445  380s
+  chunk 151/445  468s
+  chunk 176/445  562s
+  chunk 201/445  673s
+  chunk 226/445  778s
+  chunk 251/445  896s
+  chunk 276/445  1019s
+  chunk 301/445  1150s
+  chunk 326/445  1276s
+  chunk 351/445  1407s
+  chunk 376/445  1544s
+  chunk 401/445  1693s
+  chunk 426/445  1839s
+saved d1_bins_20_50.npz: 177747 curves, bins 150
+total 1955s
+exit 0

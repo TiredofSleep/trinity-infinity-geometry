@@ -1,0 +1,20 @@
+POST-HOC part 3, exploratory (177747 curves)
+
+torsion orders: 1: 145389, 2: 29921, 3: 1658, 4: 683, 5: 33, 6: 62, 8: 1
+Sha orders:     1: 177747
+  torsion 1: median y 1.399, median regulator 1.381, median leading value 12.616
+  torsion 2: median y 1.266, median regulator 3.461, median leading value 12.987
+  torsion 3: median y 1.241, median regulator 4.746, median leading value 13.525
+
+S1, elongation at fixed regulator:
+  * y | conductor (10), regulator (5)  [registered strata]               observed 0.1151  null 0.0483 +- 0.0108  z    6.2  (50 strata)
+    y | conductor (10), regulator (10), torsion order (exact)            observed 0.1100  null 0.0494 +- 0.0109  z    5.6  (426 strata)
+    y | conductor (10), regulator (10), trivial torsion only             observed 0.1054  null 0.0543 +- 0.0115  z    4.5  (100 strata)
+    y | conductor (10), regulator (10), torsion, Sha (exact)             observed 0.1100  null 0.0482 +- 0.0105  z    5.9  (426 strata)
+
+R3, regulator at fixed leading value:
+  * regulator | conductor (10), leading value (5)  [registered strata]   observed 0.3421  null 0.0480 +- 0.0107  z   27.4  (50 strata)
+    regulator | conductor (10), leading value (10), torsion order (exact) observed 0.3469  null 0.0485 +- 0.0107  z   27.9  (469 strata)
+    regulator | conductor (10), leading value (10), trivial torsion only observed 0.3628  null 0.0533 +- 0.0110  z   28.1  (100 strata)
+    regulator | conductor (10), leading value (10), torsion, Sha (exact) observed 0.3469  null 0.0494 +- 0.0109  z   27.4  (469 strata)
+exit 0

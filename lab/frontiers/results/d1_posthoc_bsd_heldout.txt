@@ -1,0 +1,12 @@
+POST-HOC part 6, exploratory (177747 curves). Tamagawa product: median 12, share equal to 1: 0.035, distinct values 759
+
+  * regulator | conductor, leading value (5)  [R3]                   observed 0.3421  null 0.0483 +- 0.0099  z   29.8  p 0.0020  (50 strata)
+    regulator | conductor, leading value (10), Tamagawa (5)          observed 0.2407  null 0.0481 +- 0.0104  z   18.5  p 0.0020  (500 strata)
+    Tamagawa | conductor, leading value (10), regulator (5)          observed 0.1486  null 0.0487 +- 0.0107  z    9.3  p 0.0020  (500 strata)
+    period | conductor, leading value (10), regulator (5)            observed 0.1264  null 0.0486 +- 0.0107  z    7.3  p 0.0020  (500 strata)
+    regulator | conductor, leading value (5), period (5), Tamagawa (5), torsion (2: 1 or more) observed 0.1831  null 0.0493 +- 0.0109  z   12.2  p 0.0020  (2395 strata)
+
+S1 against the one BSD factor not yet held with it (stated before running: if S1 is a Tamagawa effect it falls):
+  * y | conductor, regulator (5)  [S1]                               observed 0.1151  null 0.0507 +- 0.0111  z    5.8  p 0.0020  (50 strata)
+    y | conductor, regulator (10), Tamagawa (5)                      observed 0.1382  null 0.0480 +- 0.0109  z    8.2  p 0.0020  (487 strata)
+    y | conductor, regulator (5), leading value (5), period (5)      observed 0.1005  null 0.0486 +- 0.0105  z    5.0  p 0.0020  (1250 strata)

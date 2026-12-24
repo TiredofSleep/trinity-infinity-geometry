@@ -1,0 +1,55 @@
+1. ONE STATEMENT ABOUT THE QUARTIC (symbolic, exact)
+  [pass] parabolas: Q + c^2/4 = (q1 + c/2)^2
+  [pass] parabolas, converse: roots of R - c/2 are points of y = x^2 on the line y = L
+  [pass] parabolas, converse: roots of R + c/2 are points of y = x^2 + c on the same line
+  [pass] hyperbolas: Q + (1-c)^2/(4c) Q(0) = ((h1 + h2)/2)^2
+  [pass] hyperbolas, converse: kap/(1 + kap) = ((1-c)/(1+c))^2, so kap Q(0) = k^2
+  [pass] hyperbolas, converse: (R - k)(R + k) + kap Q(0) = R^2
+  [pass] hyperbolas, converse: R + k is the xy = 1 pair of the line y = mL z + bL
+  [pass] hyperbolas, converse: R - k is the xy = c pair of the same line
+
+2. THE MIDDLE COMBINATIONS (symbolic, exact)
+  [pass] e1^3 - 4 e1 e2 + 8 e3 = product over the 3 pairings of (one pair's sum - the other's)
+  [pass] any monic quartic: Q + K - R^2 = -(e3 - e1(4e2 - e1^2)/8) z + (e4 + K - (4e2 - e1^2)^2/64)
+  [pass] parabolas: adding condition is 8 e3 = e1 (4 e2 - e1^2)
+  [pass] parabolas: multiplying condition is (4 e2 - e1^2)^2 = 64 (e4 + K)
+      parabolas: the adding condition uses e1, e2, e3; the multiplying condition uses e1, e2, e4
+  [pass] hyperbolas: adding condition is 8 e3 = e1 (4 e2 - e1^2)
+  [pass] hyperbolas: multiplying condition is (4 e2 - e1^2)^2 = 64 (e4 + K)
+      hyperbolas: the adding condition uses e1, e2, e3; the multiplying condition uses e1, e2, e4
+      so given the sum e1 and the product e4: 4 e2 - e1^2 = +/- 8 sqrt(e4 + K), then e3 = e1 (4 e2 - e1^2)/8: two choices (one sign)
+
+3. HOW MANY EQUATIONS (rank of the family of lines inside the quartics)
+  [pass] parabolas: the lines give a 2-parameter family of quartics, so the statement is 2 equations  (ranks [2])
+  [pass] hyperbolas: the lines give a 2-parameter family of quartics, so the statement is 2 equations  (ranks [2])
+
+4. RANDOM LINES, MOVED POINTS, AND THE CONVERSE FROM (SUM, PRODUCT) (floating point)
+  [pass] parabolas: on 2000 random lines the statement holds  (worst 2.0e-14)
+  [pass] parabolas: moving one point by 0.001 breaks it  (smallest 3.0e-05)
+  [pass] hyperbolas: on 2000 random lines the statement holds  (worst 8.5e-13)
+  [pass] hyperbolas: moving one point by 0.001 breaks it  (smallest 1.7e-05)
+  [pass] parabolas: each (sum, product) gives two quartics, each splitting 2 + 2 on one line  (worst 9.9e-15)
+  [pass] hyperbolas: each (sum, product) gives two quartics, each splitting 2 + 2 on one line  (worst 2.7e-15)
+
+5. WHOLE-NUMBER POINTS: FOUR-POINT LINES COUNTED BY PAIRS AND BY THE QUARTIC
+  points at x = 1..48 on both curves (96 points)
+  [pass] parabolas c =  2:   45 lines by pairs,   45 by the quartic
+  [pass] parabolas c =  6:   84 lines by pairs,   84 by the quartic
+  [pass] parabolas c = 12:  116 lines by pairs,  116 by the quartic
+  [pass] parabolas c = 24:  132 lines by pairs,  132 by the quartic
+  [pass] hyperbolas c = 2:   17 lines by pairs,   17 by the quartic
+  [pass] hyperbolas c = 3:   12 lines by pairs,   12 by the quartic
+  [pass] hyperbolas c = 4:    9 lines by pairs,    9 by the quartic
+  [pass] hyperbolas c = 6:    7 lines by pairs,    7 by the quartic
+
+6. CONTROL (outside the prediction): two circles, points as complex numbers x + iy
+  [pass] circles with one centre (radii 1, 1.7): the hyperbola statement holds with c = r^2  (worst 2.5e-14)
+  [pass] circles with centres 0.6 apart: pair sums differ by 2*0.6*|cos(direction)|  (worst 6.7e-16)
+      lines (of 2000) on which some pairing has equal sums: 0; without that, no Q + K is a square
+
+VERDICT
+  Test 1, one statement about Q (both directions, random lines, moved points): HOLDS on both curve pairs
+  Test 2, the sum and the product fix the two middle combinations: HOLDS, up to one sign (two lines)
+  Test 3, is it one equation or one group condition: NO. It is two equations, and whole-number counts are identical both ways
+  Control: one centre behaves like the hyperbolas; different centres: no pairing has equal sums
+  ALL CHECKS PASS

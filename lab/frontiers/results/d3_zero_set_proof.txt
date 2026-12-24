@@ -1,0 +1,10 @@
+(a) every one-qutrit marginal is (|c0|^2+|c1|^2+|c2|^2) I / 3, identically in c: True
+(c) M(t) = [[c0*t0, c1*t2, c2*t1], [c2*t2, c0*t1, c1*t0], [c1*t1, c2*t0, c0*t2]]
+    each of the 9 minors is K-row . (t_j t_k, t_i^2) for some i and row (up to sign): True
+    and the 9 minors meet all 9 (row, i) pairs, one each: True  (so rank M(t) <= 1 with t != 0 gives K(c) v = 0 for a nonzero v = (t_j t_k, t_i^2), i.e. rank K(c) <= 1)
+    2x2 minors of K(c): [-c2*(c0 - c1)*(c0**2 + c0*c1 + c1**2), -c1*(c0 - c2)*(c0**2 + c0*c2 + c2**2), -c0*(c1 - c2)*(c1**2 + c1*c2 + c2**2)]
+    projective solutions: 12; equal to the 12 vectors of the four mutually unbiased bases: True
+(d) the 12 messages: largest |gap| 6.66e-16 bits; product vector in V (overlap 1): smallest best overlap 1.000000000000
+    200 random messages: smallest gap 0.0573 bits; largest best overlap of V with a product vector 0.997002 (< 1: no product vector in V)
+    near the 12 (distance eps): eps 0.1: gap 1.02e-01; eps 0.01: gap 1.65e-03; eps 0.001: gap 2.38e-05; eps 0.1: gap 5.94e-02; eps 0.01: gap 4.95e-04; eps 0.001: gap 3.65e-05 ...
+ALL CHECKS PASS

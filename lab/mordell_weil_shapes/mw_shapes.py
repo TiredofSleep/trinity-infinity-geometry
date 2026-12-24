@@ -19,11 +19,17 @@ import time
 
 
 def low_priority():
-    try:
-        import ctypes
-        ctypes.windll.kernel32.SetPriorityClass(ctypes.windll.kernel32.GetCurrentProcess(), 0x4000)
-    except Exception:
-        pass
+    """Below-normal priority on Windows. Typed (2026-12-24): the old untyped call passed the process pseudo-handle as a
+    32-bit int, which can fail silently on 64-bit Python, and its failure was swallowed. Now it is checked."""
+    if os.name != "nt":
+        return
+    import ctypes
+    k = ctypes.WinDLL("kernel32", use_last_error=True)
+    k.GetCurrentProcess.restype = ctypes.c_void_p
+    k.SetPriorityClass.argtypes = [ctypes.c_void_p, ctypes.c_uint32]
+    k.GetPriorityClass.argtypes = [ctypes.c_void_p]
+    k.SetPriorityClass(k.GetCurrentProcess(), 0x4000)
+    assert k.GetPriorityClass(k.GetCurrentProcess()) == 0x4000, "could not lower priority"
 
 
 LINE = re.compile(r'(\d+) (\w+) (\d+) \[([-\d,]+)\] (\d+) \[([\d,]*)\] ?(.*)')

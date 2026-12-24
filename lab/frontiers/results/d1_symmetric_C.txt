@@ -1,0 +1,23 @@
+set C, secondary: decides nothing: 177747 curves, conductors 200007-499998; NEAR 16085 (9.0%), INTERIOR 51438 (28.9%), rest 110224; bars 2.28 / 3.21 / 5.13; c0 = 0.1963 (from set C)
+  Q1 [set C, secondary: decides nothing]. The words predict: along S1 negative (NEAR looks less elongated than its elongation). Concentration size: half of c0 = 0.0981
+  Q1   NEAR (delta <= 0.15) | s(log N), s(log Reg), s(log y)     along S1: +0.1288 +- 0.0850  z   +1.5   |  all directions: z  -0.9, curve vs S1 +0.488
+    Q1 [set C, secondary: decides nothing] as registered (bars 3.21 and 2.28): FAILS (a corner effect of half S1's size or more is excluded)
+  Q1 sensitivities (recorded, decide nothing):
+  Q1s  NEAR (delta <= 0.1) | the same controls                   along S1: +0.1810 +- 0.1265  z   +1.4   |  all directions: z  -0.9, curve vs S1 +0.479
+  Q1s  NEAR (delta <= 0.25) | the same controls                  along S1: -0.0363 +- 0.0753  z   -0.5   |  all directions: z  -1.8, curve vs S1 -0.213
+  Q1k  exp(-delta/0.15) | the same controls                      along S1: +0.2406 +- 0.2485  z   +1.0   |  all directions: z  -1.7, curve vs S1 +0.389
+  Q1n  NEAR | the same controls, 11 interior knots               along S1: +0.1388 +- 0.0893  z   +1.5   |  all directions: z  -0.6, curve vs S1 +0.467
+  Q2 [set C, secondary: decides nothing] (recorded, decides nothing): slope of the S1-projected score on log y, by region
+    NEAR        16085 curves  mean delta 0.101  mean b 0.033  y 1.016 (median), sd log y 0.071   slope -0.2866 +- 0.9401
+    INTERIOR    51438 curves  mean delta 0.391  mean b 0.136  y 1.303 (median), sd log y 0.184   slope +0.7746 +- 0.2057
+    rest       110224 curves  mean delta 0.575  mean b 0.049  y 1.549 (median), sd log y 0.400   slope +0.5329 +- 0.0651
+    all        177747 curves  mean delta 0.479  mean b 0.073  y 1.367 (median), sd log y 0.363   slope +0.5265 +- 0.0570
+    ratio NEAR / INTERIOR -0.37  (95% bootstrap -3.26 to +2.08; the words predict above 1)
+    mean score net of s(log y): NEAR      +0.0767 +- 0.0676
+    mean score net of s(log y): INTERIOR  -0.0087 +- 0.0375
+    mean score net of s(log y): rest      -0.0071 +- 0.0258
+  Q3 [set C, secondary: decides nothing] (recorded, decides nothing): the raw shape effect by region = mean S1-projected score minus its overall mean (net of conductor and regulator only, NOT of y). The words, read raw, put NEAR's size first and INTERIOR's last; a pure linear effect of log y puts CUSP's first.
+    NEAR                16085 curves  median y 1.016  deviation -0.1172 +- 0.0676
+    INTERIOR            51438 curves  median y 1.303  deviation -0.0693 +- 0.0375
+    CUSP (y >= 2)       32286 curves  median y 2.566  deviation +0.3531 +- 0.0476
+    SIDES (the rest)    77938 curves  median y 1.321  deviation -0.0763 +- 0.0307

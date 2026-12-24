@@ -1,0 +1,30 @@
+POST-HOC, exploratory (177747 curves). Rows marked * repeat the registered stratification.
+
+1. Elongation y at fixed regulator, with finer regulator bins (the leak should shrink if it is a leak):
+  * y | conductor, regulator (5 bins)                                observed 0.1151  null 0.0482 +- 0.0103  z    6.5  p 0.0020  (50 strata)
+      inside those strata, Spearman(y, regulator) averages -0.053
+    y | conductor, regulator (10 bins)                               observed 0.1137  null 0.0482 +- 0.0104  z    6.3  p 0.0020  (100 strata)
+      inside those strata, Spearman(y, regulator) averages -0.027
+    y | conductor, regulator (20 bins)                               observed 0.1160  null 0.0496 +- 0.0104  z    6.4  p 0.0020  (200 strata)
+      inside those strata, Spearman(y, regulator) averages -0.010
+    y | conductor, regulator (50 bins)                               observed 0.1139  null 0.0487 +- 0.0109  z    6.0  p 0.0020  (500 strata)
+      inside those strata, Spearman(y, regulator) averages -0.005
+    y | conductor, regulator (20), leading value (5)                 observed 0.1102  null 0.0489 +- 0.0106  z    5.8  p 0.0020  (1000 strata)
+    smallest height | conductor, regulator (20)                      observed 0.1076  null 0.0498 +- 0.0099  z    5.8  p 0.0020  (200 strata)
+
+2. Regulator at fixed leading value, with finer leading-value bins:
+  * regulator | conductor, leading value (5 bins)                    observed 0.3421  null 0.0492 +- 0.0109  z   26.8  p 0.0020  (50 strata)
+      inside those strata, Spearman(regulator, leading value) averages -0.012
+    regulator | conductor, leading value (10 bins)                   observed 0.3357  null 0.0478 +- 0.0107  z   26.9  p 0.0020  (100 strata)
+      inside those strata, Spearman(regulator, leading value) averages +0.007
+    regulator | conductor, leading value (20 bins)                   observed 0.3427  null 0.0481 +- 0.0102  z   29.0  p 0.0020  (200 strata)
+      inside those strata, Spearman(regulator, leading value) averages +0.013
+    regulator | conductor, leading value (50 bins)                   observed 0.3341  null 0.0480 +- 0.0108  z   26.5  p 0.0020  (500 strata)
+      inside those strata, Spearman(regulator, leading value) averages +0.013
+    regulator | conductor, leading value (20), real period (4), Tamagawa (4) observed 0.1773  null 0.0489 +- 0.0109  z   11.7  p 0.0020  (3079 strata)
+
+3. For scale, the leading value at fixed regulator with finer regulator bins:
+  * leading value | conductor, regulator (5 bins)                    observed 2.6747  null 0.0493 +- 0.0103  z  253.8  p 0.0020  (50 strata)
+    leading value | conductor, regulator (20 bins)                   observed 2.6523  null 0.0491 +- 0.0107  z  242.4  p 0.0020  (200 strata)
+    leading value | conductor, regulator (50 bins)                   observed 2.6361  null 0.0495 +- 0.0108  z  240.6  p 0.0020  (500 strata)
+exit 0

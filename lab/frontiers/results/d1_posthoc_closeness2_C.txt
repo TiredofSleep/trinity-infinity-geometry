@@ -1,0 +1,8 @@
+POST-HOC part 2, exploratory. Discriminant positive (two real components) 0.397; torsion orders 1: 145389, 2: 29921, 3: 1658, 4: 683, 5: 33, 6: 62, 8: 1
+  log log|disc| | s(log N), s(log Reg), s(log A)                         n 177747  z   27.1
+    + torsion-order indicators                                           n 177747  z   23.5
+    + sign of the discriminant                                           n 177747  z   27.2
+    + both                                                               n 177747  z   24.4
+    trivial torsion only                                                 n 145389  z   21.2
+    trivial torsion, discriminant positive                               n  49374  z   11.5
+    trivial torsion, discriminant negative                               n  96015  z   18.2

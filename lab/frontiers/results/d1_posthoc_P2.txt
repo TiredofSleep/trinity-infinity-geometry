@@ -1,0 +1,15 @@
+(a) effect curve = alpha + beta * (own mean profile - its average); flattening means beta < 0
+   P                    ( 16967)  S1: beta +0.020, corr +0.033;  R1: beta -0.757, corr -0.331;  R4: beta -0.545, corr -0.440;   (b) corr(R1, R4) +0.924
+   C                    (177747)  S1: beta -0.069, corr -0.543;  R1: beta +0.183, corr +0.341;  R4: beta +0.224, corr +0.119;   (b) corr(R1, R4) -0.578
+   C with |disc| = N    (  3290)  S1: beta +0.075, corr +0.099;  R1: beta -0.275, corr -0.104;  R4: beta -0.591, corr -0.394;   (b) corr(R1, R4) +0.774
+   C, the rest          (174457)  S1: beta -0.091, corr -0.624;  R1: beta +0.197, corr +0.361;  R4: beta +0.204, corr +0.110;   (b) corr(R1, R4) -0.577
+(c) R3, the regulator at fixed leading value (binned, as registered on C's held-out set)
+   C, all (as registered: 27.2): 177747 curves
+  R3   regulator | conductor, leading value (5)  [C, all (as registered: 27.2)] observed 0.3421  null 0.0485 +- 0.0104  z   28.2  p 0.0005  (50 strata)
+   C, Tamagawa 1 and trivial torsion: 6114 curves
+  R3   regulator | conductor, leading value (5)  [C, Tamagawa 1 and trivial to] observed 0.4285  null 0.2617 +- 0.0584  z    2.9  p 0.0035  (50 strata)
+   C, Tamagawa > 1 or torsion > 1: 171633 curves
+  R3   regulator | conductor, leading value (5)  [C, Tamagawa > 1 or torsion >] observed 0.3615  null 0.0493 +- 0.0108  z   28.9  p 0.0005  (50 strata)
+   C with |disc| = N: 3290 curves
+  R3   regulator | conductor, leading value (5)  [C with |disc| = N] observed 0.5436  null 0.3578 +- 0.0810  z    2.3  p 0.0215  (50 strata)
+   set P: Tamagawa product 1 on 100.0% of curves; torsion values in P's file [np.int64(1)]

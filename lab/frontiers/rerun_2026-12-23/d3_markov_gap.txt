@@ -1,0 +1,9 @@
+GHZ, two-level parts                             gap  0.0000   reflected 1.0000   mutual 1.0000
+W, two-level parts                               gap  0.5697   reflected 1.4880   mutual 0.9183
+code word for message 0 (GHZ, three-level)       gap  0.0000   reflected 1.5850   mutual 1.5850
+colour singlet                                   gap  1.3333   reflected 2.9183   mutual 1.5850
+code, 2000 random messages: gap min 0.1112  median 1.0921  max 1.3332  share below 0.001: 0.000
+code, equal mix of the three messages: gap 0.0000
+code, message 0 + (1j)*message 1: gap 1.3333
+code, message 0 + (1)*message 1: gap 1.3333
+random three-level states (2000): gap min 0.3192  median 0.7186  max 0.9694

@@ -1,0 +1,21 @@
+problems: 1221
+status counts: {'open': 486, 'proved (Lean)': 268, 'disproved (Lean)': 117, 'open (Lean)': 82, 'proved': 72, 'solved (Lean)': 72, 'solved': 32, 'disproved': 28}
+tags matched: {'covering systems': 22, 'discrepancy': 16, 'geometry': 108, 'distances': 55, 'convex': 12}
+open + geometric: 58 | with formal statement: 53 | with formal statement and OEIS: 15
+
+Shortlist (formal statement and OEIS sequence), least-claimed first:
+  #   89  prize   $500  posts   0  proof claims  0  OEIS A186704,A131628          distances, geometry
+  #  101  prize   $100  posts   0  proof claims  0  OEIS A006065                  geometry
+  #  669  prize     no  posts   0  proof claims  0  OEIS A003035,A006065,A008997  geometry
+  #  661  prize    $50  posts   1  proof claims  0  OEIS A186704                  distances, geometry
+  # 1085  prize     no  posts   1  proof claims  0  OEIS A186705                  distances, geometry
+  # 1113  prize     no  posts   1  proof claims  0  OEIS A076336                  covering systems, number theory
+  # 1083  prize     no  posts   2  proof claims  0  OEIS A186704                  distances, geometry
+  #  668  prize     no  posts   3  proof claims  0  OEIS A385657                  distances, geometry
+  #  104  prize   $100  posts   4  proof claims  0  OEIS A003829                  geometry
+  # 1084  prize     no  posts   5  proof claims  0  OEIS A045945,A047932          distances, geometry
+  # 1208  prize     no  posts   6  proof claims  0  OEIS A193838,A271490          distances, geometry
+  #   91  prize     no  posts   7  proof claims  0  OEIS A186704                  distances, geometry
+  #  176  prize     no  posts  13  proof claims  0  OEIS A398541                  additive combinatorics, arithmetic progressions, discrepancy
+  #  503  prize     no  posts  16  proof claims  0  OEIS A175769                  distances, geometry
+  #  634  prize    $25  posts   0  proof claims  2  OEIS A005792                  geometry

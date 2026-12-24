@@ -1,0 +1,8 @@
+L = 128: sum(d) = 1364 (paper: 1364); 4(A + D) positive definite exactly: True
+c = 4469/16384 (paper: 4469/16384); floor V/n^2 >= 1675/32768 = 0.051117 (paper: 1675/32768)
+their 12-block colouring, one-colour progressions / n^2 (limit 117/2192 = 0.053376):
+  n =    548: 0.052467
+  n =   2192: 0.053148
+  n =   8768: 0.053319
+  n =  17536: 0.053347
+floor / ceiling = 0.9577 (ProofPanel's 'certificate': the proven share of the best colouring found)

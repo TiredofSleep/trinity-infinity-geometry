@@ -1,0 +1,20 @@
+POST-HOC part 7, exploratory (177747 curves)
+
+semistable share 0.332;  primes dividing N: 1: 482, 2: 8370, 3: 43417, 4: 80140, 5+: 45338
+  Spearman inside conductor tenths: y vs semistable         +0.064;  regulator vs semistable         -0.100
+  Spearman inside conductor tenths: y vs primes dividing N  +0.024;  regulator vs primes dividing N  -0.236
+  Spearman inside conductor tenths: y vs log(1+|j|)         +0.037;  regulator vs log(1+|j|)         -0.006
+
+S1, elongation at fixed regulator:
+  * y | conductor (10), regulator (5)  [registered strata]                 observed 0.1151  null 0.0486 +- 0.0102  z    6.5  (50 strata)
+    y | conductor (50), regulator (10)                                     observed 0.1156  null 0.0486 +- 0.0106  z    6.3  (500 strata)
+    y | conductor (10), regulator (10), semistable                         observed 0.1056  null 0.0495 +- 0.0097  z    5.8  (200 strata)
+    y | conductor (10), regulator (10), primes dividing N                  observed 0.1183  null 0.0488 +- 0.0109  z    6.4  (449 strata)
+    y | conductor (10), regulator (10), j (5)                              observed 0.1151  null 0.0495 +- 0.0107  z    6.1  (500 strata)
+    y | conductor (10), regulator (5), semistable, primes dividing N, j (3) observed 0.1056  null 0.0493 +- 0.0105  z    5.4  (1255 strata)
+
+R2, regulator at fixed period and Tamagawa product (the registered regulator test):
+  * regulator | conductor (10), period (4), Tamagawa (4)  [registered strata] observed 0.8128  null 0.0481 +- 0.0109  z   70.4  (160 strata)
+    regulator | conductor (10), period (4), Tamagawa (4), semistable, primes dividing N observed 0.8104  null 0.0490 +- 0.0108  z   70.6  (1172 strata)
+    regulator | conductor (10), period (4), Tamagawa (4), j (5)            observed 0.8163  null 0.0490 +- 0.0108  z   71.3  (795 strata)
+exit 0

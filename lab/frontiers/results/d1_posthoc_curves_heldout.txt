@@ -1,0 +1,7 @@
+p/N bin        0.00  0.01  0.02  0.03  0.04  0.05  0.06  0.07  0.08  0.09  0.10  0.11  0.12  0.13  0.14
+S1 y | reg    +0.05 -0.02 -0.07 -0.12 -0.23 -0.12 -0.07 +0.05 +0.16 +0.19 +0.09 -0.01 +0.08 +0.11 -0.09   mean -0.001, RMS 0.115, RMS after removing the mean 0.115
+R3 reg | L    +0.13 -0.32 +0.15 +0.01 -0.02 -0.27 +0.24 +0.49 +0.27 +0.26 +0.41 +0.39 +0.06 -0.41 -0.79   mean +0.041, RMS 0.342, RMS after removing the mean 0.340
+R4 L | reg    +1.37 +1.26 -0.06 -1.54 -2.31 -2.62 -3.46 -3.36 -3.33 -2.97 -3.49 -3.99 -3.55 -2.18 -0.78   mean -2.068, RMS 2.675, RMS after removing the mean 1.696
+corr(S1 y | reg, R3 reg | L) = +0.349;  after removing means: +0.349
+corr(S1 y | reg, R4 L | reg) = -0.230;  after removing means: -0.230
+corr(R3 reg | L, R4 L | reg) = -0.474;  after removing means: -0.474

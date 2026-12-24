@@ -1,0 +1,6 @@
+R3 binned (regulator | conductor, leading value)
+   C: size 0.338;  P: size 0.173 (0.51 of C), rough 95% upper bound 0.261 (0.77 of C);  an effect of C's size on P would give z about 5.1
+R3c no bins (log Reg | s(log N), s(log L*))
+   C: size 0.140;  P: size 0.027 (0.19 of C), rough 95% upper bound 0.074 (0.53 of C);  an effect of C's size on P would give z about 5.4
+R1 binned (regulator | conductor)
+   C: size 0.541;  P: size 1.143 (2.11 of C), rough 95% upper bound 1.209 (2.23 of C);  an effect of C's size on P would give z about 9.9
