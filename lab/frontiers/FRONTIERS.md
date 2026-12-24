@@ -398,6 +398,51 @@ third bullets of "Where D1 stands" above (S1, and its outside gate: the Stein–
   - At σ = 1 exactly, it is not seen in any of C, S or P. Pooled: −1.01 ± 0.53 times C's size, 4.2 sd from its value
     at σ > 1.
 
+**Brayden's two questions (2026-12-24, evening; exploratory, on opened data, decides nothing).**
+`scripts/d1_posthoc_szpiro2.py` (output `results/d1_posthoc_szpiro2.txt`), with the figure from
+`scripts/d1_szpiro_figure.py` (`results/d1_szpiro_figure.png`). The questions are in the script's header, written
+before it ran.
+- **What is being read.** By Ogg's formula, |Δ|/N = ∏ p^(m_p − 1), where m_p is the number of components of the fibre
+  at p. So Szpiro's ratio − 1 = log(|Δ|/N) / log N counts reducible fibres.
+  - At ratio 1, every fibre is irreducible and every point sits on the identity component.
+  - The ratio only takes the values log m / log N for whole m. Its first step above 1 is 0.05–0.06.
+- **(1) Smooth fade or jump? A jump, as far as the steps allow.**
+  - At ratio 1 the effect is absent: −1.45 ± 0.83 times C's size on S, F and C pooled, and −0.84 ± 0.63 on P.
+  - In the first bins above 1 it is already at full size or more:
+    - set S: 2.32 ± 0.78, with median ratio − 1 of 0.25;
+    - set F: 1.76 ± 0.71, at 0.28;
+    - set C: 0.78 ± 0.61 at 0.18, then 2.37 ± 0.57 at 0.37.
+  - The single steps |Δ|/N = 2, 3, 4 are noisy and disagree: −0.28 ± 1.49, +3.93 ± 1.72, −5.49 ± 1.56. The value at 4
+    is 3.5 sd below zero, one of eight steps looked at, and unexplained.
+  - From |Δ|/N = 5 up, the steps sit at full size or more: 1.67 ± 1.07, 2.06 ± 0.67, 2.65 ± 0.41, 1.19 ± 0.10.
+  - **No fade toward 1, so there is no fade exponent.** Fitting A·(ratio − 1)^α above 1 gives α = −0.39 ± 0.09 (all
+    bins; χ² 61 on 30). That exponent describes a slow decline at larger ratios, not a fade toward 1. In S and F the
+    effect falls to half of C's overall size or less from ratio − 1 ≈ 1.4; in C it stays near 0.7–1.0.
+  - **Scaling collapse: not decidable.** Ratio − 1 against log(|Δ|/N) as the common variable gives χ² 45.0 against
+    47.9 on 29 degrees of freedom. That is a slight preference for ratio − 1, with no minimum inside β ∈ [−0.5, 2]. The
+    three conductor ranges differ in log N by only about 20%, too little to tell the variables apart.
+- **(2) Bad-prime structure? It fits.**
+  - Above ratio 1, only 5,652 of 271,281 curves have both generators on the identity component at every bad prime.
+    4,297 of them are there because every Tamagawa number is 1.
+  - On those curves the effect is absent: −1.32 ± 1.04 times C's size. Where a generator sits off the identity
+    component somewhere, it is +1.21 ± 0.10. The gap is 2.4 sd.
+  - With trivial torsion only, where the split does not depend on the choice of generators: −1.78 ± 1.14 against
+    +0.95 ± 0.10.
+  - Together with ratio 1, where every point is on the identity component: on no group with all its generators on
+    identity components is the effect seen.
+  - **What it cannot separate.** The split is mostly Tamagawa product 1 against more than 1. The 1,355 curves with a
+    Tamagawa number above 1 whose generators sit on the identity component anyway are too few: C's 887 give
+    +1.23 ± 2.81.
+  - **Reducible fibres alone do not carry it.** Curves above ratio 1 with every Tamagawa number 1 give −1.72 ± 1.20.
+  - **Why it would make sense (not tested).** A point on a non-identity component carries a local height correction at
+    p, a rational multiple of log p fixed by its component. Those corrections enter the height pairing, so the lattice
+    shape would partly record where the generators sit.
+    - If so, the shape effect is bad-prime local structure seen through the lattice. That is the territory of Wachs's
+      local-factors paper.
+- **Before any Szpiro test is registered:** these findings suggest a sharper registration. Test whether the effect is
+  present exactly when a generator sits off the identity component, rather than only at ratio 1. Either needs unseen
+  curves with generators.
+
 **Where D1 stands (2026-12-24, after set S).** This replaces the two "Where D1 stands" summaries above.
 - **The lattice shape moves the murmuration of Cremona's rank-2 curves.**
   - It is registered on two disjoint sets: held out at conductors 2·10⁵–5·10⁵ (z 6.2), and repeated at 10⁴–10⁵
@@ -405,6 +450,8 @@ third bullets of "Where D1 stands" above (S1, and its outside gate: the Stein–
   - It is the one effect here that the BSD formula does not contain.
 - **It is not seen on curves with |Δ| = N** (Szpiro ratio 1). That includes the whole prime set. This is exploratory,
   and needs a registered test on unseen curves of that kind.
+  - Brayden's second question points to why (exploratory). The effect is seen only where a generator sits off the
+    identity component at some bad prime. It jumps on just above ratio 1; it does not fade in.
 - **The discriminant effect is registered.**
   - At fixed conductor, regulator and smallest height, Szpiro's ratio moves the murmuration.
   - At its floor, the |Δ| = N curves have a murmuration of their own, replicated on S.
