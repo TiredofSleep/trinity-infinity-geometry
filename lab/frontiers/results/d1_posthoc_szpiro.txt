@@ -1,0 +1,14 @@
+C: sigma quartiles [1.    1.645 2.076 2.601 6.448]; sigma = 1 on 3290
+  C, sigma third 1 (1.000-1.789)               n  59249  along C: +0.7372 +- 0.1196  ratio to C-sized +1.47 +- 0.24  z +6.19
+  C, sigma third 2 (1.789-2.397)               n  59249  along C: +0.7631 +- 0.1053  ratio to C-sized +1.52 +- 0.21  z +7.29
+  C, sigma third 3 (2.397-6.448)               n  59249  along C: +0.4075 +- 0.0942  ratio to C-sized +0.81 +- 0.19  z +4.31
+  C, sigma = 1 (|disc| = N)                    n   3290  along C: -1.0570 +- 0.5792  ratio to C-sized -2.10 +- 1.15  z -1.85
+  C, sigma > 1                                 n 174457  along C: +0.6355 +- 0.0611  ratio to C-sized +1.27 +- 0.12  z +10.38
+S: sigma quartiles [1.    1.573 1.981 2.481 6.15 ]; sigma = 1 on 1273
+  S, sigma third 1 (1.000-1.710)               n  14509  along C: +0.9407 +- 0.2233  ratio to C-sized +1.87 +- 0.44  z +4.18
+  S, sigma third 2 (1.710-2.290)               n  14509  along C: +1.1182 +- 0.1875  ratio to C-sized +2.23 +- 0.37  z +5.95
+  S, sigma third 3 (2.290-6.150)               n  14509  along C: +0.2288 +- 0.1631  ratio to C-sized +0.46 +- 0.32  z +1.42
+  S, sigma = 1 (|disc| = N)                    n   1273  along C: +0.2130 +- 0.8029  ratio to C-sized +0.42 +- 1.60  z +0.28
+  S, sigma > 1                                 n  42254  along C: +0.7106 +- 0.1065  ratio to C-sized +1.41 +- 0.21  z +6.67
+  C and S together, sigma = 1                  n   4563  along C: -0.6848 +- 0.4743  ratio to C-sized -1.36 +- 0.94  z -1.46
+  P (all sigma = 1)                            n  16967  along C: -0.4205 +- 0.3242  ratio to C-sized -0.84 +- 0.65  z -1.30

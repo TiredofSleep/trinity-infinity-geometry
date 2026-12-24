@@ -1,0 +1,11 @@
+43527 rank-2 classes in blocks 1..9
+BSD identity on 43527 curves: largest relative error 4.41e-16
+brute-force check: 150/150 traces agree
+  chunk 1/109  2s
+  chunk 26/109  9s
+  chunk 51/109  23s
+  chunk 76/109  43s
+  chunk 101/109  68s
+saved d1_bins_1_10.npz: 43527 curves, bins 150
+total 80s
+exit 0

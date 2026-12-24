@@ -353,8 +353,8 @@ by Claude in chat, adopted by Brayden". `D1_REGISTRATION_SYMMETRIC.md` holds the
   - Found after the run: on P, the direction this test measures along (C's S1 pattern) is not the one P's curves
     carry.
 
-**Where D1 stands (2026-12-24, after set P).** This replaces the first and third bullets of "Where D1 stands"
-above (S1, and its outside gate: the Stein–Watkins generators were computed, and S1 did not carry over).
+**Where D1 stands (2026-12-24, after set P; superseded by "after set S" below).** This replaced the first and
+third bullets of "Where D1 stands" above (S1, and its outside gate: the Stein–Watkins generators were computed, and S1 did not carry over).
 - **The regulator moves the profile in both populations.**
   - R1: z 46.4 on Cremona's held-out set, 24.8 on the prime set.
   - At fixed real period: 71.8 and 29.2.
@@ -376,6 +376,48 @@ above (S1, and its outside gate: the Stein–Watkins generators were computed, a
 - **The next registration worth making is the population difference itself.**
   - Curves with |Δ| = N against the rest, and the discriminant effect, on unseen data.
   - The nearest outside work is Sawin and Sutherland on prime-conductor murmurations.
+
+**Extend 7, a fair repeat on Cremona's conductors 10,000–99,999 (registered 15:30:04, run once at 15:34).**
+`D1_REGISTRATION_SMALL.md` holds the registration, the outcome and what was read after.
+- **Data.** Blocks 1–9 were downloaded after the registration was saved: 43,527 rank-2 classes. BSD gate 4.4e-16;
+  150 of 150 traces agree.
+- **All three registered replications held.** Each is projected on C's own curve, one-sided, against a bar of 2.43.
+  - **S1, the lattice shape:** z 6.11, curve +0.91, 1.31 ± 0.21 times C's size.
+  - **DISC, the discriminant at fixed conductor, regulator and smallest height:** z 12.35, curve +0.97, 0.90 times
+    C's size. This is its first registered test.
+  - **R3, the regulator at fixed leading value:** z 11.82, 1.03 times C's size.
+- **Both secondary predictions held.**
+  - S's murmuration is Cremona's (+0.97 with C, +0.55 with P).
+  - Its 1,273 curves with |Δ| = N have P's (+0.91, against +0.54 for the rest).
+- **Read after the run** (interpretation).
+  - At fixed conductor, the discriminant is Szpiro's ratio σ = log|Δ_min| / log N. The ratio is at least 1, and it is
+    exactly 1 when |Δ| = N.
+  - So set P sits at its floor, and the population difference and the discriminant effect may be one thing.
+- **Exploratory, after the run** (`scripts/d1_posthoc_szpiro.py`). S1 does not fade in the lowest third of σ. It is
+  weakest in the top third, 0.46 ± 0.32 times C's size on S.
+  - At σ = 1 exactly, it is not seen in any of C, S or P. Pooled: −1.01 ± 0.53 times C's size, 4.2 sd from its value
+    at σ > 1.
+
+**Where D1 stands (2026-12-24, after set S).** This replaces the two "Where D1 stands" summaries above.
+- **The lattice shape moves the murmuration of Cremona's rank-2 curves.**
+  - It is registered on two disjoint sets: held out at conductors 2·10⁵–5·10⁵ (z 6.2), and repeated at 10⁴–10⁵
+    (z 6.1 along C's pattern, with the same curve).
+  - It is the one effect here that the BSD formula does not contain.
+- **It is not seen on curves with |Δ| = N** (Szpiro ratio 1). That includes the whole prime set. This is exploratory,
+  and needs a registered test on unseen curves of that kind.
+- **The discriminant effect is registered.**
+  - At fixed conductor, regulator and smallest height, Szpiro's ratio moves the murmuration.
+  - At its floor, the |Δ| = N curves have a murmuration of their own, replicated on S.
+  - Sawin and Sutherland's height-ordered density is the nearest outside work.
+- **The regulator moves the profile in every set.** Its part beyond the leading value (R3) holds on Cremona's
+  curves at both conductor ranges and at ranks 2 and 1. It was not shown on P.
+- **Brayden's two predictions of 12-24: closeness missed; symmetric shapes not decided.**
+- **Not checked for novelty yet.** Before anything is called new, check the murmuration literature again (Wachs,
+  Sawin–Sutherland, Zubrilina, He–Lee–Oliver–Pozdnyakov and their followers) and the OpenAI math release.
+- **Next.**
+  - A registered test of S1 on unseen curves with |Δ| = N. The Stein–Watkins package on disk also lists 1,000
+    all-conductor tables (a.000–a.999). They are still packed and unopened; only the 100 prime tables were extracted.
+  - An outside reader. The held note to Wachs is the natural gate.
 
 ---
 
