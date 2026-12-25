@@ -1,0 +1,4 @@
+36 cyclic subgroups, 3 states each: gap max 4.44e-15
+4 non-cyclic subgroups, 3 states each: gap max 3.55e-15
+20 random messages: gap min 3.919, max 4.141 bits
+counts if every stabilizer state is a zero and nothing else is: 3 -> 12, 9 -> 117, 27 -> 1080 (ratios 9.75, 9.23, tending to 9)

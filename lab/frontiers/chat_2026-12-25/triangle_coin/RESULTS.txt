@@ -1,0 +1,39 @@
+Triangle-coin checks, 2026-12-25 (exploratory; nothing registered)
+
+1. Hexagonal calibration. Curves y^2 = x^3 + k of rank 1 over Q, k = 2, 3, 5, 10, 11, 12. P = generator, wP = (w*x, y)
+   with w a cube root of 1. PARI heights over Q(w):   h(P), h(wP), pairing <P, wP>
+     k=2   1.5091538063624546  1.5091538063624546  -0.7545769031812273
+     k=3   1.8438382502560202  1.8438382502560202  -0.9219191251280101
+     k=5   2.0722131433052007  2.0722131433052007  -1.0361065716526003
+     k=10  1.4113509014090575  1.4113509014090575  -0.7056754507045288
+     k=11  5.416595657054276   5.416595657054276   -2.708297828527138
+     k=12  1.3369514735776489  1.3369514735776489  -0.6684757367888244
+   Pairing = -h/2 in every case: the lattice is exactly hexagonal. (A theorem; this only checks the reading.)
+
+2. Five-level three-part code (zoom_level_p.py 5 80; output zoom5.txt):
+   all 30 stabilizer states have gap 0 (1.8e-15); 500 random messages: min 0.750 bits;
+   80 searches: 66 reached zero, all at a stabilizer state; 0 at any other state; 14 stalled.
+
+3. Shapes inside isogeny classes (class_shapes.py; rank-2 classes, conductors 100,000-200,000):
+   55,813 classes; 11,253 (20.2%) have more than one curve; in 53.3% of those the shapes differ;
+   there the first (optimal) curve is the roundest 57.4%, the thinnest 39.3%;
+   replacing the optimal lattice by the roundest changes the shape third for 35.1% of multi-curve classes
+   (48.1% for the thinnest). Rank correlation optimal vs roundest 0.691, vs thinnest 0.550.
+
+4. Coin-view harmonics (coin_harmonics.py; output coin_harmonics.txt; same opened set, exploratory):
+   a_p = 2 sqrt(p) cos(theta). U1 = a_p/sqrt(p), U2 = U1^2 - 1, U3 = U1^3 - 2 U1.
+   Regulator at fixed conductor:   U1 z 34.3   U2 z 2.3   U3 z 1.8
+   Elongation at fixed regulator:  U1 z 3.1    U2 z -1.6  U3 z 0.0
+   Regulator difference curve repeats across conductor halves: U1 +0.972, U2 +0.484, U3 +0.493.
+   Reading: the regulator moves the average view of the coin (first harmonic) and nothing else.
+   Note for Code: with a_p divided by sqrt(p), elongation at fixed regulator gave z 3.1 on this set, against 1.5
+   with raw a_p in the first run. One look, not registered; worth trying the normalised statistic on a fresh set.
+
+5. Nine-level three-part code (zoom_level_9.py 14; output zoom9.txt):
+   all 117 stabilizer states have gap 0 (108 on the 12 cyclic lines, 9 from the non-cyclic subgroup);
+   300 random messages: min 1.840 bits; 14 searches: 13 reached zero, all at one of the 117; 1 stalled.
+   Counts so far: 3 levels 12 = 3 x 4; 5 levels 30 = 5 x 6; 9 levels 117 = 9 x 13.
+
+6. Edge-on primes (PARI, primes 5..20000):
+   y^2 = x^3 + 1: a_p = 0 at 1136 of 1136 primes 2 mod 3, at 0 of 1124 primes 1 mod 3.
+   y^2 = x^3 - x: a_p = 0 at 1135 of 1135 primes 3 mod 4, at 0 of 1125 primes 1 mod 4.

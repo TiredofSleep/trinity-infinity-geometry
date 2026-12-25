@@ -1,0 +1,4 @@
+$ python coin_edge_on_primes.py   (PARI 2.15.4, run 2026-12-25)
+y^2 = x^3 - x (conductor 32): a_p = 0 at 0 of 1125 primes 1 mod 4; a_p = 0 at 1135 of 1135 primes 3 mod 4
+y^2 = x^3 + 1 (conductor 36): a_p = 0 at 0 of 1124 primes 1 mod 3; a_p = 0 at 1136 of 1136 primes 2 mod 3
+primes counted: 2260 (5 <= p < 20,000)

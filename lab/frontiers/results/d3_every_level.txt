@@ -1,0 +1,27 @@
+$ python d3_every_level.py   (run 2026-12-25, 4 s)
+(1) direct gap vs formula on random messages
+  d =  3: largest |direct - formula| = 2.4e-08 bits
+  d =  5: largest |direct - formula| = 2.1e-08 bits
+  d =  7: largest |direct - formula| = 3.1e-08 bits
+  d =  9: largest |direct - formula| = 3.0e-08 bits
+  d = 15: largest |direct - formula| = 2.2e-08 bits
+(2) stabilizer states: count and gap
+  d =  3: Lagrangian subgroups 4 (sigma(d) = 4), all isotropic: True, brute force agrees: True
+         stabilizer states 12 = d*sigma(d) = 12: True; distinct: True; largest |gap| by formula 0.0e+00, direct on a sample 8.9e-16
+  d =  5: Lagrangian subgroups 6 (sigma(d) = 6), all isotropic: True, brute force agrees: True
+         stabilizer states 30 = d*sigma(d) = 30: True; distinct: True; largest |gap| by formula 8.9e-16, direct on a sample 1.3e-15
+  d =  7: Lagrangian subgroups 8 (sigma(d) = 8), all isotropic: True, brute force agrees: True
+         stabilizer states 56 = d*sigma(d) = 56: True; distinct: True; largest |gap| by formula 4.4e-16, direct on a sample 2.2e-15
+  d =  9: Lagrangian subgroups 13 (sigma(d) = 13), all isotropic: True, brute force agrees: True
+         stabilizer states 117 = d*sigma(d) = 117: True; distinct: True; largest |gap| by formula 8.9e-16, direct on a sample 3.1e-15
+  d = 15: Lagrangian subgroups 24 (sigma(d) = 24), all isotropic: True, brute force agrees: True
+         stabilizer states 360 = d*sigma(d) = 360: True; distinct: True; largest |gap| by formula 3.1e-15, direct on a sample 3.1e-15
+  d = 25: Lagrangian subgroups 31 (sigma(d) = 31), all isotropic: True
+         stabilizer states 775 = d*sigma(d) = 775: True; distinct: True; largest |gap| by formula 2.7e-15
+  d = 27: Lagrangian subgroups 40 (sigma(d) = 40), all isotropic: True
+         stabilizer states 1080 = d*sigma(d) = 1080: True; distinct: True; largest |gap| by formula 3.6e-15
+(3) the largest gap, (1 - 1/d) log2(d + 1)
+  d = 3, colour singlet (0, 1, -1)/sqrt 2: direct 1.333333, formula 1.333333, bound 1.333333 bits
+  d =  5: 300 random messages, largest gap 1.965; bound 2.068 bits
+  d =  9: 300 random messages, largest gap 2.748; bound 2.953 bits
+  d = 27: 300 random messages, largest gap 4.198; bound 4.629 bits

@@ -41,6 +41,20 @@ committed just before this ledger, added one line.
     counts every part of a multi-part test; THE_METHOD.md gives the count both ways.
   - `census/evidence.py` now gives set W's rows class A as well, as the committed evidence file already did. Run
     again, it reproduces that file exactly.
+- **The predictions of 25 December added nine rows** (the handoff's list from chat; Claude Code's record of it is
+  `lab/frontiers/PREDICTIONS_2026-12-25.md`). Sections 2 and 9 do not include them; `tally.log` does, all as class E
+  or E' (they entered git with their outcomes written).
+  - **The kinds of input are kept apart.** "Same rule: 90" and "No simple rule" were yeses to options Claude (chat)
+    wrote, so FR.P25.2 and FR.P25.3 are source ai with a "[mixed origin: ...]" tag, as FR.SYM.Q1 is. Both died.
+  - FR.P25.6 is Brayden's own sentence ("rising by some fraction of e"). It names no number, so it is unscored.
+  - FR.P25.C7 is the chat's odds of 24 December ("about two to one"), never registered as a test: unscored.
+  - CR.P1–CR.P5 are the chat's five registered predictions for the router's held-out test, pointing at a copy of
+    its registration in `lab/coherence_router/`. Three held and two died; Claude Code's re-run gives the same
+    outcomes.
+  - **Left out, with the reason:** "I meant the first one" and "4 is 2 pairs plus one" are readings, not tests; the
+    law-of-large-numbers remark was said, not registered; the chat's C6 is already FR.D1.shape.
+  - **Still to come:** Brayden's two sentences behind the family test (F2, F3a, F3b; "[author: sentence made
+    exact]"), the chat's rival, and Part B's B1 and B2, after `lab/frontiers/D1_REGISTRATION_FAMILY.md` runs.
 
 ## 2. Totals (every count is a count of CSV rows)
 

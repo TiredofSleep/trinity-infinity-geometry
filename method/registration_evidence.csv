@@ -380,6 +380,10 @@ FR.W.primary,lab/frontiers/D1_REGISTRATION_BADPRIMES.md,not_decided,A: registrat
 FR.W.dose,lab/frontiers/D1_REGISTRATION_BADPRIMES.md,died,A: registration commit pushed before the scoring commit,6136c3a,7195d8c
 FR.W.step,lab/frontiers/D1_REGISTRATION_BADPRIMES.md,died,A: registration commit pushed before the scoring commit,6136c3a,7195d8c
 FR.TP.101,lab/frontiers/TWO_PAIRS_AND_ONE.md,held,D: committed after its run; file time only (no outside timestamp),3c5e594,3c5e594
+FR.P25.2,lab/frontiers/PREDICTIONS_2026-12-25.md,died,E: imported into git with its outcome already written (no git evidence),,
+FR.P25.3,lab/frontiers/PREDICTIONS_2026-12-25.md,died,E: imported into git with its outcome already written (no git evidence),,
+FR.P25.6,lab/frontiers/PREDICTIONS_2026-12-25.md,unscored,"E': imported, never scored",,
+FR.P25.C7,lab/frontiers/PREDICTIONS_2026-12-25.md,unscored,"E': imported, never scored",,
 MW.R1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_thin_triangles.md,held,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
 MW.R2,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_thin_triangles_2.md,held,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
 MW.R3.H1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_honeycomb_limit.md,unscored,"E': imported, never scored",81297a4,81297a4
@@ -460,4 +464,9 @@ PR.P5,lab/predictions/README.md,unscored,P: dated bet committed in cf28e9f; outs
 PR.P6,lab/predictions/README.md,unscored,P: dated bet committed in cf28e9f; outside outcome pending (unscored),cf28e9f,
 PR.P7,lab/predictions/README.md,unscored,P: dated bet committed in cf28e9f; outside outcome pending (unscored),cf28e9f,
 PR.P8,lab/predictions/README.md,unscored,P: dated bet committed in cf28e9f; outside outcome pending (unscored),cf28e9f,
+CR.P1,lab/coherence_router/REGISTRATION_v2.md,held,E: imported into git with its outcome already written (no git evidence),,
+CR.P2,lab/coherence_router/REGISTRATION_v2.md,held,E: imported into git with its outcome already written (no git evidence),,
+CR.P3,lab/coherence_router/REGISTRATION_v2.md,held,E: imported into git with its outcome already written (no git evidence),,
+CR.P4,lab/coherence_router/REGISTRATION_v2.md,died,E: imported into git with its outcome already written (no git evidence),,
+CR.P5,lab/coherence_router/REGISTRATION_v2.md,died,E: imported into git with its outcome already written (no git evidence),,
 LENS.7,THE_LENS.md,held,A: registration commit pushed before the scoring commit,0a74851,b9b35a6
