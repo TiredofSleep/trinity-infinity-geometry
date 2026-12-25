@@ -333,7 +333,8 @@ with AI — is the essay [`WHAT_SURVIVED.md`](WHAT_SURVIVED.md).
 
 [`lab/`](lab/) holds work that tests ideas against data, each test registered before it ran.
 - [`mordell_weil_shapes/`](lab/mordell_weil_shapes/README.md): the shapes of rank-2 Mordell–Weil lattices, with
-  rounds 10 and 11 on Watkins's figures (result 6 above).
+  rounds 10 and 11 on Watkins's figures (result 6 above). In round 12 a registered model of the share of thin
+  lattices, from the bad-prime structure, held on 981,796 fresh curves; no novelty is claimed.
 - [`frontiers/`](lab/frontiers/FRONTIERS.md): the directions opened in December 2026, with every registration and
   every failure. Among them are the rank-2 murmurations (result 7) and the re-check of Erdős #1186 (result 8).
 - [`three_part_wholes/`](lab/three_part_wholes/README.md): a three-qutrit erasure code under loss and heat, and

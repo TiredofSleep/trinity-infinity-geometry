@@ -613,7 +613,9 @@ stands" summaries above.
   Sawin–Sutherland, Zubrilina, He–Lee–Oliver–Pozdnyakov and their followers) and the OpenAI math release.
 - **Next.**
   - A registered test of S1 on unseen curves with |Δ| = N.
-  - The all-conductor Stein–Watkins tables from a.020 up (conductors from 2,000,000) are still packed and unopened.
+  - The all-conductor Stein–Watkins tables a.020–a.049 (conductors 2 to 5 million) were opened on 2026-12-25 for
+    round 12 of the shapes tower, which looked at shapes and bad primes, not at a_p. The tables from a.050 up are
+    still packed and unopened.
   - An outside reader. None is being sought: since 2026-12-24 Brayden contacts no one. The rank-2 findings are in a
     plain note, [`../../notes/7_rank2_murmurations.md`](../../notes/7_rank2_murmurations.md).
 

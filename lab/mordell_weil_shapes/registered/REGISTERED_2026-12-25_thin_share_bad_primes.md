@@ -192,3 +192,88 @@ On opened data: M refitted on W's tables a.005–a.012, with a.013–a.019 stand
   5. Append the outcome below the last line, leaving everything above it unchanged.
 
 Saved 2026-12-25 04:16:31 CST. sha256 of this file as saved (everything above this line, trailing newlines removed, LF line ends as stored in git): e14c3d6ecf871d6d7fcf80e87a3df4c2b1e3d74093b3ed51a26034d2257213e5. sha256 at registration (LF line ends): thin_bad_primes.py: 2dd1c2eab9a00478b42681879e2d295a4b9e6dc4f580d1e1ca61521df1024aaf; thin_x_inputs.py: 7e4835645a1344488acf95358ac4d20e6b2c0226582fd56a10d7765e5b33a6cd; thin_opened.py: d54e24ba7a57dd5df1612bb8cd5411d4c97c44d3f84aa95a05cd7c7ec3e04158; thin_model_W.json: 959aa01776aef4079fed0af892373e8d8fb8053c1737387019a8ee3f05a1d4e4; thin_selftest.log: c0a799cf7f35250b28b969b86155d09de52e275d1772fdc3feb3c3723b3f874f; thin_opened.log: dbb8b14d0408a1f6f0719315be29ee2337d325665b36a389cc46e015dbff2b5a; thin_power.log: 03ea7bc5cc255f24cc8a93c409424fbf83c816fbccb8bf9873c2d7deab15f4d1; lab/frontiers/scripts/d1w_stage1.py: 2ab206d3b42769d42a8580187f70673ed6466bfbe9f5e9449d51840c1efe2e42; lab/frontiers/scripts/d1w_stage2.py: 3aeed71c9b4afd8d4d0edfdd860b0885b37e5d0d2f0e367286d7ad4967b8452d; lab/frontiers/scripts/d1_saturation.py: 6d97302eed5716a99c723fd2111bb13435fabcd7609c6bc93636cbc40eefee4c; lab/frontiers/scripts/d1_local_heights.py: 4696ad24880a8d2f6a914049827ee828d90e1356d9ab267e9af74a857eade66a; lab/frontiers/scripts/d1_local_pieces.py: 003b47ebd227b153fdf8fcf16f83fdb00c6fee0f8fa614ce66cddc629a96d935.
+
+---
+
+## Outcome (added after the run, 2026-12-25)
+
+**The run.** `python -I thin_bad_primes.py run W_DIR X_DIR thin_model_W.json`, run once, from 15:19:47 to 15:20:20
+CST. Its whole output is [`../thin_x_run.log`](../thin_x_run.log).
+
+**Before the run.**
+- This registration was pushed at `719cb2f` (14:06:24 CST), before any table of X was unpacked.
+- The archive's SHA-256 was checked again (it begins `00fd8610`), and a.020–a.049 were unpacked into a new folder at
+  14:07:35.
+- Stage 1 found 985,166 rank-2 classes with 2,000,000 ≤ N < 5,000,000. It left out 3,185 prime conductors, so
+  981,981 curves went to stage 2. Stage 2 ran from 14:08:55 to 15:19:18 on five workers at below-normal priority.
+  No worker crashed.
+- Just before the run:
+  - everything above the seal line still hashed to `e14c3d6e…`;
+  - every file named in the seal still matched its hash;
+  - stage 2 had written one line for each of the 981,981 inputs.
+- The run printed the model file's hash as `959aa017…`, the sealed value.
+- Stage 2's output for X (the 30 tables in order, LF line ends) hashes to `3488be38…`.
+
+**What it found.**
+- **Set X:** 981,981 curves.
+  - 185 were incomplete at stage 2: 141 with fewer than two independent points, and 44 with saturation not proved.
+  - None had its rank not proved 2, and none had an analytic Sha that is not a square, so the BSD gate passed.
+  - 981,796 were kept, at the top of the expected 0.7 to 1.0 million.
+- **PRIMARY: HOLDS.** Both of its parts hold.
+  - **A:** X is 13.36% thin, and M predicted 13.15%. The difference, +0.0021, is inside the bar of 0.010 (sampling
+    sd 0.0003, model sd 0.0013).
+  - **B:** every Tamagawa class with trivial torsion is within 0.020 (differences in points):
+
+    | Tamagawa product | 1 | 2 | 3–4 | 5–8 | 9–16 | 17–64 | 65 and up |
+    |---|---|---|---|---|---|---|---|
+    | curves | 46,345 | 122,205 | 175,722 | 175,368 | 148,573 | 152,683 | 26,239 |
+    | thin, observed | 5.75% | 11.81% | 12.27% | 14.47% | 16.37% | 18.95% | 23.32% |
+    | thin, M's prediction | 5.09% | 10.88% | 12.68% | 14.36% | 16.13% | 18.93% | 23.95% |
+    | difference | +0.66 | +0.92 | −0.40 | +0.11 | +0.24 | +0.02 | −0.63 |
+
+- **C: HOLDS.** On X alone, the coefficient of torsion 1 × log Tamagawa product is +0.188 ± 0.003 (z 63.5). That
+  lies inside the band 0.1150–0.3451, though it is 18% below W's 0.230.
+- **D: HOLDS.** The G0 coefficient is −0.687 ± 0.020 (z −34.9). W's was also −0.687.
+- **E1: HOLDS.** X is 13.36% thin against W's 14.46%, z −19.1.
+- **E2: HOLDS.** At fixed structure, X's indicator is −0.098 ± 0.005, z −20.2.
+- **E3: HOLDS.** Inside X, the log(N/10⁶) coefficient is −0.089 ± 0.012, z −7.8. W's was −0.108.
+- **Recorded, no decision:**
+  - G0: 57,279 curves, 5.46% thin. G1: 924,517 curves, 13.85% thin. On W they were 5.4% and 15.0%.
+  - With torsion ℤ/2 the share stays between 5.2% and 7.5% in every Tamagawa class (7.2, 5.6, 5.4, 5.2, 5.9 and 7.5%
+    from product 2 up). On X the slope for torsion 2 is +0.052 ± 0.011, against W's +0.166 ± 0.014.
+  - With torsion 3 or more, the three classes with at least 200 curves are 5.2%, 2.6% and 2.4% thin.
+  - The equal-weight enlargement model gives 29%, 50%, 55% and 54% again, for p = 2, 3, 5 and 7. X's curves with
+    trivial torsion are 5.8% to 23.3% thin, whatever their Tamagawa class. So the model stays dead.
+  - Each table's thin share falls from 13.99% (a.020) to 13.20% (a.049). The lowest is 12.77% (a.048).
+  - The refit on X: t1 −2.026, t2 −2.825, t3+ −1.246, t1 × log Tam +0.188, t2 × log Tam +0.052,
+    t3+ × log Tam −0.547, G0 −0.687, log(N/10⁶) −0.089. Their standard errors are in the log.
+- **Realized sds, with the predicted ones in brackets:**
+  - A: sampling 0.0003 (0.0004), model 0.0013 (0.0012);
+  - C 0.0030 (0.0030), D 0.020 (0.022), E3 0.012 (0.012);
+  - E1's difference was −0.011 at z −19 (predicted −0.012 at z about −21).
+
+**Against my expectations above.** I gave the primary about 45% (A 65%, B 55%), C 85%, D 95%, E1 85%, E2 80% and
+E3 65%. All of them held.
+
+**Brayden's words.** The registration quotes Brayden's sentence as "thin lattices get rarer as the conductor grows".
+That is this folder's short form, from its README's row for round 1, and not Brayden's own words. Those were, on
+20 November, "Larger numbers make a long thin triangle less and less likely" (round 1, 19:51) and "It keeps getting
+more rare" (round 2, 20:21). Test E is this round's form of them.
+
+**What it means, and its limits.**
+- **The model carries over from W to X.** It was fitted at conductors 0.5 to 2 million, and it predicts the thin
+  share at 2 to 5 million, both overall and in each Tamagawa class with trivial torsion.
+  - Lattices with every generator on the identity components are rounder, by the same amount on both sets.
+- **It fits worst at small Tamagawa products:** +0.66 and +0.92 points at products 1 and 2, inside the bar of 2.
+  - Its Tamagawa slope is also gentler on X.
+  - The log-linear term describes the rise. It does not explain it.
+- **Brayden's sentence holds in all three registered forms on X:** overall, at fixed structure, and inside X.
+  - But X is a selected set. The tables come from a search, and their completeness falls as the conductor grows.
+    So the decline mixes the conductor with a growing selection, as registered.
+  - On prime conductors out to 10¹⁰ (round 10), the same sentence was not decided: the share fell from stratum A to
+    B and then stayed flat at 8–10%. Both results stand.
+- **What this round does not explain:** why Cremona's complete tables are thinner than the Stein–Watkins search
+  (19.9% against W's 14.5%).
+  - On opened data, the bad-prime mix accounts for about 1 of those 5.4 points.
+  - This round does not separate selection from conductor.
+- **No novelty is claimed.** As registered, the literature is checked again before anything here is called new.

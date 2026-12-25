@@ -1,0 +1,73 @@
+run start 2026-12-25 15:19:47 CST
+model file sha256 959aa01776aef4079fed0af892373e8d8fb8053c1737387019a8ee3f05a1d4e4
+SET W: kept 571279.  SET X: 981981 curves; stage 2 incomplete 185 {'fewer than two independent points': 141, 'saturation not proved': 44}; rank not proved 2 0; analytic Sha not a square 0; kept 981796
+A (primary): thin share of X 0.1336, model M predicts 0.1315; difference +0.0021 (sampling sd 0.0003, model sd 0.0013); bar |difference| <= 0.01 -> HOLDS
+   B: torsion 1, Tamagawa 1-1: n   46345 observed 0.0575 predicted 0.0509 diff +0.0066
+   B: torsion 1, Tamagawa 2-2: n  122205 observed 0.1181 predicted 0.1088 diff +0.0092
+   B: torsion 1, Tamagawa 3-4: n  175722 observed 0.1227 predicted 0.1268 diff -0.0040
+   B: torsion 1, Tamagawa 5-8: n  175368 observed 0.1447 predicted 0.1436 diff +0.0011
+   B: torsion 1, Tamagawa 9-16: n  148573 observed 0.1637 predicted 0.1613 diff +0.0024
+   B: torsion 1, Tamagawa 17-64: n  152683 observed 0.1895 predicted 0.1893 diff +0.0002
+   B: torsion 1, Tamagawa 65-1e+12: n   26239 observed 0.2332 predicted 0.2395 diff -0.0063
+B: every scored class within 0.02 -> HOLDS
+PRIMARY (A and B): HOLDS
+   refit on X: t1 -2.0260+-0.0157, t2 -2.8247+-0.0393, t3+ -1.2461+-0.2695, t1*logTam +0.1881+-0.0030, t2*logTam +0.0521+-0.0113, t3+*logTam -0.5469+-0.0839, G0 -0.6870+-0.0197, log(N/1e6) -0.0892+-0.0115
+C: t1*logTam on X +0.1881 +- 0.0030, z +63.49; W's +0.2301; band [0.1150, 0.3451] -> HOLDS
+D: G0 on X -0.6870 +- 0.0197, z -34.90 -> HOLDS
+E1: thin share X 0.1336 against W 0.1446; z -19.10 -> HOLDS
+E2: at fixed structure, [X] -0.0979 +- 0.0048, z -20.22 -> HOLDS
+E3: within X, log(N/1e6) -0.0892 +- 0.0115, z -7.78 -> HOLDS
+OUTCOMES: {'primary': 'HOLDS', 'A': 'HOLDS', 'B': 'HOLDS', 'C': 'HOLDS', 'D': 'HOLDS', 'E1': 'HOLDS', 'E2': 'HOLDS', 'E3': 'HOLDS'}
+recorded on X (no decision):
+   G0 57279 curves, thin 0.0546; G1 924517, thin 0.1385
+   torsion 1, Tamagawa 1-1: n   46345 thin 0.0575
+   torsion 1, Tamagawa 2-2: n  122205 thin 0.1181
+   torsion 1, Tamagawa 3-4: n  175722 thin 0.1227
+   torsion 1, Tamagawa 5-8: n  175368 thin 0.1447
+   torsion 1, Tamagawa 9-16: n  148573 thin 0.1637
+   torsion 1, Tamagawa 17-64: n  152683 thin 0.1895
+   torsion 1, Tamagawa 65-1e+12: n   26239 thin 0.2332
+   torsion 2, Tamagawa 2-2: n    2426 thin 0.0721
+   torsion 2, Tamagawa 3-4: n   11321 thin 0.0561
+   torsion 2, Tamagawa 5-8: n   25703 thin 0.0538
+   torsion 2, Tamagawa 9-16: n   33114 thin 0.0519
+   torsion 2, Tamagawa 17-64: n   45731 thin 0.0587
+   torsion 2, Tamagawa 65-1e+12: n   13475 thin 0.0753
+   torsion 3+, Tamagawa 9-16: n     426 thin 0.0516
+   torsion 3+, Tamagawa 17-64: n    1335 thin 0.0255
+   torsion 3+, Tamagawa 65-1e+12: n     787 thin 0.0241
+   equal-weight index-2 enlargements of the G0, torsion-1 lattices: thin 0.2925
+   equal-weight index-3 enlargements of the G0, torsion-1 lattices: thin 0.5001
+   equal-weight index-5 enlargements of the G0, torsion-1 lattices: thin 0.5535
+   equal-weight index-7 enlargements of the G0, torsion-1 lattices: thin 0.5385
+   table a.020: n  35614 thin 0.1399
+   table a.021: n  34876 thin 0.1385
+   table a.022: n  34978 thin 0.1363
+   table a.023: n  34542 thin 0.1326
+   table a.024: n  34439 thin 0.1382
+   table a.025: n  33815 thin 0.1391
+   table a.026: n  34301 thin 0.1362
+   table a.027: n  33330 thin 0.1371
+   table a.028: n  33287 thin 0.1343
+   table a.029: n  33842 thin 0.1348
+   table a.030: n  33255 thin 0.1333
+   table a.031: n  33275 thin 0.1339
+   table a.032: n  33066 thin 0.1335
+   table a.033: n  33057 thin 0.1323
+   table a.034: n  32621 thin 0.1318
+   table a.035: n  32642 thin 0.1342
+   table a.036: n  32200 thin 0.1316
+   table a.037: n  32214 thin 0.1322
+   table a.038: n  31944 thin 0.1333
+   table a.039: n  31651 thin 0.1305
+   table a.040: n  32188 thin 0.1314
+   table a.041: n  31358 thin 0.1299
+   table a.042: n  31501 thin 0.1313
+   table a.043: n  31345 thin 0.1314
+   table a.044: n  31418 thin 0.1303
+   table a.045: n  31461 thin 0.1329
+   table a.046: n  30971 thin 0.1341
+   table a.047: n  31304 thin 0.1295
+   table a.048: n  30669 thin 0.1277
+   table a.049: n  30632 thin 0.1320
+run end 2026-12-25 15:20:20 CST
