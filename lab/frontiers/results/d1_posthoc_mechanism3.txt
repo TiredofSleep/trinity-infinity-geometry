@@ -1,0 +1,12 @@
+s(log Tamagawa) among the smooth controls (as in d1_posthoc_mechanism2.txt)
+  S: log y0 (delta held) +2.96 +- 0.76 (z +3.9);  delta (log y0 held) +1.55 +- 0.23 (z +6.7)
+  F: log y0 (delta held) +4.40 +- 0.70 (z +6.3);  delta (log y0 held) +0.66 +- 0.22 (z +3.0)
+  C: log y0 (delta held) +0.64 +- 0.40 (z +1.6);  delta (log y0 held) +1.76 +- 0.13 (z +13.2)
+log Tamagawa as a linear control
+  S: log y0 (delta held) +2.40 +- 0.76 (z +3.2);  delta (log y0 held) +1.39 +- 0.23 (z +6.0)
+  F: log y0 (delta held) +3.94 +- 0.69 (z +5.7);  delta (log y0 held) +0.64 +- 0.22 (z +2.9)
+  C: log y0 (delta held) -0.17 +- 0.40 (z -0.4);  delta (log y0 held) +1.62 +- 0.13 (z +12.1)
+no Tamagawa control (the registered controls)
+  S: log y0 (delta held) +4.72 +- 0.74 (z +6.4);  delta (log y0 held) +1.10 +- 0.23 (z +4.8)
+  F: log y0 (delta held) +5.52 +- 0.68 (z +8.1);  delta (log y0 held) +0.40 +- 0.22 (z +1.8)
+  C: log y0 (delta held) +4.34 +- 0.39 (z +11.1);  delta (log y0 held) +0.75 +- 0.13 (z +5.6)

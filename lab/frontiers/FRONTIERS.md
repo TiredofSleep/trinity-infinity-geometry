@@ -443,6 +443,77 @@ before it ran.
   present exactly when a generator sits off the identity component, rather than only at ratio 1. Either needs unseen
   curves with generators.
 
+**The mechanism test (2026-12-24, evening; exploratory, on opened data, decides nothing).** Brayden sent it before it
+ran: "Split each height pairing into its local pieces. Rebuild the lattice with the bad-prime corrections removed and
+rerun the shape test on that lattice. Then run it on the correction part alone." If the effect vanished from the
+stripped lattice and lived in the corrections, the shape effect would be bad-prime structure seen through the lattice.
+- **Scripts and outputs.**
+  - `scripts/d1_local_heights.py` (the pieces) and `scripts/d1_local_pieces.py` (every curve of S, F and C).
+  - `scripts/d1_posthoc_mechanism.py`, output `results/d1_posthoc_mechanism.txt`.
+  - `scripts/d1_posthoc_mechanism2.py` (more controls, run after the first result was seen), output
+    `results/d1_posthoc_mechanism2.txt`.
+  - Both outputs were rerun under these names and came out byte for byte.
+  - `scripts/d1_posthoc_mechanism3.py`, output `results/d1_posthoc_mechanism3.txt`: the Tamagawa line set by set, with
+    errors.
+- **The pieces.** For a point P, ĥ(P) = λ_∞(P) + log den x(P) + Σ_p κ_p(P) log p.
+  - The archimedean piece λ_∞ comes from the σ and η functions.
+  - The bad-prime corrections κ_p come from Silverman's 1988 algorithm, doubled to PARI's normalization.
+  - On all 277,087 curves the pieces of P1, P2, P1 + P2 and P1 − P2 add up to PARI's height, with worst relative
+    error 2.6·10⁻¹⁵. The corrections take only the values the Kodaira types allow.
+  - Each generator was first moved by torsion as close to the identity components as it goes.
+- **What was compared.** The height matrix is H = A + D + K, with K the corrections.
+  - The stripped lattice is H0 = H − K, with shape y0.
+  - The correction part is δ = log y − log y0, so log y = log y0 + δ exactly.
+- **The effect does not vanish from the stripped lattice.**
+  - These figures are pooled over S, F and C, under the registered controls s(log N), s(log Reg), on curves with a
+    generator off the identity components (G1).
+  - log y gives +1.20 ± 0.09. log y0 alone gives +4.82 ± 0.30 per unit, and δ alone +0.86 ± 0.10.
+  - The stripped shape varies less: sd 0.11, against 0.37 for log y. So its slope per unit is larger.
+  - Fitted together: log y0 +4.66 ± 0.31 (S, F, C: +4.72, +5.52, +4.34) and δ +0.74 ± 0.10.
+  - On all curves, G0 included: log y0 +3.68 ± 0.28 and δ +0.60 ± 0.10, fitted together.
+- **With the Tamagawa product also held, the split between the pieces is not settled.**
+  - Fitted together, log y0 gives +1.75 ± 0.31 and δ +1.49 ± 0.10, while log y itself gives +1.52 ± 0.10.
+  - The sets disagree on log y0: S +2.96 ± 0.76, F +4.40 ± 0.70, C +0.64 ± 0.40. On δ they give +1.55 ± 0.23,
+    +0.66 ± 0.22, +1.76 ± 0.13.
+  - With log Tamagawa as a linear control instead, the pattern is the same: C's stripped slope is −0.17 ± 0.40.
+  - On C, the largest set, most of the effect moves to the correction part once Tamagawa is held.
+- **The dose-response falls.**
+  - These figures are on G1, by thirds of the correction share ρ = −tr K / tr H0. Its median is 0.65–0.68: the
+    corrections take about two thirds of the naive height.
+  - Pooled: +2.31 ± 0.18, +0.85 ± 0.17, +0.45 ± 0.16. Each set falls the same way (S 3.20, 1.26, 0.41; F 2.28, 0.97,
+    0.11; C 2.07, 0.66, 0.58).
+  - The fall survives every control tried: leading value, Tamagawa product, period, det H0. With Tamagawa held, the
+    lowest third gives +2.98 ± 0.18 and the highest +1.39 ± 0.16.
+- **Reading (exploratory).**
+  - Under the registered controls, the bad-prime corrections do not carry the effect. The stripped lattice carries it
+    in every set.
+  - The effect is absent, or reversed, where every generator sits on the identity components: G0, −2.28 ± 0.62
+    pooled. Most of G0 (84%) has every Tamagawa number 1.
+  - Among the rest, it is strongest where the corrections take the least. So G0 looks like a different population of
+    curves, not the low end of a gradient in the corrections.
+  - With Tamagawa held, C puts most of the effect in the correction part. The question is therefore open in that
+    form, not closed.
+- **What it changed.**
+  - The held note to Wachs will not say "bad-prime structure seen through the lattice".
+  - The registration on fresh curves (`D1_REGISTRATION_BADPRIMES.md`) names both directions for the dose-response,
+    since the prediction sent with the hypothesis ("grows") had gone the other way on opened data by the time it was
+    sealed.
+
+**Registered on fresh curves: set W (2026-12-24, saved 18:19:08).** `D1_REGISTRATION_BADPRIMES.md`, written before any
+trace of set W. It makes exact the hypothesis Brayden sent that evening.
+- **Set W.** The Stein–Watkins rank-2 classes with conductors 500,000 to 2,000,000, less the prime conductors (set P):
+  571,332 curves.
+  - Every basis is proved to generate the Mordell–Weil group modulo torsion (`scripts/d1_saturation.py`).
+  - 571,279 curves pass every gate. On 34,527 of them, PARI's ellrank points were not saturated, and the proof
+    replaced them.
+- **Primary.** The shape effect where a generator sits off the identity components (G1, 540,167 curves) minus where
+  none does (G0, 31,112). It passes if the gap is shown to be at least 0.5 times C's effect.
+- **Secondaries.** The dose-response in the correction share, with both directions named. The |Δ|/N = 4 step, which
+  repeats or is dropped.
+- **Power, stated first.** W passes a gap of 1.78 or more with 80% probability. It cannot show that a gap is absent.
+- **A bug found on the way and fixed before sealing.** cypari's polrootsreal returns 64-bit roots whatever the
+  precision. That made the first height-difference bounds too generous on 127 curves. The registration describes it.
+
 **Where D1 stands (2026-12-24, after set S).** This replaces the two "Where D1 stands" summaries above.
 - **The lattice shape moves the murmuration of Cremona's rank-2 curves.**
   - It is registered on two disjoint sets: held out at conductors 2·10⁵–5·10⁵ (z 6.2), and repeated at 10⁴–10⁵

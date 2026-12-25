@@ -1,0 +1,127 @@
+SELF-TEST on opened set C (177747 curves; profiles shuffled across curves, then slopes planted)
+  G0 7331, T1 6147, T2 and G0 1184, |Delta|/N = 4 883; rho thirds in G1 cut at 0.5415, 0.7377
+
+ world: shuffled, nothing planted
+  G0                           n    7331  ratio -1.299 +- 0.865  z -1.51
+  G1                           n  170416  ratio +0.158 +- 0.122  z +1.30
+  T1                           n    6147  ratio -1.030 +- 0.910  z -1.08
+  T2                           n  171600  ratio +0.150 +- 0.124  z +1.24
+  T2 and G0                    n    1184  ratio -2.126 +- 2.526  z -0.88
+  |Delta|/N = 1                n    3290  ratio +0.203 +- 1.173  z +0.14
+  T1 with |Delta|/N > 1        n    2857  ratio -3.452 +- 1.545  z -2.25
+  |Delta|/N = 4                n     883  ratio -3.259 +- 2.126  z -1.54
+  |Delta|/N = 4, T1            n     330  ratio -5.196 +- 4.272  z -1.20
+  |Delta|/N = 4, T2            n     553  ratio -0.840 +- 2.735  z -0.32
+  G1, rho third 1              n   56805  ratio +0.183 +- 0.230  z +0.78
+  G1, rho third 2              n   56805  ratio +0.067 +- 0.220  z +0.30
+  G1, rho third 3              n   56806  ratio +0.317 +- 0.203  z +1.56
+ PRIMARY  D = R(G1) - R(G0) = +1.457 +- 0.877  z +1.67  (D - 0.5)/sd +1.09  -> NOT DECIDED
+   beside it, by Tamagawa: R(T2) - R(T1) = +1.180 +- 0.923  z +1.23  -> NOT DECIDED (same rule)
+ SECONDARY 1 (dose-response)  R(third 3) - R(third 1) = +0.134 +- 0.308  z +0.45  -> NOT DECIDED  (the three thirds: +0.18, +0.07, +0.32: not monotone)
+ SECONDARY 2 (the step at |Delta|/N = 4)  R = -3.259 +- 2.126  z -1.54  -> DROPPED
+ SPLIT  A = R(G1) - R(T2 and G0) = +2.284 +- 2.527 z +0.94;  B = R(T2 and G0) - R(T1) = -1.096 +- 2.692 z -0.46  -> not split
+ RECORDED (no decision): the pieces of the shape on G1 (170416 curves; stripped matrix not positive on 0)
+  log y0 with delta  held, controls s(log N), s(log Reg)                      ratio +0.096 +- 0.381  z +0.25
+  delta  with log y0 held, controls s(log N), s(log Reg)                      ratio +0.167 +- 0.135  z +1.22
+  log y0 with delta  held, controls s(log N), s(log Reg) + s(log Tamagawa)    ratio +0.209 +- 0.404  z +0.48
+  delta  with log y0 held, controls s(log N), s(log Reg) + s(log Tamagawa)    ratio +0.155 +- 0.133  z +1.14
+
+ world: G1 1.2 in every third, G0 0 (D = 1.2)
+  G0                           n    7331  ratio -0.107 +- 0.808  z -0.13
+  G1                           n  170416  ratio +1.116 +- 0.120  z +9.37
+  T1                           n    6147  ratio -0.368 +- 0.878  z -0.45
+  T2                           n  171600  ratio +1.115 +- 0.123  z +9.08
+  T2 and G0                    n    1184  ratio +2.446 +- 2.602  z +0.93
+  |Delta|/N = 1                n    3290  ratio -0.442 +- 1.147  z -0.40
+  T1 with |Delta|/N > 1        n    2857  ratio -0.338 +- 1.527  z -0.24
+  |Delta|/N = 4                n     883  ratio +0.970 +- 2.176  z +0.44
+  |Delta|/N = 4, T1            n     330  ratio -2.355 +- 4.056  z -0.57
+  |Delta|/N = 4, T2            n     553  ratio +2.227 +- 2.568  z +0.85
+  G1, rho third 1              n   56805  ratio +1.075 +- 0.235  z +4.56
+  G1, rho third 2              n   56805  ratio +1.137 +- 0.216  z +5.26
+  G1, rho third 3              n   56806  ratio +1.118 +- 0.203  z +5.51
+ PRIMARY  D = R(G1) - R(G0) = +1.223 +- 0.814  z +1.50  (D - 0.5)/sd +0.89  -> NOT DECIDED
+   beside it, by Tamagawa: R(T2) - R(T1) = +1.484 +- 0.890  z +1.70  -> NOT DECIDED (same rule)
+ SECONDARY 1 (dose-response)  R(third 3) - R(third 1) = +0.043 +- 0.311  z +0.15  -> NOT DECIDED  (the three thirds: +1.08, +1.14, +1.12: not monotone)
+ SECONDARY 2 (the step at |Delta|/N = 4)  R = +0.970 +- 2.176  z +0.44  -> DROPPED
+ SPLIT  A = R(G1) - R(T2 and G0) = -1.330 +- 2.600 z -0.50;  B = R(T2 and G0) - R(T1) = +2.814 +- 2.739 z +1.03  -> not split
+ RECORDED (no decision): the pieces of the shape on G1 (170416 curves; stripped matrix not positive on 0)
+  log y0 with delta  held, controls s(log N), s(log Reg)                      ratio +1.188 +- 0.383  z +3.10
+  delta  with log y0 held, controls s(log N), s(log Reg)                      ratio +1.106 +- 0.131  z +8.41
+  log y0 with delta  held, controls s(log N), s(log Reg) + s(log Tamagawa)    ratio +1.335 +- 0.410  z +3.28
+  delta  with log y0 held, controls s(log N), s(log Reg) + s(log Tamagawa)    ratio +1.084 +- 0.129  z +8.46
+
+ world: the opened pattern: G0 -2.3; G1 thirds 2.3, 0.85, 0.45; |Delta|/N = 4 at -5.5
+  G0                           n    7331  ratio -2.166 +- 0.852  z -2.57
+  G1                           n  170416  ratio +1.063 +- 0.120  z +8.84
+  T1                           n    6147  ratio -1.748 +- 0.912  z -1.91
+  T2                           n  171600  ratio +1.053 +- 0.120  z +8.79
+  T2 and G0                    n    1184  ratio -5.173 +- 2.469  z -2.10
+  |Delta|/N = 1                n    3290  ratio -0.611 +- 1.201  z -0.50
+  T1 with |Delta|/N > 1        n    2857  ratio -2.357 +- 1.481  z -1.59
+  |Delta|/N = 4                n     883  ratio -4.691 +- 2.104  z -2.26
+  |Delta|/N = 4, T1            n     330  ratio -5.737 +- 3.894  z -1.47
+  |Delta|/N = 4, T2            n     553  ratio -3.839 +- 2.477  z -1.54
+  G1, rho third 1              n   56805  ratio +1.862 +- 0.221  z +8.42
+  G1, rho third 2              n   56805  ratio +0.706 +- 0.217  z +3.24
+  G1, rho third 3              n   56806  ratio +0.692 +- 0.198  z +3.46
+ PRIMARY  D = R(G1) - R(G0) = +3.229 +- 0.861  z +3.78  (D - 0.5)/sd +3.17  -> PASSES
+   beside it, by Tamagawa: R(T2) - R(T1) = +2.801 +- 0.921  z +3.05  -> PASSES (same rule)
+ SECONDARY 1 (dose-response)  R(third 3) - R(third 1) = -1.171 +- 0.296  z -3.96  -> FALLS  (the three thirds: +1.86, +0.71, +0.69: falling)
+ SECONDARY 2 (the step at |Delta|/N = 4)  R = -4.691 +- 2.104  z -2.26  -> REPEATS
+ SPLIT  A = R(G1) - R(T2 and G0) = +6.236 +- 2.470 z +2.53;  B = R(T2 and G0) - R(T1) = -3.425 +- 2.625 z -1.31  -> position
+ RECORDED (no decision): the pieces of the shape on G1 (170416 curves; stripped matrix not positive on 0)
+  log y0 with delta  held, controls s(log N), s(log Reg)                      ratio +1.949 +- 0.386  z +5.05
+  delta  with log y0 held, controls s(log N), s(log Reg)                      ratio +0.934 +- 0.133  z +6.99
+  log y0 with delta  held, controls s(log N), s(log Reg) + s(log Tamagawa)    ratio +1.780 +- 0.401  z +4.41
+  delta  with log y0 held, controls s(log N), s(log Reg) + s(log Tamagawa)    ratio +0.956 +- 0.130  z +7.33
+
+ world: the mechanism: G0 0; G1 thirds 0.5, 1.2, 1.9
+  G0                           n    7331  ratio +0.398 +- 0.856  z +0.43
+  G1                           n  170416  ratio +1.290 +- 0.119  z +10.85
+  T1                           n    6147  ratio +0.327 +- 0.876  z +0.41
+  T2                           n  171600  ratio +1.289 +- 0.122  z +10.59
+  T2 and G0                    n    1184  ratio +0.843 +- 2.547  z +0.32
+  |Delta|/N = 1                n    3290  ratio +1.211 +- 1.199  z +0.99
+  T1 with |Delta|/N > 1        n    2857  ratio -0.872 +- 1.463  z -0.59
+  |Delta|/N = 4                n     883  ratio +1.915 +- 2.213  z +0.86
+  |Delta|/N = 4, T1            n     330  ratio -2.648 +- 4.088  z -0.68
+  |Delta|/N = 4, T2            n     553  ratio +1.482 +- 2.715  z +0.57
+  G1, rho third 1              n   56805  ratio +0.908 +- 0.236  z +3.85
+  G1, rho third 2              n   56805  ratio +1.201 +- 0.208  z +5.77
+  G1, rho third 3              n   56806  ratio +1.640 +- 0.201  z +8.16
+ PRIMARY  D = R(G1) - R(G0) = +0.892 +- 0.864  z +1.07  (D - 0.5)/sd +0.45  -> NOT DECIDED
+   beside it, by Tamagawa: R(T2) - R(T1) = +0.962 +- 0.883  z +1.06  -> NOT DECIDED (same rule)
+ SECONDARY 1 (dose-response)  R(third 3) - R(third 1) = +0.732 +- 0.314  z +2.33  -> GROWS  (the three thirds: +0.91, +1.20, +1.64: rising)
+ SECONDARY 2 (the step at |Delta|/N = 4)  R = +1.915 +- 2.213  z +0.86  -> DROPPED
+ SPLIT  A = R(G1) - R(T2 and G0) = +0.447 +- 2.553 z +0.18;  B = R(T2 and G0) - R(T1) = +0.516 +- 2.697 z +0.17  -> not split
+ RECORDED (no decision): the pieces of the shape on G1 (170416 curves; stripped matrix not positive on 0)
+  log y0 with delta  held, controls s(log N), s(log Reg)                      ratio +0.622 +- 0.389  z +1.62
+  delta  with log y0 held, controls s(log N), s(log Reg)                      ratio +1.387 +- 0.132  z +10.49
+  log y0 with delta  held, controls s(log N), s(log Reg) + s(log Tamagawa)    ratio +0.641 +- 0.404  z +1.59
+  delta  with log y0 held, controls s(log N), s(log Reg) + s(log Tamagawa)    ratio +1.389 +- 0.137  z +10.14
+
+ world: Tamagawa, not position: T1 -2.3, T2 and G0 1.2, G1 1.2
+  G0                           n    7331  ratio -1.159 +- 0.832  z -1.41
+  G1                           n  170416  ratio +1.334 +- 0.122  z +10.96
+  T1                           n    6147  ratio -1.220 +- 0.891  z -1.35
+  T2                           n  171600  ratio +1.329 +- 0.122  z +10.90
+  T2 and G0                    n    1184  ratio +0.314 +- 2.494  z +0.19
+  |Delta|/N = 1                n    3290  ratio +0.078 +- 1.216  z +0.05
+  T1 with |Delta|/N > 1        n    2857  ratio -1.661 +- 1.530  z -1.08
+  |Delta|/N = 4                n     883  ratio -0.195 +- 2.185  z -0.08
+  |Delta|/N = 4, T1            n     330  ratio -6.597 +- 4.063  z -1.61
+  |Delta|/N = 4, T2            n     553  ratio +2.904 +- 2.705  z +1.09
+  G1, rho third 1              n   56805  ratio +1.209 +- 0.235  z +5.11
+  G1, rho third 2              n   56805  ratio +1.605 +- 0.219  z +7.35
+  G1, rho third 3              n   56806  ratio +1.252 +- 0.195  z +6.42
+ PRIMARY  D = R(G1) - R(G0) = +2.493 +- 0.840  z +2.98  (D - 0.5)/sd +2.37  -> PASSES
+   beside it, by Tamagawa: R(T2) - R(T1) = +2.549 +- 0.898  z +2.82  -> PASSES (same rule)
+ SECONDARY 1 (dose-response)  R(third 3) - R(third 1) = +0.043 +- 0.309  z +0.17  -> NOT DECIDED  (the three thirds: +1.21, +1.61, +1.25: not monotone)
+ SECONDARY 2 (the step at |Delta|/N = 4)  R = -0.195 +- 2.185  z -0.08  -> DROPPED
+ SPLIT  A = R(G1) - R(T2 and G0) = +1.020 +- 2.497 z +0.35;  B = R(T2 and G0) - R(T1) = +1.534 +- 2.661 z +0.63  -> not split
+ RECORDED (no decision): the pieces of the shape on G1 (170416 curves; stripped matrix not positive on 0)
+  log y0 with delta  held, controls s(log N), s(log Reg)                      ratio +1.393 +- 0.386  z +3.65
+  delta  with log y0 held, controls s(log N), s(log Reg)                      ratio +1.325 +- 0.133  z +9.93
+  log y0 with delta  held, controls s(log N), s(log Reg) + s(log Tamagawa)    ratio +1.407 +- 0.387  z +3.65
+  delta  with log y0 held, controls s(log N), s(log Reg) + s(log Tamagawa)    ratio +1.305 +- 0.135  z +9.64

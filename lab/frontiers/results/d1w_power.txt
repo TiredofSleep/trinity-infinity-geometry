@@ -1,0 +1,52 @@
+SET W (stage 2 only; no trace exists): 571332 curves
+  stage 2 incomplete: 53 {'fewer than two independent points': 32, 'saturation not proved': 20, 'error': 1}
+  rank not proved 2 (ellrank's upper bound above 2): 0
+  analytic Sha not within 1e-3 of a square: 0 of 571279 (0.000%; the gate stops everything above 2%)
+  kept: 571279
+  rho thirds in G1 cut at 0.429812206919636 and 0.632143106748343  (RHO_CUTS for d1w_test.py)
+
+GROUPS: size, spread of the shape after the controls (sd_t), and the predicted sd of the ratio
+  G0                           n   31112  ( 5.446%)  sd_t 0.2420  sd 0.443
+  G1                           n  540167  (94.554%)  sd_t 0.3162  sd 0.081
+  T1                           n   25576  ( 4.477%)  sd_t 0.2468  sd 0.480
+  T2                           n  545703  (95.523%)  sd_t 0.3155  sd 0.081
+  T2 and G0                    n    5536  ( 0.969%)  sd_t 0.2144  sd 1.187
+  |Delta|/N = 1                n   11860  ( 2.076%)  sd_t 0.2589  sd 0.671
+  T1 with |Delta|/N > 1        n   13716  ( 2.401%)  sd_t 0.2148  sd 0.753
+  |Delta|/N = 4                n    3883  ( 0.680%)  sd_t 0.2607  sd 1.165
+  |Delta|/N = 4, T1            n    1504  ( 0.263%)  sd_t 0.2308  sd 2.114
+  |Delta|/N = 4, T2            n    2379  ( 0.416%)  sd_t 0.2633  sd 1.473
+  G1, rho third 1              n  180056  (31.518%)  sd_t 0.3161  sd 0.141
+  G1, rho third 2              n  180055  (31.518%)  sd_t 0.3194  sd 0.140
+  G1, rho third 3              n  180056  (31.518%)  sd_t 0.3042  sd 0.146
+  checks: G0 holds every T1 curve: True; every |Delta| = N curve is T1: True; median rho in G1 0.538
+
+PRIMARY: D = R(G1) - R(G0); passes if (D - 0.5)/sd >= 2, fails if D + 2 sd < 0.5  (sd 0.451)
+  true value +0.00  no gap                                         P(PASSES) 0.001  P(FAILS) 0.186
+  true value +0.50  the minimum gap                                P(PASSES) 0.023  P(FAILS) 0.023
+  true value +1.21  G0 without any effect (G1 at the opened +1.21) P(PASSES) 0.335  P(FAILS) 0.000
+  true value +2.00                                                 P(PASSES) 0.908  P(FAILS) 0.000
+  true value +3.49  the opened pattern (+1.21 against -2.28)       P(PASSES) 1.000  P(FAILS) 0.000
+  80% power to pass needs a true gap of 1.78 or more; 80% power to fail needs a true gap of -0.78 or less
+  beside it, R(T2) - R(T1): sd 0.487
+
+SECONDARY 1: Dr = R(rho third 3) - R(rho third 1), inside G1; grows if z >= 2.24, falls if z <= -2.24  (sd 0.203)
+  true value -1.86  the opened direction (2.31 down to 0.45)       P(GROWS) 0.000  P(FALLS) 1.000
+  true value -0.50                                                 P(GROWS) 0.000  P(FALLS) 0.586
+  true value +0.00  flat                                           P(GROWS) 0.013  P(FALLS) 0.013
+  true value +0.50                                                 P(GROWS) 0.586  P(FALLS) 0.000
+  true value +1.00                                                 P(GROWS) 0.996  P(FALLS) 0.000
+  80% power either way needs |Dr| of 0.63 or more
+
+SECONDARY 2: the step at |Delta|/N = 4; repeats if z <= -2.24  (sd 1.165)
+  true value -5.49  the opened value                               P(REPEATS) 0.993
+  true value -2.75  half of it                                     P(REPEATS) 0.548
+  true value -2.28  the opened G0 level                            P(REPEATS) 0.389
+  true value +0.00  zero                                           P(REPEATS) 0.013
+  true value +1.21  the opened G1 level                            P(REPEATS) 0.001
+  80% power to repeat needs a true value of -3.59 or below
+
+SPLIT: A = R(G1) - R(T2 and G0), sd 1.190; B = R(T2 and G0) - R(T1), sd 1.280
+  80% power at 2.24 needs A of 3.67 or B of 3.95
+  the opened values (T2 and G0 at +1.75 +- 1.96, T1 at -2.66, G1 at +1.21) would give A -0.54, B +4.41: P(split for Tamagawa) 0.886, P(A >= 2.24 sd) 0.004
+  a pure position effect (T2 and G0 at T1's -2.66) would give A +3.87, B 0: P(split for position) 0.834

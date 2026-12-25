@@ -1,0 +1,12 @@
+curves where the earlier eps_inf failed: 127 curves, 2 s
+  grid check of eps: 0 fail; smallest grid minimum / eps 1.000007
+  127 curves with two points (0 without), 3663 non-torsion points
+  archimedean half D(Q) >= log(eps)/3: 0 fail; smallest margin 5.183e-03
+  bad-prime half kappa_p(Q) >= kappa_min(p): 0 fail
+  whole bound against PARI's height: 0 fail; smallest margin 7.056e-03
+set W, 200 curves from each table (seed 20261260): 3000 curves, 56 s
+  grid check of eps: 0 fail; smallest grid minimum / eps 1.000000
+  3000 curves with two points (0 without), 80950 non-torsion points
+  archimedean half D(Q) >= log(eps)/3: 0 fail; smallest margin 5.804e-07
+  bad-prime half kappa_p(Q) >= kappa_min(p): 0 fail
+  whole bound against PARI's height: 0 fail; smallest margin 5.804e-07

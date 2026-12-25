@@ -1,0 +1,64 @@
+THE FORMULA AGAINST THE PERMUTATIONS, AND THE OPENED ESTIMATES (ratio units: 1 = the effect on all of C)
+  sigma_m = rms of the residual profile on u / c;  sd_t = rms of the residual log y;  per-curve = sigma_m/sd_t
+ set S
+  all                                                            n  43527  ratio +1.31  sd: permutations 0.218, formula 0.214  sigma_m 16.36  sd_t 0.3669  per-curve 44.6
+  G0 (every generator on the identity components, torsion allowed) n   2198  ratio -0.90  sd: permutations 1.328, formula 1.335  sigma_m 15.86  sd_t 0.2534  per-curve 62.6
+  G1 (a generator off somewhere)                                 n  41329  ratio +1.46  sd: permutations 0.214, formula 0.217  sigma_m 16.37  sd_t 0.3712  per-curve 44.1
+  T1 (every Tamagawa number 1)                                   n   1863  ratio -0.88  sd: permutations 1.423, formula 1.415  sigma_m 16.03  sd_t 0.2625  per-curve 61.1
+  T2 and G0 (Tamagawa > 1, generators on the identity anyway)    n    335  ratio +3.54  sd: permutations 4.644, formula 4.684  sigma_m 14.34  sd_t 0.1673  per-curve 85.7
+  |Delta|/N = 1                                                  n   1273  ratio +0.42  sd: permutations 1.631, formula 1.645  sigma_m 15.48  sd_t 0.2637  per-curve 58.7
+  |Delta|/N = 4                                                  n    350  ratio -8.05  sd: permutations 3.193, formula 3.163  sigma_m 16.49  sd_t 0.2787  per-curve 59.2
+ set F
+  all                                                            n  55813  ratio +0.80  sd: permutations 0.202, formula 0.202  sigma_m 17.16  sd_t 0.3589  per-curve 47.8
+  G0 (every generator on the identity components, torsion allowed) n   2437  ratio -2.90  sd: permutations 1.308, formula 1.324  sigma_m 16.73  sd_t 0.2560  per-curve 65.4
+  G1 (a generator off somewhere)                                 n  53376  ratio +0.96  sd: permutations 0.210, formula 0.205  sigma_m 17.17  sd_t 0.3623  per-curve 47.4
+  T1 (every Tamagawa number 1)                                   n   2093  ratio -3.00  sd: permutations 1.434, formula 1.398  sigma_m 16.87  sd_t 0.2636  per-curve 64.0
+  T2 and G0 (Tamagawa > 1, generators on the identity anyway)    n    344  ratio +0.46  sd: permutations 4.400, formula 4.443  sigma_m 15.45  sd_t 0.1875  per-curve 82.4
+  |Delta|/N = 1                                                  n   1243  ratio -0.72  sd: permutations 1.738, formula 1.739  sigma_m 16.75  sd_t 0.2732  per-curve 61.3
+  |Delta|/N = 4                                                  n    325  ratio -2.85  sd: permutations 3.410, formula 3.424  sigma_m 16.09  sd_t 0.2606  per-curve 61.7
+ set C
+  all                                                            n 177747  ratio +1.00  sd: permutations 0.122, formula 0.121  sigma_m 18.06  sd_t 0.3538  per-curve 51.0
+  G0 (every generator on the identity components, torsion allowed) n   7331  ratio -2.56  sd: permutations 0.820, formula 0.834  sigma_m 17.68  sd_t 0.2477  per-curve 71.4
+  G1 (a generator off somewhere)                                 n 170416  ratio +1.20  sd: permutations 0.124, formula 0.123  sigma_m 18.05  sd_t 0.3570  per-curve 50.6
+  T1 (every Tamagawa number 1)                                   n   6147  ratio -3.25  sd: permutations 0.908, formula 0.888  sigma_m 17.66  sd_t 0.2537  per-curve 69.6
+  T2 and G0 (Tamagawa > 1, generators on the identity anyway)    n   1184  ratio +1.65  sd: permutations 2.484, formula 2.461  sigma_m 17.56  sd_t 0.2074  per-curve 84.7
+  |Delta|/N = 1                                                  n   3290  ratio -2.81  sd: permutations 1.171, formula 1.195  sigma_m 17.87  sd_t 0.2608  per-curve 68.5
+  |Delta|/N = 4                                                  n    883  ratio -5.39  sd: permutations 2.124, formula 2.133  sigma_m 17.26  sd_t 0.2724  per-curve 63.4
+
+ pooled over S, F and C (inverse-variance weights)
+  all                                                            n 277087  ratio +1.01 +- 0.09
+  G0 (every generator on the identity components, torsion allowed) n  11966  ratio -2.28 +- 0.62
+  G1 (a generator off somewhere)                                 n 265121  ratio +1.21 +- 0.10
+  T1 (every Tamagawa number 1)                                   n  10103  ratio -2.66 +- 0.68
+  T2 and G0 (Tamagawa > 1, generators on the identity anyway)    n   1863  ratio +1.75 +- 1.96
+  |Delta|/N = 1                                                  n   5806  ratio -1.48 +- 0.83
+  |Delta|/N = 4                                                  n   1558  ratio -5.49 +- 1.57
+
+THE PROFILE NOISE AGAINST THE CONDUCTOR (all curves of each set, residual profile on u_C / 0.5023)
+  S: N in [    10017,     32334]  n   8708  median log N 10.006  sigma_m 15.61
+  S: N in [    32334,     51045]  n   8707  median log N 10.641  sigma_m 16.09
+  S: N in [    51045,     68002]  n   8706  median log N 10.993  sigma_m 16.39
+  S: N in [    68002,     84320]  n   8707  median log N 11.238  sigma_m 16.92
+  S: N in [    84320,     99999]  n   8707  median log N 11.431  sigma_m 16.76
+  F: N in [   100005,    120638]  n  11163  median log N 11.612  sigma_m 16.84
+  F: N in [   120638,    140202]  n  11162  median log N 11.778  sigma_m 17.12
+  F: N in [   140202,    160320]  n  11165  median log N 11.920  sigma_m 17.20
+  F: N in [   160320,    180294]  n  11166  median log N 12.046  sigma_m 17.32
+  F: N in [   180294,    199998]  n  11165  median log N 12.156  sigma_m 17.32
+  C: N in [   200007,    261400]  n  35551  median log N 12.349  sigma_m 17.63
+  C: N in [   261400,    321685]  n  35551  median log N 12.583  sigma_m 17.97
+  C: N in [   321685,    380670]  n  35554  median log N 12.769  sigma_m 17.95
+  C: N in [   380670,    440461]  n  35550  median log N 12.925  sigma_m 18.08
+  C: N in [   440461,    499998]  n  35550  median log N 13.062  sigma_m 18.21
+  weighted fit: sigma_m^2 = -55.9 +29.68 log N;  at log N = 13.3 (N 600,000): 18.41;  at log N = 14.5 (N 2,000,000): 19.35
+
+DOSE-RESPONSE TERCILES ON OPENED DATA (as in d1_posthoc_mechanism.txt; G1 only) and the per-curve noise inside
+  S tercile 1: n  13776  sigma_m 16.27  sd_t 0.3270  formula sd 0.424
+  S tercile 2: n  13776  sigma_m 16.44  sd_t 0.3632  formula sd 0.386
+  S tercile 3: n  13777  sigma_m 16.37  sd_t 0.3878  formula sd 0.360
+  F tercile 1: n  17792  sigma_m 17.25  sd_t 0.3267  formula sd 0.396
+  F tercile 2: n  17792  sigma_m 17.19  sd_t 0.3520  formula sd 0.366
+  F tercile 3: n  17792  sigma_m 17.04  sd_t 0.3803  formula sd 0.336
+  C tercile 1: n  56805  sigma_m 17.80  sd_t 0.3268  formula sd 0.228
+  C tercile 2: n  56805  sigma_m 18.15  sd_t 0.3463  formula sd 0.220
+  C tercile 3: n  56806  sigma_m 18.18  sd_t 0.3749  formula sd 0.203
