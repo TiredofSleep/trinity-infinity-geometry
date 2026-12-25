@@ -1,0 +1,6 @@
+['cremona_small:1:10']: curvedata lines 592709; rank-2 classes 43527; with more than one curve 8794 (20.2%); whose shapes differ 4794 (11.0% of classes)
+  class sizes {1: 34733, 2: 7677, 3: 92, 4: 969, 6: 50, 8: 6}; optimal curve is the roundest 2757, the thinnest 1851, strictly between 186; conductors 10025-99994
+['cremona_in:10:20']: curvedata lines 624965; rank-2 classes 55813; with more than one curve 11253 (20.2%); whose shapes differ 5996 (10.7% of classes)
+  class sizes {1: 44560, 2: 9877, 3: 84, 4: 1234, 6: 49, 8: 9}; optimal curve is the roundest 3439, the thinnest 2354, strictly between 203; conductors 100040-199962
+['cremona_heldout:20:50']: curvedata lines 1782344; rank-2 classes 177747; with more than one curve 35609 (20.0%); whose shapes differ 18217 (10.2% of classes)
+  class sizes {1: 142138, 2: 31506, 3: 207, 4: 3683, 6: 189, 8: 24}; optimal curve is the roundest 10233, the thinnest 7386, strictly between 598; conductors 200022-499995

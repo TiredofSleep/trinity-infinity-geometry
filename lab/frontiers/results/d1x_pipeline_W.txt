@@ -1,0 +1,17 @@
+Pipeline test of Part B (D1_REGISTRATION_FAMILY.md) on opened data: the first 4,000 curves of set W's table a.005.
+Decides nothing.
+
+$ python d1x_traces.py s2_w05.jsonl trx_w05.npz
+PARI stack size set to 400000000 bytes, maximum size set to 400000000
+point counts against ellap at the primes below 60 on 20 curves: 286 of 286 agree
+2000 of 4000 curves, 145 s
+4000 of 4000 curves, 285 s
+done: 4000 curves, 286 s
+
+comparison with set W's stored traces (tr_005.npz): conductors equal True, raw sums equal True, counts equal True (4,000 curves)
+
+$ python d1x_test.py DIR DIR w05
+tables w05: 4000 curves kept (round 12's rule)
+  a_p/sqrt(p) (U1, decides): observed 0.00178  null 0.00165 +- 0.00031  z   0.41
+  raw a_p (reported)       : observed 0.3649  null 0.3335 +- 0.0725  z   0.43
+  verdicts: B1 died; B2 not decided

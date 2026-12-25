@@ -1,0 +1,32 @@
+DEAD METHOD, kept as evidence only (2026-12-25, run 16:42-16:46 CST): power by drawing classes with replacement from the
+first look. A class drawn twice keeps its label and its profile while the shuffle null splits the pair, so duplicates
+inflate z. results/d1_family_power.txt shows it on profiles with no shape effect (its line 'old method'). Not used.
+Made by earlier versions of scripts/d1_family_power.py and scripts/d1_family_test.py (before F3a's second null).
+
+first look: 5996 classes (the chat's run: 5,996)
+  recomputed: optimal z 1.87, roundest z 0.54, thinnest z 2.26; F3a correlation +0.514 (null 2.5% -0.513, 97.5% +0.527)   [chat: 1.8, 0.5, 2.4; +0.514, -0.525 to +0.525]
+size 4794 (100 draws, 400 shuffles each): mean z optimal 3.12 +- 1.44, roundest 1.95 +- 1.27, thinnest 3.14 +- 1.05; F3a correlation +0.301 +- 0.222
+   z thinnest - z roundest: +1.19 +- 1.51
+   F2            held 68/100, died 32/100
+   F3a           died 16/100, not decided 84/100
+   F3b           died 80/100, not decided 20/100
+   rival         held 22/100, died 78/100
+   F1_withdrawn  criterion met 7/100, criterion not met 93/100
+first look: 5996 classes (the chat's run: 5,996)
+  recomputed: optimal z 1.87, roundest z 0.54, thinnest z 2.26; F3a correlation +0.514 (null 2.5% -0.513, 97.5% +0.527)   [chat: 1.8, 0.5, 2.4; +0.514, -0.525 to +0.525]
+size 18217 (100 draws, 400 shuffles each): mean z optimal 8.33 +- 1.25, roundest 6.03 +- 1.29, thinnest 8.88 +- 1.31; F3a correlation +0.459 +- 0.136
+   z thinnest - z roundest: +2.84 +- 1.82
+   F2            held 31/100, died 69/100
+   F3a           died 35/100, not decided 65/100
+   F3b           died 89/100, not decided 11/100
+   rival         held 45/100, died 55/100
+   F1_withdrawn  criterion met 4/100, criterion not met 96/100
+first look: 5996 classes (the chat's run: 5,996)
+  recomputed: optimal z 1.87, roundest z 0.54, thinnest z 2.26; F3a correlation +0.514 (null 2.5% -0.513, 97.5% +0.527)   [chat: 1.8, 0.5, 2.4; +0.514, -0.525 to +0.525]
+size 23011 (100 draws, 400 shuffles each): mean z optimal 9.74 +- 1.26, roundest 7.21 +- 1.46, thinnest 10.28 +- 1.45; F3a correlation +0.465 +- 0.131
+   z thinnest - z roundest: +3.06 +- 1.91
+   F2            held 29/100, died 71/100
+   F3a           died 39/100, not decided 61/100
+   F3b           died 88/100, not decided 12/100
+   rival         held 43/100, died 57/100
+   F1_withdrawn  criterion met 6/100, criterion not met 94/100

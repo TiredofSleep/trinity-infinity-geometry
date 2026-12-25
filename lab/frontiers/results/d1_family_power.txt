@@ -1,0 +1,28 @@
+first look: 5996 classes (the chat's run: 5,996)
+  recomputed: optimal z 1.87, roundest z 0.54, thinnest z 2.26; F3a correlation +0.514; independent null 2.5% -0.513, 97.5% +0.527; overlap-keeping null mean +0.035, 2.5% -0.495, 97.5% +0.552   [chat: 1.8, 0.5, 2.4; +0.514, -0.525 to +0.525]
+old method, with-replacement draws of 5,996 classes from profiles with no shape effect (20 draws, 200 shuffles): optimal z +1.56 +- 1.32, roundest z +1.10 +- 1.02, thinnest z +1.55 +- 1.19   (a fair method gives about 0)
+noise-model check, 2998 classes drawn without replacement (100 subsamples, 400 shuffles) against the model: optimal z 1.28 +- 0.96 vs 1.05 +- 0.93; roundest z 0.18 +- 0.89 vs 0.28 +- 0.89; thinnest z 1.16 +- 0.86 vs 1.29 +- 0.90
+  optimal: observed |d|^2 1.494e-04, noise share 8.085e-05, kept 0.68 of its size
+  roundest: observed |d|^2 9.813e-05, noise share 8.313e-05, kept 0.39 of its size
+  thinnest: observed |d|^2 1.689e-04, noise share 8.229e-05, kept 0.72 of its size
+size 4794 (4000 simulations): z optimal 1.53 +- 1.21, roundest 0.38 +- 1.07, thinnest 1.85 +- 1.20; F3a correlation +0.151 +- 0.254 (independent null 2.5% -0.532; overlap-keeping null -0.492 to +0.559, mean +0.038)
+   z thinnest - z roundest: +1.47 +- 1.59
+   F2            held 2450/4000, died 1550/4000
+   F3a           held 13/4000, died 182/4000, not decided 3805/4000
+   F3b           died 3290/4000, not decided 710/4000
+   rival         held 1104/4000, died 2896/4000
+   F1_withdrawn  criterion met 190/4000, criterion not met 3810/4000
+size 18217 (4000 simulations): z optimal 4.71 +- 1.36, roundest 1.28 +- 1.19, thinnest 5.53 +- 1.30; F3a correlation +0.283 +- 0.215 (independent null 2.5% -0.525; overlap-keeping null -0.493 to +0.549, mean +0.036)
+   z thinnest - z roundest: +4.25 +- 1.77
+   F2            held 414/4000, died 3586/4000
+   F3a           died 422/4000, not decided 3578/4000
+   F3b           held 1/4000, died 3907/4000, not decided 92/4000
+   rival         held 2528/4000, died 1472/4000
+   F1_withdrawn  criterion met 204/4000, criterion not met 3796/4000
+size 23011 (4000 simulations): z optimal 5.72 +- 1.42, roundest 1.57 +- 1.20, thinnest 6.56 +- 1.31; F3a correlation +0.313 +- 0.206 (independent null 2.5% -0.524; overlap-keeping null -0.503 to +0.559, mean +0.037)
+   z thinnest - z roundest: +4.99 +- 1.75
+   F2            held 177/4000, died 3823/4000
+   F3a           died 463/4000, not decided 3537/4000
+   F3b           held 1/4000, died 3966/4000, not decided 33/4000
+   rival         held 2636/4000, died 1364/4000
+   F1_withdrawn  criterion met 243/4000, criterion not met 3757/4000

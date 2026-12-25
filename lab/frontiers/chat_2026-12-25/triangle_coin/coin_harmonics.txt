@@ -1,0 +1,16 @@
+curves 55813; pooled means over all bins: U1 -0.0216  U2 -0.0012  U3 +0.0002
+harmonic U1
+  regulator, fixed: conductor                  observed 0.0059  null 0.0008+-0.0001  z   34.3
+  elongation y, fixed: conductor, regulator    observed 0.0012  null 0.0008+-0.0001  z    3.1
+  large-minus-small regulator, by p/N bin: +0.002 -0.005 +0.008 +0.006 +0.006 +0.002 +0.007 +0.008 +0.005 +0.004 +0.006 +0.006 +0.002 -0.004 -0.010
+harmonic U2
+  regulator, fixed: conductor                  observed 0.0012  null 0.0008+-0.0002  z    2.3
+  elongation y, fixed: conductor, regulator    observed 0.0006  null 0.0008+-0.0001  z   -1.6
+  large-minus-small regulator, by p/N bin: -0.003 +0.001 +0.000 +0.001 +0.000 +0.002 -0.001 +0.002 -0.000 -0.000 +0.000 +0.000 -0.001 -0.001 +0.001
+harmonic U3
+  regulator, fixed: conductor                  observed 0.0011  null 0.0008+-0.0001  z    1.8
+  elongation y, fixed: conductor, regulator    observed 0.0008  null 0.0008+-0.0001  z   -0.0
+  large-minus-small regulator, by p/N bin: +0.003 -0.000 -0.001 +0.001 +0.000 -0.001 -0.001 +0.000 +0.001 +0.001 +0.001 +0.000 -0.001 +0.001 +0.000
+U1: regulator difference curve, 100-150k vs 150-200k: correlation +0.972
+U2: regulator difference curve, 100-150k vs 150-200k: correlation +0.484
+U3: regulator difference curve, 100-150k vs 150-200k: correlation +0.493

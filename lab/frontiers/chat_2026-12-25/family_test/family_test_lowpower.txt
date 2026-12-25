@@ -1,0 +1,4 @@
+classes whose lattices differ: 5996
+  optimal   observed 0.0032  null 0.0023+-0.0005  z   1.8
+  roundest  observed 0.0026  null 0.0023+-0.0005  z   0.5
+  thinnest  observed 0.0034  null 0.0023+-0.0004  z   2.4

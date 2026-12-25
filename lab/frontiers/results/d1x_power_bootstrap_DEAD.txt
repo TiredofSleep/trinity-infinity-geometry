@@ -1,0 +1,8 @@
+DEAD METHOD, kept as evidence only (2026-12-25, run 16:52-16:57 CST): power by drawing curves with replacement from the
+first look. Duplicates inflate z: results/d1x_power.txt shows it on profiles with no shape effect (its line
+'old method'). Not used. Made by an earlier version of scripts/d1x_power.py.
+
+first look, 55813 curves: z a_p/sqrt(p) 2.90, z raw a_p 1.55   [chat: 3.1 and 1.5]
+size 174449, 40 draws, 400 shuffles: z U1 10.85 +- 1.24, z raw 7.56 +- 1.18; difference +3.29 +- 0.74
+   B1: held 40/40, died 0/40, not decided 0/40
+   B2: held 37/40, died 0/40, not decided 3/40

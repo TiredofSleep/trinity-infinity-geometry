@@ -1,0 +1,8 @@
+first look, 55813 curves: z a_p/sqrt(p) 2.90, z raw a_p 1.55   [chat: 3.1 and 1.5]
+old method, with-replacement draws of 55813 curves from profiles with no shape effect (10 draws, 200 shuffles): z a_p/sqrt(p) +3.27 +- 0.86, raw +2.94 +- 0.92   (a fair method gives about 0)
+noise-model check, 27906 curves drawn without replacement (40 subsamples, 400 shuffles) against the model: a_p/sqrt(p) z 2.14 +- 0.94 vs 1.64 +- 0.89; raw z 1.19 +- 0.91 vs 0.82 +- 0.86
+  U1: observed |d|^2 2.179e-05, noise share 9.139e-06, kept 0.76 of its size
+  RAW: observed |d|^2 1.868e-01, noise share 1.097e-01, kept 0.64 of its size
+size 174449 (4000 simulations): z a_p/sqrt(p) 6.93 +- 1.29, z raw 3.75 +- 1.27; difference +3.17 +- 0.67
+   B1: held 3995/4000, died 0/4000, not decided 5/4000
+   B2: held 3859/4000, died 0/4000, not decided 141/4000

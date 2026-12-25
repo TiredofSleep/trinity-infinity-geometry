@@ -619,6 +619,20 @@ stands" summaries above.
   - An outside reader. None is being sought: since 2026-12-24 Brayden contacts no one. The rank-2 findings are in a
     plain note, [`../../notes/7_rank2_murmurations.md`](../../notes/7_rank2_murmurations.md).
 
+**Extend 8, registered 2026-12-25 at 17:14:54, before any trace was computed.** `D1_REGISTRATION_FAMILY.md` holds two
+tests from that day's handoff.
+- **The family test.** In a rank-2 isogeny class whose lattices differ, which lattice carries the shape effect: the
+  optimal curve's, the roundest or the thinnest?
+  - It makes exact Brayden's "Roundest and thinnest are two sides of the coin, with optimal being the edge" and
+    "zero is never truly reached", as Claude (chat) read them. The chat's draft is registered as written.
+  - It decides on Cremona's sets S and C pooled: 23,011 classes. The Stein–Watkins sets list no isogeny classes.
+  - Power, from the first look: if S and C behave like it, F2 (the two faces equal) and F3b (the optimal curve's
+    effect smaller than both faces') will die, and F3a (the faces of opposite sign) will not be decided.
+- **Which statistic decides the shape effect.** a_p/√p against raw a_p, on set X's tables a.020–a.024: 174,449
+  curves whose a_p have never been computed.
+- **A dead method, kept.** Power by drawing with replacement inflates z (duplicates keep their labels, the null splits
+  them). It gave z +1.6 and more on data with no effect, and is replaced by a checked simulation.
+
 ---
 
 ## 2. Twisted graphene and the least geometry a wound band can carry
