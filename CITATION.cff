@@ -2,41 +2,66 @@ cff-version: 1.2.0
 title: "Trinity Infinity Geometry: the integers 0-9 as shapes, and the towers of higher mathematics they point to"
 message: "If you use this work, please cite it using the metadata from this file."
 type: software
+version: "2.0.0"
 authors:
   - given-names: "Brayden Ross"
     family-names: "Sanders"
     affiliation: "7SiTe LLC, Hot Springs, Arkansas, USA"
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.18852047
-    description: "Project umbrella DOI (all versions)"
+    value: 10.5281/zenodo.20149180
+    description: "Zenodo concept DOI of this repository (all versions)"
   - type: doi
     value: 10.5281/zenodo.20149181
     description: "v1.0.0 snapshot (2026-05-13) of the earlier table-based program, archived 2026-09-23"
 repository-code: "https://github.com/TiredofSleep/trinity-infinity-geometry"
 url: "https://github.com/TiredofSleep/trinity-infinity-geometry"
 abstract: >-
-  A new way to teach higher mathematics, by classifying its paradoxes rather than
-  resolving them. The base is the integers 0-9 read as
-  shapes, the premise of the book "The Shape of Understanding": the book's own
-  rule, the most symmetric arrangement of n points, realizes every integer
-  from 0 to 9 uniquely (the void, point, segment, triangle, tetrahedron, and
-  the tetrahedron, octahedron and cube with and without their centres). Each
-  base shape is the ground floor of a tower of higher mathematics: the
-  simplex, cross-polytope and cube towers (the only regular shapes in every
-  dimension), the number tower R-C-H-O, the Clifford tower up to Bott
-  periodicity, the symmetry tower (A5 and the unsolvable quintic), the
-  lattice tower up to E8, and the harmonic, real-number and growth towers.
-  Every shape and every floor is also a coin: a flip (an involution) with two
-  sides and an edge (its fixed set), where the paradox lives. The author's three
-  coins (positive/negative, finite/infinite, real/imaginary) are the three
-  half-turns of the Riemann sphere about the axes of the octahedron 0, oo, +-1,
-  +-i; the centres of 5, 7 and 9 are forced by orbit parity in the solid
-  symmetry groups, so 5, 7 and 9 are classified (flat face and solid face), not
-  chosen. Every forced floor is re-checked by short numpy scripts; the
-  theorems at the tops are cited. An earlier table-based program is archived at the
+  An open notebook of mathematics made with AI. Brayden Ross Sanders steered
+  the work; AI assistants (Claude) wrote the proofs, the code and most of the
+  text, and AI-written scripts re-check every claim. No human expert has
+  reviewed it. Eight results are listed with how firmly each stands: small
+  genuine magic sets for every odd number of qubits (16 observables at five
+  qubits, against a published 26); a closed form for the determinant of
+  MATLAB's odd magic squares (OEIS A160523); computer-assisted proofs of the
+  best diagonal magic states of one qudit at 5 and 7 levels (at 7, the T gate);
+  the exact Wigner negativity of algebraic qudit states, through Walsh spectra,
+  Kloosterman sums and the Sato-Tate law; the determinants (p/A_k) of the Airy
+  moments' Galois representations (the piece at 7 is Chênevert's 2008 theorem,
+  rediscovered); a registered, tested explanation of Watkins's published
+  figures for the shapes of rank-2 Mordell-Weil lattices; measured effects of
+  the lattice's shape and of Szpiro's ratio on rank-2 murmurations; and an
+  independent re-check of another project's certificates for Erdős problem
+  #1186. The frame behind them is a way to teach higher mathematics by
+  classifying its paradoxes: the integers 0-9 as shapes, each the ground floor
+  of a tower, and every floor a coin with two sides and an edge. Predictions
+  are registered before each run and every failure is kept. An earlier
+  table-based program, which did not survive its audit, is archived at the
   tag archive-2026-09-24.
+  Text is under CC BY-SA 4.0 and code under GPL-3.0-or-later; the orthojump/
+  folder is a separate project, all rights reserved (see LICENSE).
 keywords:
+  - "AI-assisted mathematics"
+  - "AI for math"
+  - "elliptic curves"
+  - "murmurations"
+  - "Mordell-Weil lattice"
+  - "rank two elliptic curves"
+  - "canonical height"
+  - "regulator"
+  - "Szpiro ratio"
+  - "Stein-Watkins database"
+  - "Cremona tables"
+  - "PARI/GP"
+  - "Galois representations"
+  - "Airy sheaf"
+  - "T gate"
+  - "computer-assisted proof"
+  - "interval arithmetic"
+  - "OEIS"
+  - "MATLAB magic squares"
+  - "Erdős problems"
+  - "flow cytometry"
   - "integers"
   - "geometry"
   - "simplices"
@@ -73,7 +98,6 @@ keywords:
   - "trace functions"
   - "Walsh spectrum"
   - "bent functions"
-  - "elliptic curves"
   - "Calabi-Yau threefolds"
   - "double octics"
   - "modular symbols"

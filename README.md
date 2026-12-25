@@ -7,96 +7,130 @@ magic squares, OEIS, Steiner systems, magic sets, qudit magic states, T gate, Wi
 flow cytometry panel design, pre-registration, negative results, reproducible research, paradoxes, mathematics
 education.
 
-**One result, in standard terms.** For odd n, the determinant of the n × n magic square returned by MATLAB's
-`magic(n)` (de la Loubère's siamese square) is
+**What this is.** An open notebook of mathematics made with AI. Brayden Ross Sanders steered the work. AI assistants
+(Claude, in claude.ai and in Claude Code) wrote the proofs, the code and most of the text, and AI-written scripts
+re-check every claim.
+- **No human expert has reviewed any of it, and none of it has been sent to a journal.**
+- **The one outside check is a proof checker:** the Lean 4 kernel accepts that the 16-observable set below is a
+  magic set.
+- **"New" means not found in the literature we could read.** Some results we found turned out to be known; they are
+  credited.
+- **What came before.** Before September 2026 this repository held two years of AI-assisted work on three
+  composition tables. An audit found that none of its specific results survived, and it is archived with the evidence
+  ([`WHAT_SURVIVED.md`](WHAT_SURVIVED.md)).
+- **The rules since:** predictions committed before each run, a second independent check, and every failure kept.
 
-    det magic(n) = (−1)^((n−1)/2) · n^(n−1) · (n² + 1)/2 · ∏_O (n^|O| − (−1)^|O|),
+## Results made with AI, listed honestly
 
-where O runs over the orbits of k ↦ 2k on the nonzero residues mod n. So magic(n) is never singular for odd n, and
-n^(n−1) divides its determinant, which OEIS A160523 records as observed in 2015. The proof is a page of Fourier
-analysis ([the note](towers/binary_magic/void_lens/paper/magic_det.tex)), and a script checks the formula exactly for
-every odd n up to 101. It was not found in what we could read, and four papers on regular magic squares of odd order
-are still unread ([`NOVELTY.md`](towers/binary_magic/NOVELTY.md)). No one outside the loop that produced it has
-reviewed it yet.
+Eight results: five with proofs, two measurements on data, and one check of another project's proofs. Each links to
+its proof or its registered test, and to a script that re-checks it.
 
-## Results
+1. **Small genuine magic sets for every odd number of qubits** (quantum contextuality).
+   - On n qubits they use 3n + 1 observables: 16 at five qubits, where the published record is 26 (Trandafir,
+     Lisoněk and Cabello, *PRL* 129, 200401, 2022).
+   - Among genuine sets that hide no smaller contradiction, 16 is the minimum at five qubits.
+   - *Status:* proved; the minimum is computer-assisted. The Lean 4 kernel checks that the 16-observable set is a
+     magic set.
+   - [The theorem](towers/binary_magic/magic_sets/THEOREM.md) · [the lower bound](towers/binary_magic/magic_sets/LOWER_BOUND.md)
+2. **The determinant of MATLAB's odd magic squares, in closed form** (linear algebra).
+   - For odd n, det magic(n) = (−1)^((n−1)/2) · n^(n−1) · (n² + 1)/2 · ∏_O (n^|O| − (−1)^|O|). Here O runs over the
+     orbits of k ↦ 2k on the nonzero residues mod n.
+   - So magic(n) is never singular, and n^(n−1) divides its determinant, as OEIS A160523 records was observed in 2015.
+   - Also: every pandiagonal 5 × 5 magic square is invertible.
+   - *Status:* proved, and checked exactly for every odd n up to 101. Four papers on regular magic squares of odd
+     order are still unread.
+   - [The note](towers/binary_magic/void_lens/paper/magic_det.tex) · [`NOVELTY.md`](towers/binary_magic/NOVELTY.md)
+3. **The best diagonal magic states of one qudit, at 5 and 7 levels** (qudit quantum computing).
+   - At 7 levels the T gate's state has the largest Wigner negativity of all diagonal states. That answers Feng and
+     Luo's open question there.
+   - At 5 levels the optimum is one orbit of 500 states, the states Feng and Luo found.
+   - At 5, 11, 17, 23, 29, 31, 37 and 43, explicit diagonal states beat the T gate. At 13 and 19 searches found none.
+   - *Status:* computer-assisted proofs at 5 and 7, each done twice by separately written programs: one with its own
+     interval arithmetic, one in Arb's ball arithmetic. Both reproduce Li and Luo's theorem at 3.
+   - [Rounds 29 to 33](towers/seven_levels/PREREG.md) · [the program](towers/seven_levels/diagonal_optimum/)
+4. **The exact magic of algebraic qudit states** (magic-state resource theory, number theory).
+   - A cubic-phase state's Wigner function is a Walsh spectrum, so no cubic-phase state reaches the negativity
+     ceiling.
+   - On three qudits the norm state's Wigner values are Kloosterman sums. So its negativity is exact, and it tends to
+     8/(3π) of the ceiling.
+   - The oscillator states' magic follows the Sato–Tate law, with exact moments that carry modular forms.
+   - *Status:* proved, except one count in a fifth moment, which is measured.
+     - The flat profile was known (Alltop 1980; Damski et al. 2026). The mechanism is close kin to Gurevich and
+       Hadani's.
+     - A draft paper, not submitted, is in [`towers/seven_levels/paper/`](towers/seven_levels/paper/README.md).
+   - [The norm state](towers/seven_levels/NORM_STATE.md) · [the torus moments](towers/seven_levels/TORUS_MOMENTS.md)
+5. **The determinants of the Airy moments** (arithmetic geometry).
+   - For odd n the cubic {x₁ + ⋯ + x_n = x₁³ + ⋯ + x_n³ = 0} splits into pieces V_k, one for each odd k ≤ n.
+   - **Theorem 8:** det V_k = (p/A_k). Here A_k is the product of the odd numbers up to k, with each multiple of 3
+     divided by 3 once. That is the shape Yun proved for the Kloosterman moments, with the 3 taken out.
+   - The same count of nodes gives the conductors. With Livné's criterion, the pieces at 11 and 15 are CM newforms of
+     levels 1155 and 3003.
+   - *Status:* proved, and each computable step is checked; no one outside has read the proof.
+     - The piece at 7 is Chênevert's 2008 theorem, which we rediscovered, on cubics Livné introduced in 1987.
+     - The local input at primes from 5 up is in Chuang's 2026 thesis.
+   - [The proof](towers/seven_levels/DETERMINANTS.md) · [the counts](towers/seven_levels/COIN_AT_FIVE.md)
+6. **Watkins's figures for the shapes of rank-2 Mordell–Weil lattices** (elliptic curves).
+   - On Watkins's own population, the true shapes give 9.2% of lattices with elongation y ≥ 2. §6.4 of Watkins's
+     "Some heuristics about elliptic curves" prints 35.4%.
+   - Computing the shapes with canonical heights used as lengths reproduces the five figures printed in the paper's
+     arXiv version, to within 1.4 standard errors.
+   - *Status:* a prediction registered before any shape was computed, and it held. Only Watkins could confirm what the
+     original program did. Mladenovski's 2026 census saw the difference and named no cause.
+   - [Rounds 10 and 11](lab/mordell_weil_shapes/README.md) · [the note](notes/6_watkins_6_4_figures.md)
+7. **Rank-2 murmurations depend on more than the conductor** (elliptic curves).
+   - At fixed conductor and regulator, the shape of the Mordell–Weil lattice changes the murmuration profile.
+   - At fixed conductor, Szpiro's ratio changes it too.
+   - Both held again, registered in advance, on a second range of Cremona's tables.
+   - *Status:* measured, not proved, and limited.
+     - On the Stein–Watkins prime-conductor curves the shape effect went the other way.
+     - A third registered test is running.
+     - It may be known. The regulator's effect extends Wachs's work and is not claimed as new.
+   - [The registrations](lab/frontiers/FRONTIERS.md) · [the note](notes/7_rank2_murmurations.md)
+8. **A check of someone else's result: Erdős problem #1186** (combinatorics).
+   - An independent re-check of the Theorem B certificates in Quana Labs' project (Chandler Snively), for L = 32 to
+     512. It was written from the manuscript's text alone.
+   - All pass.
+   - *Status:* the checker is also a Claude model, and no human has checked it.
+   - [The note](notes/8_erdos_1186_recheck.md)
 
-Eight results. Each has a proof or an exhaustive computation and a script that re-checks it, and most were checked
-twice, by independent code. Every check so far has been made by an AI or a script, with one exception: the Lean 4
-kernel accepts a formal proof that the 16-observable set below is a magic set
-([`C5MagicSet.lean`](towers/binary_magic/magic_sets/lean/C5MagicSet.lean)); its genuineness and minimality are
-not formalized. No result has yet passed a human expert. [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) records who has
-reviewed each one.
+About a dozen smaller results are in [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md), each labelled by how firmly it stands,
+with the known results we re-derived and credited. Every failure is in [`GRAVEYARD.md`](GRAVEYARD.md).
 
-- **Small genuine magic sets for every odd number of qubits.** At five qubits that is 16 observables,
-  against a published record of 26 ([quantum contextuality](towers/binary_magic/magic_sets/THEOREM.md)).
-- **16 is the minimum at five qubits** among genuine sets that hide no smaller contradiction. Four lemmas
-  reduce the question to three cases, and a computer search shows that all three are empty
-  ([the lower bound](towers/binary_magic/magic_sets/LOWER_BOUND.md)).
-- **The determinant of MATLAB's odd magic squares, in closed form.** It shows that they are never singular,
-  and it proves an observation recorded on OEIS in 2015: n^(n−1) divides the determinant
-  ([linear algebra](towers/binary_magic/void_lens/README.md)).
-- **Every pandiagonal 5×5 magic square is invertible,** by a theorem about prime order
-  ([combinatorics and number theory](towers/binary_magic/void_lens/README.md)).
-- **The magic of a cubic-phase qudit state is the L1 norm of a Walsh spectrum.** So no magic state of a
-  third-level diagonal gate ever reaches the Wigner-negativity ceiling. On three qudits of 3, 5 and 7 levels the
-  norm state of the field with p³ elements is the most magic of them, and from 11 on elliptic-curve states beat it
-  ([quantum information · finite fields](towers/seven_levels/README.md#14-round-13-cubic-magic-forced-measured-named-cui-gottesman-and-krishna-howard-and-vala-mesnager-özbudak-and-sınak)).
-- **The norm state's Wigner values are Kloosterman sums,** on three qudits of every odd prime, so its
-  negativity is known in closed form and tends to 8/(3π) of the ceiling, Sato–Tate's value
-  ([number theory · magic states](towers/seven_levels/NORM_STATE.md)).
-- **The oscillator states' magic follows the Sato–Tate law,** and averaged over a torus's eigenbasis the
-  third and fourth moments of their Wigner values are exact: the skew tapers as −1/√p, and the fourth-moment
-  ratio is 2p/(p + 1). In every moment only the non-crossing pairings survive, as in free probability, and the
-  corrections are free too. The sixth moment is exact and carries the weight-4, level-6 newform of Kloosterman's
-  sixth moment; the fourth free cumulant is proved, and carries the Gaussian integers' η(4τ)⁶. The fifth moments
-  are exact too. One carries an elliptic curve of conductor 150. The other carries the weight-4 newform of level 10,
-  through a double octic built on Clebsch's diagonal cubic surface
-  ([quantum chaos · magic states](towers/seven_levels/TORUS_MOMENTS.md)).
-- **The cubics {x₁ + ⋯ + x_n = x₁³ + ⋯ + x_n³ = 0}: exact point counts, what their pieces are, and one rule for
-  their determinants** ([number theory · algebraic geometry](towers/seven_levels/COIN_AT_FIVE.md),
-  [the proof](towers/seven_levels/DETERMINANTS.md)).
-  - *The statement.* For odd n the cubic's middle cohomology splits into pieces V_k, one for each odd k ≤ n: the
-    classical parts of the symmetric powers of the Airy sheaf. The piece at 7 is LMFDB's weight-3 newform 35.3.c.b,
-    with complex multiplication by Q(√−35); Chênevert proved this in 2008, on the cubics Livné introduced in 1987.
-    The pieces at 11 and 15 have complex multiplication by
-    Q(√−1155) and Q(√−3003), and those at 13, 17 and 21 are twisted symmetric squares. Theorem 8: every V_k has
-    determinant (p/A_k), where A_k is the product of the odd numbers up to k, each multiple of 3 divided by 3 once.
-    That is the shape Yun proved for the Kloosterman moments, (p/d!!), with the cube's 3 taken out. The same count
-    of nodes gives each piece's conductor: 35, 1155 and 3·5²·7·11·13 at 7, 11 and 15.
-  - *The evidence.* Exact point counts at every prime up to 601 in seven and nine variables, and predictions
-    registered before each count that held blind (rounds 19 to 28). The identification at 7 is Chênevert's
-    theorem, rediscovered here. With Theorem 8's determinant and its conductor, Livné's 1995 criterion proves the
-    pieces at 7, 11 and 15 to be CM newforms (Theorem 9), and the one-dimensional pieces at 5 and 9 equal their
-    determinants; those at 13, 17 and 21 are measured, not proved. Theorem 8's proof (ordinary double points, Picard–Lefschetz, class field theory) is written out step
-    by step, and a script checks each computable step; its local input at primes from 5 up is in Chuang's 2026
-    thesis. At 11 and 15 the L-functions satisfy their functional equations at those conductors, and every rival
-    level fails. No one outside the loop has reviewed the proof or the identifications.
-  - *The reading, fenced.* The author reads these cubics through the coin. The fifth moment's double octic is
-    branched along five planes and Clebsch's cubic surface, which meet in 15 lines, and the author's coin at 5
-    calls them the solid face, the flat face and the edge. Those lines are classical, and any branch locus with two
-    components has two faces and an edge, so the dictionary is a reading, not a result. The author's "3 enters only
-    at its square" is exact, though: it is where the cubic's good model at 3 pinches. With Theorem 8 every prime's
-    coins are decided: 3 enters at 9 and 81 but not at 27, and 5 at 5, 15 and 125 but not at 25.
+**If you can use any of this,** use it.
+- Text is under CC BY-SA 4.0 and code under GPL-3.0-or-later ([`LICENSE`](LICENSE)). Both need attribution.
+- The exception is [`orthojump/`](orthojump/README.md), whose rights are all reserved.
+- Errors can be reported as GitHub issues. Corrections are kept and dated.
 
-There are also about a dozen smaller results, and the teaching frame itself, each labelled by how firmly it
-stands: [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md).
+**Where things are:**
+
+| folder | what it holds |
+|---|---|
+| [`towers/`](towers/README.md) | most of the results above, each floor starting from the base |
+| [`base/`](base/README.md), [`coin/`](coin/README.md) | the teaching frame: the integers 0–9 as shapes, and paradoxes as coins |
+| [`lab/`](lab/) | registered tests on elliptic-curve data, side strands, and fenced readings |
+| [`notes/`](notes/README.md) | plain notes on other authors' work, never sent |
+| [`orthojump/`](orthojump/README.md) | a closed side project on flow cytometry panels, all rights reserved |
+| [`GRAVEYARD.md`](GRAVEYARD.md), [`graveyard/`](graveyard/) | what failed, with the evidence that killed it |
+| [`docs/`](docs/) | the website |
 
 **Find it by field:**
 
 | field | where |
 |---|---|
-| quantum information: magic states, Wigner negativity, qudits | [`towers/seven_levels/`](towers/seven_levels/README.md), [`NORM_STATE.md`](towers/seven_levels/NORM_STATE.md), [`TORUS_MOMENTS.md`](towers/seven_levels/TORUS_MOMENTS.md) |
 | quantum contextuality: magic sets of observables | [`towers/binary_magic/magic_sets/`](towers/binary_magic/magic_sets/THEOREM.md) |
+| quantum information: magic states, Wigner negativity, qudits, the qudit T gate | [`towers/seven_levels/`](towers/seven_levels/README.md), [`NORM_STATE.md`](towers/seven_levels/NORM_STATE.md), [`TORUS_MOMENTS.md`](towers/seven_levels/TORUS_MOMENTS.md), [`PREREG.md`](towers/seven_levels/PREREG.md) (rounds 29 to 33) |
+| arithmetic geometry: the Airy moments, their Galois representations, CM newforms | [`DETERMINANTS.md`](towers/seven_levels/DETERMINANTS.md), [`COIN_AT_FIVE.md`](towers/seven_levels/COIN_AT_FIVE.md) |
+| elliptic curves: Mordell–Weil lattice shapes, Watkins's figures, rank-2 murmurations | [`lab/mordell_weil_shapes/`](lab/mordell_weil_shapes/README.md), [`lab/frontiers/`](lab/frontiers/FRONTIERS.md) |
 | number theory: Kloosterman sums, Sato–Tate, repeating decimals | [`towers/seven_levels/NORM_STATE.md`](towers/seven_levels/NORM_STATE.md), [`base/SEVENTHS.md`](base/SEVENTHS.md) |
 | number theory: primes, the sieve, Mertens' theorem, the explicit formula, Frobenius angles | [`towers/THE_STAIRCASE.md`](towers/THE_STAIRCASE.md) |
 | quantum chaos and the Weil representation | [`towers/seven_levels/TORUS_MOMENTS.md`](towers/seven_levels/TORUS_MOMENTS.md), seven levels §9 and §13 |
 | finite fields and signal design: Walsh spectra, bent functions, cubic forms | seven levels §14, [`cubic_magic.py`](towers/seven_levels/cubic_magic.py) |
 | linear algebra: determinants of magic squares | [`towers/binary_magic/void_lens/`](towers/binary_magic/void_lens/README.md) |
 | universal algebra: equational laws, Steiner triple systems | [`towers/laws_of_a_table/`](towers/laws_of_a_table/README.md) |
+| combinatorics: Erdős problem #1186, a check of another project's certificates | [`notes/8_erdos_1186_recheck.md`](notes/8_erdos_1186_recheck.md) |
 | geometry: energy, the Platonic solids, the dodecahedron | [`THE_LENS.md`](THE_LENS.md), [`base/SYMMETRY_AND_ENERGY.md`](base/SYMMETRY_AND_ENERGY.md) |
+| flow cytometry and single-cell panel design (closed side project) | [`orthojump/`](orthojump/README.md) |
 | mathematics education: the base, the towers, the coin | [`base/`](base/README.md), [`towers/`](towers/README.md), [`coin/`](coin/README.md) |
-| elliptic curves: the shapes of Mordell–Weil lattices, registered rounds (lab) | [`lab/mordell_weil_shapes/`](lab/mordell_weil_shapes/README.md) |
 | fenced: physics and biology readings, each with its test | [`lab/FENCED_READINGS.md`](lab/FENCED_READINGS.md), [`lab/genetic_code/`](lab/genetic_code/README.md) |
 
 **How the work keeps producing, and stays honest:** [`HOW_WE_WORK.md`](HOW_WE_WORK.md).
@@ -279,12 +313,26 @@ with AI — is the essay [`WHAT_SURVIVED.md`](WHAT_SURVIVED.md).
 
 ## Lab
 
-[`lab/`](lab/) — authorship and collaboration policy, and
-[fenced physics readings](lab/FENCED_READINGS.md) from October 2026: each with the exact piece
-inside it, checked, and the test that would decide it. None is a premise. Also there: the author's
-[prediction ledger](lab/predictions/README.md), eight dated bets on experiments, each with what would kill it;
-and the [generation loop](lab/generation_loop/README.md), ten pre-registered rounds testing Koide's lepton-mass
-relation against the cube.
+[`lab/`](lab/) holds work that tests ideas against data, each test registered before it ran.
+- [`mordell_weil_shapes/`](lab/mordell_weil_shapes/README.md): the shapes of rank-2 Mordell–Weil lattices, with
+  rounds 10 and 11 on Watkins's figures (result 6 above).
+- [`frontiers/`](lab/frontiers/FRONTIERS.md): the directions opened in December 2026, with every registration and
+  every failure. Among them are the rank-2 murmurations (result 7) and the re-check of Erdős #1186 (result 8).
+- [`three_part_wholes/`](lab/three_part_wholes/README.md): a three-qutrit erasure code under loss and heat, and
+  three-body chaos.
+  - It is mostly published physics, restated.
+  - The code loses when the heat gives no flag.
+- [Fenced physics readings](lab/FENCED_READINGS.md) from October 2026. Each comes with the exact piece inside it,
+  checked, and the test that would decide it. None is a premise.
+- Fenced tests that died or stay open:
+  - [the edge at 137](lab/alpha_137/README.md);
+  - [the electron clock](lab/clock_and_paradox/README.md);
+  - [the genetic code](lab/genetic_code/README.md).
+- The author's [prediction ledger](lab/predictions/README.md): eight dated bets on experiments, each with what would
+  kill it.
+- The [generation loop](lab/generation_loop/README.md): ten pre-registered rounds testing Koide's lepton-mass
+  relation against the cube.
+- The [authorship and collaboration policy](lab/AUTHORSHIP_RULES_FOR_COLLABORATORS.md).
 
 ## orthojump — [`orthojump/`](orthojump/README.md)
 
@@ -302,6 +350,11 @@ repository's log.
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff). The project DOI
-[10.5281/zenodo.18852047](https://doi.org/10.5281/zenodo.18852047) is the umbrella for all
-versions; the v1.0.0 DOI (10.5281/zenodo.20149181) is a snapshot of the earlier, archived program.
+See [`CITATION.cff`](CITATION.cff).
+- **This repository's DOI for all its versions on Zenodo** is
+  [10.5281/zenodo.20149180](https://doi.org/10.5281/zenodo.20149180).
+- **Its only version there so far** is v1.0.0 ([10.5281/zenodo.20149181](https://doi.org/10.5281/zenodo.20149181),
+  May 2026), a snapshot of the earlier, archived program. To cite current work, cite this repository and the
+  commit.
+- **A correction.** Until 2026-12-24 this page gave 10.5281/zenodo.18852047 as the umbrella DOI. That record is a
+  release of a different repository.
