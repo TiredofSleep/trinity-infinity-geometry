@@ -1,25 +1,25 @@
-ledger: predictions_ledger.csv, 456 rows; 432 checked against their source lines (333 scored predictions, 98 scored calibrations, 1 withdrawn); 24 unscored (22 predictions, 2 calibrations) point to their registration line
+ledger: predictions_ledger.csv, 456 rows; 435 checked against their source lines (336 scored predictions, 98 scored calibrations, 1 withdrawn); 21 unscored (19 predictions, 2 calibrations) point to their registration line
 rows whose source line does not carry the outcome: 0
 
-outcomes, all rows: {'held': 315, 'died': 99, 'not_decided': 10, 'inconclusive': 7, 'unscored': 24, 'withdrawn': 1}
-scored predictions, calibrations left out (98 scored calibrations): 333
-    held 222, died 94, inconclusive 7, not_decided 10
+outcomes, all rows: {'held': 315, 'died': 101, 'not_decided': 11, 'inconclusive': 7, 'unscored': 21, 'withdrawn': 1}
+scored predictions, calibrations left out (98 scored calibrations): 336
+    held 222, died 96, inconclusive 7, not_decided 11
 
 by source (who the prediction came from), scored predictions only:
     ai         held 16, died 19, inconclusive 0, not_decided 1
     author     held 21, died 17, inconclusive 0, not_decided 2
-    unstated   held 185, died 58, inconclusive 7, not_decided 7
+    unstated   held 185, died 60, inconclusive 7, not_decided 8
 
 by where it lives, scored predictions only:
     THE_LENS                   held 1, died 0, inconclusive 0, not_decided 0
     binary_magic               held 29, died 19, inconclusive 0, not_decided 0
     kernel_ledger and planes   held 16, died 10, inconclusive 0, not_decided 0
     lab, other                 held 11, died 16, inconclusive 0, not_decided 0
-    lab/frontiers              held 9, died 5, inconclusive 1, not_decided 1
+    lab/frontiers              held 9, died 7, inconclusive 1, not_decided 2
     lab/mordell_weil_shapes    held 12, died 11, inconclusive 0, not_decided 1
     seven_levels               held 144, died 33, inconclusive 6, not_decided 8
 
-by kind: numeric/died 41, numeric/held 73, numeric/inconclusive 1, numeric/not_decided 2, structural/died 53, structural/held 149, structural/inconclusive 6, structural/not_decided 8
+by kind: numeric/died 43, numeric/held 73, numeric/inconclusive 1, numeric/not_decided 3, structural/died 53, structural/held 149, structural/inconclusive 6, structural/not_decided 8
 
 Brayden's rows by tag, all rows (held/died/inconclusive/not_decided/unscored):
     own prediction         5/9/0/1/8 = 23
@@ -27,10 +27,10 @@ Brayden's rows by tag, all rows (held/died/inconclusive/not_decided/unscored):
     sentence made exact    6/2/0/0/0 = 8
 
 when the registration became public (registration_evidence.csv), scored predictions only:
-    A    211  pushed before the scoring commit               held 151, died 45, inconclusive 6, not_decided 9
+    A    214  pushed before the scoring commit               held 151, died 47, inconclusive 6, not_decided 10
     A2     4  committed before it, pushed with it            held 4, died 0, inconclusive 0, not_decided 0
     C      9  committed after the run, sha256 seal matches   held 5, died 2, inconclusive 1, not_decided 1
     D      7  committed after the run, file time only        held 4, died 3, inconclusive 0, not_decided 0
     E    102  entered git with the outcome already written   held 58, died 44, inconclusive 0, not_decided 0
     Brayden's own predictions by class: A 2/4/0/1; A2 0/0/0/0; C 0/1/0/0; D 1/0/0/0; E 2/4/0/0 (held/died/inconclusive/not_decided)
-    by source: author A 17, A2 4, C 1, D 1, E 17; ai A 18, C 7, D 6, E 5; unstated A 176, C 1, E 80
+    by source: author A 17, A2 4, C 1, D 1, E 17; ai A 18, C 7, D 6, E 5; unstated A 179, C 1, E 80

@@ -31,6 +31,9 @@ committed just before this ledger, added one line.
 - **`build/` renamed `census/`**, because the repository ignores folders named `build/`.
 - **`tally.py`'s word lists** now include the repository's own words for each outcome (section 10), and "death".
 - **The "44 of 71" pages were corrected** (section 8, item 1).
+- **Set W's three predictions were scored after its run** (commit `7195d8c`): the primary not decided, the
+  dose-response and the step died. Sections 2 and 9 still count them as unscored (class B); `tally.log` counts them
+  as scored, with their registration pushed before the scoring commit (class A).
 
 ## 2. Totals (every count is a count of CSV rows)
 

@@ -17,10 +17,10 @@ literature check · paradox classification
   before anything runs. AI writes the code and the proofs. A second, separately written program and blind AI
   referees check them. The literature decides what counts as new. Every failure is kept.
 - **What it produced.** From October to December 2026: the eight results on the [front page](README.md), five of
-  them with proofs, and a scored record of predictions ([§3](#3-the-record)). For 211 predictions the registration
-  was public on GitHub before the scoring commit: 151 held, 45 died, and 15 were inconclusive or not decided.
-  Counting all 333 scored predictions, including 102 that entered git with their outcome already written: 222 held
-  and 94 died. Predictions in Brayden's own words mostly died: 5 held and 9 died. The results came from the exact
+  them with proofs, and a scored record of predictions ([§3](#3-the-record)). For 214 predictions the registration
+  was public on GitHub before the scoring commit: 151 held, 47 died, and 16 were inconclusive or not decided.
+  Counting all 336 scored predictions, including 102 that entered git with their outcome already written: 222 held
+  and 96 died. Predictions in Brayden's own words mostly died: 5 held and 9 died. The results came from the exact
   work those words pointed to.
 - **The contrast.** From January to September 2026 the same person worked with AI without these gates. Nothing
   specific to that work survived an audit ([§4](#4-before-and-after)).
@@ -139,18 +139,19 @@ Every registered prediction and calibration that a census of the repository foun
 [`method/predictions_ledger.csv`](method/predictions_ledger.csv), with the file and the line where its outcome is
 written. [`method/tally.py`](method/tally.py) re-reads every one of those lines and counts them; its output is
 [`method/tally.log`](method/tally.log). The ledger was built by an AI agent reading each registration file, and its
-judgment calls are in [`method/LEDGER_NOTES.md`](method/LEDGER_NOTES.md).
+judgment calls are in [`method/LEDGER_NOTES.md`](method/LEDGER_NOTES.md). The counts include set W's three
+predictions, scored on the night of 24 December 2026.
 
-**Registered in public before scoring.** For 211 predictions the registration was pushed to GitHub before the
-commit that scored it. Of those, 151 held, 45 died, 6 were inconclusive and 9 not decided. Git shows when a file
+**Registered in public before scoring.** For 214 predictions the registration was pushed to GitHub before the
+commit that scored it. Of those, 151 held, 47 died, 6 were inconclusive and 10 not decided. Git shows when a file
 reached GitHub. It cannot show that nothing ran before.
 
 **Everything scored.**
 - **456 rows:** 356 predictions, and 100 calibrations (checks that an instrument works), 98 of them run and scored.
-- **333 scored predictions:** 222 held, 94 died, 7 were inconclusive and 10 not decided. Another 22 were registered
+- **336 scored predictions:** 222 held, 96 died, 7 were inconclusive and 11 not decided. Another 19 were registered
   but never scored, and one was withdrawn by a referee.
 - "Partly held" counts as died (10 rows).
-- **Beyond the 211:**
+- **Beyond the 214:**
   - 4 registrations were committed before the scoring commit and pushed with it;
   - 9 were committed after the run, with sha256 seals that still match the text;
   - 7 were committed after the run, with only file times;
@@ -165,7 +166,7 @@ reached GitHub. It cannot show that nothing ran before.
 | Brayden's rule, made exact by the AI | 10 | 6 | 1 | 0 |
 | Brayden's sentence, made exact by the AI | 6 | 2 | 0 | 0 |
 | the AI, by name | 16 | 19 | 1 | 1 |
-| not attributed in the text; in the October threads a claude.ai chat proposed the tests | 185 | 58 | 14 | 13 |
+| not attributed in the text; in the October threads a claude.ai chat proposed the tests | 185 | 60 | 15 | 10 |
 
 **What this says, and what it does not.**
 - **Brayden's own predictions mostly died:** of the 14 that were decided, 5 held and 9 died; of those registered in
@@ -174,7 +175,7 @@ reached GitHub. It cannot show that nothing ran before.
   to, and the dead predictions stay in the record.
 - **A held share is not a skill score.** Many predictions were safe: classical facts checked again, or a method
   confirming what it must. Nothing here says how often a guess with no intuition behind it would have held.
-- **Numerical bars held less often than structural claims:** 73 held and 41 died, against 149 held and 53 died.
+- **Numerical bars held less often than structural claims:** 73 held and 43 died, against 149 held and 53 died.
 - **Of Brayden's 40 scored predictions, 21 have git evidence that the registration came first.**
 
 **A slip the count found.** The October record, "44 of 71 held", was an addition slip: 41 of 70 plus 3 of 3 is 44 of

@@ -376,9 +376,9 @@ FR.SM.DISC,lab/frontiers/D1_REGISTRATION_SMALL.md,held,C: committed after its ru
 FR.SM.R3,lab/frontiers/D1_REGISTRATION_SMALL.md,held,C: committed after its run; sha256 seal in the file matches the text,ec07756,ec07756
 FR.SM.sec1,lab/frontiers/D1_REGISTRATION_SMALL.md,held,C: committed after its run; sha256 seal in the file matches the text,ec07756,ec07756
 FR.SM.sec2,lab/frontiers/D1_REGISTRATION_SMALL.md,held,C: committed after its run; sha256 seal in the file matches the text,ec07756,ec07756
-FR.W.primary,lab/frontiers/D1_REGISTRATION_BADPRIMES.md,unscored,B: registration committed and pushed; not yet scored,6136c3a,
-FR.W.dose,lab/frontiers/D1_REGISTRATION_BADPRIMES.md,unscored,B: registration committed and pushed; not yet scored,6136c3a,
-FR.W.step,lab/frontiers/D1_REGISTRATION_BADPRIMES.md,unscored,B: registration committed and pushed; not yet scored,6136c3a,
+FR.W.primary,lab/frontiers/D1_REGISTRATION_BADPRIMES.md,not_decided,A: registration commit pushed before the scoring commit,6136c3a,7195d8c
+FR.W.dose,lab/frontiers/D1_REGISTRATION_BADPRIMES.md,died,A: registration commit pushed before the scoring commit,6136c3a,7195d8c
+FR.W.step,lab/frontiers/D1_REGISTRATION_BADPRIMES.md,died,A: registration commit pushed before the scoring commit,6136c3a,7195d8c
 FR.TP.101,lab/frontiers/TWO_PAIRS_AND_ONE.md,held,D: committed after its run; file time only (no outside timestamp),3c5e594,3c5e594
 MW.R1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_thin_triangles.md,held,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
 MW.R2,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_thin_triangles_2.md,held,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
