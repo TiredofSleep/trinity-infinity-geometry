@@ -1,0 +1,29 @@
+# Unsent drafts
+
+> **Unsent.** None of these drafts was sent. On 2026-12-24 Brayden decided not to send any of them, and to post
+> them here, labeled unsent, as a record.
+
+Drafted from 2026-11-16 on, starting with the grounding handoff (Task 4). Claude drafted them, and never sends
+anything.
+
+| # | where | draft | before sending (kept as written) |
+|---|---|---|---|
+| 1 | **OEIS A160523** (the determinant of MATLAB's odd magic squares) | `../towers/binary_magic/void_lens/paper/oeis_A160523_submission.txt` (public; rechecked 2026-11-16: the program matches OEIS's data for n = 1 to 20 and exact determinants to n = 31) | Read the four LAA papers on regular magic squares of odd order (open archive; ScienceDirect shows Claude a CAPTCHA). If one has the formula, credit it. You need an OEIS account in your real name |
+| 2 | **Trandafir, Lisoněk and Cabello** (the 16-observable genuine 5-qubit magic set) | `2_letter_trandafir_lisonek_cabello.md` | Confirm the paper's title, reread their definition of "genuine", attach `ms5_16.json` |
+| 3 | **Theorem 8's determinant rule**, asked as one question | **First to send (the author's choice, 2026-11-17): `3b_email_to_yun.md`**, final, linking the two-page note `towers/seven_levels/AIRY_DETERMINANTS_NOTE.md`. Earlier versions: `3_theorem8_question.md` (A for MathOverflow, B a note to Yun or Chuang) | MathOverflow allows AI only for presentation: post only what you can state yourself, disclose the AI help, and leave the AI-drafted proof out. Version B, to one named expert, avoids that problem |
+| 4 | **Gabriel Chênevert** (JUNIA, Lille; the McGill thesis of 2008 that proved the piece at 7) | `4_email_to_chenevert.md` (drafted 2026-11-17, at the author's request: "2 first, draft the note to Chênevert"). It answers two questions from the thesis's conclusion: a model with good reduction at 3, and the conductor read from the nodes | Take the address from the contact page at krab.fr/chenevert (written as a riddle). **Order chosen by the author (2026-11-17): this one first, Yun's about a week later** |
+| 5 | **Lingxuan Feng and Shunlong Luo** (AMSS, CAS, Beijing; the optimality of the qudit T gate) | `5_email_to_feng_luo.md` (drafted 2026-11-17, at the author's request: "1 and 2 yes, keep it in the tower"). It links `towers/seven_levels/QUDIT_NEGATIVITY_NOTE.md` (round 29): T is the best phase state at 5 and 7, and the ladder above it falls below random | Take the addresses from their PRA paper's APS page. Independent of the others; any time |
+| 6 | **Mark Watkins** (Sydney, the Magma group; §6.4 of "Some heuristics about elliptic curves", 2008) | `6_email_to_watkins.md` (drafted 2026-12-23, at the author's request: "do watkins too, it's related to this zip"). It reports round 10: on his own 2 143 079 curves the thin share is 9.2%, not his 35.4%. It also reports round 11 ("chase the lead"): the same shapes, computed with heights used as lengths, give his five figures and his Table 1. It asks whether that is what happened | **His current address is not found yet**: his old home page and staff page are gone. Find it on a page of his or his department's; do not guess. The P.S. of draft 7 asks Wachs for it (2026-12-24). Otherwise independent of the others; any time |
+| 7 | **Dane Wachs** (University of Arizona; "BSD Invariants and Murmurations of Elliptic Curves", arXiv 2603.04604v3) | `7_note_to_wachs.md`, fourth version (2026-12-24). Versions 3 and 4 came after the prime-conductor set and the registered repeat on Cremona's conductors 10,000–99,999. Its three findings, with how each was tested:
+  - the regulator at fixed leading value: it extends his rank-0 result, and it repeated;
+  - the shape of the rank-2 lattice: registered on two Cremona sets (z 6.2 and 6.1), and not seen at |Δ| = N;
+  - Szpiro's ratio: found on one set, registered on the other (z 12.4).
+
+  Two questions: are these known, and is the small-prime turn the explicit formula? The P.S. asks for Watkins's address | **HELD** (the author, 2026-12-24: "hold them to send for later"). Push the set-B results first: the link points to them. Take his address from the first page of arXiv 2603.04604, and attach `lab/frontiers/results/d1_figure.png` |
+| 8 | **Quana Labs** (Chandler Snively; github.com/dreadpiratechan/erdos-1186, Erdős #1186) | `8_issue_quana_1186.md` (2026-12-24, at claudechat's suggestion). It is a GitHub issue reporting the independent re-check of their Theorem B certificates, L = 32 to 512, all passing. It says plainly that the checker is also a Claude model, so it is independent in code, not in model | **HELD** (the same words). Commit and push `lab/frontiers` first: the link points to it. Post it from your own GitHub account; check their issues list and checking guide first |
+| 9 | **Toni Mladenovski** (independent; "A Reproducible Census of Rank-Two Mordell–Weil Lattice Shapes", Zenodo, v0.3.4, 23 November 2026) | `9_note_to_mladenovski.md` (2026-12-24, at the author's request: "Draft a short note to the census author"). The census's §4.3 saw Watkins's tails differ from its own, and the two versions of Watkins's figures differ, and named no cause. The note gives rounds 10 and 11, with distances from both versions. It asks whether the census author has seen the journal's printed figures, and how to reach Watkins | **No address**: the Zenodo record lists only an ORCID iD and a GitHub repository (the author's rule: contact from the Zenodo record only; do not guess). An issue there would be public |
+
+All nine say plainly that the work was done by an amateur with AI assistance and has had no human review.
+Nothing was sent. 7 and 8 were held on 2026-12-24, and the same day Brayden decided to send none of them and to
+post them here instead.
+Before any arXiv submission, check arXiv's current rules on endorsement and on disclosing AI use.
