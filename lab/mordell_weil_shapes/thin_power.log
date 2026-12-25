@@ -1,0 +1,13 @@
+if X were W moved up by ln(3.2/1.2) = 0.981 in log N: M predicts thin 0.1322 (W 0.1446)
+  A: sampling sd at n 850000: 0.0004; model sd 0.0012; bar 0.010
+  B: torsion 1, Tamagawa 1-1: about   37941 curves, predicted 0.0514, sampling sd 0.0011; bar 0.020
+  B: torsion 1, Tamagawa 2-2: about  101910 curves, predicted 0.1105, sampling sd 0.0010; bar 0.020
+  B: torsion 1, Tamagawa 3-4: about  145517 curves, predicted 0.1279, sampling sd 0.0009; bar 0.020
+  B: torsion 1, Tamagawa 5-8: about  144473 curves, predicted 0.1445, sampling sd 0.0009; bar 0.020
+  B: torsion 1, Tamagawa 9-16: about  124508 curves, predicted 0.1623, sampling sd 0.0010; bar 0.020
+  B: torsion 1, Tamagawa 17-64: about  139759 curves, predicted 0.1911, sampling sd 0.0011; bar 0.020
+  B: torsion 1, Tamagawa 65-1e+12: about   25796 curves, predicted 0.2412, sampling sd 0.0027; bar 0.020
+  C: sd of t1*logTam on X about 0.0030: z about 76 at W's slope; the band is +-0.115
+  D: sd of G0 on X about 0.0219: z about -31 at W's value
+  E1: X - W expected -0.0124 if the decline goes on at W's rate; sd 0.0006; z about -21
+  E3: sd of log N within X (2 to 5 million, spread 0.259 against W's 0.385) about 0.0120; z about -9.0 at W's slope

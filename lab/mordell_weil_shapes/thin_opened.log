@@ -1,0 +1,51 @@
+set W: kept 571279; n  571279 thin 0.1446 +- 0.0005
+  G0: n   31112 thin 0.0539 +- 0.0013;  G1: n  540167 thin 0.1498 +- 0.0005
+  torsion 1: n  483842 thin 0.1607 +- 0.0005 | G0 n   27810 thin 0.0560 +- 0.0014 | G1 n  456032 thin 0.1671 +- 0.0006
+  torsion 2: n   84769 thin 0.0568 +- 0.0008 | G0 n    3101 thin 0.0342 +- 0.0033 | G1 n   81668 thin 0.0577 +- 0.0008
+  torsion 3: n    1589 thin 0.0315 +- 0.0044 | G0 n     186 thin 0.0753 +- 0.0193 | G1 n    1403 thin 0.0257 +- 0.0042
+  torsion 4: n    1078 thin 0.0074 +- 0.0026 | G0 n      15 thin 0.0000 +- 0.0000 | G1 n    1063 thin 0.0075 +- 0.0027
+  torsion 1, Tamagawa 1-1: n   25500 thin 0.0576 +- 0.0015 | G0 n   25500 thin 0.0576 +- 0.0015 | G1 n 0
+  torsion 1, Tamagawa 2-2: n   68493 thin 0.1230 +- 0.0013 | G0 n    2233 thin 0.0376 +- 0.0040 | G1 n   66260 thin 0.1259 +- 0.0013
+  torsion 1, Tamagawa 3-4: n   97801 thin 0.1255 +- 0.0011 | G0 n      74 thin 0.0676 +- 0.0292 | G1 n   97727 thin 0.1256 +- 0.0011
+  torsion 1, Tamagawa 5-8: n   97099 thin 0.1575 +- 0.0012 | G0 n       3 thin 0.0000 +- 0.0000 | G1 n   97096 thin 0.1575 +- 0.0012
+  torsion 1, Tamagawa 9-16: n   83681 thin 0.1837 +- 0.0013 | G0 n 0 | G1 n   83681 thin 0.1837 +- 0.0013
+  torsion 1, Tamagawa 17-64: n   93931 thin 0.2186 +- 0.0013 | G0 n 0 | G1 n   93931 thin 0.2186 +- 0.0013
+  torsion 1, Tamagawa 65-1e+12: n   17337 thin 0.2518 +- 0.0033 | G0 n 0 | G1 n   17337 thin 0.2518 +- 0.0033
+  N in [500000, 750000): n  102337 thin 0.1527 +- 0.0011
+  N in [750000, 1000000): n   99409 thin 0.1479 +- 0.0011
+  N in [1000000, 1250000): n   96413 thin 0.1444 +- 0.0011
+  N in [1250000, 1500000): n   93105 thin 0.1428 +- 0.0011
+  N in [1500000, 1750000): n   91181 thin 0.1393 +- 0.0011
+  N in [1750000, 2000000): n   88834 thin 0.1392 +- 0.0012
+equal-weight enlargement model: L0 drawn from the G0, torsion-1 lattices; L one of L0's p + 1 index-p enlargements, each equally likely; against curves of torsion 1 whose Tamagawa product is p at one prime, G1:
+  base: n 27810, thin 0.0560
+  p 2: model thin 0.2925 | observed n   66260 thin 0.1259 +- 0.0013
+  p 3: model thin 0.4986 | observed n   15549 thin 0.1670 +- 0.0030
+  p 5: model thin 0.5524 | observed n    4030 thin 0.1628 +- 0.0058
+  p 7: model thin 0.5382 | observed n    2360 thin 0.1263 +- 0.0068
+model M + log(1 + number of primes with c_p > 1): t1 -1.673+-0.017, t2 -2.618+-0.051, t3+ -1.079+-0.363, t1*logTam +0.363+-0.006, t2*logTam +0.254+-0.014, t3+*logTam -0.569+-0.124, G0 -1.083+-0.030, log(N/1e6) -0.101+-0.010, log1p(nbig) -0.673+-0.022
+W 571279 curves, thin 0.1446; Cremona (sets S, F, C) 277087 curves: observed 0.1987, predicted from W's strata 0.1545
+  N in [10000, 100000): n 43527 observed 0.2176 predicted 0.1498
+  N in [100000, 200000): n 55813 observed 0.2040 predicted 0.1542
+  N in [200000, 500000): n 177747 observed 0.1924 predicted 0.1558
+  stratum (torsion, Tamagawa class, G0): W n, thin | Cremona n, thin
+    (1, 0, True)       W   25500 0.0576 | C   10044 0.0711   Tamagawa 1-1
+    (1, 1, False)      W   66260 0.1259 | C   25314 0.1408   Tamagawa 2-2
+    (1, 1, True)       W    2233 0.0376 | C     325 0.0523   Tamagawa 2-2
+    (1, 2, False)      W   97727 0.1256 | C   35932 0.1321   Tamagawa 3-4
+    (1, 3, False)      W   97096 0.1575 | C   35689 0.1971   Tamagawa 5-8
+    (1, 4, False)      W   83681 0.1837 | C   34591 0.2334   Tamagawa 9-16
+    (1, 5, False)      W   93931 0.2186 | C   52706 0.2883   Tamagawa 17-64
+    (1, 6, False)      W   17337 0.2518 | C   32256 0.3407   Tamagawa 65-1e+12
+    (2, 1, True)       W    1718 0.0489 | C    1030 0.0243   Tamagawa 2-2
+    (2, 2, False)      W    6944 0.0422 | C    3750 0.0331   Tamagawa 3-4
+    (2, 2, True)       W    1204 0.0150 | C     374 0.0134   Tamagawa 3-4
+    (2, 3, False)      W   17174 0.0504 | C    8308 0.0494   Tamagawa 5-8
+    (2, 4, False)      W   21141 0.0533 | C    9306 0.0563   Tamagawa 9-16
+    (2, 5, False)      W   27984 0.0605 | C   13802 0.1048   Tamagawa 17-64
+    (2, 6, False)      W    8395 0.0873 | C    9533 0.2100   Tamagawa 65-1e+12
+    (3, 4, False)      W     292 0.0308 | C     297 0.0337   Tamagawa 9-16
+    (3, 5, False)      W     852 0.0129 | C    1162 0.0534   Tamagawa 17-64
+    (3, 6, False)      W     143 0.0420 | C    1060 0.0764   Tamagawa 65-1e+12
+    (4, 5, False)      W     550 0.0091 | C     471 0.0021   Tamagawa 17-64
+    (4, 6, False)      W     416 0.0048 | C     639 0.0203   Tamagawa 65-1e+12

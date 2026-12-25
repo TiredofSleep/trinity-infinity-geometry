@@ -1,0 +1,55 @@
+SELF-TEST on opened data: M fitted on W's tables 005-012 (n 316900), tested on 013-019 (n 254379)
+1. as is:
+     A (primary): thin share of W 013-019 0.1404, model M predicts 0.1393; difference +0.0012 (sampling sd 0.0007, model sd 0.0015); bar |difference| <= 0.01 -> HOLDS
+        B: torsion 1, Tamagawa 1-1: n   11584 observed 0.0569 predicted 0.0538 diff +0.0031
+        B: torsion 1, Tamagawa 2-2: n   30691 observed 0.1187 predicted 0.1161 diff +0.0027
+        B: torsion 1, Tamagawa 3-4: n   44157 observed 0.1229 predicted 0.1348 diff -0.0118
+        B: torsion 1, Tamagawa 5-8: n   44021 observed 0.1529 predicted 0.1525 diff +0.0004
+        B: torsion 1, Tamagawa 9-16: n   38110 observed 0.1748 predicted 0.1713 diff +0.0036
+        B: torsion 1, Tamagawa 17-64: n   40999 observed 0.2114 predicted 0.2014 diff +0.0100
+        B: torsion 1, Tamagawa 65-1e+12: n    7327 observed 0.2446 predicted 0.2541 diff -0.0095
+     B: every scored class within 0.02 -> HOLDS
+     PRIMARY (A and B): HOLDS
+        refit on W 013-019: t1 -2.0770+-0.0269, t2 -2.9817+-0.0733, t3+ -1.2705+-0.5690, t1*logTam +0.2254+-0.0056, t2*logTam +0.0948+-0.0215, t3+*logTam -0.7597+-0.1966, G0 -0.6806+-0.0397, log(N/1e6) -0.1515+-0.0465
+     C: t1*logTam on W 013-019 +0.2254 +- 0.0056, z +40.04; W's +0.2334; band [0.1167, 0.3501] -> HOLDS
+     D: G0 on W 013-019 -0.6806 +- 0.0397, z -17.13 -> HOLDS
+     E1: thin share W 013-019 0.1404 against W 005-012 0.1480; z -8.04 -> HOLDS
+     E2: at fixed structure, [W 013-019] -0.0652 +- 0.0077, z -8.49 -> HOLDS
+     E3: within W 013-019, log(N/1e6) -0.1515 +- 0.0465, z -3.26 -> HOLDS
+   {'primary': 'HOLDS', 'A': 'HOLDS', 'B': 'HOLDS', 'C': 'HOLDS', 'D': 'HOLDS', 'E1': 'HOLDS', 'E2': 'HOLDS', 'E3': 'HOLDS'}
+2. thin labels shuffled within 013-019 (seed 20261261): structure gone
+     A (primary): thin share of shuffled 0.1404, model M predicts 0.1393; difference +0.0012 (sampling sd 0.0007, model sd 0.0015); bar |difference| <= 0.01 -> HOLDS
+        B: torsion 1, Tamagawa 1-1: n   11584 observed 0.1454 predicted 0.0538 diff +0.0915
+        B: torsion 1, Tamagawa 2-2: n   30691 observed 0.1399 predicted 0.1161 diff +0.0239
+        B: torsion 1, Tamagawa 3-4: n   44157 observed 0.1428 predicted 0.1348 diff +0.0080
+        B: torsion 1, Tamagawa 5-8: n   44021 observed 0.1391 predicted 0.1525 diff -0.0134
+        B: torsion 1, Tamagawa 9-16: n   38110 observed 0.1405 predicted 0.1713 diff -0.0308
+        B: torsion 1, Tamagawa 17-64: n   40999 observed 0.1392 predicted 0.2014 diff -0.0622
+        B: torsion 1, Tamagawa 65-1e+12: n    7327 observed 0.1320 predicted 0.2541 diff -0.1221
+     B: every scored class within 0.02 -> FAILS (1-1, 2-2, 9-16, 17-64, 65-1e+12)
+     PRIMARY (A and B): FAILS (A HOLDS; B FAILS (1-1, 2-2, 9-16, 17-64, 65-1e+12))
+        refit on shuffled: t1 -1.7652+-0.0268, t2 -1.7889+-0.0504, t3+ -2.4028+-0.2868, t1*logTam -0.0124+-0.0061, t2*logTam +0.0013+-0.0144, t3+*logTam +0.1955+-0.0727, G0 +0.0242+-0.0272, log(N/1e6) -0.0487+-0.0460
+     C: t1*logTam on shuffled -0.0124 +- 0.0061, z -2.04; W's +0.2334; band [0.1167, 0.3501] -> FAILS
+     D: G0 on shuffled +0.0242 +- 0.0272, z +0.89 -> FAILS
+     E1: thin share shuffled 0.1404 against W 005-012 0.1480; z -8.04 -> HOLDS
+     E2: at fixed structure, [shuffled] -0.0635 +- 0.0076, z -8.33 -> HOLDS
+     E3: within shuffled, log(N/1e6) -0.0487 +- 0.0460, z -1.06 -> NOT DECIDED
+   {'primary': 'FAILS (A HOLDS; B FAILS (1-1, 2-2, 9-16, 17-64, 65-1e+12))', 'A': 'HOLDS', 'B': 'FAILS (1-1, 2-2, 9-16, 17-64, 65-1e+12)', 'C': 'FAILS', 'D': 'FAILS', 'E1': 'HOLDS', 'E2': 'HOLDS', 'E3': 'NOT DECIDED'}
+3. 2.5% of the round lattices in 013-019 made thin at random (seed 20261262): the level moves
+     A (primary): thin share of planted 0.1654, model M predicts 0.1393; difference +0.0262 (sampling sd 0.0007, model sd 0.0015); bar |difference| <= 0.01 -> FAILS
+        B: torsion 1, Tamagawa 1-1: n   11584 observed 0.0843 predicted 0.0538 diff +0.0305
+        B: torsion 1, Tamagawa 2-2: n   30691 observed 0.1446 predicted 0.1161 diff +0.0285
+        B: torsion 1, Tamagawa 3-4: n   44157 observed 0.1492 predicted 0.1348 diff +0.0145
+        B: torsion 1, Tamagawa 5-8: n   44021 observed 0.1776 predicted 0.1525 diff +0.0251
+        B: torsion 1, Tamagawa 9-16: n   38110 observed 0.1980 predicted 0.1713 diff +0.0267
+        B: torsion 1, Tamagawa 17-64: n   40999 observed 0.2347 predicted 0.2014 diff +0.0333
+        B: torsion 1, Tamagawa 65-1e+12: n    7327 observed 0.2676 predicted 0.2541 diff +0.0135
+     B: every scored class within 0.02 -> FAILS (1-1, 2-2, 5-8, 9-16, 17-64)
+     PRIMARY (A and B): FAILS (A FAILS; B FAILS (1-1, 2-2, 5-8, 9-16, 17-64))
+        refit on planted: t1 -1.8469+-0.0251, t2 -2.4684+-0.0616, t3+ -1.7023+-0.4243, t1*logTam +0.1976+-0.0053, t2*logTam +0.0562+-0.0181, t3+*logTam -0.3351+-0.1253, G0 -0.4814+-0.0333, log(N/1e6) -0.1386+-0.0434
+     C: t1*logTam on planted +0.1976 +- 0.0053, z +36.97; W's +0.2334; band [0.1167, 0.3501] -> HOLDS
+     D: G0 on planted -0.4814 +- 0.0333, z -14.47 -> HOLDS
+     E1: thin share planted 0.1654 against W 005-012 0.1480; z +18.03 -> REVERSED
+     E2: at fixed structure, [planted] +0.1327 +- 0.0074, z +17.94 -> REVERSED
+     E3: within planted, log(N/1e6) -0.1386 +- 0.0434, z -3.19 -> HOLDS
+   {'primary': 'FAILS (A FAILS; B FAILS (1-1, 2-2, 5-8, 9-16, 17-64))', 'A': 'FAILS', 'B': 'FAILS (1-1, 2-2, 5-8, 9-16, 17-64)', 'C': 'HOLDS', 'D': 'HOLDS', 'E1': 'REVERSED', 'E2': 'REVERSED', 'E3': 'HOLDS'}

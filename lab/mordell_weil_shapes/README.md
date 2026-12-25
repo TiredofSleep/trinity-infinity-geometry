@@ -186,6 +186,7 @@ positive discriminant. So 6 curves were probably dropped there.
 | 9 | Nov 21 | "every loop fails a little, none fails badly" (the author) | strict **miss**; graded pass, 19.7 s.e.; Claude's rival died |
 | 10 | Nov 24 | on the Stein–Watkins tables: Watkins's 35.4% reproduced (Claude); thin lattices keep getting rarer out to 10¹⁰ (the author's sentence of rounds 1 and 2) | Watkins's figure **does not reproduce** (9.2%); the author's sentence is not decided (flat at 8–10%); Claude's rival and W3 died |
 | 11 | Dec 23 | Watkins's figures are the true shapes computed with heights used as lengths (Claude, from a pattern seen after round 10; the author: "chase the lead") | **holds**: 0.935, 0.354, 0.093, 0.015, 0.001 against his 0.935, 0.354, 0.094, 0.017, 0.002; round 10 reproduced exactly; his horizontal table matched after the run |
+| 12 | Dec 25 | the thin share from the bad-prime structure: a model fitted on set W predicts fresh set X, conductors 2 to 5 million (a claude.ai chat's direction, Claude's model and tests); Brayden's sentence of rounds 1 and 2 again ([`registered/REGISTERED_2026-12-25_thin_share_bad_primes.md`](registered/REGISTERED_2026-12-25_thin_share_bad_primes.md)) | registered before set X was opened; not yet run |
 
 **Round 9** ([`REGISTERED_2026-11-21_every_loop_fails_a_little.md`](registered/REGISTERED_2026-11-21_every_loop_fails_a_little.md))
 was registered and pushed before any shape was computed. It ran on the 69 616 non-optimal curves of the rank-2
