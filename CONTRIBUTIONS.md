@@ -148,4 +148,5 @@ Each entry's evidence is in the folder's `NOVELTY.md` or `PREREG.md`.
 ## What did not survive
 
 Every retracted claim is kept, with the evidence that killed it, in [`GRAVEYARD.md`](GRAVEYARD.md). How
-the work is produced and checked, and what we learned doing it, is in [`HOW_WE_WORK.md`](HOW_WE_WORK.md).
+the work is produced and checked, and what we learned doing it, is in [`HOW_WE_WORK.md`](HOW_WE_WORK.md). The
+method as a whole, with the scored record of its predictions, is in [`THE_METHOD.md`](THE_METHOD.md).

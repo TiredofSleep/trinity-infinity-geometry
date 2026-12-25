@@ -18,7 +18,11 @@ re-check every claim.
 - **What came before.** Before September 2026 this repository held two years of AI-assisted work on three
   composition tables. An audit found that none of its specific results survived, and it is archived with the evidence
   ([`WHAT_SURVIVED.md`](WHAT_SURVIVED.md)).
-- **The rules since:** predictions committed before each run, a second independent check, and every failure kept.
+- **The rules since:** predictions committed before each run, a second, separately written check, and every
+  failure kept.
+- **The method is the main thing we have to offer.** A non-mathematician's intuitions, quoted and dated, are made
+  exact by AI and held to registered tests: [`THE_METHOD.md`](THE_METHOD.md), with its scored record, what in it is
+  known and what we did not find elsewhere, and its limits.
 
 ## Results made with AI, listed honestly
 
@@ -122,6 +126,7 @@ with the known results we re-derived and credited. Every failure is in [`GRAVEYA
 | [`notes/`](notes/README.md) | plain notes on other authors' work, never sent |
 | [`orthojump/`](orthojump/README.md) | a closed side project on flow cytometry panels, all rights reserved |
 | [`GRAVEYARD.md`](GRAVEYARD.md), [`graveyard/`](graveyard/) | what failed, with the evidence that killed it |
+| [`THE_METHOD.md`](THE_METHOD.md), [`method/`](method/) | the method, and the ledger of every scored prediction |
 | [`docs/`](docs/) | the website |
 
 **Find it by field:**
@@ -144,8 +149,9 @@ with the known results we re-derived and credited. Every failure is in [`GRAVEYA
 | mathematics education: the base, the towers, the coin | [`base/`](base/README.md), [`towers/`](towers/README.md), [`coin/`](coin/README.md) |
 | fenced: physics and biology readings, each with its test | [`lab/FENCED_READINGS.md`](lab/FENCED_READINGS.md), [`lab/genetic_code/`](lab/genetic_code/README.md) |
 
-**How the work keeps producing, and stays honest:** [`HOW_WE_WORK.md`](HOW_WE_WORK.md).
-- One loop: an intuition, predictions written before anything runs, a second independent check, a
+**How the work keeps producing, and stays honest:** [`HOW_WE_WORK.md`](HOW_WE_WORK.md). The method as a whole,
+with its record and its limits: [`THE_METHOD.md`](THE_METHOD.md).
+- One loop: an intuition, predictions written before anything runs, a second, separately written check, a
   literature gate, and a graveyard for what fails.
 - It runs from a child's hands to the research frontier, and across about a dozen fields.
 - It runs on its own past too. The archived J series was read again on 2026-10-25. Nine pages came into

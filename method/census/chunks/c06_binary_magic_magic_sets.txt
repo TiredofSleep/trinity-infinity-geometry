@@ -1,0 +1,27 @@
+BM.MS.W1¦towers/binary_magic/magic_sets/PREREG.md¦163¦2026-10-23¦Predictions (initial)¦unstated¦¦held¦structural¦calibration (validation); outcome only in the final tally line; [thread: STATUS.md 'A claude.ai chat proposed, Claude Code checked, and the author steered']
+BM.MS.W2¦towers/binary_magic/magic_sets/PREREG.md¦163¦2026-10-23¦Predictions (initial)¦unstated¦¦held¦structural¦calibration (validation)
+BM.MS.W3¦towers/binary_magic/magic_sets/PREREG.md¦163¦2026-10-23¦Predictions (initial)¦unstated¦¦held¦structural¦calibration (validation)
+BM.MS.W4¦towers/binary_magic/magic_sets/PREREG.md¦137¦2026-10-23¦Predictions (initial; added before the search ran)¦unstated¦¦died¦structural¦calibration (method calibration); repo 'lost': the random-pool search never found the pentagram
+BM.MS.T4¦towers/binary_magic/magic_sets/PREREG.md¦135¦2026-10-23¦Predictions (initial)¦unstated¦'Guess: the true minimum is 20, or the search is too weak'¦held¦structural¦real prediction (a negative: nothing found within budget)
+BM.MS.T5¦towers/binary_magic/magic_sets/PREREG.md¦99¦2026-10-23¦Predictions (initial)¦unstated¦tally: 'sets I predicted wouldn't be found were found' (first-person writer)¦died¦structural¦real prediction; repo 'lost, in the useful direction' (a 16-observable set was found)
+BM.MS.T6¦towers/binary_magic/magic_sets/PREREG.md¦222¦2026-10-23¦Predictions (initial)¦unstated¦¦withdrawn¦structural¦real prediction; scored held at line 136, then rescored by an independent referee: 'held only in the literal sense; as a fair record it is withdrawn' (the set hides a padded pentagram); the final tally at line 164 still counts it held
+BM.MS.M1¦towers/binary_magic/magic_sets/PREREG.md¦96¦¦Round 8a¦unstated¦¦held¦structural¦calibration (translation check)
+BM.MS.M2¦towers/binary_magic/magic_sets/PREREG.md¦97¦¦Round 8a¦unstated¦¦held¦structural¦real prediction
+BM.MS.M3¦towers/binary_magic/magic_sets/PREREG.md¦98¦¦Round 8a¦unstated¦¦died¦structural¦real prediction; repo 'lost, in the useful direction' (672 genuine 5-qubit members)
+BM.MS.N6¦towers/binary_magic/magic_sets/PREREG.md¦132¦¦Round 8b¦unstated¦¦died¦structural¦real prediction; repo 'lost, in the useful direction'
+BM.MS.N7¦towers/binary_magic/magic_sets/PREREG.md¦133¦¦Round 8b¦unstated¦¦held¦structural¦real prediction
+BM.MS.NZ¦towers/binary_magic/magic_sets/PREREG.md¦134¦¦Round 8b¦unstated¦¦died¦structural¦real prediction
+BM.MS.TH1¦towers/binary_magic/magic_sets/PREREG.md¦158¦¦Round 8c¦unstated¦¦held¦structural¦calibration (kind 'translation of the proof')
+BM.MS.TH2¦towers/binary_magic/magic_sets/PREREG.md¦159¦¦Round 8c¦unstated¦¦held¦structural¦calibration (translation check)
+BM.MS.TH3¦towers/binary_magic/magic_sets/PREREG.md¦160¦¦Round 8c¦unstated¦¦held¦structural¦calibration (translation check)
+BM.MS.Q1¦towers/binary_magic/magic_sets/PREREG.md¦199¦¦Round 9¦unstated¦¦held¦structural¦real prediction
+BM.MS.Q2¦towers/binary_magic/magic_sets/PREREG.md¦200¦¦Round 9¦unstated¦¦held¦structural¦real prediction
+BM.MS.U1¦towers/binary_magic/magic_sets/PREREG.md¦247¦¦Round 10¦unstated¦¦held¦structural¦calibration (translation check)
+BM.MS.U2¦towers/binary_magic/magic_sets/PREREG.md¦248¦¦Round 10¦unstated¦¦held¦structural¦calibration (translation check)
+BM.MS.U3¦towers/binary_magic/magic_sets/PREREG.md¦249¦¦Round 10¦unstated¦¦held¦structural¦calibration (translation check)
+BM.MS.U4¦towers/binary_magic/magic_sets/PREREG.md¦250¦¦Round 10¦unstated¦¦held¦structural¦real prediction
+BM.MS.L0¦towers/binary_magic/magic_sets/PREREG.md¦269¦¦Round 11¦unstated¦¦unscored¦structural¦calibration (translation check); registered but no score recorded anywhere in magic_sets/ (outcome_line points to the registration row)
+BM.MS.L1¦towers/binary_magic/magic_sets/PREREG.md¦276¦¦Round 11¦unstated¦¦held¦structural¦calibration (kind 'calibration')
+BM.MS.L2¦towers/binary_magic/magic_sets/PREREG.md¦293¦¦Round 11¦unstated¦¦held¦structural¦calibration (kind 'calibration')
+BM.MS.L3full¦towers/binary_magic/magic_sets/PREREG.md¦318¦¦Round 11¦unstated¦¦held¦structural¦real prediction; L3 was restated and superseded by L3-full before any n = 5 output, so they are one row; 16 is the exact minimum for context-minimal genuine 5-qubit sets
+BM.MS.L4¦towers/binary_magic/magic_sets/PREREG.md¦317¦¦Round 11¦unstated¦¦held¦structural¦real prediction; scored by Claude Code 2026-10-24

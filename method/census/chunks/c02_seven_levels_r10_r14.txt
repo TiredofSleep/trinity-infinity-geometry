@@ -1,0 +1,32 @@
+SL.R10.V0¦towers/seven_levels/PREREG.md¦897¦2026-11-10¦Round 10¦unstated¦¦held¦structural¦calibration (done before registration)
+SL.R10.V1¦towers/seven_levels/PREREG.md¦898¦2026-11-10¦Round 10¦unstated¦¦died¦structural¦partly held: died at three wheels of 5, held at three of 7; the claim covered both arrays so it is scored died (repo: 'Two of seven held: V0 and V3')
+SL.R10.V2¦towers/seven_levels/PREREG.md¦899¦2026-11-10¦Round 10¦unstated¦¦died¦structural¦partly held: died at three of 5, held at three of 7; scored died as in the repo's summary
+SL.R10.V3¦towers/seven_levels/PREREG.md¦900¦2026-11-10¦Round 10¦unstated¦¦held¦structural¦
+SL.R10.V4¦towers/seven_levels/PREREG.md¦901¦2026-11-10¦Round 10¦unstated¦¦died¦numeric¦partly held: died at five of 3 (held at three of 5 and three of 7); bars are numeric product values; repo later says the death at five of 3 is the search's shortfall
+SL.R10.V5¦towers/seven_levels/PREREG.md¦902¦2026-11-10¦Round 10¦ai¦'V5. (Fresh; Claude's reading, on thin ground.)'¦died¦structural¦
+SL.R10.V6¦towers/seven_levels/PREREG.md¦903¦2026-11-10¦Round 10¦unstated¦¦died¦numeric¦partly held: died at three of 5 and five of 3, held at three of 7; bar 88% of ceiling
+SL.R11.O0¦towers/seven_levels/PREREG.md¦1050¦2026-11-13¦Round 11¦unstated¦¦held¦structural¦calibration (done)
+SL.R11.O1¦towers/seven_levels/PREREG.md¦1051¦2026-11-13¦Round 11¦unstated¦'(Fresh; the Sato–Tate reading.)' names a law, not a person¦held¦numeric¦tolerance: within 0.01 of 8/(3pi)
+SL.R11.O2¦towers/seven_levels/PREREG.md¦1052¦2026-11-13¦Round 11¦unstated¦¦held¦numeric¦tolerance: within 0.1 of 2
+SL.R11.O3¦towers/seven_levels/PREREG.md¦1053¦2026-11-13¦Round 11¦ai¦'O3. (Fresh; Claude's reading, on thin ground.)'¦held¦numeric¦bar: more than three quarters of primes (got 84%)
+SL.R11.O4¦towers/seven_levels/PREREG.md¦1054¦2026-11-13¦Round 11¦unstated¦¦held¦numeric¦bar: no state at 90% of ceiling
+SL.R11.check¦towers/seven_levels/PREREG.md¦1056¦2026-11-13¦Round 11¦unstated¦¦held¦structural¦calibration ('A check, not a prediction'); not in the repo's 'All five held' count
+SL.R12.M0¦towers/seven_levels/PREREG.md¦1143¦2026-11-13¦Round 12¦unstated¦author: 'write the proof and test the higher moments' (asked for the test only)¦held¦structural¦calibration
+SL.R12.M1¦towers/seven_levels/PREREG.md¦1144¦2026-11-13¦Round 12¦unstated¦¦held¦numeric¦tolerance: within 0.1 of 0
+SL.R12.M2¦towers/seven_levels/PREREG.md¦1145¦2026-11-13¦Round 12¦unstated¦¦held¦numeric¦tolerance: within 0.3 of 5
+SL.R12.M3¦towers/seven_levels/PREREG.md¦1146¦2026-11-13¦Round 12¦unstated¦¦held¦numeric¦tolerance: within 1.5 of 14
+SL.R12.M4¦towers/seven_levels/PREREG.md¦1147¦2026-11-13¦Round 12¦unstated¦¦held¦numeric¦tolerances at every prime 211-401
+SL.R12.M5¦towers/seven_levels/PREREG.md¦1148¦2026-11-13¦Round 12¦unstated¦¦held¦numeric¦bar: Kolmogorov distance < 0.015
+SL.R13.K0¦towers/seven_levels/PREREG.md¦1234¦2026-11-14¦Round 13¦unstated¦author: 'i am the visionary, you are the drafter' (direction left to drafter)¦held¦structural¦calibration (done); not in the repo's 'Four held, two died' count
+SL.R13.K1¦towers/seven_levels/PREREG.md¦1235¦2026-11-14¦Round 13¦unstated¦¦held¦structural¦forced (check of a corollary)
+SL.R13.K2¦towers/seven_levels/PREREG.md¦1236¦2026-11-14¦Round 13¦ai¦'K2. (Fresh; Claude's reading.)'¦died¦structural¦
+SL.R13.K3¦towers/seven_levels/PREREG.md¦1237¦2026-11-14¦Round 13¦unstated¦¦held¦structural¦exhaustive
+SL.R13.K4¦towers/seven_levels/PREREG.md¦1238¦2026-11-14¦Round 13¦ai¦'K4. (Fresh; Claude's reading.)'¦died¦structural¦exhaustive
+SL.R13.K5¦towers/seven_levels/PREREG.md¦1239¦2026-11-14¦Round 13¦unstated¦¦held¦structural¦sampled, not exhaustive
+SL.R13.K6¦towers/seven_levels/PREREG.md¦1240¦2026-11-14¦Round 13¦unstated¦'(Fresh; the useful one.)'¦held¦structural¦
+SL.R14.S0¦towers/seven_levels/PREREG.md¦1328¦2026-11-14¦Round 14¦unstated¦round prompted by the author's triangle / Fano / Smith-chart questions¦held¦structural¦forced
+SL.R14.T1¦towers/seven_levels/PREREG.md¦1329¦2026-11-14¦Round 14¦ai¦'T1. (Fresh; Claude's reading, from round 13's coin by p mod 3.)'¦died¦structural¦answers the author's question 'does a triangle unfold ... at p=n?'
+SL.R14.T2¦towers/seven_levels/PREREG.md¦1330¦2026-11-14¦Round 14¦unstated¦'(Fresh; a guess from the one case seen.)' - owner not named¦died¦structural¦
+SL.R14.F1¦towers/seven_levels/PREREG.md¦1331¦2026-11-14¦Round 14¦unstated¦author asked 'do the fano' (the test, not the outcome)¦died¦structural¦
+SL.R14.F2¦towers/seven_levels/PREREG.md¦1332¦2026-11-14¦Round 14¦unstated¦'(Fresh; a gamble.)' - owner not named¦died¦numeric¦bar: S/sqrt(q) above 8/(3pi)
+SL.R14.F3¦towers/seven_levels/PREREG.md¦1333¦2026-11-14¦Round 14¦unstated¦¦died¦structural¦

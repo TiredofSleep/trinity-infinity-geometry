@@ -1,0 +1,457 @@
+id,file,outcome_line,registered_date,round_or_registration,source,source_evidence,outcome,kind,note
+SL.R1.Q1,towers/seven_levels/PREREG.md,90,2026-11-07,Round 1,unstated,round answers the author's question 'what extensions would this imply? test them?',held,structural,classical fact (Weyl et al.); prediction text unattributed
+SL.R1.Q2,towers/seven_levels/PREREG.md,91,2026-11-07,Round 1,unstated,,held,structural,classical fact
+SL.R1.Q3,towers/seven_levels/PREREG.md,92,2026-11-07,Round 1,unstated,,held,structural,classical fact
+SL.R1.Q4,towers/seven_levels/PREREG.md,93,2026-11-07,Round 1,unstated,,held,structural,classical fact (Klein's quartic)
+SL.R1.Q5,towers/seven_levels/PREREG.md,94,2026-11-07,Round 1,unstated,,held,structural,classical fact
+SL.R1.Q6,towers/seven_levels/PREREG.md,95,2026-11-07,Round 1,unstated,,held,structural,classical fact
+SL.R1.Q7,towers/seven_levels/PREREG.md,96,2026-11-07,Round 1,unstated,'(A guess.)' with no owner named,died,structural,the round's only guess; Legendre state beaten (0.732522 > 0.728262)
+SL.R1.Q8,towers/seven_levels/PREREG.md,97,2026-11-07,Round 1,unstated,,held,structural,classical fact
+SL.R2.R1,towers/seven_levels/PREREG.md,140,2026-11-07,Round 2,unstated,,held,structural,calibration (known value 1/3 at three levels)
+SL.R2.R2,towers/seven_levels/PREREG.md,141,2026-11-07,Round 2,unstated,,held,structural,
+SL.R2.R3,towers/seven_levels/PREREG.md,142,2026-11-07,Round 2,unstated,,held,structural,
+SL.R2.R4,towers/seven_levels/PREREG.md,143,2026-11-07,Round 2,unstated,,held,numeric,bar: maximum below 0.75
+SL.R2.R5,towers/seven_levels/PREREG.md,144,2026-11-07,Round 2,unstated,,held,numeric,bar: deepest value above -1/7
+SL.R3.T1,towers/seven_levels/PREREG.md,247,2026-11-08,Round 3,unstated,"'the author asked for all three' (questions, not predictions)",held,structural,calibration (Veitch et al. 2014 values)
+SL.R3.T2,towers/seven_levels/PREREG.md,248,2026-11-08,Round 3,unstated,,held,structural,calibration (Jain and Prakash value)
+SL.R3.T3,towers/seven_levels/PREREG.md,249,2026-11-08,Round 3,unstated,,held,structural,exhaustive count
+SL.R3.T4,towers/seven_levels/PREREG.md,250,2026-11-08,Round 3,unstated,,held,structural,exhaustive count
+SL.R3.T5,towers/seven_levels/PREREG.md,251,2026-11-08,Round 3,unstated,,held,structural,exhaustive count
+SL.R3.T6,towers/seven_levels/PREREG.md,252,2026-11-08,Round 3,unstated,,held,structural,search evidence
+SL.R3.T7,towers/seven_levels/PREREG.md,253,2026-11-08,Round 3,unstated,"'guesses about eleven levels, read off from three, five and seven'",held,structural,guess
+SL.R3.T8,towers/seven_levels/PREREG.md,254,2026-11-08,Round 3,unstated,"'guesses about eleven levels, read off from three, five and seven'",died,structural,guess
+SL.R3.T9,towers/seven_levels/PREREG.md,255,2026-11-08,Round 3,unstated,'guesses about eleven levels',held,structural,guess
+SL.R3.T10,towers/seven_levels/PREREG.md,256,2026-11-08,Round 3,unstated,'guesses about eleven levels',held,structural,guess
+SL.R4.U1,towers/seven_levels/PREREG.md,359,2026-11-08,Round 4,unstated,'The author asked for all three of round 3's next questions',held,structural,exhaustive
+SL.R4.U2,towers/seven_levels/PREREG.md,360,2026-11-08,Round 4,unstated,,held,structural,forced (marked '(Forced.)')
+SL.R4.U3,towers/seven_levels/PREREG.md,361,2026-11-08,Round 4,unstated,,held,structural,search
+SL.R4.U4,towers/seven_levels/PREREG.md,362,2026-11-08,Round 4,unstated,,held,structural,search
+SL.R4.U5,towers/seven_levels/PREREG.md,363,2026-11-08,Round 4,unstated,,held,structural,exhaustive
+SL.R4.U6,towers/seven_levels/PREREG.md,364,2026-11-08,Round 4,unstated,,held,structural,search
+SL.R4.U7,towers/seven_levels/PREREG.md,365,2026-11-08,Round 4,unstated,,held,structural,
+SL.R4.U8,towers/seven_levels/PREREG.md,366,2026-11-08,Round 4,unstated,,held,structural,
+SL.R4.U9,towers/seven_levels/PREREG.md,367,2026-11-08,Round 4,unstated,'U9 and U13 follow the size reading' (reading's owner not named),died,numeric,bar: margin < 0.01 (was 0.017)
+SL.R4.U10,towers/seven_levels/PREREG.md,368,2026-11-08,Round 4,unstated,,held,structural,
+SL.R4.U11,towers/seven_levels/PREREG.md,369,2026-11-08,Round 4,unstated,,held,structural,
+SL.R4.U12,towers/seven_levels/PREREG.md,370,2026-11-08,Round 4,unstated,,held,structural,forced (marked '(Forced.)')
+SL.R4.U13,towers/seven_levels/PREREG.md,371,2026-11-08,Round 4,unstated,'U9 and U13 follow the size reading',held,structural,
+SL.R5.V1,towers/seven_levels/PREREG.md,452,2026-11-08,Round 5,unstated,"'The author asked for 17 and 19' (primes, not predictions)",held,structural,guess from pattern 3-13
+SL.R5.V2,towers/seven_levels/PREREG.md,453,2026-11-08,Round 5,unstated,,died,structural,guess from pattern 3-13
+SL.R5.V3,towers/seven_levels/PREREG.md,454,2026-11-08,Round 5,unstated,,held,numeric,margin comparison (19 closer than 17)
+SL.R5.V4a,towers/seven_levels/PREREG.md,455,2026-11-08,Round 5,unstated,,died,numeric,bar: margin at 17 < 0.017
+SL.R5.V4b,towers/seven_levels/PREREG.md,456,2026-11-08,Round 5,unstated,,died,numeric,the script's automatic line said held (-0.023 < 0.0029); the repo overrode it to died by the prediction's intent (even side's lead)
+SL.R5.V5a,towers/seven_levels/PREREG.md,457,2026-11-08,Round 5,unstated,,held,structural,
+SL.R5.V5b,towers/seven_levels/PREREG.md,458,2026-11-08,Round 5,unstated,,died,structural,
+SL.R5.V6,towers/seven_levels/PREREG.md,459,2026-11-08,Round 5,unstated,'V6 is the boldest',died,numeric,bar: at least 12 symmetries (found 4)
+SL.R5.V7a,towers/seven_levels/PREREG.md,460,2026-11-08,Round 5,unstated,,held,structural,
+SL.R5.V7b,towers/seven_levels/PREREG.md,461,2026-11-08,Round 5,unstated,,held,structural,
+SL.R5.V8a,towers/seven_levels/PREREG.md,462,2026-11-08,Round 5,unstated,,held,structural,forced
+SL.R5.V8b,towers/seven_levels/PREREG.md,463,2026-11-08,Round 5,unstated,,held,structural,forced
+SL.R6.W1,towers/seven_levels/PREREG.md,502,2026-11-08,Round 6,author,"'W1 (the author's prediction)'; quotes the author, 8 November 2026",died,structural,"[author: own prediction] partly right: called 29 (odd) right, 23 wrong; two-prime conjunction scored died"
+SL.R6.W2,towers/seven_levels/PREREG.md,503,2026-11-08,Round 6,unstated,'W2 (the rival reading)' - owner not named,died,structural,rival (unattributed) to the author's W1; wrong at both primes
+SL.R7.X1,towers/seven_levels/PREREG.md,731,2026-11-08,Round 7,author,"'X1 (the author's 7-wheel)'; quotes the author, 8 November 2026",died,structural,[author: own prediction] rule was a retrodiction on 8 primes; failed at 31 (first predicted prime); 37 not run
+SL.R7.X2,towers/seven_levels/PREREG.md,732,2026-11-08,Round 7,unstated,'X2 (the rival observation)' - owner not named,not_decided,structural,"rival (unattributed); repo says 'stands at 31' (the 31 half held); 37 never run, so the two-prime claim was not fully scored"
+SL.R8.Y1,towers/seven_levels/PREREG.md,605,2026-11-08,Round 8,unstated,'The author asked for this test' (the reading itself is unattributed),died,structural,
+SL.R8.Y2,towers/seven_levels/PREREG.md,606,2026-11-08,Round 8,unstated,,held,structural,calibration
+SL.R8.Y3,towers/seven_levels/PREREG.md,607,2026-11-08,Round 8,unstated,,held,structural,
+SL.R9.Z0,towers/seven_levels/PREREG.md,761,2026-11-09,Round 9,unstated,round prompted by the author's 'imagine a 10x10 of wheels'; predictions unattributed,held,structural,calibration (no kill stated)
+SL.R9.Z1,towers/seven_levels/PREREG.md,762,2026-11-09,Round 9,unstated,,held,structural,pilot: values seen before registration
+SL.R9.Z2,towers/seven_levels/PREREG.md,763,2026-11-09,Round 9,unstated,,held,structural,pilot: values seen before registration
+SL.R9.Z3,towers/seven_levels/PREREG.md,764,2026-11-09,Round 9,unstated,,held,structural,pilot: values seen before registration
+SL.R9.Z4,towers/seven_levels/PREREG.md,765,2026-11-09,Round 9,unstated,,held,numeric,pilot: values seen before registration; bar 88% of ceiling
+SL.R9.Z5,towers/seven_levels/PREREG.md,766,2026-11-09,Round 9,unstated,,held,structural,pilot: values seen before registration
+SL.R9.Z6,towers/seven_levels/PREREG.md,767,2026-11-09,Round 9,unstated,,held,structural,fresh
+SL.R9.Z7,towers/seven_levels/PREREG.md,768,2026-11-09,Round 9,unstated,,held,numeric,fresh; bar: M2 below Knipfer et al.'s values
+SL.R10.V0,towers/seven_levels/PREREG.md,897,2026-11-10,Round 10,unstated,,held,structural,calibration (done before registration)
+SL.R10.V1,towers/seven_levels/PREREG.md,898,2026-11-10,Round 10,unstated,,died,structural,"partly held: died at three wheels of 5, held at three of 7; the claim covered both arrays so it is scored died (repo: 'Two of seven held: V0 and V3')"
+SL.R10.V2,towers/seven_levels/PREREG.md,899,2026-11-10,Round 10,unstated,,died,structural,"partly held: died at three of 5, held at three of 7; scored died as in the repo's summary"
+SL.R10.V3,towers/seven_levels/PREREG.md,900,2026-11-10,Round 10,unstated,,held,structural,
+SL.R10.V4,towers/seven_levels/PREREG.md,901,2026-11-10,Round 10,unstated,,died,numeric,partly held: died at five of 3 (held at three of 5 and three of 7); bars are numeric product values; repo later says the death at five of 3 is the search's shortfall
+SL.R10.V5,towers/seven_levels/PREREG.md,902,2026-11-10,Round 10,ai,"'V5. (Fresh; Claude's reading, on thin ground.)'",died,structural,
+SL.R10.V6,towers/seven_levels/PREREG.md,903,2026-11-10,Round 10,unstated,,died,numeric,"partly held: died at three of 5 and five of 3, held at three of 7; bar 88% of ceiling"
+SL.R11.O0,towers/seven_levels/PREREG.md,1050,2026-11-13,Round 11,unstated,,held,structural,calibration (done)
+SL.R11.O1,towers/seven_levels/PREREG.md,1051,2026-11-13,Round 11,unstated,"'(Fresh; the Sato–Tate reading.)' names a law, not a person",held,numeric,tolerance: within 0.01 of 8/(3pi)
+SL.R11.O2,towers/seven_levels/PREREG.md,1052,2026-11-13,Round 11,unstated,,held,numeric,tolerance: within 0.1 of 2
+SL.R11.O3,towers/seven_levels/PREREG.md,1053,2026-11-13,Round 11,ai,"'O3. (Fresh; Claude's reading, on thin ground.)'",held,numeric,bar: more than three quarters of primes (got 84%)
+SL.R11.O4,towers/seven_levels/PREREG.md,1054,2026-11-13,Round 11,unstated,,held,numeric,bar: no state at 90% of ceiling
+SL.R11.check,towers/seven_levels/PREREG.md,1056,2026-11-13,Round 11,unstated,,held,structural,"calibration ('A check, not a prediction'); not in the repo's 'All five held' count"
+SL.R12.M0,towers/seven_levels/PREREG.md,1143,2026-11-13,Round 12,unstated,author: 'write the proof and test the higher moments' (asked for the test only),held,structural,calibration
+SL.R12.M1,towers/seven_levels/PREREG.md,1144,2026-11-13,Round 12,unstated,,held,numeric,tolerance: within 0.1 of 0
+SL.R12.M2,towers/seven_levels/PREREG.md,1145,2026-11-13,Round 12,unstated,,held,numeric,tolerance: within 0.3 of 5
+SL.R12.M3,towers/seven_levels/PREREG.md,1146,2026-11-13,Round 12,unstated,,held,numeric,tolerance: within 1.5 of 14
+SL.R12.M4,towers/seven_levels/PREREG.md,1147,2026-11-13,Round 12,unstated,,held,numeric,tolerances at every prime 211-401
+SL.R12.M5,towers/seven_levels/PREREG.md,1148,2026-11-13,Round 12,unstated,,held,numeric,bar: Kolmogorov distance < 0.015
+SL.R13.K0,towers/seven_levels/PREREG.md,1234,2026-11-14,Round 13,unstated,"author: 'i am the visionary, you are the drafter' (direction left to drafter)",held,structural,"calibration (done); not in the repo's 'Four held, two died' count"
+SL.R13.K1,towers/seven_levels/PREREG.md,1235,2026-11-14,Round 13,unstated,,held,structural,forced (check of a corollary)
+SL.R13.K2,towers/seven_levels/PREREG.md,1236,2026-11-14,Round 13,ai,'K2. (Fresh; Claude's reading.)',died,structural,
+SL.R13.K3,towers/seven_levels/PREREG.md,1237,2026-11-14,Round 13,unstated,,held,structural,exhaustive
+SL.R13.K4,towers/seven_levels/PREREG.md,1238,2026-11-14,Round 13,ai,'K4. (Fresh; Claude's reading.)',died,structural,exhaustive
+SL.R13.K5,towers/seven_levels/PREREG.md,1239,2026-11-14,Round 13,unstated,,held,structural,"sampled, not exhaustive"
+SL.R13.K6,towers/seven_levels/PREREG.md,1240,2026-11-14,Round 13,unstated,'(Fresh; the useful one.)',held,structural,
+SL.R14.S0,towers/seven_levels/PREREG.md,1328,2026-11-14,Round 14,unstated,round prompted by the author's triangle / Fano / Smith-chart questions,held,structural,forced
+SL.R14.T1,towers/seven_levels/PREREG.md,1329,2026-11-14,Round 14,ai,"'T1. (Fresh; Claude's reading, from round 13's coin by p mod 3.)'",died,structural,answers the author's question 'does a triangle unfold ... at p=n?'
+SL.R14.T2,towers/seven_levels/PREREG.md,1330,2026-11-14,Round 14,unstated,'(Fresh; a guess from the one case seen.)' - owner not named,died,structural,
+SL.R14.F1,towers/seven_levels/PREREG.md,1331,2026-11-14,Round 14,unstated,"author asked 'do the fano' (the test, not the outcome)",died,structural,
+SL.R14.F2,towers/seven_levels/PREREG.md,1332,2026-11-14,Round 14,unstated,'(Fresh; a gamble.)' - owner not named,died,numeric,bar: S/sqrt(q) above 8/(3pi)
+SL.R14.F3,towers/seven_levels/PREREG.md,1333,2026-11-14,Round 14,unstated,,died,structural,
+SL.R15.F0,towers/seven_levels/PREREG.md,1409,2026-11-14,Round 15,unstated,,held,structural,forced (calibrate checks C1-C5)
+SL.R15.F1,towers/seven_levels/PREREG.md,1410,2026-11-14,Round 15,unstated,,held,numeric,"interval [5-15/p, 5]; drafter's expectation called F1 forced"
+SL.R15.F2,towers/seven_levels/PREREG.md,1411,2026-11-14,Round 15,unstated,,held,numeric,
+SL.R15.F3,towers/seven_levels/PREREG.md,1412,2026-11-14,Round 15,unstated,,held,numeric,
+SL.R15.F4,towers/seven_levels/PREREG.md,1413,2026-11-14,Round 15,unstated,,held,numeric,"interval [0.9, 1.1]"
+SL.R15.F5,towers/seven_levels/PREREG.md,1414,2026-11-14,Round 15,unstated,,held,numeric,"interval [4, 6]; drafter's expectation: 'F5 is the open one'"
+SL.R15.F6,towers/seven_levels/PREREG.md,1415,2026-11-14,Round 15,unstated,,held,numeric,within 10%
+SL.R15.F7,towers/seven_levels/PREREG.md,1416,2026-11-14,Round 15,unstated,,held,numeric,
+SL.R16.E0,towers/seven_levels/PREREG.md,1486,2026-11-14,Round 16,unstated,,held,structural,forced
+SL.R16.E1,towers/seven_levels/PREREG.md,1487,2026-11-14,Round 16,unstated,,held,structural,"formula fitted on 45 primes, tested blind on 33"
+SL.R16.E2,towers/seven_levels/PREREG.md,1488,2026-11-14,Round 16,unstated,,held,structural,"formula fitted on 45 primes, tested blind on 33"
+SL.R16.E3,towers/seven_levels/PREREG.md,1489,2026-11-14,Round 16,unstated,,held,structural,forced
+SL.R16.E4,towers/seven_levels/PREREG.md,1490,2026-11-14,Round 16,unstated,,held,numeric,tolerance 1e-11
+SL.R16.E5,towers/seven_levels/PREREG.md,1491,2026-11-14,Round 16,unstated,,held,numeric,relative tolerance 1e-10
+SL.R17.F0,towers/seven_levels/PREREG.md,1556,2026-11-14,Round 17,unstated,,held,structural,forced
+SL.R17.F1,towers/seven_levels/PREREG.md,1557,2026-11-14,Round 17,unstated,,inconclusive,structural,repo table: 'held as computed; inconclusive by F6' (precision bar failed); the summary line still counts it in 'Six of seven held'
+SL.R17.F2,towers/seven_levels/PREREG.md,1558,2026-11-14,Round 17,unstated,,inconclusive,structural,repo table: 'held as computed; inconclusive by F6'; counted in 'Six of seven held'
+SL.R17.F3,towers/seven_levels/PREREG.md,1559,2026-11-14,Round 17,unstated,,held,structural,exact integer arithmetic
+SL.R17.F4,towers/seven_levels/PREREG.md,1560,2026-11-14,Round 17,unstated,,held,structural,
+SL.R17.F5,towers/seven_levels/PREREG.md,1561,2026-11-14,Round 17,unstated,,inconclusive,structural,forced; repo table: 'held as computed; inconclusive by F6'; counted in 'Six of seven held'
+SL.R17.F6,towers/seven_levels/PREREG.md,1562,2026-11-14,Round 17,unstated,,died,numeric,"calibration (precision bar, 'not met': worst value 0.297 from its integer vs 0.1); by its registered rule this makes the operator half inconclusive, not failed"
+SL.R18.G1,towers/seven_levels/PREREG.md,1676,2026-11-14,Round 18,unstated,,held,structural,test of a proved identity
+SL.R18.G2,towers/seven_levels/PREREG.md,1677,2026-11-14,Round 18,unstated,,held,structural,proof steps
+SL.R18.G3,towers/seven_levels/PREREG.md,1678,2026-11-14,Round 18,unstated,,held,structural,proof steps
+SL.R19.C0,towers/seven_levels/PREREG.md,1698,2026-11-14,Round 19,unstated,,held,structural,forced (instrument check at small p)
+SL.R19.C1,towers/seven_levels/PREREG.md,1699,2026-11-14,Round 19,author,'In SEVEN_AND_NINE.md the author classifies 5 as a coin' (the edge test),died,structural,"[author: rule made exact] partly held: I5 side right at 5 and 3, J side wrong (J5 at 5 and 3, J3 at 3); repo 'failed'; author's coin made exact by the drafter"
+SL.R19.C2,towers/seven_levels/PREREG.md,1700,2026-11-14,Round 19,author,"'The author's coin also holds at 7: the heptagon, and the octahedron'",held,structural,[author: rule made exact] author's coin at 7 made exact by the drafter (X7 divisibility)
+SL.R19.C3,towers/seven_levels/PREREG.md,1701,2026-11-14,Round 19,unstated,,unscored,,"registered as 'a first look, not scored' (no prediction stated)"
+SL.R20.H1,towers/seven_levels/PREREG.md,1751,2026-11-14,Round 20,unstated,,held,structural,"formula read after round 19, tested blind"
+SL.R20.H2,towers/seven_levels/PREREG.md,1752,2026-11-14,Round 20,unstated,,held,structural,"formula read after round 19, tested blind"
+SL.R21.K0,towers/seven_levels/PREREG.md,1842,2026-11-14,Round 21,author,'The edge of a coin is the fixed set of its flip (the author's classification)',held,structural,"[author: rule made exact] edge rule part (a), the author's classification made precise by the drafter"
+SL.R21.K1,towers/seven_levels/PREREG.md,1843,2026-11-14,Round 21,author,'The edge of a coin is the fixed set of its flip (the author's classification)',held,structural,[author: rule made exact] edge rule part (a)
+SL.R21.K2,towers/seven_levels/PREREG.md,1844,2026-11-14,Round 21,author,'The edge of a coin is the fixed set of its flip (the author's classification)',held,structural,[author: rule made exact] edge rule part (a); drafter's expectation: 'less sure'
+SL.R21.K3,towers/seven_levels/PREREG.md,1845,2026-11-14,Round 21,author,'The edge of a coin is the fixed set of its flip (the author's classification)',held,structural,[author: rule made exact] edge rule part (a); drafter's expectation: 'less sure'
+SL.R21.control,towers/seven_levels/PREREG.md,1846,2026-11-14,Round 21,unstated,,held,structural,calibration (control / instrument)
+SL.R22.Q1,towers/seven_levels/PREREG.md,1921,2026-11-14,Round 22,unstated,author's '2' said yes to the cubic in eleven variables (direction only),held,structural,
+SL.R22.Q2,towers/seven_levels/PREREG.md,1922,2026-11-14,Round 22,unstated,,held,structural,
+SL.R22.Q3,towers/seven_levels/PREREG.md,1923,2026-11-14,Round 22,unstated,,held,structural,node reading
+SL.R22.Q3prime,towers/seven_levels/PREREG.md,1924,2026-11-14,Round 22,unstated,drafter's expectation: 'Q3′ is a guess',held,structural,"the alternative the drafter named in its expectation, Q(sqrt-385), died but was not a registered row"
+SL.R22.Q4,towers/seven_levels/PREREG.md,1925,2026-11-14,Round 22,unstated,,held,structural,
+SL.R22.instrument,towers/seven_levels/PREREG.md,1926,2026-11-14,Round 22,unstated,,held,structural,calibration (instrument)
+SL.R23.S1,towers/seven_levels/PREREG.md,2016,2026-11-14,Round 23,unstated,,held,structural,
+SL.R23.S2,towers/seven_levels/PREREG.md,2017,2026-11-14,Round 23,unstated,,died,structural,repo 'failed': the piece does not split
+SL.R23.S3,towers/seven_levels/PREREG.md,2018,2026-11-14,Round 23,unstated,,not_decided,structural,void with S2 (repo: 'S3 to S7 void')
+SL.R23.S4,towers/seven_levels/PREREG.md,2018,2026-11-14,Round 23,author,"'3 at its square (the author's ""2"")'",not_decided,structural,[author: rule made exact] void with S2; repo later: the author's '3 at its square' agrees with 13 but was not tested there
+SL.R23.S5,towers/seven_levels/PREREG.md,2018,2026-11-14,Round 23,unstated,,not_decided,structural,void with S2
+SL.R23.S6,towers/seven_levels/PREREG.md,2018,2026-11-14,Round 23,unstated,'A guess from the base' (the base is the author's; the guess is unattributed),not_decided,structural,void with S2; drafter: 'about one chance in twelve'
+SL.R23.S6prime,towers/seven_levels/PREREG.md,2018,2026-11-14,Round 23,unstated,,not_decided,structural,void with S2
+SL.R23.S7,towers/seven_levels/PREREG.md,2018,2026-11-14,Round 23,unstated,,not_decided,structural,void with S2
+SL.R23.instrument,towers/seven_levels/PREREG.md,2019,2026-11-14,Round 23,unstated,,held,structural,calibration (instrument)
+SL.R24.R1,towers/seven_levels/PREREG.md,2108,2026-11-14,Round 24,unstated,,held,structural,"round 23's after-the-run read, tested blind"
+SL.R24.F1,towers/seven_levels/PREREG.md,2109,2026-11-14,Round 24,unstated,,held,structural,
+SL.R24.F2,towers/seven_levels/PREREG.md,2110,2026-11-14,Round 24,unstated,,held,structural,
+SL.R24.F3,towers/seven_levels/PREREG.md,2111,2026-11-14,Round 24,author,'F3 tests the author's reading together with the node reading',held,structural,[author: rule made exact] text: at 15 the node reading and Schutt's condition force 3 in by themselves
+SL.R24.F4,towers/seven_levels/PREREG.md,2112,2026-11-14,Round 24,unstated,,held,structural,
+SL.R24.instrument,towers/seven_levels/PREREG.md,2113,2026-11-14,Round 24,unstated,,held,structural,calibration (instrument)
+SL.R25.Z1,towers/seven_levels/PREREG.md,2238,2026-11-15,Round 25,unstated,,held,structural,
+SL.R25.Z2,towers/seven_levels/PREREG.md,2239,2026-11-15,Round 25,unstated,"parity rule marked [READING], owner not named",held,structural,
+SL.R25.Z3,towers/seven_levels/PREREG.md,2240,2026-11-15,Round 25,ai,"'The reading at 13, made exact (the drafter's version, which the author's ""3"" took up)'",died,structural,repo 'failed': the dictionary died at its first test; the author endorsed ('took up') the drafter's version; the drafter itself expected Z3′ instead
+SL.R25.G1,towers/seven_levels/PREREG.md,2241,2026-11-15,Round 25,unstated,drafter's expectation: 'G1 is a guess among several pairs',not_decided,structural,void with Z3
+SL.R25.Z3prime,towers/seven_levels/PREREG.md,2242,2026-11-15,Round 25,unstated,,held,structural,registered rival of Z3; the drafter expected this one
+SL.R25.Z4,towers/seven_levels/PREREG.md,2243,2026-11-15,Round 25,unstated,,held,structural,
+SL.R25.Z5a,towers/seven_levels/PREREG.md,2244,2026-11-15,Round 25,author,"'The direct test of ""3 at its square"" is Z5, at the prime 3 itself'",held,structural,[author: rule made exact] four exact values at a prime never counted
+SL.R25.Z5b,towers/seven_levels/PREREG.md,2245,2026-11-15,Round 25,author,"'The direct test of ""3 at its square"" is Z5'",held,structural,[author: rule made exact]
+SL.R25.Z5c,towers/seven_levels/PREREG.md,2246,2026-11-15,Round 25,author,"'The direct test of ""3 at its square"" is Z5'",held,structural,[author: rule made exact]
+SL.R25.D1,towers/seven_levels/PREREG.md,2247,2026-11-15,Round 25,unstated,,held,structural,
+SL.R25.D2,towers/seven_levels/PREREG.md,2248,2026-11-15,Round 25,unstated,,inconclusive,structural,"repo: 'not held ... counted as not held'; only 3 primes qualified where the code asked for 5, and all 3 signs agree; GRAVEYARD: 'Not held, not dead'; round 26's Y4 later read it held directly"
+SL.R25.D3,towers/seven_levels/PREREG.md,2249,2026-11-15,Round 25,ai,"'the reading' = the dictionary, 'the drafter's version'",held,structural,"the rival 'shape' (Z3′ family) made the same call at 21, so this hold cannot separate them"
+SL.R25.instrument,towers/seven_levels/PREREG.md,2250,2026-11-15,Round 25,unstated,,held,structural,calibration (instrument)
+SL.R26.Y1,towers/seven_levels/PREREG.md,2363,2026-11-15,Round 26,unstated,author's '2' asked for the sharpened rule at 25 and 27 (direction),held,structural,
+SL.R26.Y2,towers/seven_levels/PREREG.md,2364,2026-11-15,Round 26,unstated,'The rule under test (round 25 ... read from the critical values)',held,structural,"tests the sharpened '3 at its square' (the author's coin language; the sharpening was read from critical values, not attributed to the author)"
+SL.R26.Y2prime,towers/seven_levels/PREREG.md,2365,2026-11-15,Round 26,unstated,,inconclusive,structural,"repo 'not held': 8 qualifying primes where 10 were required; all 8 signs agree; GRAVEYARD: 'Not held, not dead'"
+SL.R26.Y3,towers/seven_levels/PREREG.md,2366,2026-11-15,Round 26,unstated,,held,structural,"control (scored, counted among the nine)"
+SL.R26.Y4,towers/seven_levels/PREREG.md,2367,2026-11-15,Round 26,unstated,,held,structural,re-reads round 25's D2 directly
+SL.R26.Y5,towers/seven_levels/PREREG.md,2368,2026-11-15,Round 26,unstated,,held,structural,
+SL.R26.W1,towers/seven_levels/PREREG.md,2369,2026-11-15,Round 26,unstated,,inconclusive,structural,"repo 'not held': 1 qualifying prime where 5 were required; that sign agrees; GRAVEYARD: 'Not held, not dead'"
+SL.R26.R2,towers/seven_levels/PREREG.md,2370,2026-11-15,Round 26,unstated,,held,structural,"square classes read after round 25, tested blind"
+SL.R26.R3,towers/seven_levels/PREREG.md,2371,2026-11-15,Round 26,unstated,,held,structural,"square classes read after round 25, tested blind"
+SL.R26.instrument,towers/seven_levels/PREREG.md,2372,2026-11-15,Round 26,unstated,,held,structural,calibration (instrument)
+SL.R27.Q1,towers/seven_levels/PREREG.md,2486,2026-11-15,Round 27,unstated,,held,structural,Mazur's bound read through the counter
+SL.R27.Q2,towers/seven_levels/PREREG.md,2487,2026-11-15,Round 27,unstated,drafter's expectation: 'Q2 is a guess',held,structural,"ordinarity, bar of at most 5 of 281 primes per k"
+SL.R27.Q3,towers/seven_levels/PREREG.md,2488,2026-11-15,Round 27,unstated,,held,numeric,"moment bands [0.75,1.25] and [1.8,4.5]"
+SL.R27.Z1,towers/seven_levels/PREREG.md,2489,2026-11-15,Round 27,unstated,author's '3' asked for this registered test (direction),held,structural,5 does not enter at 25
+SL.R27.Z2,towers/seven_levels/PREREG.md,2490,2026-11-15,Round 27,unstated,,held,structural,
+SL.R27.instrument,towers/seven_levels/PREREG.md,2491,2026-11-15,Round 27,unstated,,held,structural,calibration (instrument)
+SL.R28.B1,towers/seven_levels/PREREG.md,2570,2026-11-16,Round 28,unstated,,held,structural,Theorem 8 prediction (proved before the test)
+SL.R28.B2,towers/seven_levels/PREREG.md,2571,2026-11-16,Round 28,unstated,,held,structural,Theorem 8 prediction
+SL.R28.B3,towers/seven_levels/PREREG.md,2572,2026-11-16,Round 28,unstated,,held,structural,Theorem 8 prediction
+SL.R28.B4,towers/seven_levels/PREREG.md,2573,2026-11-16,Round 28,unstated,,held,structural,Theorem 8 prediction
+SL.R28.B5,towers/seven_levels/PREREG.md,2574,2026-11-16,Round 28,unstated,,held,structural,Theorem 8 prediction
+SL.R28.instrument,towers/seven_levels/PREREG.md,2575,2026-11-16,Round 28,unstated,,held,structural,calibration (instrument)
+SL.R29.forced,towers/seven_levels/PREREG.md,2695,2026-11-17,Round 29,unstated,,held,structural,"calibration (forced checks E4, E5; not among the six predictions)"
+SL.R29.Q1,towers/seven_levels/PREREG.md,2696,2026-11-17,Round 29,unstated,,held,numeric,tolerance 0.003
+SL.R29.Q2a,towers/seven_levels/PREREG.md,2697,2026-11-17,Round 29,unstated,,held,numeric,bar: exact Haar mean
+SL.R29.Q2b,towers/seven_levels/PREREG.md,2698,2026-11-17,Round 29,ai,"'(Claude's reading, thinner)'",held,numeric,repo: 'held; its reason did not' (deviation does not shrink like 1/p)
+SL.R29.Q3,towers/seven_levels/PREREG.md,2699,2026-11-17,Round 29,unstated,,held,numeric,tolerance 0.004 and below Haar
+SL.R29.Q4,towers/seven_levels/PREREG.md,2700,2026-11-17,Round 29,unstated,,held,numeric,tolerance 0.004
+SL.R29.Q5,towers/seven_levels/PREREG.md,2701,2026-11-17,Round 29,ai,'(Claude's reading) At small p the T state is not the best phase state',died,structural,exhaustive over 2401 classes at 7
+SL.R30.P1,towers/seven_levels/PREREG.md,2807,2026-11-17,Round 30,ai,'(Claude's reading) At 5 the T state is beaten by a fine phase',held,structural,exhaustive over 390 625 states
+SL.R30.P2,towers/seven_levels/PREREG.md,2808,2026-11-17,Round 30,unstated,,held,numeric,bar 99%
+SL.R30.P3,towers/seven_levels/PREREG.md,2809,2026-11-17,Round 30,ai,"'(Claude's reading, thin) At 7 the T state is not the best diagonal state'",died,structural,"the death was later proved a theorem (addendum 2026-11-18, computer-assisted, then rigorous)"
+SL.R30.P4,towers/seven_levels/PREREG.md,2810,2026-11-17,Round 30,unstated,,held,numeric,tolerance 0.002
+SL.R31.R1,towers/seven_levels/PREREG.md,2903,2026-11-17,Round 31,unstated,,held,structural,"search: finding nothing is numerical evidence, not proof"
+SL.R31.R2,towers/seven_levels/PREREG.md,2904,2026-11-17,Round 31,unstated,,held,structural,witness found (decisive)
+SL.R31.R3,towers/seven_levels/PREREG.md,2905,2026-11-17,Round 31,unstated,,held,structural,"search: finding nothing is numerical evidence, not proof"
+SL.R31.R4,towers/seven_levels/PREREG.md,2906,2026-11-17,Round 31,unstated,,held,structural,witness found (decisive)
+SL.R32.E1,towers/seven_levels/PREREG.md,2997,2026-11-17,Round 32,unstated,,held,structural,control
+SL.R32.E1b,towers/seven_levels/PREREG.md,2998,2026-11-17,Round 32,unstated,,died,numeric,bar 0.875 sqrt(p)
+SL.R32.E2,towers/seven_levels/PREREG.md,2999,2026-11-17,Round 32,unstated,,held,structural,witness found
+SL.R32.E3,towers/seven_levels/PREREG.md,3000,2026-11-17,Round 32,unstated,,held,structural,witness found
+SL.R32.E4,towers/seven_levels/PREREG.md,3001,2026-11-17,Round 32,unstated,,held,structural,"witness found, thin margin"
+SL.R33.W1a,towers/seven_levels/PREREG.md,3089,2026-11-17,Round 33,unstated,author: 'find what the p ≡ 2 winners share' (direction),held,structural,
+SL.R33.W2a,towers/seven_levels/PREREG.md,3090,2026-11-17,Round 33,unstated,,died,structural,
+SL.R33.W3a,towers/seven_levels/PREREG.md,3091,2026-11-17,Round 33,unstated,,died,numeric,bar: gap > 0.003 sqrt(p)
+SL.R33.W1b,towers/seven_levels/PREREG.md,3092,2026-11-17,Round 33,unstated,,held,structural,
+SL.R33.W2b,towers/seven_levels/PREREG.md,3093,2026-11-17,Round 33,unstated,,held,structural,
+SL.R33.W3b,towers/seven_levels/PREREG.md,3094,2026-11-17,Round 33,unstated,,died,numeric,bar: gap > 0.003 sqrt(p)
+BM.CL.A1,towers/binary_magic/code_lens/PREREG.md,72,2026-10-23,Test A (round 1),unstated,,held,structural,"calibration (translation check); [thread: STATUS.md 'A claude.ai chat proposed, Claude Code checked, and the author steered']"
+BM.CL.A2,towers/binary_magic/code_lens/PREREG.md,72,2026-10-23,Test A (round 1),unstated,,held,structural,calibration (translation check)
+BM.CL.A3,towers/binary_magic/code_lens/PREREG.md,72,2026-10-23,Test A (round 1),unstated,,held,structural,calibration (translation check)
+BM.CL.A4,towers/binary_magic/code_lens/PREREG.md,72,2026-10-23,Test A (round 1),unstated,,held,structural,calibration (translation check)
+BM.CL.A5,towers/binary_magic/code_lens/PREREG.md,73,2026-10-23,Test A (round 1),unstated,first-person writer: 'an outcome I can't derive in advance; the prediction is a guess',died,structural,real prediction; repo 'lost'
+BM.CL.A6,towers/binary_magic/code_lens/PREREG.md,74,2026-10-23,Test A (round 1),unstated,,died,structural,real prediction; repo 'lost'
+BM.CL.A7,towers/binary_magic/code_lens/PREREG.md,75,2026-10-23,Test A (round 1),unstated,'and for some non-affine squares (the guess)',died,structural,real prediction; repo 'lost'
+BM.CL.A8,towers/binary_magic/code_lens/PREREG.md,76,2026-10-23,Test A (round 1),unstated,,held,structural,real prediction
+BM.CL.B1,towers/binary_magic/code_lens/PREREG.md,77,2026-10-23,Test B (round 1),unstated,,held,structural,calibration (validation)
+BM.CL.B2,towers/binary_magic/code_lens/PREREG.md,77,2026-10-23,Test B (round 1),unstated,,held,structural,calibration (validation)
+BM.CL.B3,towers/binary_magic/code_lens/PREREG.md,77,2026-10-23,Test B (round 1),unstated,,held,structural,calibration (validation)
+BM.CL.C1,towers/binary_magic/code_lens/PREREG.md,78,2026-10-23,Test C (round 1),unstated,,held,structural,real prediction (derivation behind it)
+BM.CL.C2,towers/binary_magic/code_lens/PREREG.md,79,2026-10-23,Test C (round 1),unstated,,held,structural,real prediction; amended (tightened) before running
+BM.CL.O1,towers/binary_magic/code_lens/PREREG.md,80,,Round 2 (order 8),unstated,,held,structural,calibration (translation check)
+BM.CL.O2,towers/binary_magic/code_lens/PREREG.md,81,,Round 2 (order 8),unstated,,died,numeric,"real prediction; band 2.6-3.6%, got 7.23%; repo 'lost' (bad chance model)"
+BM.CL.O3,towers/binary_magic/code_lens/PREREG.md,82,,Round 2 (order 8),unstated,,died,structural,"calibration (translation check); repo 'lost (scope error)': registered 'all 18' lines, derivation holds on 16"
+BM.CL.O4,towers/binary_magic/code_lens/PREREG.md,83,,Round 2 (order 8),unstated,,held,numeric,real prediction; bar under 5%
+BM.CL.O5,towers/binary_magic/code_lens/PREREG.md,84,,Round 2 (order 8),unstated,,held,structural,real prediction
+BM.CL.R1,towers/binary_magic/code_lens/PREREG.md,132,,Round 3,unstated,,held,structural,calibration (translation check)
+BM.CL.R2,towers/binary_magic/code_lens/PREREG.md,133,,Round 3,unstated,,held,structural,calibration (translation check)
+BM.CL.R3,towers/binary_magic/code_lens/PREREG.md,134,,Round 3,unstated,,held,structural,calibration (translation check)
+BM.CL.R4,towers/binary_magic/code_lens/PREREG.md,135,,Round 3,unstated,,held,numeric,"real prediction; 'held (under half, narrowly)': 44.5% have a mirror fold; sampler replaced before scoring, predictions unchanged"
+BM.CL.R5,towers/binary_magic/code_lens/PREREG.md,136,,Round 3,unstated,,died,numeric,"real prediction; predicted over half, got 11.3%"
+BM.CL.T1,towers/binary_magic/code_lens/PREREG.md,178,,Round 5,unstated,,held,structural,calibration (translation check)
+BM.CL.F1,towers/binary_magic/code_lens/PREREG.md,179,,Round 5,unstated,,died,numeric,"real prediction; right direction, p = 0.015 missed the registered p < 0.01"
+BM.CL.F2,towers/binary_magic/code_lens/PREREG.md,180,,Round 5,unstated,,held,numeric,real prediction; p < 0.01
+BM.CL.F3,towers/binary_magic/code_lens/PREREG.md,181,,Round 5,unstated,,held,numeric,real prediction; p < 0.01
+BM.CL.H1,towers/binary_magic/code_lens/PREREG.md,221,,Round 6,unstated,,held,structural,"calibration (literature count, OEIS A271103)"
+BM.CL.H2,towers/binary_magic/code_lens/PREREG.md,222,,Round 6,unstated,,held,structural,calibration (translation check)
+BM.CL.H3,towers/binary_magic/code_lens/PREREG.md,223,,Round 6,unstated,,held,structural,calibration (kind 'translation of the proof'); yields the sharper fold theorem
+BM.CL.H4,towers/binary_magic/code_lens/PREREG.md,224,,Round 6,unstated,,held,structural,real prediction
+BM.CL.H5,towers/binary_magic/code_lens/PREREG.md,225,,Round 6,unstated,,died,numeric,"real prediction; predicted over half, got 44.0%"
+BM.CL.H6,towers/binary_magic/code_lens/PREREG.md,226,,Round 6,unstated,,held,structural,real prediction
+BM.CL.H7,towers/binary_magic/code_lens/PREREG.md,227,,Round 6,unstated,,held,structural,real prediction (the proof route)
+BM.CL.H8,towers/binary_magic/code_lens/PREREG.md,252,,Round 6b,unstated,,died,structural,"real prediction; repo 'lost, in the useful direction' (Nimm0 follows from pairwise balance)"
+BM.CL.H9,towers/binary_magic/code_lens/PREREG.md,253,,Round 6b,unstated,,died,structural,real prediction
+BM.CL.H10,towers/binary_magic/code_lens/PREREG.md,254,,Round 6b,unstated,,held,structural,calibration (translation check)
+BM.CL.H11,towers/binary_magic/code_lens/PREREG.md,268,,Round 6c,unstated,,held,structural,calibration (kind 'translation of the proof')
+BM.CL.V1,towers/binary_magic/code_lens/PREREG.md,314,2026-10-24,Round 7,unstated,,held,structural,calibration (translation check)
+BM.CL.V2,towers/binary_magic/code_lens/PREREG.md,315,2026-10-24,Round 7,unstated,,held,structural,calibration (translation check)
+BM.CL.V3,towers/binary_magic/code_lens/PREREG.md,316,2026-10-24,Round 7,unstated,,died,structural,real prediction
+BM.CL.V4,towers/binary_magic/code_lens/PREREG.md,317,2026-10-24,Round 7,unstated,,held,structural,real prediction
+BM.CL.V5,towers/binary_magic/code_lens/PREREG.md,318,2026-10-24,Round 7,unstated,,died,structural,real prediction
+BM.CL.V6,towers/binary_magic/code_lens/PREREG.md,319,2026-10-24,Round 7,unstated,,died,structural,real prediction (the hand-proof route)
+BM.CL.V7,towers/binary_magic/code_lens/PREREG.md,320,2026-10-24,Round 7,unstated,,died,structural,"calibration (translation check); repo 'lost as registered': scope error in the registration, rechecked as V7b"
+BM.CL.V7b,towers/binary_magic/code_lens/PREREG.md,344,,Round 7b,unstated,,held,structural,calibration (translation check)
+BM.CL.V8,towers/binary_magic/code_lens/PREREG.md,345,,Round 7b,unstated,,held,structural,calibration (kind 'translation of the derivation')
+BM.CL.V9,towers/binary_magic/code_lens/PREREG.md,346,,Round 7b,unstated,,held,structural,real prediction
+BM.CL.V10,towers/binary_magic/code_lens/PREREG.md,347,,Round 7b,unstated,,died,structural,real prediction
+BM.CL.V11,towers/binary_magic/code_lens/PREREG.md,348,,Round 7b,unstated,,unscored,,"registered as 'exploratory, not a prediction'"
+BM.MS.W1,towers/binary_magic/magic_sets/PREREG.md,163,2026-10-23,Predictions (initial),unstated,,held,structural,"calibration (validation); outcome only in the final tally line; [thread: STATUS.md 'A claude.ai chat proposed, Claude Code checked, and the author steered']"
+BM.MS.W2,towers/binary_magic/magic_sets/PREREG.md,163,2026-10-23,Predictions (initial),unstated,,held,structural,calibration (validation)
+BM.MS.W3,towers/binary_magic/magic_sets/PREREG.md,163,2026-10-23,Predictions (initial),unstated,,held,structural,calibration (validation)
+BM.MS.W4,towers/binary_magic/magic_sets/PREREG.md,137,2026-10-23,Predictions (initial; added before the search ran),unstated,,died,structural,calibration (method calibration); repo 'lost': the random-pool search never found the pentagram
+BM.MS.T4,towers/binary_magic/magic_sets/PREREG.md,135,2026-10-23,Predictions (initial),unstated,"'Guess: the true minimum is 20, or the search is too weak'",held,structural,real prediction (a negative: nothing found within budget)
+BM.MS.T5,towers/binary_magic/magic_sets/PREREG.md,99,2026-10-23,Predictions (initial),unstated,tally: 'sets I predicted wouldn't be found were found' (first-person writer),died,structural,"real prediction; repo 'lost, in the useful direction' (a 16-observable set was found)"
+BM.MS.T6,towers/binary_magic/magic_sets/PREREG.md,222,2026-10-23,Predictions (initial),unstated,,withdrawn,structural,"real prediction; scored held at line 136, then rescored by an independent referee: 'held only in the literal sense; as a fair record it is withdrawn' (the set hides a padded pentagram); the final tally at line 164 still counts it held"
+BM.MS.M1,towers/binary_magic/magic_sets/PREREG.md,96,,Round 8a,unstated,,held,structural,calibration (translation check)
+BM.MS.M2,towers/binary_magic/magic_sets/PREREG.md,97,,Round 8a,unstated,,held,structural,real prediction
+BM.MS.M3,towers/binary_magic/magic_sets/PREREG.md,98,,Round 8a,unstated,,died,structural,"real prediction; repo 'lost, in the useful direction' (672 genuine 5-qubit members)"
+BM.MS.N6,towers/binary_magic/magic_sets/PREREG.md,132,,Round 8b,unstated,,died,structural,"real prediction; repo 'lost, in the useful direction'"
+BM.MS.N7,towers/binary_magic/magic_sets/PREREG.md,133,,Round 8b,unstated,,held,structural,real prediction
+BM.MS.NZ,towers/binary_magic/magic_sets/PREREG.md,134,,Round 8b,unstated,,died,structural,real prediction
+BM.MS.TH1,towers/binary_magic/magic_sets/PREREG.md,158,,Round 8c,unstated,,held,structural,calibration (kind 'translation of the proof')
+BM.MS.TH2,towers/binary_magic/magic_sets/PREREG.md,159,,Round 8c,unstated,,held,structural,calibration (translation check)
+BM.MS.TH3,towers/binary_magic/magic_sets/PREREG.md,160,,Round 8c,unstated,,held,structural,calibration (translation check)
+BM.MS.Q1,towers/binary_magic/magic_sets/PREREG.md,199,,Round 9,unstated,,held,structural,real prediction
+BM.MS.Q2,towers/binary_magic/magic_sets/PREREG.md,200,,Round 9,unstated,,held,structural,real prediction
+BM.MS.U1,towers/binary_magic/magic_sets/PREREG.md,247,,Round 10,unstated,,held,structural,calibration (translation check)
+BM.MS.U2,towers/binary_magic/magic_sets/PREREG.md,248,,Round 10,unstated,,held,structural,calibration (translation check)
+BM.MS.U3,towers/binary_magic/magic_sets/PREREG.md,249,,Round 10,unstated,,held,structural,calibration (translation check)
+BM.MS.U4,towers/binary_magic/magic_sets/PREREG.md,250,,Round 10,unstated,,held,structural,real prediction
+BM.MS.L0,towers/binary_magic/magic_sets/PREREG.md,269,,Round 11,unstated,,unscored,structural,calibration (translation check); registered but no score recorded anywhere in magic_sets/ (outcome_line points to the registration row)
+BM.MS.L1,towers/binary_magic/magic_sets/PREREG.md,276,,Round 11,unstated,,held,structural,calibration (kind 'calibration')
+BM.MS.L2,towers/binary_magic/magic_sets/PREREG.md,293,,Round 11,unstated,,held,structural,calibration (kind 'calibration')
+BM.MS.L3full,towers/binary_magic/magic_sets/PREREG.md,318,,Round 11,unstated,,held,structural,"real prediction; L3 was restated and superseded by L3-full before any n = 5 output, so they are one row; 16 is the exact minimum for context-minimal genuine 5-qubit sets"
+BM.MS.L4,towers/binary_magic/magic_sets/PREREG.md,317,,Round 11,unstated,,held,structural,real prediction; scored by Claude Code 2026-10-24
+BM.VL.D1,towers/binary_magic/void_lens/PREREG.md,119,2026-10-24,Round 8,unstated,,held,structural,"calibration (translation check); n = 3..21 seen before the derivation, 23..61 fresh; [thread: STATUS.md 'A claude.ai chat proposed, Claude Code checked, and the author steered']"
+BM.VL.D2,towers/binary_magic/void_lens/PREREG.md,120,2026-10-24,Round 8,unstated,,held,structural,calibration (translation check)
+BM.VL.D3,towers/binary_magic/void_lens/PREREG.md,121,2026-10-24,Round 8,unstated,,died,structural,"real prediction; repo 'lost' (800 not 28,800; family too narrow)"
+BM.VL.D4,towers/binary_magic/void_lens/PREREG.md,122,2026-10-24,Round 8,unstated,,held,structural,real prediction
+BM.VL.E1,towers/binary_magic/void_lens/PREREG.md,123,2026-10-24,Round 8,unstated,,held,structural,calibration (translation check)
+BM.VL.E2,towers/binary_magic/void_lens/PREREG.md,124,2026-10-24,Round 8,unstated,,held,structural,"calibration (kind 'check of a published claim', Moler)"
+BM.VL.I1,towers/binary_magic/void_lens/PREREG.md,125,2026-10-24,Round 8,unstated,,held,structural,calibration (translation check)
+BM.VL.I2,towers/binary_magic/void_lens/PREREG.md,126,2026-10-24,Round 8,unstated,,held,structural,real prediction
+BM.VL.I3,towers/binary_magic/void_lens/PREREG.md,127,2026-10-24,Round 8,unstated,,held,structural,real prediction
+BM.VL.I4,towers/binary_magic/void_lens/PREREG.md,128,2026-10-24,Round 8,unstated,,held,structural,calibration (translation check)
+BM.VL.I5,towers/binary_magic/void_lens/PREREG.md,129,2026-10-24,Round 8,unstated,,held,structural,real prediction
+BM.VL.P1,towers/binary_magic/void_lens/PREREG.md,134,,Round 8b,unstated,'real (memory)': 'I recall that total ... from the literature' (first-person writer),held,structural,real prediction (registered after a debug run showed D3 failing)
+BM.VL.P2,towers/binary_magic/void_lens/PREREG.md,135,,Round 8b,unstated,,held,structural,calibration (translation check)
+BM.VL.P3,towers/binary_magic/void_lens/PREREG.md,136,,Round 8b,unstated,,held,structural,real prediction
+BM.VL.H1,towers/binary_magic/void_lens/PREREG.md,169,,Round 8c,unstated,,held,structural,kind 'translation + real': counted as a real prediction for its real part (as the repo's tally does)
+BM.VL.H2,towers/binary_magic/void_lens/PREREG.md,170,,Round 8c,unstated,,died,structural,real prediction; 5 of 19 singular squares have no void certificate
+BM.VL.H3,towers/binary_magic/void_lens/PREREG.md,171,,Round 8c,unstated,,held,structural,real prediction
+BM.VL.H4,towers/binary_magic/void_lens/PREREG.md,164,,Round 8c,unstated,,unscored,,registered as 'exploratory ... Not a prediction'; no score row (outcome_line = registration row)
+BM.VL.Q1,towers/binary_magic/void_lens/PREREG.md,206,,Round 8d,unstated,,unscored,structural,real prediction; not run (the annealer found no pandiagonal 7x7 square); repo: 'Q1 and Q2 stay unscored'
+BM.VL.Q2,towers/binary_magic/void_lens/PREREG.md,206,,Round 8d,unstated,,unscored,structural,real prediction; not run (method failure)
+BM.VL.P4,towers/binary_magic/void_lens/PREREG.md,220,,Round 8e,unstated,,held,structural,"calibration (translation check); first run used 2,000 samples by a typo, rerun at the registered 20,000"
+BM.VLA.A1,towers/binary_magic/void_lens/applications/PREREG.md,20,2026-10-24,Applications,unstated,,held,structural,calibration (translation test of a published result; excluded from the running record)
+BM.VLA.A2,towers/binary_magic/void_lens/applications/PREREG.md,21,2026-10-24,Applications,unstated,,held,structural,calibration (translation test)
+BM.VLA.A3,towers/binary_magic/void_lens/applications/PREREG.md,22,2026-10-24,Applications,unstated,,held,structural,calibration (translation test)
+BM.VLA.A4,towers/binary_magic/void_lens/applications/PREREG.md,23,2026-10-24,Applications,unstated,,held,structural,calibration (translation test); STATUS.md says A4 now reports SKIPPED when an optional library is missing
+BM.VLA.A5,towers/binary_magic/void_lens/applications/PREREG.md,24,2026-10-24,Applications,unstated,,held,structural,calibration (translation test)
+BM.VLA.A6,towers/binary_magic/void_lens/applications/PREREG.md,25,2026-10-24,Applications,unstated,,held,structural,calibration (translation test; Chebotarev)
+PM.S1,towers/planes_and_mirrors/PREREG.md,21,2026-10-23,Round 4 (cube between two spheres),unstated,,held,structural,calibration (translation check); [thread: binary-magic HANDOFF calls this Round 4]
+PM.S2,towers/planes_and_mirrors/PREREG.md,22,2026-10-23,Round 4 (cube between two spheres),unstated,,died,numeric,"calibration (translation check); repo 'lost': registration used the mean radius, the exact statement is the rms radius (0.960 vs 1.000 at n = 3)"
+PM.S3,towers/planes_and_mirrors/PREREG.md,23,2026-10-23,Round 4 (cube between two spheres),unstated,,held,structural,calibration (translation check)
+PM.S4,towers/planes_and_mirrors/PREREG.md,24,2026-10-23,Round 4 (cube between two spheres),unstated,,held,structural,calibration (translation check)
+PM.S5,towers/planes_and_mirrors/PREREG.md,25,2026-10-23,Round 4 (cube between two spheres),unstated,,held,numeric,calibration (translation check of Krivine's bound)
+PM.S6,towers/planes_and_mirrors/PREREG.md,26,2026-10-23,Round 4 (cube between two spheres),unstated,,held,numeric,"real prediction; 'held (at equality)': max ratio exactly sqrt 2, never beaten"
+PM.S7,towers/planes_and_mirrors/PREREG.md,27,2026-10-23,Round 4 (cube between two spheres),unstated,,died,structural,real prediction; mean ratio zigzags with parity
+KL.K1,towers/kernel_ledger/PREREG.md,22,2026-10-24,Initial,unstated,,held,structural,"calibration (translation check); [thread: STATUS.md 'A claude.ai chat proposed, Claude Code checked, and the author steered']"
+KL.K2a,towers/kernel_ledger/PREREG.md,23,2026-10-24,Initial,unstated,,held,numeric,real prediction; bar at least 5% (got 43.7%)
+KL.K2b,towers/kernel_ledger/PREREG.md,24,2026-10-24,Initial,unstated,,held,structural,calibration (translation check)
+KL.K3a,towers/kernel_ledger/PREREG.md,25,2026-10-24,Initial,unstated,'What K3 got wrong. I registered only one mechanism' (first-person writer),died,structural,real prediction; repo 'lost'
+KL.K3b,towers/kernel_ledger/PREREG.md,26,2026-10-24,Initial,unstated,,died,structural,real prediction; repo 'lost'
+KL.K3c,towers/kernel_ledger/PREREG.md,27,2026-10-24,Initial,unstated,,held,structural,"real prediction; repo 'held as registered, but uninformative' (certificate too narrow)"
+KL.K4a,towers/kernel_ledger/PREREG.md,28,2026-10-24,Initial,unstated,,held,structural,calibration (translation check)
+KL.K4b,towers/kernel_ledger/PREREG.md,29,2026-10-24,Initial,unstated,,held,numeric,real prediction; bar at least 90% (got 98.2%)
+KL.K5a,towers/kernel_ledger/PREREG.md,30,2026-10-24,Initial,unstated,,held,numeric,"real prediction; bar below 0.19% (got 0 of 2,851)"
+KL.K5b,towers/kernel_ledger/PREREG.md,31,2026-10-24,Initial,unstated,,unscored,numeric,real prediction; unscored by its own rule (fewer than 5 singular squares)
+KL.F1,towers/kernel_ledger/PREREG.md,70,,Round K3',unstated,,held,structural,calibration (translation check); scored on run 3 after two runs with wrong singularity thresholds (disclosed)
+KL.F2,towers/kernel_ledger/PREREG.md,71,,Round K3',unstated,,held,numeric,"real prediction; bar at least 85% at n = 12 and 16 (88.9%, 86.7%)"
+KL.F3,towers/kernel_ledger/PREREG.md,72,,Round K3',unstated,,held,structural,calibration (translation check; Chebotarev)
+KL.M0,towers/kernel_ledger/PREREG.md,101,2026-10-24,Round K6 ('4 seen as 5'),unstated,,held,structural,calibration (translation check)
+KL.M1,towers/kernel_ledger/PREREG.md,102,2026-10-24,Round K6 ('4 seen as 5'),unstated,'Prompt (from the user) ... how can 4 be seen as 5?' (a question; merge/drop mechanism is the writer's),died,structural,real prediction; repo 'lost'
+KL.M2,towers/kernel_ledger/PREREG.md,103,2026-10-24,Round K6 ('4 seen as 5'),unstated,,died,numeric,real prediction; bar 3x chance baseline (got 1.1x)
+KL.M3,towers/kernel_ledger/PREREG.md,104,2026-10-24,Round K6 ('4 seen as 5'),unstated,,died,structural,real prediction; repo 'lost'
+KL.E1,towers/kernel_ledger/PREREG.md,134,,Round K7 (eccentric certificates),unstated,,held,structural,calibration (translation check); certificate class named from the user's 'concentric / eccentric' language
+KL.E2,towers/kernel_ledger/PREREG.md,135,,Round K7 (eccentric certificates),unstated,,held,numeric,real prediction; band 5-40% (got 20%)
+KL.E3,towers/kernel_ledger/PREREG.md,136,,Round K7 (eccentric certificates),unstated,,held,numeric,real prediction; bar more than half unexplained (got 80%)
+KL.W1,towers/kernel_ledger/PREREG.md,172,2026-10-24,Round K8 (weighted quarter),unstated,,held,numeric,real prediction; bar ratio at least 1.5 (got 3.06)
+KL.W2,towers/kernel_ledger/PREREG.md,173,2026-10-24,Round K8 (weighted quarter),unstated,,held,numeric,real prediction; bar 1.5x (got 1.94x)
+KL.W3,towers/kernel_ledger/PREREG.md,174,2026-10-24,Round K8 (weighted quarter),unstated,,held,numeric,real prediction; band 60-80% (got 63%)
+KL.T1,towers/kernel_ledger/PREREG.md,193,,Round K8b (digit filter),unstated,,held,structural,calibration (translation check); repo 'held but vacuous' (B is singular mod 5 in 100% of squares)
+KL.T2,towers/kernel_ledger/PREREG.md,188,,Round K8b (digit filter),unstated,,unscored,,registered as 'exploratory ... Not a prediction'; no score row (outcome_line = registration row)
+KL.T3,towers/kernel_ledger/PREREG.md,227,2026-10-24,Round K9 (T3-T5 registered in K8b; amendment dated),unstated,,died,numeric,real prediction; 8.8x where 10x was needed ('lost (narrowly; 3 events)')
+KL.T4,towers/kernel_ledger/PREREG.md,228,2026-10-24,Round K9 (T3-T5 registered in K8b; amendment dated),unstated,,held,structural,calibration (translation check)
+KL.T5,towers/kernel_ledger/PREREG.md,229,2026-10-24,Round K9 (T3-T5 registered in K8b; amendment dated),unstated,,held,numeric,real prediction; repo 'held as registered by 0.4 points: no real difference' (tally: 'T5 only nominally')
+KL.T6,towers/kernel_ledger/PREREG.md,230,2026-10-24,Round K9,unstated,,died,numeric,"real prediction; got 0.08x where 0.7x was needed; repo: partly a design flaw, question stays open"
+KL.T7,towers/kernel_ledger/PREREG.md,231,2026-10-24,Round K9,unstated,,held,structural,real prediction (strictly increasing valuation)
+KL.K10a,towers/kernel_ledger/PREREG.md,263,2026-10-27,Round K10 (quarter turn),author,"'Source: the user ... verbatim: ""3 times more than chance a 90 degree symmetry appears inside a cube?""'",died,numeric,[author: own prediction] real prediction; bar 1.5x (got 1.20x); the bars and measures are the writer's
+KL.K10b,towers/kernel_ledger/PREREG.md,264,2026-10-27,Round K10 (quarter turn),author,"'Source: the user ... verbatim: ""3 times more than chance a 90 degree symmetry appears inside a cube?""'",died,numeric,[author: own prediction] real prediction; bar 25% (got 0 of 68)
+KLR.R1,towers/kernel_ledger/robustness/PREREG.md,36,2026-10-24,Robustness,unstated,,held,structural,calibration (translation check)
+KLR.R2,towers/kernel_ledger/robustness/PREREG.md,37,2026-10-24,Robustness,unstated,,held,numeric,"real prediction; slope band [0.8, 1.2]"
+KLR.R3,towers/kernel_ledger/robustness/PREREG.md,38,2026-10-24,Robustness,unstated,,held,numeric,"real prediction; slope band [0.8, 1.2]"
+KLR.R4,towers/kernel_ledger/robustness/PREREG.md,39,2026-10-24,Robustness,unstated,,held,structural,calibration (translation check)
+KLR.R5,towers/kernel_ledger/robustness/PREREG.md,40,2026-10-24,Robustness,unstated,,held,numeric,"real prediction; slope band [0.8, 1.2]"
+KLR.R6,towers/kernel_ledger/robustness/PREREG.md,41,2026-10-24,Robustness,unstated,,held,structural,calibration (translation check against the literature)
+FR.D1.shape,lab/frontiers/FRONTIERS.md,115,2026-12-23,D1 Extend 2 (held-out blocks 20-49; registration D1_REGISTRATION.md line 52),ai,'The kill rules are claudechat's' (D1_REGISTRATION.md line 5); FRONTIERS 'Written ... by Claude (chat)',died,numeric,"the drafter's call that the shape claim would die ('the death of this idea was expected'; FRONTIERS line 66 had said register 'no shape effect at fixed regulator'); the claim REOPENED (S1 z 6.2 >= 5; S2 z -0.0), so the call died, while the claim itself survived its kill test; rescored on 2026-12-24 from held, after the drafter named it its wrong call (LEDGER_NOTES.md section 7)"
+FR.D1.regulator,lab/frontiers/FRONTIERS.md,117,2026-12-23,D1 Extend 2 (held-out blocks 20-49; registration D1_REGISTRATION.md line 54),ai,'Regulator claim (claudechat's rule): dies if R2 gives z < 3',held,numeric,SURVIVES (R2 z 71.8); also passed the literature half of its kill rule (not in Wachs or Sawin-Sutherland); later read as partly the leading value through the BSD identity
+FR.D1.secondary,lab/frontiers/FRONTIERS.md,119,2026-12-23,D1 Extend 2 (registration D1_REGISTRATION.md line 58),ai,"'Secondary prediction (mine, no kill attached)'",held,numeric,difference curves of the two ranges correlate 0.991 (bar 0.9)
+FR.RK1.P1,lab/frontiers/D1_REGISTRATION_RANK1.md,81,2026-12-24,D1 Extend 3 (rank 1),ai,"'Predictions (mine, made before the run)'",held,numeric,Q2 z 82.0 and Q3 z 19.2 (bar 3); the same content as the two registered decisions at lines 77-78
+FR.RK1.P2,lab/frontiers/D1_REGISTRATION_RANK1.md,82,2026-12-24,D1 Extend 3 (rank 1),ai,"'Predictions (mine, made before the run)'",died,structural,"Q4 curve mean +2.31, not negative; labeled 'a sanity check' in the registration, but FRONTIERS line 214 counts it among 'my directional predictions'; its stated reason was also withdrawn"
+FR.RK1.P3,lab/frontiers/D1_REGISTRATION_RANK1.md,85,2026-12-24,D1 Extend 3 (rank 1),ai,'P3 (the one that can fail informatively)' under 'Predictions (mine ...)',died,numeric,"r = -0.433, needed |r| >= 0.5"
+FR.CL.words,lab/frontiers/D1_REGISTRATION_CLOSENESS.md,173,2026-12-24,D1 Extend 5 (closeness; set C decides),author,"'The prediction (Brayden, 2026-12-24, his words)'",died,numeric,"[author: own prediction] both halves failed: Half 2 at line 173 (C1 z 21.6 >= 3), Half 1 at line 174 (C2 curve corr +0.30, needed <= -0.5); line 208 'a clean miss'; also contradicted on set P by the non-deciding reading P2 (line 261, z 20.1), folded in here because the repo counts one prediction"
+FR.CL.S1c,lab/frontiers/D1_REGISTRATION_CLOSENESS.md,179,2026-12-24,D1 Extend 5 (closeness; set C),ai,'S1c ... claudechat's check of S1',held,numeric,"calibration (robustness check of S1 with no bins; listed under 'Recorded, no decision'): z 7.5 and 7.1, bar 5 both ways"
+FR.CL.P1,lab/frontiers/D1_REGISTRATION_CLOSENESS.md,258,2026-12-24,"D1 Extend 5 (closeness; set P, read through amendment 1)",unstated,,inconclusive,numeric,"fresh replication of S1 (listed under 'Recorded, no decision'): P1 z 3.19 under the amended bar 3.21; 'not replicated at this power, which is not a kill'; the script's RECORDED line printed REPLICATES on the old bar 3, and the amendment governs; read after the run: P1t z -2.8, the other side"
+FR.CL.P3,lab/frontiers/D1_REGISTRATION_CLOSENESS.md,262,2026-12-24,"D1 Extend 5 (closeness; set P, read through amendment 1)",ai,'P3 (mine)',died,numeric,"partly held: two of four (R1 z 24.8 and R4 z 11.5 held; R3 z 1.8 and the curve match -0.159 failed); listed under 'Recorded, no decision'"
+FR.SYM.Q1,lab/frontiers/D1_REGISTRATION_SYMMETRIC.md,172,2026-12-24,D1 Extend 6 (symmetric shapes; set P decides),ai,"'Origin: suggested by Claude in chat, adopted by Brayden'",not_decided,numeric,"[mixed origin: suggested by Claude, adopted by the author; FRONTIERS calls it 'Brayden's second prediction'] NOT DECIDED, not shown at this power (z -0.3), as the power section said beforehand; the secondary run on opened set C (decides nothing) read 'fails' under the registered rule (line 141)"
+FR.SM.S1,lab/frontiers/D1_REGISTRATION_SMALL.md,141,2026-12-24,"D1 Extend 7 (set S, conductors 10^4-10^5)",ai,"'The tests and the predictions below are Claude Code's, not his.'",held,numeric,"REPLICATES (z 6.11, bar 2.43); the drafter gave it about 60%"
+FR.SM.DISC,lab/frontiers/D1_REGISTRATION_SMALL.md,142,2026-12-24,"D1 Extend 7 (set S, conductors 10^4-10^5)",ai,"'The tests and the predictions below are Claude Code's, not his.'",held,numeric,REPLICATES (z 12.35); first registered test of the discriminant effect
+FR.SM.R3,lab/frontiers/D1_REGISTRATION_SMALL.md,143,2026-12-24,"D1 Extend 7 (set S, conductors 10^4-10^5)",ai,"'The tests and the predictions below are Claude Code's, not his.'",held,numeric,REPLICATES (z 11.82)
+FR.SM.sec1,lab/frontiers/D1_REGISTRATION_SMALL.md,151,2026-12-24,"D1 Extend 7 (set S, conductors 10^4-10^5)",ai,"'What I expect (Claude Code's predictions)' ... 'Secondary (recorded, no decision)'",held,structural,S's murmuration nearer C's (+0.971) than P's (+0.551)
+FR.SM.sec2,lab/frontiers/D1_REGISTRATION_SMALL.md,152,2026-12-24,"D1 Extend 7 (set S, conductors 10^4-10^5)",ai,"'What I expect (Claude Code's predictions)' ... 'Secondary (recorded, no decision)'",held,structural,"the 1,273 curves with |Delta| = N sit nearer P (+0.907) than the rest (+0.540); needed at least 100 such curves"
+FR.W.primary,lab/frontiers/D1_REGISTRATION_BADPRIMES.md,201,2026-12-24,"D1 Extend 8 (set W, sealed 18:19:08)",unstated,'Brayden sent it as pasted text. It does not say who drafted it',unscored,numeric,"registered, run not finished in the repo (notes/7_rank2_murmurations.md line 25); outcome_line = registration row; Claude Code's guess: PASSES about 65%"
+FR.W.dose,lab/frontiers/D1_REGISTRATION_BADPRIMES.md,211,2026-12-24,"D1 Extend 8 (set W, sealed 18:19:08)",unstated,'Brayden sent it as pasted text. It does not say who drafted it',unscored,numeric,"the message predicted GROWS; opened data had already fallen, so both directions were named before sealing; Claude Code's guess: FALLS about 80%; outcome_line = registration row"
+FR.W.step,lab/frontiers/D1_REGISTRATION_BADPRIMES.md,217,2026-12-24,"D1 Extend 8 (set W, sealed 18:19:08)",unstated,'Brayden sent it as pasted text. It does not say who drafted it',unscored,numeric,the |Delta|/N = 4 step repeats (z <= -2.24) or is dropped; Claude Code's guess: REPEATS about 35%; outcome_line = registration row
+FR.TP.101,lab/frontiers/TWO_PAIRS_AND_ONE.md,111,2026-12-23,"Direction 4 (Erdos #101, two conics)",author,"'Brayden's prediction for #101 (23 December 2026, before any test)'",held,structural,[author: own prediction] held as worded on both curve pairs (Q plus a fixed amount is a square; e1 and e4 fix e2 and e3 up to a sign); no change in the count; claudechat's scoring: 'a hit on the wording and a miss on usefulness'
+MW.R1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_thin_triangles.md,35,2026-11-20,Round 1 (thin triangles),author,"'Prediction (Brayden, 19:51): ""Larger numbers make a long thin triangle less and less likely.""'",held,numeric,"[author: own prediction] operational form (Claude), three items, all pass (lines 35-37: 0.2040 < 0.212 by about 5 s.e.; 0.1980 < 0.2040; Spearman -0.0134); 'tests whether the trend continues, not whether it exists'"
+MW.R2,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_thin_triangles_2.md,34,2026-11-20,Round 2 (does the thinning continue),author,"'Prediction (Brayden, 20:21): ""It keeps getting more rare.""'",held,numeric,[author: own prediction] 0.1922 inside the window 0.188-0.198 and 0.1870 below it; operational form (Claude) at the fitted rate
+MW.R3.H1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_honeycomb_limit.md,36,2026-11-20,Round 3 (honeycomb limit),author,"'Prediction (Brayden, 2026-11-20, 20:52 CST): ""... extends towards infinitely better but never reaches 91.""'",unscored,numeric,"[author: own prediction] fresh-data test (mean density above 0.550 in the first band above 500,000) registered but never run; outcome_line = registration row; the diagnostic on data in hand supports H1 (line 31)"
+MW.R3.H2,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_honeycomb_limit.md,37,2026-11-20,Round 3 (honeycomb limit),author,'Claude's stated expectation is the rival; Brayden's is H2.',unscored,numeric,[author: own prediction] fresh-data test registered but never run; README ledger line 179: 'not testable in range; the diagnostic points against it'
+MW.R3.rival,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_honeycomb_limit.md,37,2026-11-20,Round 3 (honeycomb limit),ai,'Claude's stated expectation is the rival',unscored,numeric,"the mean levels off well below 0.9069; the same fresh-data test, never run; the diagnostic leans its way"
+MW.R4,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_hidden_loops.md,34,2026-11-20,Round 4 (hidden loops),author,"'Statement (Brayden, 21:16): ""Angles don't pack, only curves that can loop.""'",held,numeric,"[author: sentence made exact] README ledger: 'the author's sentence, Claude's reading' (an isogeny read as a hidden loop); pass, 18.7 s.e."
+MW.R5.T1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_threshold_0607.md,51,2026-11-20,Round 5 (threshold at 0.607),author,"'Statement (Brayden, 21:21): "".607 is a transition point in dynamic space ...""'",unscored,numeric,"[author: own prediction] 'T1: untested, as registered' (declared not testable in this range at registration)"
+MW.R5.T2,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_threshold_0607.md,46,2026-11-20,Round 5 (threshold at 0.607),author,"'Statement (Brayden, 21:21): ""... if achieved beyond, growth toward the honeycomb limit.""'",died,numeric,[author: own prediction] miss: pooled slope -0.00495 (-2.2 s.e.); provenance recorded: 0.607 was named after nearby values had been reported to the author (line 8)
+MW.R5.T3,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_threshold_0607.md,49,2026-11-20,Round 5 (threshold at 0.607),author,"'Statement (Brayden, 21:21): "".607 is a transition point ...""' (operational form, Claude)",died,numeric,"[author: own prediction] repo 'mixed': isogeny-only flat as stated, Z/2 rises (2.6 s.e.); partly held, scored died by this ledger's convention; no miss rule was registered for T3"
+MW.R6.A1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_curve_of_the_curve.md,39,2026-11-20,Round 6 (the curve of the curve),author,"'Statement (Brayden, 22:43): ""... the curve of the curve shows why it pools.""'",held,numeric,"[author: sentence made exact] reading A (Claude), the real loop: pass, small (+0.0061, 7.8 s.e.)"
+MW.R6.B1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_curve_of_the_curve.md,49,2026-11-20,Round 6 (the curve of the curve),author,"'Statement (Brayden, 22:43): ""... the curve of the curve shows why it pools.""'",held,numeric,"[author: sentence made exact] reading B (Claude), two-sided: pass, large (Spearman -0.128, 35 s.e.)"
+MW.R7.P1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_points_on_the_loop.md,44,2026-11-20,Round 7 (points on the loop),author,"'(Direction from Brayden's ""only curves that can loop"" pack.)'",held,numeric,"[author: sentence made exact] pass, +0.0227, 6.1 s.e.; confound (Im tau) not yet removed (line 53)"
+MW.R7.mundane,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_points_on_the_loop.md,44,2026-11-20,Round 7 (points on the loop),unstated,,died,structural,"rival (unattributed): 'the mundane expectation, if anything, runs against P1' (line 27-28); 'was wrong in direction'"
+MW.R8.sanity,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_the_space_they_require.md,38,2026-11-20,"Round 8 (a lattice and its dual, rank 3)",unstated,,held,structural,"calibration (sanity check: rank-2 paired difference zero to rounding; 3e-16 on 2,000 curves)"
+MW.R8.Q1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_the_space_they_require.md,46,2026-11-20,"Round 8 (a lattice and its dual, rank 3)",ai,"README ledger line 186: '(Claude, two-sided)'",held,numeric,"pass, -15.6 s.e.; built on the author's answer 'The space those points require' to Claude's question; 'Brayden gave no direction'"
+MW.R8.dir,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_the_space_they_require.md,47,2026-11-20,"Round 8 (a lattice and its dual, rank 3)",ai,"'Claude's expected direction, stated now: positive.'",died,structural,"'Claude's stated direction: wrong' (the dual packs better); the author's earlier sentence fits the observed direction, 'a fit noticed afterwards, not a prediction scored'"
+MW.R9.L1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-21_every_loop_fails_a_little.md,118,2026-11-21,Round 9 (every loop fails a little),author,"'Predictions (the author's sentence)'; 'Statement (the author ...): ""every loop fails a little, none fails badly.""'",died,structural,"[author: own prediction] strict form: miss, 72 fresh curves above elongation 5; repo: 'Two of four criteria held'"
+MW.R9.L2,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-21_every_loop_fails_a_little.md,119,2026-11-21,Round 9 (every loop fails a little),author,'Predictions (the author's sentence)',held,numeric,"[author: own prediction] graded form: pass, 19.7 s.e.; read after the run, the protection belongs to rational torsion"
+MW.R9.L3strict,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-21_every_loop_fails_a_little.md,120,2026-11-21,Round 9 (every loop fails a little),author,"'L3 applies L1 and L2 to them, with the same pass and miss rules'",died,structural,"[author: own prediction] strict form on the 5,481 hidden-loop optimal curves: miss (5 above 5)"
+MW.R9.L3graded,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-21_every_loop_fails_a_little.md,120,2026-11-21,Round 9 (every loop fails a little),author,"'L3 applies L1 and L2 to them, with the same pass and miss rules'",held,numeric,"[author: own prediction] graded form on the hidden-loop optimal curves: pass, 8.5 s.e."
+MW.R9.rival,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-21_every_loop_fails_a_little.md,121,2026-11-21,Round 9 (every loop fails a little),ai,"'The rival (Claude Code, registered against L1 and L2)'",died,structural,'The rival died': its first half held (L1 missed by 72) and its second did not (L2 passed); partly held
+MW.R10.W0,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-24_the_watkins_tension.md,95,2026-11-24,Round 10 (the tension with Watkins),unstated,,held,structural,"calibration ('W0, a check of the pipeline, not a prediction'): stratum A is exactly Cremona's 1,052, shapes to 4e-16"
+MW.R10.W1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-24_the_watkins_tension.md,97,2026-11-24,Round 10 (the tension with Watkins),ai,"'W1, Watkins reproduced (Claude Code)'",died,numeric,miss: 9.17% against the window 32-39%; round 11 later found heights used as lengths produce the published figures
+MW.R10.W2,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-24_the_watkins_tension.md,100,2026-11-24,Round 10 (the tension with Watkins),author,"'W2, the author's sentence carried out to 10^10'",not_decided,numeric,"[author: own prediction] the author's sentence of rounds 1 and 2 on prime conductors to 10^10: falls from A to B, then flat at 8-10%; neither pass nor miss by the registered rule"
+MW.R10.rival,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-24_the_watkins_tension.md,102,2026-11-24,Round 10 (the tension with Watkins),ai,"'The rival (Claude Code, from Watkins's published figure)'",died,numeric,"D's share 9.8%, not above 25%"
+MW.R10.W3,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-24_the_watkins_tension.md,103,2026-11-24,Round 10 (the tension with Watkins),ai,"'W3, the mechanism (Claude Code; two-sided)'",died,numeric,miss: at the same Im tau the shares differ between A and D (+7.7 s.e. and -3.4 s.e.)
+MW.R11.R0,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-23_the_squared_lead.md,112,2026-12-23,Round 11 (the squared lead),unstated,,held,numeric,"calibration ('R0, the reproduction (a check)'): every stratum reproduces round 10 exactly"
+MW.R11.R1,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-23_the_squared_lead.md,113,2026-12-23,Round 11 (the squared lead),ai,"README ledger: '(Claude, from a pattern seen after round 10; the author: ""chase the lead"")'",held,numeric,decisive: 0.3543 (+0.0 s.e.) and 0.0146 (-1.2 s.e.) against Watkins's 0.354 and 0.017; the author's instruction was 'chase the lead'
+MW.R11.R2,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-23_the_squared_lead.md,114,2026-12-23,Round 11 (the squared lead),ai,"README ledger: '(Claude, from a pattern seen after round 10 ...)'",held,numeric,"registered as 'not independent' (the shares at 4 and 16 suggested the lead); +0.1, -0.2, -1.4 s.e."
+MW.R11.R3,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-23_the_squared_lead.md,115,2026-12-23,Round 11 (the squared lead),ai,"README ledger: '(Claude, from a pattern seen after round 10 ...)'",held,numeric,"'R3 holds, but too strongly': 2p - 1 = +0.159 (+9.8 s.e.) where Watkins's Table 1 gives p = 0.517; the secondary form T fits Watkins's table after the run (not registered)"
+MW.R11.R4,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-23_the_squared_lead.md,117,2026-12-23,Round 11 (the squared lead),unstated,,died,numeric,"rival (unattributed), 'known before the run': literal squaring Q leaves 0.8906 at y >= 1, 11.3 s.e. below 0.935; listed so its numbers are reported in full"
+GL.G1a,lab/generation_loop/PREREG.md,65,2026-10-30,Round G1 (cube rotations),unstated,,died,structural,"[thread: README 'the claude.ai chat asked whether the cube's geometry supplies either one'; the author's directions are quoted with their times] repo 'lost': 0 exact-Koide spectra among 17,344 matrices"
+GL.G1b,lab/generation_loop/PREREG.md,66,2026-10-30,Round G1 (cube rotations),unstated,,held,numeric,null prediction; 'held (vacuously)': no exact-Koide spectrum exists to test
+GL.G2a,lab/generation_loop/PREREG.md,67,2026-10-30,Round G2 (angle grammar),unstated,,held,numeric,"null prediction: 0 hits among 7,275,871 candidates (0.016 expected by chance)"
+GL.G2b,lab/generation_loop/PREREG.md,68,2026-10-30,Round G2 (angle grammar),unstated,,held,numeric,calibration (translation): 2/9 misses by 1.75e-7 (452 sigma)
+GL.G3a,lab/generation_loop/PREREG.md,128,2026-10-30,"Round G3 (source: the user, 18:35)",unstated,,held,structural,"calibration (translation, derived by hand before the round)"
+GL.G3b,lab/generation_loop/PREREG.md,129,2026-10-30,"Round G3 (source: the user, 18:35)",author,"'The user ...: ""G1, the 45 degree cone has to be a cone and two half cones..""'",held,structural,"[author: sentence made exact] 24 of 858 weightings (1, 1/2, 1/2) reach purity 2/3 exactly, all with three nonzero masses; led to the flag circle"
+GL.G3c,lab/generation_loop/PREREG.md,130,2026-10-30,"Round G3 (source: the user, 18:35)",unstated,,held,numeric,null prediction (the lepton angle is not a cube mixture): the closest is 4.38 deg away
+GL.G4a,lab/generation_loop/PREREG.md,131,2026-10-30,Round G4 (the user's 'a figure of the loop plus the angle'),unstated,,held,numeric,"null prediction against the author's phrase read as the unrolled cone: 0 hits, 0.030 expected"
+GL.G5a,lab/generation_loop/PREREG.md,132,2026-10-30,Round G5 (neutrinos),unstated,'Brannen 2006: delta_nu = delta_e + pi/12',held,numeric,literature relation (Brannen 2006): -1.41 sigma against NuFIT 5; later +2.21 sigma with JUNO's first result (lab/predictions P7)
+GL.G6a,lab/generation_loop/PREREG.md,160,2026-10-30,Round G6 ('a figure of the loop plus the angle'),author,"'Round G6 ...: ""a figure of the loop plus the angle""' (the user's words, 18:35)",held,structural,[author: sentence made exact] the lepton angle lies on the flag circle: phi_e = 135.76 deg (and 217.56 deg)
+GL.G6b,lab/generation_loop/PREREG.md,161,2026-10-30,Round G6 ('a figure of the loop plus the angle'),unstated,,held,numeric,"null prediction: phi_e is not a grammar angle (0 hits, 0.059 expected)"
+GL.G6c,lab/generation_loop/PREREG.md,155,2026-10-30,Round G6 ('a figure of the loop plus the angle'),unstated,,unscored,structural,"calibration (translation, '(Logical; recorded for completeness.)'); no score row and not among the 21 scored ids; outcome_line = registration row"
+GL.G7a,lab/generation_loop/PREREG.md,219,2026-10-30,Round G7 (the user's color principle),author,"'Assignment rule, fixed now from the user's color principle (19:17 CT).'",died,numeric,[author: rule made exact] LOST: delta_u is -235.7 sigma from 2/9
+GL.G7b,lab/generation_loop/PREREG.md,220,2026-10-30,Round G7 (the user's color principle),author,"'Assignment rule, fixed now from the user's color principle (19:17 CT).'",died,numeric,[author: rule made exact] LOST: delta_d is -214.1 sigma from 2/9
+GL.G8a,lab/generation_loop/PREREG.md,262,2026-10-30,Round G8 (the literature's separate objects),unstated,"'These are their claims, not ours.'",died,numeric,"literature claim (Rivero, s-c-b), chosen under the user's 'same layer, separate objects': +6.3 sigma"
+GL.G8b,lab/generation_loop/PREREG.md,263,2026-10-30,Round G8 (the literature's separate objects),unstated,"'These are their claims, not ours.'",died,numeric,"literature claim (Rodejohann and Zhang 2011, c-b-t): -3.4 sigma"
+GL.G9a,lab/generation_loop/PREREG.md,330,2026-10-30,Round G9 (the user's 'Where color locks'),author,"'The user, 19:39 CT, verbatim: ""Where color locks""'; 'The rule is unchanged from G7.'",died,numeric,[author: rule made exact] registered as 'confirmation (not blind)': -254.6 sigma
+GL.G9b,lab/generation_loop/PREREG.md,331,2026-10-30,Round G9 (the user's 'Where color locks'),author,"'The user, 19:39 CT, verbatim: ""Where color locks""'; 'The rule is unchanged from G7.'",died,numeric,[author: rule made exact] registered as 'confirmation (not blind)': -221.8 sigma
+GL.G9c,lab/generation_loop/PREREG.md,332,2026-10-30,Round G9 (the user's 'Where color locks'),author,"'The user, 19:39 CT, verbatim: ""Where color locks""'; 'The rule is unchanged from G7.'",died,numeric,"[author: rule made exact] real (blind), reading B (constituent masses): -6.0 sigma; 0 of 200,000 draws reach 2/9"
+GL.G10a,lab/generation_loop/PREREG.md,404,2026-10-30,Round G10 (the third layer),ai,"'That answers my offer of a pre-registered search' (the user: ""Run it"")",died,numeric,T1: 0 hits (0.061 expected)
+GL.G10b,lab/generation_loop/PREREG.md,405,2026-10-30,Round G10 (the third layer),ai,"'That answers my offer of a pre-registered search' (the user: ""Run it"")",died,numeric,T2: 0 hits (0.879 expected)
+GL.G10c,lab/generation_loop/PREREG.md,406,2026-10-30,Round G10 (the third layer),ai,"'That answers my offer of a pre-registered search' (the user: ""Run it"")",died,numeric,"T3: 6 hits, at the chance rate (5.614 expected; P = 0.49)"
+AL.A0,lab/alpha_137/PREREG.md,121,2026-11-14,The edge at 137 (fenced),unstated,,held,structural,"calibration ('A0, forced': the atoms' cross-checks all passed)"
+AL.A1,lab/alpha_137/PREREG.md,122,2026-11-14,The edge at 137 (fenced),author,"'the phase-space pixel 1/p at p = 137, as the author put it on 14 November 2026'",died,numeric,"[author: sentence made exact] the reading, strong form: the nearest of 630 expressions is 8.7e-5 away (4,100 sigma); the drafter's registered expectation was that A1 and A2 die"
+AL.A2,lab/alpha_137/PREREG.md,123,2026-11-14,The edge at 137 (fenced),author,"'the phase-space pixel 1/p at p = 137, as the author put it on 14 November 2026'",died,numeric,"[author: sentence made exact] the reading, weak form: look-elsewhere p = 0.0216 against the bar 0.01"
+AL.A3,lab/alpha_137/PREREG.md,124,2026-11-14,The edge at 137 (fenced),unstated,,held,numeric,"calibration (decoys: p = 0.268, 0.677, 0.436)"
+GC.G0,lab/genetic_code/PREREG.md,62,2026-11-08,Part 1 (symmetry or optimum),unstated,,held,numeric,"calibration (Haig and Hurst's MS0 = 5.1936; 98 of a million beat the standard code); the author's quoted lines are prompts, not predictions"
+GC.G1,lab/genetic_code/PREREG.md,63,2026-11-08,Part 1 (symmetry or optimum),unstated,'G1. (A guess.)',died,structural,"a guess, with the literature already split: the mitochondrial code is a little more optimized, not less"
+GC.G2,lab/genetic_code/PREREG.md,64,2026-11-08,Part 1 (symmetry or optimum),unstated,,died,structural,the best code ties the best symmetric code's cost but breaks third-letter symmetry; repo: 'worded too narrowly for its own model'
+GC.G3,lab/genetic_code/PREREG.md,65,2026-11-08,Part 1 (symmetry or optimum),unstated,,held,structural,with equal weights the best code is symmetric at no letter and beats the best symmetric code; worded with the coin ('as the coin's sides follow the half turn')
+GC.H1,lab/genetic_code/PREREG.md,131,2026-11-08,Part 2 (Freeland and Hurst's weights),unstated,,held,numeric,calibration (3 of a million beat the standard code; bar 20)
+GC.H2,lab/genetic_code/PREREG.md,132,2026-11-08,Part 2 (Freeland and Hurst's weights),unstated,'H2. (A guess.)',died,structural,"a guess from the literature (Freeland, Knight, Landweber and Hurst 2000): the mitochondrial code is at least as optimized"
+GC.H3,lab/genetic_code/PREREG.md,133,2026-11-08,Part 2 (Freeland and Hurst's weights),unstated,,held,structural,all 27 best climbs pair their third letters (all three pairings occur)
+GC.H4,lab/genetic_code/PREREG.md,134,2026-11-08,Part 2 (Freeland and Hurst's weights),unstated,,held,structural,calibration ('H4. (Forced.)': relabeling the third letter changes no cost beyond 5.3e-15)
+GC.H5,lab/genetic_code/PREREG.md,135,2026-11-08,Part 2 (Freeland and Hurst's weights),unstated,,held,structural,all 4 best climbs on the scale without ties pair their third letters
+PR.P1,lab/predictions/README.md,12,2026-10-29,Prediction ledger (dated bets on experiments),unstated,"'P1 is Koide's relation (1981), with the cone reading of Foot (1994).'",unscored,numeric,"status at registration: consistent (PDG 1776.93 +- 0.09); decided by Belle II, BESIII; context from the user: 'Intrinsic spin'"
+PR.P2,lab/predictions/README.md,13,2026-10-29,Prediction ledger (dated bets on experiments),unstated,'P2's sign choice and P7 are Brannen's (2006)',unscored,numeric,"open; the extension to neutrinos follows the user's 'One has an exact opposite, the other does not' (PREDICTIONS.md line 32), but the README does not list P2 among the author's own"
+PR.P3,lab/predictions/README.md,14,2026-10-27,Prediction ledger (dated bets on experiments),author,'The author's own are P3 to P6 ...'; 'the bend between 90 and 120?',unscored,numeric,"[author: own prediction] open (said in chat 2026-10-27, written down 2026-10-29); decided by Belle II, LHCb"
+PR.P4,lab/predictions/README.md,15,2026-10-27,Prediction ledger (dated bets on experiments),author,'The author's own are P3 to P6 ...',unscored,numeric,"[author: own prediction] open (said in chat 2026-10-27, written down 2026-10-29); decided by Euclid, SPHEREx, Rubin, SKA"
+PR.P5,lab/predictions/README.md,16,2026-10-30,Prediction ledger (dated bets on experiments),author,'The author's own are P3 to P6 ...',unscored,numeric,"[author: own prediction] open; decided by J-PARC, BL3"
+PR.P6,lab/predictions/README.md,17,2026-10-30,Prediction ledger (dated bets on experiments),author,'Down type quarks subtracted from up type quarks is eerily close to 1/3',unscored,numeric,[author: own prediction] README: 'The author's own are P3 to P6'; disfavored at registration (needs a top mass 4.6-7.8 sigma from the measured one); decided by FCC-ee
+PR.P7,lab/predictions/README.md,18,2026-10-30,Prediction ledger (dated bets on experiments),unstated,'P2's sign choice and P7 are Brannen's (2006)',unscored,numeric,"+2.21 sigma with JUNO's first result, under the 3-sigma kill line; geometric reading from the user's 'a cone and two half cones'; the user asked to register it; same relation as generation loop G5a"
+PR.P8,lab/predictions/README.md,19,2026-10-30,Prediction ledger (dated bets on experiments),author,'... and P8's reading of 2/9 as a charge count' (README line 22-23),unscored,numeric,"[author: own prediction] consistent; the near-coincidence delta ~ 2/9 is Brannen's, the color reading is the author's; a standing fork with P1, 2.5 keV apart"
+LENS.7,THE_LENS.md,223,2026-11-07,Section 7 (the dodecahedron),author,'A lens should predict as well as describe. This one predicts with its coin.',held,structural,"[author: rule made exact] the coin's pattern (one polar side wins every energy contest, the other loses every one) carried to the dodecahedron: it lost all seven contests; then proved (line 257) for every completely monotone potential except polynomials of degree <= 5 in r^2, where it ties"

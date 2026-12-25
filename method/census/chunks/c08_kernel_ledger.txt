@@ -1,0 +1,38 @@
+KL.K1¦towers/kernel_ledger/PREREG.md¦22¦2026-10-24¦Initial¦unstated¦¦held¦structural¦calibration (translation check); [thread: STATUS.md 'A claude.ai chat proposed, Claude Code checked, and the author steered']
+KL.K2a¦towers/kernel_ledger/PREREG.md¦23¦2026-10-24¦Initial¦unstated¦¦held¦numeric¦real prediction; bar at least 5% (got 43.7%)
+KL.K2b¦towers/kernel_ledger/PREREG.md¦24¦2026-10-24¦Initial¦unstated¦¦held¦structural¦calibration (translation check)
+KL.K3a¦towers/kernel_ledger/PREREG.md¦25¦2026-10-24¦Initial¦unstated¦'What K3 got wrong. I registered only one mechanism' (first-person writer)¦died¦structural¦real prediction; repo 'lost'
+KL.K3b¦towers/kernel_ledger/PREREG.md¦26¦2026-10-24¦Initial¦unstated¦¦died¦structural¦real prediction; repo 'lost'
+KL.K3c¦towers/kernel_ledger/PREREG.md¦27¦2026-10-24¦Initial¦unstated¦¦held¦structural¦real prediction; repo 'held as registered, but uninformative' (certificate too narrow)
+KL.K4a¦towers/kernel_ledger/PREREG.md¦28¦2026-10-24¦Initial¦unstated¦¦held¦structural¦calibration (translation check)
+KL.K4b¦towers/kernel_ledger/PREREG.md¦29¦2026-10-24¦Initial¦unstated¦¦held¦numeric¦real prediction; bar at least 90% (got 98.2%)
+KL.K5a¦towers/kernel_ledger/PREREG.md¦30¦2026-10-24¦Initial¦unstated¦¦held¦numeric¦real prediction; bar below 0.19% (got 0 of 2,851)
+KL.K5b¦towers/kernel_ledger/PREREG.md¦31¦2026-10-24¦Initial¦unstated¦¦unscored¦numeric¦real prediction; unscored by its own rule (fewer than 5 singular squares)
+KL.F1¦towers/kernel_ledger/PREREG.md¦70¦¦Round K3'¦unstated¦¦held¦structural¦calibration (translation check); scored on run 3 after two runs with wrong singularity thresholds (disclosed)
+KL.F2¦towers/kernel_ledger/PREREG.md¦71¦¦Round K3'¦unstated¦¦held¦numeric¦real prediction; bar at least 85% at n = 12 and 16 (88.9%, 86.7%)
+KL.F3¦towers/kernel_ledger/PREREG.md¦72¦¦Round K3'¦unstated¦¦held¦structural¦calibration (translation check; Chebotarev)
+KL.M0¦towers/kernel_ledger/PREREG.md¦101¦2026-10-24¦Round K6 ('4 seen as 5')¦unstated¦¦held¦structural¦calibration (translation check)
+KL.M1¦towers/kernel_ledger/PREREG.md¦102¦2026-10-24¦Round K6 ('4 seen as 5')¦unstated¦'Prompt (from the user) ... how can 4 be seen as 5?' (a question; merge/drop mechanism is the writer's)¦died¦structural¦real prediction; repo 'lost'
+KL.M2¦towers/kernel_ledger/PREREG.md¦103¦2026-10-24¦Round K6 ('4 seen as 5')¦unstated¦¦died¦numeric¦real prediction; bar 3x chance baseline (got 1.1x)
+KL.M3¦towers/kernel_ledger/PREREG.md¦104¦2026-10-24¦Round K6 ('4 seen as 5')¦unstated¦¦died¦structural¦real prediction; repo 'lost'
+KL.E1¦towers/kernel_ledger/PREREG.md¦134¦¦Round K7 (eccentric certificates)¦unstated¦¦held¦structural¦calibration (translation check); certificate class named from the user's 'concentric / eccentric' language
+KL.E2¦towers/kernel_ledger/PREREG.md¦135¦¦Round K7 (eccentric certificates)¦unstated¦¦held¦numeric¦real prediction; band 5-40% (got 20%)
+KL.E3¦towers/kernel_ledger/PREREG.md¦136¦¦Round K7 (eccentric certificates)¦unstated¦¦held¦numeric¦real prediction; bar more than half unexplained (got 80%)
+KL.W1¦towers/kernel_ledger/PREREG.md¦172¦2026-10-24¦Round K8 (weighted quarter)¦unstated¦¦held¦numeric¦real prediction; bar ratio at least 1.5 (got 3.06)
+KL.W2¦towers/kernel_ledger/PREREG.md¦173¦2026-10-24¦Round K8 (weighted quarter)¦unstated¦¦held¦numeric¦real prediction; bar 1.5x (got 1.94x)
+KL.W3¦towers/kernel_ledger/PREREG.md¦174¦2026-10-24¦Round K8 (weighted quarter)¦unstated¦¦held¦numeric¦real prediction; band 60-80% (got 63%)
+KL.T1¦towers/kernel_ledger/PREREG.md¦193¦¦Round K8b (digit filter)¦unstated¦¦held¦structural¦calibration (translation check); repo 'held but vacuous' (B is singular mod 5 in 100% of squares)
+KL.T2¦towers/kernel_ledger/PREREG.md¦188¦¦Round K8b (digit filter)¦unstated¦¦unscored¦¦registered as 'exploratory ... Not a prediction'; no score row (outcome_line = registration row)
+KL.T3¦towers/kernel_ledger/PREREG.md¦227¦2026-10-24¦Round K9 (T3-T5 registered in K8b; amendment dated)¦unstated¦¦died¦numeric¦real prediction; 8.8x where 10x was needed ('lost (narrowly; 3 events)')
+KL.T4¦towers/kernel_ledger/PREREG.md¦228¦2026-10-24¦Round K9 (T3-T5 registered in K8b; amendment dated)¦unstated¦¦held¦structural¦calibration (translation check)
+KL.T5¦towers/kernel_ledger/PREREG.md¦229¦2026-10-24¦Round K9 (T3-T5 registered in K8b; amendment dated)¦unstated¦¦held¦numeric¦real prediction; repo 'held as registered by 0.4 points: no real difference' (tally: 'T5 only nominally')
+KL.T6¦towers/kernel_ledger/PREREG.md¦230¦2026-10-24¦Round K9¦unstated¦¦died¦numeric¦real prediction; got 0.08x where 0.7x was needed; repo: partly a design flaw, question stays open
+KL.T7¦towers/kernel_ledger/PREREG.md¦231¦2026-10-24¦Round K9¦unstated¦¦held¦structural¦real prediction (strictly increasing valuation)
+KL.K10a¦towers/kernel_ledger/PREREG.md¦263¦2026-10-27¦Round K10 (quarter turn)¦author¦'Source: the user ... verbatim: "3 times more than chance a 90 degree symmetry appears inside a cube?"'¦died¦numeric¦[author: own prediction] real prediction; bar 1.5x (got 1.20x); the bars and measures are the writer's
+KL.K10b¦towers/kernel_ledger/PREREG.md¦264¦2026-10-27¦Round K10 (quarter turn)¦author¦'Source: the user ... verbatim: "3 times more than chance a 90 degree symmetry appears inside a cube?"'¦died¦numeric¦[author: own prediction] real prediction; bar 25% (got 0 of 68)
+KLR.R1¦towers/kernel_ledger/robustness/PREREG.md¦36¦2026-10-24¦Robustness¦unstated¦¦held¦structural¦calibration (translation check)
+KLR.R2¦towers/kernel_ledger/robustness/PREREG.md¦37¦2026-10-24¦Robustness¦unstated¦¦held¦numeric¦real prediction; slope band [0.8, 1.2]
+KLR.R3¦towers/kernel_ledger/robustness/PREREG.md¦38¦2026-10-24¦Robustness¦unstated¦¦held¦numeric¦real prediction; slope band [0.8, 1.2]
+KLR.R4¦towers/kernel_ledger/robustness/PREREG.md¦39¦2026-10-24¦Robustness¦unstated¦¦held¦structural¦calibration (translation check)
+KLR.R5¦towers/kernel_ledger/robustness/PREREG.md¦40¦2026-10-24¦Robustness¦unstated¦¦held¦numeric¦real prediction; slope band [0.8, 1.2]
+KLR.R6¦towers/kernel_ledger/robustness/PREREG.md¦41¦2026-10-24¦Robustness¦unstated¦¦held¦structural¦calibration (translation check against the literature)

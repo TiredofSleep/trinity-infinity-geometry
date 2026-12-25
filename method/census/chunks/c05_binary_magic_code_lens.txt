@@ -1,0 +1,50 @@
+BM.CL.A1¦towers/binary_magic/code_lens/PREREG.md¦72¦2026-10-23¦Test A (round 1)¦unstated¦¦held¦structural¦calibration (translation check); [thread: STATUS.md 'A claude.ai chat proposed, Claude Code checked, and the author steered']
+BM.CL.A2¦towers/binary_magic/code_lens/PREREG.md¦72¦2026-10-23¦Test A (round 1)¦unstated¦¦held¦structural¦calibration (translation check)
+BM.CL.A3¦towers/binary_magic/code_lens/PREREG.md¦72¦2026-10-23¦Test A (round 1)¦unstated¦¦held¦structural¦calibration (translation check)
+BM.CL.A4¦towers/binary_magic/code_lens/PREREG.md¦72¦2026-10-23¦Test A (round 1)¦unstated¦¦held¦structural¦calibration (translation check)
+BM.CL.A5¦towers/binary_magic/code_lens/PREREG.md¦73¦2026-10-23¦Test A (round 1)¦unstated¦first-person writer: 'an outcome I can't derive in advance; the prediction is a guess'¦died¦structural¦real prediction; repo 'lost'
+BM.CL.A6¦towers/binary_magic/code_lens/PREREG.md¦74¦2026-10-23¦Test A (round 1)¦unstated¦¦died¦structural¦real prediction; repo 'lost'
+BM.CL.A7¦towers/binary_magic/code_lens/PREREG.md¦75¦2026-10-23¦Test A (round 1)¦unstated¦'and for some non-affine squares (the guess)'¦died¦structural¦real prediction; repo 'lost'
+BM.CL.A8¦towers/binary_magic/code_lens/PREREG.md¦76¦2026-10-23¦Test A (round 1)¦unstated¦¦held¦structural¦real prediction
+BM.CL.B1¦towers/binary_magic/code_lens/PREREG.md¦77¦2026-10-23¦Test B (round 1)¦unstated¦¦held¦structural¦calibration (validation)
+BM.CL.B2¦towers/binary_magic/code_lens/PREREG.md¦77¦2026-10-23¦Test B (round 1)¦unstated¦¦held¦structural¦calibration (validation)
+BM.CL.B3¦towers/binary_magic/code_lens/PREREG.md¦77¦2026-10-23¦Test B (round 1)¦unstated¦¦held¦structural¦calibration (validation)
+BM.CL.C1¦towers/binary_magic/code_lens/PREREG.md¦78¦2026-10-23¦Test C (round 1)¦unstated¦¦held¦structural¦real prediction (derivation behind it)
+BM.CL.C2¦towers/binary_magic/code_lens/PREREG.md¦79¦2026-10-23¦Test C (round 1)¦unstated¦¦held¦structural¦real prediction; amended (tightened) before running
+BM.CL.O1¦towers/binary_magic/code_lens/PREREG.md¦80¦¦Round 2 (order 8)¦unstated¦¦held¦structural¦calibration (translation check)
+BM.CL.O2¦towers/binary_magic/code_lens/PREREG.md¦81¦¦Round 2 (order 8)¦unstated¦¦died¦numeric¦real prediction; band 2.6-3.6%, got 7.23%; repo 'lost' (bad chance model)
+BM.CL.O3¦towers/binary_magic/code_lens/PREREG.md¦82¦¦Round 2 (order 8)¦unstated¦¦died¦structural¦calibration (translation check); repo 'lost (scope error)': registered 'all 18' lines, derivation holds on 16
+BM.CL.O4¦towers/binary_magic/code_lens/PREREG.md¦83¦¦Round 2 (order 8)¦unstated¦¦held¦numeric¦real prediction; bar under 5%
+BM.CL.O5¦towers/binary_magic/code_lens/PREREG.md¦84¦¦Round 2 (order 8)¦unstated¦¦held¦structural¦real prediction
+BM.CL.R1¦towers/binary_magic/code_lens/PREREG.md¦132¦¦Round 3¦unstated¦¦held¦structural¦calibration (translation check)
+BM.CL.R2¦towers/binary_magic/code_lens/PREREG.md¦133¦¦Round 3¦unstated¦¦held¦structural¦calibration (translation check)
+BM.CL.R3¦towers/binary_magic/code_lens/PREREG.md¦134¦¦Round 3¦unstated¦¦held¦structural¦calibration (translation check)
+BM.CL.R4¦towers/binary_magic/code_lens/PREREG.md¦135¦¦Round 3¦unstated¦¦held¦numeric¦real prediction; 'held (under half, narrowly)': 44.5% have a mirror fold; sampler replaced before scoring, predictions unchanged
+BM.CL.R5¦towers/binary_magic/code_lens/PREREG.md¦136¦¦Round 3¦unstated¦¦died¦numeric¦real prediction; predicted over half, got 11.3%
+BM.CL.T1¦towers/binary_magic/code_lens/PREREG.md¦178¦¦Round 5¦unstated¦¦held¦structural¦calibration (translation check)
+BM.CL.F1¦towers/binary_magic/code_lens/PREREG.md¦179¦¦Round 5¦unstated¦¦died¦numeric¦real prediction; right direction, p = 0.015 missed the registered p < 0.01
+BM.CL.F2¦towers/binary_magic/code_lens/PREREG.md¦180¦¦Round 5¦unstated¦¦held¦numeric¦real prediction; p < 0.01
+BM.CL.F3¦towers/binary_magic/code_lens/PREREG.md¦181¦¦Round 5¦unstated¦¦held¦numeric¦real prediction; p < 0.01
+BM.CL.H1¦towers/binary_magic/code_lens/PREREG.md¦221¦¦Round 6¦unstated¦¦held¦structural¦calibration (literature count, OEIS A271103)
+BM.CL.H2¦towers/binary_magic/code_lens/PREREG.md¦222¦¦Round 6¦unstated¦¦held¦structural¦calibration (translation check)
+BM.CL.H3¦towers/binary_magic/code_lens/PREREG.md¦223¦¦Round 6¦unstated¦¦held¦structural¦calibration (kind 'translation of the proof'); yields the sharper fold theorem
+BM.CL.H4¦towers/binary_magic/code_lens/PREREG.md¦224¦¦Round 6¦unstated¦¦held¦structural¦real prediction
+BM.CL.H5¦towers/binary_magic/code_lens/PREREG.md¦225¦¦Round 6¦unstated¦¦died¦numeric¦real prediction; predicted over half, got 44.0%
+BM.CL.H6¦towers/binary_magic/code_lens/PREREG.md¦226¦¦Round 6¦unstated¦¦held¦structural¦real prediction
+BM.CL.H7¦towers/binary_magic/code_lens/PREREG.md¦227¦¦Round 6¦unstated¦¦held¦structural¦real prediction (the proof route)
+BM.CL.H8¦towers/binary_magic/code_lens/PREREG.md¦252¦¦Round 6b¦unstated¦¦died¦structural¦real prediction; repo 'lost, in the useful direction' (Nimm0 follows from pairwise balance)
+BM.CL.H9¦towers/binary_magic/code_lens/PREREG.md¦253¦¦Round 6b¦unstated¦¦died¦structural¦real prediction
+BM.CL.H10¦towers/binary_magic/code_lens/PREREG.md¦254¦¦Round 6b¦unstated¦¦held¦structural¦calibration (translation check)
+BM.CL.H11¦towers/binary_magic/code_lens/PREREG.md¦268¦¦Round 6c¦unstated¦¦held¦structural¦calibration (kind 'translation of the proof')
+BM.CL.V1¦towers/binary_magic/code_lens/PREREG.md¦314¦2026-10-24¦Round 7¦unstated¦¦held¦structural¦calibration (translation check)
+BM.CL.V2¦towers/binary_magic/code_lens/PREREG.md¦315¦2026-10-24¦Round 7¦unstated¦¦held¦structural¦calibration (translation check)
+BM.CL.V3¦towers/binary_magic/code_lens/PREREG.md¦316¦2026-10-24¦Round 7¦unstated¦¦died¦structural¦real prediction
+BM.CL.V4¦towers/binary_magic/code_lens/PREREG.md¦317¦2026-10-24¦Round 7¦unstated¦¦held¦structural¦real prediction
+BM.CL.V5¦towers/binary_magic/code_lens/PREREG.md¦318¦2026-10-24¦Round 7¦unstated¦¦died¦structural¦real prediction
+BM.CL.V6¦towers/binary_magic/code_lens/PREREG.md¦319¦2026-10-24¦Round 7¦unstated¦¦died¦structural¦real prediction (the hand-proof route)
+BM.CL.V7¦towers/binary_magic/code_lens/PREREG.md¦320¦2026-10-24¦Round 7¦unstated¦¦died¦structural¦calibration (translation check); repo 'lost as registered': scope error in the registration, rechecked as V7b
+BM.CL.V7b¦towers/binary_magic/code_lens/PREREG.md¦344¦¦Round 7b¦unstated¦¦held¦structural¦calibration (translation check)
+BM.CL.V8¦towers/binary_magic/code_lens/PREREG.md¦345¦¦Round 7b¦unstated¦¦held¦structural¦calibration (kind 'translation of the derivation')
+BM.CL.V9¦towers/binary_magic/code_lens/PREREG.md¦346¦¦Round 7b¦unstated¦¦held¦structural¦real prediction
+BM.CL.V10¦towers/binary_magic/code_lens/PREREG.md¦347¦¦Round 7b¦unstated¦¦died¦structural¦real prediction
+BM.CL.V11¦towers/binary_magic/code_lens/PREREG.md¦348¦¦Round 7b¦unstated¦¦unscored¦¦registered as 'exploratory, not a prediction'

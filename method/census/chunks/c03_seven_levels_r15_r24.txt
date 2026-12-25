@@ -1,0 +1,56 @@
+SL.R15.F0¦towers/seven_levels/PREREG.md¦1409¦2026-11-14¦Round 15¦unstated¦¦held¦structural¦forced (calibrate checks C1-C5)
+SL.R15.F1¦towers/seven_levels/PREREG.md¦1410¦2026-11-14¦Round 15¦unstated¦¦held¦numeric¦interval [5-15/p, 5]; drafter's expectation called F1 forced
+SL.R15.F2¦towers/seven_levels/PREREG.md¦1411¦2026-11-14¦Round 15¦unstated¦¦held¦numeric¦
+SL.R15.F3¦towers/seven_levels/PREREG.md¦1412¦2026-11-14¦Round 15¦unstated¦¦held¦numeric¦
+SL.R15.F4¦towers/seven_levels/PREREG.md¦1413¦2026-11-14¦Round 15¦unstated¦¦held¦numeric¦interval [0.9, 1.1]
+SL.R15.F5¦towers/seven_levels/PREREG.md¦1414¦2026-11-14¦Round 15¦unstated¦¦held¦numeric¦interval [4, 6]; drafter's expectation: 'F5 is the open one'
+SL.R15.F6¦towers/seven_levels/PREREG.md¦1415¦2026-11-14¦Round 15¦unstated¦¦held¦numeric¦within 10%
+SL.R15.F7¦towers/seven_levels/PREREG.md¦1416¦2026-11-14¦Round 15¦unstated¦¦held¦numeric¦
+SL.R16.E0¦towers/seven_levels/PREREG.md¦1486¦2026-11-14¦Round 16¦unstated¦¦held¦structural¦forced
+SL.R16.E1¦towers/seven_levels/PREREG.md¦1487¦2026-11-14¦Round 16¦unstated¦¦held¦structural¦formula fitted on 45 primes, tested blind on 33
+SL.R16.E2¦towers/seven_levels/PREREG.md¦1488¦2026-11-14¦Round 16¦unstated¦¦held¦structural¦formula fitted on 45 primes, tested blind on 33
+SL.R16.E3¦towers/seven_levels/PREREG.md¦1489¦2026-11-14¦Round 16¦unstated¦¦held¦structural¦forced
+SL.R16.E4¦towers/seven_levels/PREREG.md¦1490¦2026-11-14¦Round 16¦unstated¦¦held¦numeric¦tolerance 1e-11
+SL.R16.E5¦towers/seven_levels/PREREG.md¦1491¦2026-11-14¦Round 16¦unstated¦¦held¦numeric¦relative tolerance 1e-10
+SL.R17.F0¦towers/seven_levels/PREREG.md¦1556¦2026-11-14¦Round 17¦unstated¦¦held¦structural¦forced
+SL.R17.F1¦towers/seven_levels/PREREG.md¦1557¦2026-11-14¦Round 17¦unstated¦¦inconclusive¦structural¦repo table: 'held as computed; inconclusive by F6' (precision bar failed); the summary line still counts it in 'Six of seven held'
+SL.R17.F2¦towers/seven_levels/PREREG.md¦1558¦2026-11-14¦Round 17¦unstated¦¦inconclusive¦structural¦repo table: 'held as computed; inconclusive by F6'; counted in 'Six of seven held'
+SL.R17.F3¦towers/seven_levels/PREREG.md¦1559¦2026-11-14¦Round 17¦unstated¦¦held¦structural¦exact integer arithmetic
+SL.R17.F4¦towers/seven_levels/PREREG.md¦1560¦2026-11-14¦Round 17¦unstated¦¦held¦structural¦
+SL.R17.F5¦towers/seven_levels/PREREG.md¦1561¦2026-11-14¦Round 17¦unstated¦¦inconclusive¦structural¦forced; repo table: 'held as computed; inconclusive by F6'; counted in 'Six of seven held'
+SL.R17.F6¦towers/seven_levels/PREREG.md¦1562¦2026-11-14¦Round 17¦unstated¦¦died¦numeric¦calibration (precision bar, 'not met': worst value 0.297 from its integer vs 0.1); by its registered rule this makes the operator half inconclusive, not failed
+SL.R18.G1¦towers/seven_levels/PREREG.md¦1676¦2026-11-14¦Round 18¦unstated¦¦held¦structural¦test of a proved identity
+SL.R18.G2¦towers/seven_levels/PREREG.md¦1677¦2026-11-14¦Round 18¦unstated¦¦held¦structural¦proof steps
+SL.R18.G3¦towers/seven_levels/PREREG.md¦1678¦2026-11-14¦Round 18¦unstated¦¦held¦structural¦proof steps
+SL.R19.C0¦towers/seven_levels/PREREG.md¦1698¦2026-11-14¦Round 19¦unstated¦¦held¦structural¦forced (instrument check at small p)
+SL.R19.C1¦towers/seven_levels/PREREG.md¦1699¦2026-11-14¦Round 19¦author¦'In SEVEN_AND_NINE.md the author classifies 5 as a coin' (the edge test)¦died¦structural¦[author: rule made exact] partly held: I5 side right at 5 and 3, J side wrong (J5 at 5 and 3, J3 at 3); repo 'failed'; author's coin made exact by the drafter
+SL.R19.C2¦towers/seven_levels/PREREG.md¦1700¦2026-11-14¦Round 19¦author¦'The author's coin also holds at 7: the heptagon, and the octahedron'¦held¦structural¦[author: rule made exact] author's coin at 7 made exact by the drafter (X7 divisibility)
+SL.R19.C3¦towers/seven_levels/PREREG.md¦1701¦2026-11-14¦Round 19¦unstated¦¦unscored¦¦registered as 'a first look, not scored' (no prediction stated)
+SL.R20.H1¦towers/seven_levels/PREREG.md¦1751¦2026-11-14¦Round 20¦unstated¦¦held¦structural¦formula read after round 19, tested blind
+SL.R20.H2¦towers/seven_levels/PREREG.md¦1752¦2026-11-14¦Round 20¦unstated¦¦held¦structural¦formula read after round 19, tested blind
+SL.R21.K0¦towers/seven_levels/PREREG.md¦1842¦2026-11-14¦Round 21¦author¦'The edge of a coin is the fixed set of its flip (the author's classification)'¦held¦structural¦[author: rule made exact] edge rule part (a), the author's classification made precise by the drafter
+SL.R21.K1¦towers/seven_levels/PREREG.md¦1843¦2026-11-14¦Round 21¦author¦'The edge of a coin is the fixed set of its flip (the author's classification)'¦held¦structural¦[author: rule made exact] edge rule part (a)
+SL.R21.K2¦towers/seven_levels/PREREG.md¦1844¦2026-11-14¦Round 21¦author¦'The edge of a coin is the fixed set of its flip (the author's classification)'¦held¦structural¦[author: rule made exact] edge rule part (a); drafter's expectation: 'less sure'
+SL.R21.K3¦towers/seven_levels/PREREG.md¦1845¦2026-11-14¦Round 21¦author¦'The edge of a coin is the fixed set of its flip (the author's classification)'¦held¦structural¦[author: rule made exact] edge rule part (a); drafter's expectation: 'less sure'
+SL.R21.control¦towers/seven_levels/PREREG.md¦1846¦2026-11-14¦Round 21¦unstated¦¦held¦structural¦calibration (control / instrument)
+SL.R22.Q1¦towers/seven_levels/PREREG.md¦1921¦2026-11-14¦Round 22¦unstated¦author's '2' said yes to the cubic in eleven variables (direction only)¦held¦structural¦
+SL.R22.Q2¦towers/seven_levels/PREREG.md¦1922¦2026-11-14¦Round 22¦unstated¦¦held¦structural¦
+SL.R22.Q3¦towers/seven_levels/PREREG.md¦1923¦2026-11-14¦Round 22¦unstated¦¦held¦structural¦node reading
+SL.R22.Q3prime¦towers/seven_levels/PREREG.md¦1924¦2026-11-14¦Round 22¦unstated¦drafter's expectation: 'Q3′ is a guess'¦held¦structural¦the alternative the drafter named in its expectation, Q(sqrt-385), died but was not a registered row
+SL.R22.Q4¦towers/seven_levels/PREREG.md¦1925¦2026-11-14¦Round 22¦unstated¦¦held¦structural¦
+SL.R22.instrument¦towers/seven_levels/PREREG.md¦1926¦2026-11-14¦Round 22¦unstated¦¦held¦structural¦calibration (instrument)
+SL.R23.S1¦towers/seven_levels/PREREG.md¦2016¦2026-11-14¦Round 23¦unstated¦¦held¦structural¦
+SL.R23.S2¦towers/seven_levels/PREREG.md¦2017¦2026-11-14¦Round 23¦unstated¦¦died¦structural¦repo 'failed': the piece does not split
+SL.R23.S3¦towers/seven_levels/PREREG.md¦2018¦2026-11-14¦Round 23¦unstated¦¦not_decided¦structural¦void with S2 (repo: 'S3 to S7 void')
+SL.R23.S4¦towers/seven_levels/PREREG.md¦2018¦2026-11-14¦Round 23¦author¦'3 at its square (the author's "2")'¦not_decided¦structural¦[author: rule made exact] void with S2; repo later: the author's '3 at its square' agrees with 13 but was not tested there
+SL.R23.S5¦towers/seven_levels/PREREG.md¦2018¦2026-11-14¦Round 23¦unstated¦¦not_decided¦structural¦void with S2
+SL.R23.S6¦towers/seven_levels/PREREG.md¦2018¦2026-11-14¦Round 23¦unstated¦'A guess from the base' (the base is the author's; the guess is unattributed)¦not_decided¦structural¦void with S2; drafter: 'about one chance in twelve'
+SL.R23.S6prime¦towers/seven_levels/PREREG.md¦2018¦2026-11-14¦Round 23¦unstated¦¦not_decided¦structural¦void with S2
+SL.R23.S7¦towers/seven_levels/PREREG.md¦2018¦2026-11-14¦Round 23¦unstated¦¦not_decided¦structural¦void with S2
+SL.R23.instrument¦towers/seven_levels/PREREG.md¦2019¦2026-11-14¦Round 23¦unstated¦¦held¦structural¦calibration (instrument)
+SL.R24.R1¦towers/seven_levels/PREREG.md¦2108¦2026-11-14¦Round 24¦unstated¦¦held¦structural¦round 23's after-the-run read, tested blind
+SL.R24.F1¦towers/seven_levels/PREREG.md¦2109¦2026-11-14¦Round 24¦unstated¦¦held¦structural¦
+SL.R24.F2¦towers/seven_levels/PREREG.md¦2110¦2026-11-14¦Round 24¦unstated¦¦held¦structural¦
+SL.R24.F3¦towers/seven_levels/PREREG.md¦2111¦2026-11-14¦Round 24¦author¦'F3 tests the author's reading together with the node reading'¦held¦structural¦[author: rule made exact] text: at 15 the node reading and Schutt's condition force 3 in by themselves
+SL.R24.F4¦towers/seven_levels/PREREG.md¦2112¦2026-11-14¦Round 24¦unstated¦¦held¦structural¦
+SL.R24.instrument¦towers/seven_levels/PREREG.md¦2113¦2026-11-14¦Round 24¦unstated¦¦held¦structural¦calibration (instrument)

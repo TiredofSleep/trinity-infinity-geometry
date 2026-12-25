@@ -1,0 +1,61 @@
+SL.R25.Z1¦towers/seven_levels/PREREG.md¦2238¦2026-11-15¦Round 25¦unstated¦¦held¦structural¦
+SL.R25.Z2¦towers/seven_levels/PREREG.md¦2239¦2026-11-15¦Round 25¦unstated¦parity rule marked [READING], owner not named¦held¦structural¦
+SL.R25.Z3¦towers/seven_levels/PREREG.md¦2240¦2026-11-15¦Round 25¦ai¦'The reading at 13, made exact (the drafter's version, which the author's "3" took up)'¦died¦structural¦repo 'failed': the dictionary died at its first test; the author endorsed ('took up') the drafter's version; the drafter itself expected Z3′ instead
+SL.R25.G1¦towers/seven_levels/PREREG.md¦2241¦2026-11-15¦Round 25¦unstated¦drafter's expectation: 'G1 is a guess among several pairs'¦not_decided¦structural¦void with Z3
+SL.R25.Z3prime¦towers/seven_levels/PREREG.md¦2242¦2026-11-15¦Round 25¦unstated¦¦held¦structural¦registered rival of Z3; the drafter expected this one
+SL.R25.Z4¦towers/seven_levels/PREREG.md¦2243¦2026-11-15¦Round 25¦unstated¦¦held¦structural¦
+SL.R25.Z5a¦towers/seven_levels/PREREG.md¦2244¦2026-11-15¦Round 25¦author¦'The direct test of "3 at its square" is Z5, at the prime 3 itself'¦held¦structural¦[author: rule made exact] four exact values at a prime never counted
+SL.R25.Z5b¦towers/seven_levels/PREREG.md¦2245¦2026-11-15¦Round 25¦author¦'The direct test of "3 at its square" is Z5'¦held¦structural¦[author: rule made exact]
+SL.R25.Z5c¦towers/seven_levels/PREREG.md¦2246¦2026-11-15¦Round 25¦author¦'The direct test of "3 at its square" is Z5'¦held¦structural¦[author: rule made exact]
+SL.R25.D1¦towers/seven_levels/PREREG.md¦2247¦2026-11-15¦Round 25¦unstated¦¦held¦structural¦
+SL.R25.D2¦towers/seven_levels/PREREG.md¦2248¦2026-11-15¦Round 25¦unstated¦¦inconclusive¦structural¦repo: 'not held ... counted as not held'; only 3 primes qualified where the code asked for 5, and all 3 signs agree; GRAVEYARD: 'Not held, not dead'; round 26's Y4 later read it held directly
+SL.R25.D3¦towers/seven_levels/PREREG.md¦2249¦2026-11-15¦Round 25¦ai¦'the reading' = the dictionary, 'the drafter's version'¦held¦structural¦the rival 'shape' (Z3′ family) made the same call at 21, so this hold cannot separate them
+SL.R25.instrument¦towers/seven_levels/PREREG.md¦2250¦2026-11-15¦Round 25¦unstated¦¦held¦structural¦calibration (instrument)
+SL.R26.Y1¦towers/seven_levels/PREREG.md¦2363¦2026-11-15¦Round 26¦unstated¦author's '2' asked for the sharpened rule at 25 and 27 (direction)¦held¦structural¦
+SL.R26.Y2¦towers/seven_levels/PREREG.md¦2364¦2026-11-15¦Round 26¦unstated¦'The rule under test (round 25 ... read from the critical values)'¦held¦structural¦tests the sharpened '3 at its square' (the author's coin language; the sharpening was read from critical values, not attributed to the author)
+SL.R26.Y2prime¦towers/seven_levels/PREREG.md¦2365¦2026-11-15¦Round 26¦unstated¦¦inconclusive¦structural¦repo 'not held': 8 qualifying primes where 10 were required; all 8 signs agree; GRAVEYARD: 'Not held, not dead'
+SL.R26.Y3¦towers/seven_levels/PREREG.md¦2366¦2026-11-15¦Round 26¦unstated¦¦held¦structural¦control (scored, counted among the nine)
+SL.R26.Y4¦towers/seven_levels/PREREG.md¦2367¦2026-11-15¦Round 26¦unstated¦¦held¦structural¦re-reads round 25's D2 directly
+SL.R26.Y5¦towers/seven_levels/PREREG.md¦2368¦2026-11-15¦Round 26¦unstated¦¦held¦structural¦
+SL.R26.W1¦towers/seven_levels/PREREG.md¦2369¦2026-11-15¦Round 26¦unstated¦¦inconclusive¦structural¦repo 'not held': 1 qualifying prime where 5 were required; that sign agrees; GRAVEYARD: 'Not held, not dead'
+SL.R26.R2¦towers/seven_levels/PREREG.md¦2370¦2026-11-15¦Round 26¦unstated¦¦held¦structural¦square classes read after round 25, tested blind
+SL.R26.R3¦towers/seven_levels/PREREG.md¦2371¦2026-11-15¦Round 26¦unstated¦¦held¦structural¦square classes read after round 25, tested blind
+SL.R26.instrument¦towers/seven_levels/PREREG.md¦2372¦2026-11-15¦Round 26¦unstated¦¦held¦structural¦calibration (instrument)
+SL.R27.Q1¦towers/seven_levels/PREREG.md¦2486¦2026-11-15¦Round 27¦unstated¦¦held¦structural¦Mazur's bound read through the counter
+SL.R27.Q2¦towers/seven_levels/PREREG.md¦2487¦2026-11-15¦Round 27¦unstated¦drafter's expectation: 'Q2 is a guess'¦held¦structural¦ordinarity, bar of at most 5 of 281 primes per k
+SL.R27.Q3¦towers/seven_levels/PREREG.md¦2488¦2026-11-15¦Round 27¦unstated¦¦held¦numeric¦moment bands [0.75,1.25] and [1.8,4.5]
+SL.R27.Z1¦towers/seven_levels/PREREG.md¦2489¦2026-11-15¦Round 27¦unstated¦author's '3' asked for this registered test (direction)¦held¦structural¦5 does not enter at 25
+SL.R27.Z2¦towers/seven_levels/PREREG.md¦2490¦2026-11-15¦Round 27¦unstated¦¦held¦structural¦
+SL.R27.instrument¦towers/seven_levels/PREREG.md¦2491¦2026-11-15¦Round 27¦unstated¦¦held¦structural¦calibration (instrument)
+SL.R28.B1¦towers/seven_levels/PREREG.md¦2570¦2026-11-16¦Round 28¦unstated¦¦held¦structural¦Theorem 8 prediction (proved before the test)
+SL.R28.B2¦towers/seven_levels/PREREG.md¦2571¦2026-11-16¦Round 28¦unstated¦¦held¦structural¦Theorem 8 prediction
+SL.R28.B3¦towers/seven_levels/PREREG.md¦2572¦2026-11-16¦Round 28¦unstated¦¦held¦structural¦Theorem 8 prediction
+SL.R28.B4¦towers/seven_levels/PREREG.md¦2573¦2026-11-16¦Round 28¦unstated¦¦held¦structural¦Theorem 8 prediction
+SL.R28.B5¦towers/seven_levels/PREREG.md¦2574¦2026-11-16¦Round 28¦unstated¦¦held¦structural¦Theorem 8 prediction
+SL.R28.instrument¦towers/seven_levels/PREREG.md¦2575¦2026-11-16¦Round 28¦unstated¦¦held¦structural¦calibration (instrument)
+SL.R29.forced¦towers/seven_levels/PREREG.md¦2695¦2026-11-17¦Round 29¦unstated¦¦held¦structural¦calibration (forced checks E4, E5; not among the six predictions)
+SL.R29.Q1¦towers/seven_levels/PREREG.md¦2696¦2026-11-17¦Round 29¦unstated¦¦held¦numeric¦tolerance 0.003
+SL.R29.Q2a¦towers/seven_levels/PREREG.md¦2697¦2026-11-17¦Round 29¦unstated¦¦held¦numeric¦bar: exact Haar mean
+SL.R29.Q2b¦towers/seven_levels/PREREG.md¦2698¦2026-11-17¦Round 29¦ai¦'(Claude's reading, thinner)'¦held¦numeric¦repo: 'held; its reason did not' (deviation does not shrink like 1/p)
+SL.R29.Q3¦towers/seven_levels/PREREG.md¦2699¦2026-11-17¦Round 29¦unstated¦¦held¦numeric¦tolerance 0.004 and below Haar
+SL.R29.Q4¦towers/seven_levels/PREREG.md¦2700¦2026-11-17¦Round 29¦unstated¦¦held¦numeric¦tolerance 0.004
+SL.R29.Q5¦towers/seven_levels/PREREG.md¦2701¦2026-11-17¦Round 29¦ai¦'(Claude's reading) At small p the T state is not the best phase state'¦died¦structural¦exhaustive over 2401 classes at 7
+SL.R30.P1¦towers/seven_levels/PREREG.md¦2807¦2026-11-17¦Round 30¦ai¦'(Claude's reading) At 5 the T state is beaten by a fine phase'¦held¦structural¦exhaustive over 390 625 states
+SL.R30.P2¦towers/seven_levels/PREREG.md¦2808¦2026-11-17¦Round 30¦unstated¦¦held¦numeric¦bar 99%
+SL.R30.P3¦towers/seven_levels/PREREG.md¦2809¦2026-11-17¦Round 30¦ai¦'(Claude's reading, thin) At 7 the T state is not the best diagonal state'¦died¦structural¦the death was later proved a theorem (addendum 2026-11-18, computer-assisted, then rigorous)
+SL.R30.P4¦towers/seven_levels/PREREG.md¦2810¦2026-11-17¦Round 30¦unstated¦¦held¦numeric¦tolerance 0.002
+SL.R31.R1¦towers/seven_levels/PREREG.md¦2903¦2026-11-17¦Round 31¦unstated¦¦held¦structural¦search: finding nothing is numerical evidence, not proof
+SL.R31.R2¦towers/seven_levels/PREREG.md¦2904¦2026-11-17¦Round 31¦unstated¦¦held¦structural¦witness found (decisive)
+SL.R31.R3¦towers/seven_levels/PREREG.md¦2905¦2026-11-17¦Round 31¦unstated¦¦held¦structural¦search: finding nothing is numerical evidence, not proof
+SL.R31.R4¦towers/seven_levels/PREREG.md¦2906¦2026-11-17¦Round 31¦unstated¦¦held¦structural¦witness found (decisive)
+SL.R32.E1¦towers/seven_levels/PREREG.md¦2997¦2026-11-17¦Round 32¦unstated¦¦held¦structural¦control
+SL.R32.E1b¦towers/seven_levels/PREREG.md¦2998¦2026-11-17¦Round 32¦unstated¦¦died¦numeric¦bar 0.875 sqrt(p)
+SL.R32.E2¦towers/seven_levels/PREREG.md¦2999¦2026-11-17¦Round 32¦unstated¦¦held¦structural¦witness found
+SL.R32.E3¦towers/seven_levels/PREREG.md¦3000¦2026-11-17¦Round 32¦unstated¦¦held¦structural¦witness found
+SL.R32.E4¦towers/seven_levels/PREREG.md¦3001¦2026-11-17¦Round 32¦unstated¦¦held¦structural¦witness found, thin margin
+SL.R33.W1a¦towers/seven_levels/PREREG.md¦3089¦2026-11-17¦Round 33¦unstated¦author: 'find what the p ≡ 2 winners share' (direction)¦held¦structural¦
+SL.R33.W2a¦towers/seven_levels/PREREG.md¦3090¦2026-11-17¦Round 33¦unstated¦¦died¦structural¦
+SL.R33.W3a¦towers/seven_levels/PREREG.md¦3091¦2026-11-17¦Round 33¦unstated¦¦died¦numeric¦bar: gap > 0.003 sqrt(p)
+SL.R33.W1b¦towers/seven_levels/PREREG.md¦3092¦2026-11-17¦Round 33¦unstated¦¦held¦structural¦
+SL.R33.W2b¦towers/seven_levels/PREREG.md¦3093¦2026-11-17¦Round 33¦unstated¦¦held¦structural¦
+SL.R33.W3b¦towers/seven_levels/PREREG.md¦3094¦2026-11-17¦Round 33¦unstated¦¦died¦numeric¦bar: gap > 0.003 sqrt(p)

@@ -1,0 +1,457 @@
+id,file,outcome,registration_evidence,registration_commit,scoring_commit
+SL.R1.Q1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,b42b65b,aa54049
+SL.R1.Q2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,b42b65b,aa54049
+SL.R1.Q3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,b42b65b,aa54049
+SL.R1.Q4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,b42b65b,aa54049
+SL.R1.Q5,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,b42b65b,aa54049
+SL.R1.Q6,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,b42b65b,aa54049
+SL.R1.Q7,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,b42b65b,aa54049
+SL.R1.Q8,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,b42b65b,aa54049
+SL.R2.R1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,5651c9d,88934d5
+SL.R2.R2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,5651c9d,88934d5
+SL.R2.R3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,5651c9d,88934d5
+SL.R2.R4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,5651c9d,88934d5
+SL.R2.R5,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,5651c9d,88934d5
+SL.R3.T1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,9ad715e,fa8087b
+SL.R3.T2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,9ad715e,fa8087b
+SL.R3.T3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,9ad715e,fa8087b
+SL.R3.T4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,9ad715e,fa8087b
+SL.R3.T5,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,9ad715e,fa8087b
+SL.R3.T6,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,9ad715e,fa8087b
+SL.R3.T7,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,9ad715e,fa8087b
+SL.R3.T8,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,9ad715e,fa8087b
+SL.R3.T9,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,9ad715e,fa8087b
+SL.R3.T10,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,9ad715e,fa8087b
+SL.R4.U1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,d2485b4,46cd126
+SL.R4.U2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,d2485b4,46cd126
+SL.R4.U3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,d2485b4,46cd126
+SL.R4.U4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,d2485b4,46cd126
+SL.R4.U5,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,d2485b4,46cd126
+SL.R4.U6,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,d2485b4,46cd126
+SL.R4.U7,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,d2485b4,46cd126
+SL.R4.U8,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,d2485b4,46cd126
+SL.R4.U9,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,d2485b4,46cd126
+SL.R4.U10,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,d2485b4,46cd126
+SL.R4.U11,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,d2485b4,46cd126
+SL.R4.U12,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,d2485b4,46cd126
+SL.R4.U13,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,d2485b4,46cd126
+SL.R5.V1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,88440d4,32e5282
+SL.R5.V2,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,88440d4,32e5282
+SL.R5.V3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,88440d4,32e5282
+SL.R5.V4a,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,88440d4,32e5282
+SL.R5.V4b,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,88440d4,32e5282
+SL.R5.V5a,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,88440d4,32e5282
+SL.R5.V5b,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,88440d4,32e5282
+SL.R5.V6,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,88440d4,32e5282
+SL.R5.V7a,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,88440d4,32e5282
+SL.R5.V7b,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,88440d4,32e5282
+SL.R5.V8a,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,88440d4,32e5282
+SL.R5.V8b,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,88440d4,32e5282
+SL.R6.W1,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,32e5282,879fd58
+SL.R6.W2,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,32e5282,879fd58
+SL.R7.X1,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,de3719d,6612c5c
+SL.R7.X2,towers/seven_levels/PREREG.md,not_decided,A: registration commit pushed before the scoring commit,de3719d,6612c5c
+SL.R8.Y1,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,cd4e5e3,a5c5e04
+SL.R8.Y2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,cd4e5e3,a5c5e04
+SL.R8.Y3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,cd4e5e3,a5c5e04
+SL.R9.Z0,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ad00f5a,6612c5c
+SL.R9.Z1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ad00f5a,6612c5c
+SL.R9.Z2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ad00f5a,6612c5c
+SL.R9.Z3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ad00f5a,6612c5c
+SL.R9.Z4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ad00f5a,6612c5c
+SL.R9.Z5,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ad00f5a,6612c5c
+SL.R9.Z6,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ad00f5a,6612c5c
+SL.R9.Z7,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ad00f5a,6612c5c
+SL.R10.V0,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,df9a004,5439a51
+SL.R10.V1,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,df9a004,5439a51
+SL.R10.V2,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,df9a004,5439a51
+SL.R10.V3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,df9a004,5439a51
+SL.R10.V4,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,df9a004,5439a51
+SL.R10.V5,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,df9a004,5439a51
+SL.R10.V6,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,df9a004,5439a51
+SL.R11.O0,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,938e13d,9105084
+SL.R11.O1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,938e13d,9105084
+SL.R11.O2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,938e13d,9105084
+SL.R11.O3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,938e13d,9105084
+SL.R11.O4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,938e13d,9105084
+SL.R11.check,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,938e13d,9105084
+SL.R12.M0,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,a959a20,b2b89e0
+SL.R12.M1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,a959a20,b2b89e0
+SL.R12.M2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,a959a20,b2b89e0
+SL.R12.M3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,a959a20,b2b89e0
+SL.R12.M4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,a959a20,b2b89e0
+SL.R12.M5,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,a959a20,b2b89e0
+SL.R13.K0,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,0bf86ae,a7bd475
+SL.R13.K1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,0bf86ae,a7bd475
+SL.R13.K2,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,0bf86ae,a7bd475
+SL.R13.K3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,0bf86ae,a7bd475
+SL.R13.K4,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,0bf86ae,a7bd475
+SL.R13.K5,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,0bf86ae,a7bd475
+SL.R13.K6,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,0bf86ae,a7bd475
+SL.R14.S0,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,3bba54e,22603fe
+SL.R14.T1,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,3bba54e,22603fe
+SL.R14.T2,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,3bba54e,22603fe
+SL.R14.F1,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,3bba54e,22603fe
+SL.R14.F2,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,3bba54e,22603fe
+SL.R14.F3,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,3bba54e,22603fe
+SL.R15.F0,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ef11ddc,08507d2
+SL.R15.F1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ef11ddc,08507d2
+SL.R15.F2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ef11ddc,08507d2
+SL.R15.F3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ef11ddc,08507d2
+SL.R15.F4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ef11ddc,08507d2
+SL.R15.F5,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ef11ddc,08507d2
+SL.R15.F6,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ef11ddc,08507d2
+SL.R15.F7,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ef11ddc,08507d2
+SL.R16.E0,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,7c77ed2,5e4c197
+SL.R16.E1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,7c77ed2,5e4c197
+SL.R16.E2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,7c77ed2,5e4c197
+SL.R16.E3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,7c77ed2,5e4c197
+SL.R16.E4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,7c77ed2,5e4c197
+SL.R16.E5,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,7c77ed2,5e4c197
+SL.R17.F0,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ea0e632,7340027
+SL.R17.F1,towers/seven_levels/PREREG.md,inconclusive,A: registration commit pushed before the scoring commit,ea0e632,7340027
+SL.R17.F2,towers/seven_levels/PREREG.md,inconclusive,A: registration commit pushed before the scoring commit,ea0e632,7340027
+SL.R17.F3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ea0e632,7340027
+SL.R17.F4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,ea0e632,7340027
+SL.R17.F5,towers/seven_levels/PREREG.md,inconclusive,A: registration commit pushed before the scoring commit,ea0e632,7340027
+SL.R17.F6,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,ea0e632,7340027
+SL.R18.G1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,c740708,5c12567
+SL.R18.G2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,c740708,5c12567
+SL.R18.G3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,c740708,5c12567
+SL.R19.C0,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,c740708,5c12567
+SL.R19.C1,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,c740708,5c12567
+SL.R19.C2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,c740708,5c12567
+SL.R19.C3,towers/seven_levels/PREREG.md,unscored,A: registration commit pushed before the scoring commit,c740708,5c12567
+SL.R20.H1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,5c12567,d4cd020
+SL.R20.H2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,5c12567,d4cd020
+SL.R21.K0,towers/seven_levels/PREREG.md,held,"A2: registration committed before the scoring commit, pushed with it",1620be1,c1dcfb4
+SL.R21.K1,towers/seven_levels/PREREG.md,held,"A2: registration committed before the scoring commit, pushed with it",1620be1,c1dcfb4
+SL.R21.K2,towers/seven_levels/PREREG.md,held,"A2: registration committed before the scoring commit, pushed with it",1620be1,c1dcfb4
+SL.R21.K3,towers/seven_levels/PREREG.md,held,"A2: registration committed before the scoring commit, pushed with it",1620be1,c1dcfb4
+SL.R21.control,towers/seven_levels/PREREG.md,held,"A2: registration committed before the scoring commit, pushed with it",1620be1,c1dcfb4
+SL.R22.Q1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,c1dcfb4,2866017
+SL.R22.Q2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,c1dcfb4,2866017
+SL.R22.Q3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,c1dcfb4,2866017
+SL.R22.Q3prime,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,c1dcfb4,2866017
+SL.R22.Q4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,c1dcfb4,2866017
+SL.R22.instrument,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,c1dcfb4,2866017
+SL.R23.S1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,6403bfd,c9fb158
+SL.R23.S2,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,6403bfd,c9fb158
+SL.R23.S3,towers/seven_levels/PREREG.md,not_decided,A: registration commit pushed before the scoring commit,6403bfd,c9fb158
+SL.R23.S4,towers/seven_levels/PREREG.md,not_decided,A: registration commit pushed before the scoring commit,6403bfd,c9fb158
+SL.R23.S5,towers/seven_levels/PREREG.md,not_decided,A: registration commit pushed before the scoring commit,6403bfd,c9fb158
+SL.R23.S6,towers/seven_levels/PREREG.md,not_decided,A: registration commit pushed before the scoring commit,6403bfd,c9fb158
+SL.R23.S6prime,towers/seven_levels/PREREG.md,not_decided,A: registration commit pushed before the scoring commit,6403bfd,c9fb158
+SL.R23.S7,towers/seven_levels/PREREG.md,not_decided,A: registration commit pushed before the scoring commit,6403bfd,c9fb158
+SL.R23.instrument,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,6403bfd,c9fb158
+SL.R24.R1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,c9fb158,d99b3d6
+SL.R24.F1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,c9fb158,d99b3d6
+SL.R24.F2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,c9fb158,d99b3d6
+SL.R24.F3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,c9fb158,d99b3d6
+SL.R24.F4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,c9fb158,d99b3d6
+SL.R24.instrument,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,c9fb158,d99b3d6
+SL.R25.Z1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,5be432c,2ed036b
+SL.R25.Z2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,5be432c,2ed036b
+SL.R25.Z3,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,5be432c,2ed036b
+SL.R25.G1,towers/seven_levels/PREREG.md,not_decided,A: registration commit pushed before the scoring commit,5be432c,2ed036b
+SL.R25.Z3prime,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,5be432c,2ed036b
+SL.R25.Z4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,5be432c,2ed036b
+SL.R25.Z5a,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,5be432c,2ed036b
+SL.R25.Z5b,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,5be432c,2ed036b
+SL.R25.Z5c,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,5be432c,2ed036b
+SL.R25.D1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,5be432c,2ed036b
+SL.R25.D2,towers/seven_levels/PREREG.md,inconclusive,A: registration commit pushed before the scoring commit,5be432c,2ed036b
+SL.R25.D3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,5be432c,2ed036b
+SL.R25.instrument,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,5be432c,2ed036b
+SL.R26.Y1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,afc4e76,67c622b
+SL.R26.Y2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,afc4e76,67c622b
+SL.R26.Y2prime,towers/seven_levels/PREREG.md,inconclusive,A: registration commit pushed before the scoring commit,afc4e76,67c622b
+SL.R26.Y3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,afc4e76,67c622b
+SL.R26.Y4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,afc4e76,67c622b
+SL.R26.Y5,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,afc4e76,67c622b
+SL.R26.W1,towers/seven_levels/PREREG.md,inconclusive,A: registration commit pushed before the scoring commit,afc4e76,67c622b
+SL.R26.R2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,afc4e76,67c622b
+SL.R26.R3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,afc4e76,67c622b
+SL.R26.instrument,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,afc4e76,67c622b
+SL.R27.Q1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,b8e5fde,c911bed
+SL.R27.Q2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,b8e5fde,c911bed
+SL.R27.Q3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,b8e5fde,c911bed
+SL.R27.Z1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,b8e5fde,c911bed
+SL.R27.Z2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,b8e5fde,c911bed
+SL.R27.instrument,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,b8e5fde,c911bed
+SL.R28.B1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,1ec5bb8,887d3bf
+SL.R28.B2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,1ec5bb8,887d3bf
+SL.R28.B3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,1ec5bb8,887d3bf
+SL.R28.B4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,1ec5bb8,887d3bf
+SL.R28.B5,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,1ec5bb8,887d3bf
+SL.R28.instrument,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,1ec5bb8,887d3bf
+SL.R29.forced,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,fb9b5c0,a459d29
+SL.R29.Q1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,fb9b5c0,a459d29
+SL.R29.Q2a,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,fb9b5c0,a459d29
+SL.R29.Q2b,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,fb9b5c0,a459d29
+SL.R29.Q3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,fb9b5c0,a459d29
+SL.R29.Q4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,fb9b5c0,a459d29
+SL.R29.Q5,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,fb9b5c0,a459d29
+SL.R30.P1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,b19b5c0,67a4703
+SL.R30.P2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,b19b5c0,67a4703
+SL.R30.P3,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,b19b5c0,67a4703
+SL.R30.P4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,b19b5c0,67a4703
+SL.R31.R1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,2e5d136,8272b34
+SL.R31.R2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,2e5d136,8272b34
+SL.R31.R3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,2e5d136,8272b34
+SL.R31.R4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,2e5d136,8272b34
+SL.R32.E1,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,9d2f509,5523d0f
+SL.R32.E1b,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,9d2f509,5523d0f
+SL.R32.E2,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,9d2f509,5523d0f
+SL.R32.E3,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,9d2f509,5523d0f
+SL.R32.E4,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,9d2f509,5523d0f
+SL.R33.W1a,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,74958a0,1216c4d
+SL.R33.W2a,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,74958a0,1216c4d
+SL.R33.W3a,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,74958a0,1216c4d
+SL.R33.W1b,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,74958a0,1216c4d
+SL.R33.W2b,towers/seven_levels/PREREG.md,held,A: registration commit pushed before the scoring commit,74958a0,1216c4d
+SL.R33.W3b,towers/seven_levels/PREREG.md,died,A: registration commit pushed before the scoring commit,74958a0,1216c4d
+BM.CL.A1,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.A2,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.A3,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.A4,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.A5,towers/binary_magic/code_lens/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.A6,towers/binary_magic/code_lens/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.A7,towers/binary_magic/code_lens/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.A8,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.B1,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.B2,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.B3,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.C1,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.C2,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.O1,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.O2,towers/binary_magic/code_lens/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.O3,towers/binary_magic/code_lens/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.O4,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.O5,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.R1,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.R2,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.R3,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.R4,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.R5,towers/binary_magic/code_lens/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.T1,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.F1,towers/binary_magic/code_lens/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.F2,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.F3,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.H1,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.H2,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.H3,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.H4,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.H5,towers/binary_magic/code_lens/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.H6,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.H7,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.H8,towers/binary_magic/code_lens/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.H9,towers/binary_magic/code_lens/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.H10,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.H11,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.V1,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.V2,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.V3,towers/binary_magic/code_lens/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.V4,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.V5,towers/binary_magic/code_lens/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.V6,towers/binary_magic/code_lens/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.V7,towers/binary_magic/code_lens/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.V7b,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.V8,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.V9,towers/binary_magic/code_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.V10,towers/binary_magic/code_lens/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.CL.V11,towers/binary_magic/code_lens/PREREG.md,unscored,"E': imported, never scored",,
+BM.MS.W1,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.W2,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.W3,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.W4,towers/binary_magic/magic_sets/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.T4,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.T5,towers/binary_magic/magic_sets/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.T6,towers/binary_magic/magic_sets/PREREG.md,withdrawn,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.M1,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.M2,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.M3,towers/binary_magic/magic_sets/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.N6,towers/binary_magic/magic_sets/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.N7,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.NZ,towers/binary_magic/magic_sets/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.TH1,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.TH2,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.TH3,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.Q1,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.Q2,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.U1,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.U2,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.U3,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.U4,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.L0,towers/binary_magic/magic_sets/PREREG.md,unscored,"F: registered in the import commit, never scored",cd2b2d6,
+BM.MS.L1,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.L2,towers/binary_magic/magic_sets/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.MS.L3full,towers/binary_magic/magic_sets/PREREG.md,held,A: registration commit pushed before the scoring commit,cd2b2d6,"ba146fa (partial), fd3bab1 (final)"
+BM.MS.L4,towers/binary_magic/magic_sets/PREREG.md,held,A: registration commit pushed before the scoring commit,cd2b2d6,ba146fa
+BM.VL.D1,towers/binary_magic/void_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VL.D2,towers/binary_magic/void_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VL.D3,towers/binary_magic/void_lens/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.VL.D4,towers/binary_magic/void_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VL.E1,towers/binary_magic/void_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VL.E2,towers/binary_magic/void_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VL.I1,towers/binary_magic/void_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VL.I2,towers/binary_magic/void_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VL.I3,towers/binary_magic/void_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VL.I4,towers/binary_magic/void_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VL.I5,towers/binary_magic/void_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VL.P1,towers/binary_magic/void_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VL.P2,towers/binary_magic/void_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VL.P3,towers/binary_magic/void_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VL.H1,towers/binary_magic/void_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VL.H2,towers/binary_magic/void_lens/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+BM.VL.H3,towers/binary_magic/void_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VL.H4,towers/binary_magic/void_lens/PREREG.md,unscored,"E': imported, never scored",,
+BM.VL.Q1,towers/binary_magic/void_lens/PREREG.md,unscored,"E': imported, never scored",,
+BM.VL.Q2,towers/binary_magic/void_lens/PREREG.md,unscored,"E': imported, never scored",,
+BM.VL.P4,towers/binary_magic/void_lens/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VLA.A1,towers/binary_magic/void_lens/applications/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VLA.A2,towers/binary_magic/void_lens/applications/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VLA.A3,towers/binary_magic/void_lens/applications/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VLA.A4,towers/binary_magic/void_lens/applications/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VLA.A5,towers/binary_magic/void_lens/applications/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+BM.VLA.A6,towers/binary_magic/void_lens/applications/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+PM.S1,towers/planes_and_mirrors/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+PM.S2,towers/planes_and_mirrors/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+PM.S3,towers/planes_and_mirrors/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+PM.S4,towers/planes_and_mirrors/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+PM.S5,towers/planes_and_mirrors/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+PM.S6,towers/planes_and_mirrors/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+PM.S7,towers/planes_and_mirrors/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+KL.K1,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.K2a,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.K2b,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.K3a,towers/kernel_ledger/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+KL.K3b,towers/kernel_ledger/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+KL.K3c,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.K4a,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.K4b,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.K5a,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.K5b,towers/kernel_ledger/PREREG.md,unscored,"E': imported, never scored",,
+KL.F1,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.F2,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.F3,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.M0,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.M1,towers/kernel_ledger/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+KL.M2,towers/kernel_ledger/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+KL.M3,towers/kernel_ledger/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+KL.E1,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.E2,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.E3,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.W1,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.W2,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.W3,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.T1,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.T2,towers/kernel_ledger/PREREG.md,unscored,"E': imported, never scored",,
+KL.T3,towers/kernel_ledger/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+KL.T4,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.T5,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.T6,towers/kernel_ledger/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+KL.T7,towers/kernel_ledger/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KL.K10a,towers/kernel_ledger/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+KL.K10b,towers/kernel_ledger/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+KLR.R1,towers/kernel_ledger/robustness/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KLR.R2,towers/kernel_ledger/robustness/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KLR.R3,towers/kernel_ledger/robustness/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KLR.R4,towers/kernel_ledger/robustness/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KLR.R5,towers/kernel_ledger/robustness/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+KLR.R6,towers/kernel_ledger/robustness/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+FR.D1.shape,lab/frontiers/FRONTIERS.md,died,D: committed after its run; file time only (no outside timestamp),3c5e594,3c5e594
+FR.D1.regulator,lab/frontiers/FRONTIERS.md,held,D: committed after its run; file time only (no outside timestamp),3c5e594,3c5e594
+FR.D1.secondary,lab/frontiers/FRONTIERS.md,held,D: committed after its run; file time only (no outside timestamp),3c5e594,3c5e594
+FR.RK1.P1,lab/frontiers/D1_REGISTRATION_RANK1.md,held,D: committed after its run; file time only (no outside timestamp),3c5e594,3c5e594
+FR.RK1.P2,lab/frontiers/D1_REGISTRATION_RANK1.md,died,D: committed after its run; file time only (no outside timestamp),3c5e594,3c5e594
+FR.RK1.P3,lab/frontiers/D1_REGISTRATION_RANK1.md,died,D: committed after its run; file time only (no outside timestamp),3c5e594,3c5e594
+FR.CL.words,lab/frontiers/D1_REGISTRATION_CLOSENESS.md,died,C: committed after its run; sha256 seal in the file matches the text,3c5e594,3c5e594
+FR.CL.S1c,lab/frontiers/D1_REGISTRATION_CLOSENESS.md,held,C: committed after its run; sha256 seal in the file matches the text,3c5e594,3c5e594
+FR.CL.P1,lab/frontiers/D1_REGISTRATION_CLOSENESS.md,inconclusive,C: committed after its run; sha256 seal in the file matches the text,3c5e594,3c5e594
+FR.CL.P3,lab/frontiers/D1_REGISTRATION_CLOSENESS.md,died,C: committed after its run; sha256 seal in the file matches the text,3c5e594,3c5e594
+FR.SYM.Q1,lab/frontiers/D1_REGISTRATION_SYMMETRIC.md,not_decided,C: committed after its run; sha256 seal in the file matches the text,3c5e594,3c5e594
+FR.SM.S1,lab/frontiers/D1_REGISTRATION_SMALL.md,held,C: committed after its run; sha256 seal in the file matches the text,ec07756,ec07756
+FR.SM.DISC,lab/frontiers/D1_REGISTRATION_SMALL.md,held,C: committed after its run; sha256 seal in the file matches the text,ec07756,ec07756
+FR.SM.R3,lab/frontiers/D1_REGISTRATION_SMALL.md,held,C: committed after its run; sha256 seal in the file matches the text,ec07756,ec07756
+FR.SM.sec1,lab/frontiers/D1_REGISTRATION_SMALL.md,held,C: committed after its run; sha256 seal in the file matches the text,ec07756,ec07756
+FR.SM.sec2,lab/frontiers/D1_REGISTRATION_SMALL.md,held,C: committed after its run; sha256 seal in the file matches the text,ec07756,ec07756
+FR.W.primary,lab/frontiers/D1_REGISTRATION_BADPRIMES.md,unscored,B: registration committed and pushed; not yet scored,6136c3a,
+FR.W.dose,lab/frontiers/D1_REGISTRATION_BADPRIMES.md,unscored,B: registration committed and pushed; not yet scored,6136c3a,
+FR.W.step,lab/frontiers/D1_REGISTRATION_BADPRIMES.md,unscored,B: registration committed and pushed; not yet scored,6136c3a,
+FR.TP.101,lab/frontiers/TWO_PAIRS_AND_ONE.md,held,D: committed after its run; file time only (no outside timestamp),3c5e594,3c5e594
+MW.R1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_thin_triangles.md,held,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
+MW.R2,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_thin_triangles_2.md,held,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
+MW.R3.H1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_honeycomb_limit.md,unscored,"E': imported, never scored",81297a4,81297a4
+MW.R3.H2,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_honeycomb_limit.md,unscored,"E': imported, never scored",81297a4,81297a4
+MW.R3.rival,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_honeycomb_limit.md,unscored,"E': imported, never scored",81297a4,81297a4
+MW.R4,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_hidden_loops.md,held,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
+MW.R5.T1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_threshold_0607.md,unscored,"E': imported, never scored",81297a4,81297a4
+MW.R5.T2,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_threshold_0607.md,died,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
+MW.R5.T3,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_threshold_0607.md,died,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
+MW.R6.A1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_curve_of_the_curve.md,held,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
+MW.R6.B1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_curve_of_the_curve.md,held,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
+MW.R7.P1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_points_on_the_loop.md,held,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
+MW.R7.mundane,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_points_on_the_loop.md,died,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
+MW.R8.sanity,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_the_space_they_require.md,held,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
+MW.R8.Q1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_the_space_they_require.md,held,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
+MW.R8.dir,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_the_space_they_require.md,died,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
+MW.R9.L1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-21_every_loop_fails_a_little.md,died,A: registration commit pushed before the scoring commit,81297a4,bb96062
+MW.R9.L2,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-21_every_loop_fails_a_little.md,held,A: registration commit pushed before the scoring commit,81297a4,bb96062
+MW.R9.L3strict,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-21_every_loop_fails_a_little.md,died,A: registration commit pushed before the scoring commit,81297a4,bb96062
+MW.R9.L3graded,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-21_every_loop_fails_a_little.md,held,A: registration commit pushed before the scoring commit,81297a4,bb96062
+MW.R9.rival,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-21_every_loop_fails_a_little.md,died,A: registration commit pushed before the scoring commit,81297a4,bb96062
+MW.R10.W0,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-24_the_watkins_tension.md,held,A: registration commit pushed before the scoring commit,4ca6f7d,d5bf7d5
+MW.R10.W1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-24_the_watkins_tension.md,died,A: registration commit pushed before the scoring commit,4ca6f7d,d5bf7d5
+MW.R10.W2,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-24_the_watkins_tension.md,not_decided,A: registration commit pushed before the scoring commit,4ca6f7d,d5bf7d5
+MW.R10.rival,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-24_the_watkins_tension.md,died,A: registration commit pushed before the scoring commit,4ca6f7d,d5bf7d5
+MW.R10.W3,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-24_the_watkins_tension.md,died,A: registration commit pushed before the scoring commit,4ca6f7d,d5bf7d5
+MW.R11.R0,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-23_the_squared_lead.md,held,A: registration commit pushed before the scoring commit,4621405,e714480
+MW.R11.R1,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-23_the_squared_lead.md,held,A: registration commit pushed before the scoring commit,4621405,e714480
+MW.R11.R2,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-23_the_squared_lead.md,held,A: registration commit pushed before the scoring commit,4621405,e714480
+MW.R11.R3,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-23_the_squared_lead.md,held,A: registration commit pushed before the scoring commit,4621405,e714480
+MW.R11.R4,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-23_the_squared_lead.md,died,A: registration commit pushed before the scoring commit,4621405,e714480
+GL.G1a,lab/generation_loop/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+GL.G1b,lab/generation_loop/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+GL.G2a,lab/generation_loop/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+GL.G2b,lab/generation_loop/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+GL.G3a,lab/generation_loop/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+GL.G3b,lab/generation_loop/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+GL.G3c,lab/generation_loop/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+GL.G4a,lab/generation_loop/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+GL.G5a,lab/generation_loop/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+GL.G6a,lab/generation_loop/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+GL.G6b,lab/generation_loop/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
+GL.G6c,lab/generation_loop/PREREG.md,unscored,"E': imported, never scored",,
+GL.G7a,lab/generation_loop/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+GL.G7b,lab/generation_loop/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+GL.G8a,lab/generation_loop/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+GL.G8b,lab/generation_loop/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+GL.G9a,lab/generation_loop/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+GL.G9b,lab/generation_loop/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+GL.G9c,lab/generation_loop/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+GL.G10a,lab/generation_loop/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+GL.G10b,lab/generation_loop/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+GL.G10c,lab/generation_loop/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
+AL.A0,lab/alpha_137/PREREG.md,held,A: registration commit pushed before the scoring commit,8d54ab0,c8b7e1f
+AL.A1,lab/alpha_137/PREREG.md,died,A: registration commit pushed before the scoring commit,8d54ab0,c8b7e1f
+AL.A2,lab/alpha_137/PREREG.md,died,A: registration commit pushed before the scoring commit,8d54ab0,c8b7e1f
+AL.A3,lab/alpha_137/PREREG.md,held,A: registration commit pushed before the scoring commit,8d54ab0,c8b7e1f
+GC.G0,lab/genetic_code/PREREG.md,held,A: registration commit pushed before the scoring commit,d2485b4,46cd126
+GC.G1,lab/genetic_code/PREREG.md,died,A: registration commit pushed before the scoring commit,d2485b4,46cd126
+GC.G2,lab/genetic_code/PREREG.md,died,A: registration commit pushed before the scoring commit,d2485b4,46cd126
+GC.G3,lab/genetic_code/PREREG.md,held,A: registration commit pushed before the scoring commit,d2485b4,46cd126
+GC.H1,lab/genetic_code/PREREG.md,held,A: registration commit pushed before the scoring commit,88440d4,32e5282
+GC.H2,lab/genetic_code/PREREG.md,died,A: registration commit pushed before the scoring commit,88440d4,32e5282
+GC.H3,lab/genetic_code/PREREG.md,held,A: registration commit pushed before the scoring commit,88440d4,32e5282
+GC.H4,lab/genetic_code/PREREG.md,held,A: registration commit pushed before the scoring commit,88440d4,32e5282
+GC.H5,lab/genetic_code/PREREG.md,held,A: registration commit pushed before the scoring commit,88440d4,32e5282
+PR.P1,lab/predictions/README.md,unscored,P: dated bet committed in cf28e9f; outside outcome pending (unscored),cf28e9f,
+PR.P2,lab/predictions/README.md,unscored,P: dated bet committed in cf28e9f; outside outcome pending (unscored),cf28e9f,
+PR.P3,lab/predictions/README.md,unscored,P: dated bet committed in cf28e9f; outside outcome pending (unscored),cf28e9f,
+PR.P4,lab/predictions/README.md,unscored,P: dated bet committed in cf28e9f; outside outcome pending (unscored),cf28e9f,
+PR.P5,lab/predictions/README.md,unscored,P: dated bet committed in cf28e9f; outside outcome pending (unscored),cf28e9f,
+PR.P6,lab/predictions/README.md,unscored,P: dated bet committed in cf28e9f; outside outcome pending (unscored),cf28e9f,
+PR.P7,lab/predictions/README.md,unscored,P: dated bet committed in cf28e9f; outside outcome pending (unscored),cf28e9f,
+PR.P8,lab/predictions/README.md,unscored,P: dated bet committed in cf28e9f; outside outcome pending (unscored),cf28e9f,
+LENS.7,THE_LENS.md,held,A: registration commit pushed before the scoring commit,0a74851,b9b35a6

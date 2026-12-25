@@ -1,0 +1,34 @@
+BM.VL.D1¦towers/binary_magic/void_lens/PREREG.md¦119¦2026-10-24¦Round 8¦unstated¦¦held¦structural¦calibration (translation check); n = 3..21 seen before the derivation, 23..61 fresh; [thread: STATUS.md 'A claude.ai chat proposed, Claude Code checked, and the author steered']
+BM.VL.D2¦towers/binary_magic/void_lens/PREREG.md¦120¦2026-10-24¦Round 8¦unstated¦¦held¦structural¦calibration (translation check)
+BM.VL.D3¦towers/binary_magic/void_lens/PREREG.md¦121¦2026-10-24¦Round 8¦unstated¦¦died¦structural¦real prediction; repo 'lost' (800 not 28,800; family too narrow)
+BM.VL.D4¦towers/binary_magic/void_lens/PREREG.md¦122¦2026-10-24¦Round 8¦unstated¦¦held¦structural¦real prediction
+BM.VL.E1¦towers/binary_magic/void_lens/PREREG.md¦123¦2026-10-24¦Round 8¦unstated¦¦held¦structural¦calibration (translation check)
+BM.VL.E2¦towers/binary_magic/void_lens/PREREG.md¦124¦2026-10-24¦Round 8¦unstated¦¦held¦structural¦calibration (kind 'check of a published claim', Moler)
+BM.VL.I1¦towers/binary_magic/void_lens/PREREG.md¦125¦2026-10-24¦Round 8¦unstated¦¦held¦structural¦calibration (translation check)
+BM.VL.I2¦towers/binary_magic/void_lens/PREREG.md¦126¦2026-10-24¦Round 8¦unstated¦¦held¦structural¦real prediction
+BM.VL.I3¦towers/binary_magic/void_lens/PREREG.md¦127¦2026-10-24¦Round 8¦unstated¦¦held¦structural¦real prediction
+BM.VL.I4¦towers/binary_magic/void_lens/PREREG.md¦128¦2026-10-24¦Round 8¦unstated¦¦held¦structural¦calibration (translation check)
+BM.VL.I5¦towers/binary_magic/void_lens/PREREG.md¦129¦2026-10-24¦Round 8¦unstated¦¦held¦structural¦real prediction
+BM.VL.P1¦towers/binary_magic/void_lens/PREREG.md¦134¦¦Round 8b¦unstated¦'real (memory)': 'I recall that total ... from the literature' (first-person writer)¦held¦structural¦real prediction (registered after a debug run showed D3 failing)
+BM.VL.P2¦towers/binary_magic/void_lens/PREREG.md¦135¦¦Round 8b¦unstated¦¦held¦structural¦calibration (translation check)
+BM.VL.P3¦towers/binary_magic/void_lens/PREREG.md¦136¦¦Round 8b¦unstated¦¦held¦structural¦real prediction
+BM.VL.H1¦towers/binary_magic/void_lens/PREREG.md¦169¦¦Round 8c¦unstated¦¦held¦structural¦kind 'translation + real': counted as a real prediction for its real part (as the repo's tally does)
+BM.VL.H2¦towers/binary_magic/void_lens/PREREG.md¦170¦¦Round 8c¦unstated¦¦died¦structural¦real prediction; 5 of 19 singular squares have no void certificate
+BM.VL.H3¦towers/binary_magic/void_lens/PREREG.md¦171¦¦Round 8c¦unstated¦¦held¦structural¦real prediction
+BM.VL.H4¦towers/binary_magic/void_lens/PREREG.md¦164¦¦Round 8c¦unstated¦¦unscored¦¦registered as 'exploratory ... Not a prediction'; no score row (outcome_line = registration row)
+BM.VL.Q1¦towers/binary_magic/void_lens/PREREG.md¦206¦¦Round 8d¦unstated¦¦unscored¦structural¦real prediction; not run (the annealer found no pandiagonal 7x7 square); repo: 'Q1 and Q2 stay unscored'
+BM.VL.Q2¦towers/binary_magic/void_lens/PREREG.md¦206¦¦Round 8d¦unstated¦¦unscored¦structural¦real prediction; not run (method failure)
+BM.VL.P4¦towers/binary_magic/void_lens/PREREG.md¦220¦¦Round 8e¦unstated¦¦held¦structural¦calibration (translation check); first run used 2,000 samples by a typo, rerun at the registered 20,000
+BM.VLA.A1¦towers/binary_magic/void_lens/applications/PREREG.md¦20¦2026-10-24¦Applications¦unstated¦¦held¦structural¦calibration (translation test of a published result; excluded from the running record)
+BM.VLA.A2¦towers/binary_magic/void_lens/applications/PREREG.md¦21¦2026-10-24¦Applications¦unstated¦¦held¦structural¦calibration (translation test)
+BM.VLA.A3¦towers/binary_magic/void_lens/applications/PREREG.md¦22¦2026-10-24¦Applications¦unstated¦¦held¦structural¦calibration (translation test)
+BM.VLA.A4¦towers/binary_magic/void_lens/applications/PREREG.md¦23¦2026-10-24¦Applications¦unstated¦¦held¦structural¦calibration (translation test); STATUS.md says A4 now reports SKIPPED when an optional library is missing
+BM.VLA.A5¦towers/binary_magic/void_lens/applications/PREREG.md¦24¦2026-10-24¦Applications¦unstated¦¦held¦structural¦calibration (translation test)
+BM.VLA.A6¦towers/binary_magic/void_lens/applications/PREREG.md¦25¦2026-10-24¦Applications¦unstated¦¦held¦structural¦calibration (translation test; Chebotarev)
+PM.S1¦towers/planes_and_mirrors/PREREG.md¦21¦2026-10-23¦Round 4 (cube between two spheres)¦unstated¦¦held¦structural¦calibration (translation check); [thread: binary-magic HANDOFF calls this Round 4]
+PM.S2¦towers/planes_and_mirrors/PREREG.md¦22¦2026-10-23¦Round 4 (cube between two spheres)¦unstated¦¦died¦numeric¦calibration (translation check); repo 'lost': registration used the mean radius, the exact statement is the rms radius (0.960 vs 1.000 at n = 3)
+PM.S3¦towers/planes_and_mirrors/PREREG.md¦23¦2026-10-23¦Round 4 (cube between two spheres)¦unstated¦¦held¦structural¦calibration (translation check)
+PM.S4¦towers/planes_and_mirrors/PREREG.md¦24¦2026-10-23¦Round 4 (cube between two spheres)¦unstated¦¦held¦structural¦calibration (translation check)
+PM.S5¦towers/planes_and_mirrors/PREREG.md¦25¦2026-10-23¦Round 4 (cube between two spheres)¦unstated¦¦held¦numeric¦calibration (translation check of Krivine's bound)
+PM.S6¦towers/planes_and_mirrors/PREREG.md¦26¦2026-10-23¦Round 4 (cube between two spheres)¦unstated¦¦held¦numeric¦real prediction; 'held (at equality)': max ratio exactly sqrt 2, never beaten
+PM.S7¦towers/planes_and_mirrors/PREREG.md¦27¦2026-10-23¦Round 4 (cube between two spheres)¦unstated¦¦died¦structural¦real prediction; mean ratio zigzags with parity
