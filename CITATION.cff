@@ -2,7 +2,7 @@ cff-version: 1.2.0
 title: "Trinity Infinity Geometry: the integers 0-9 as shapes, and the towers of higher mathematics they point to"
 message: "If you use this work, please cite it using the metadata from this file."
 type: software
-version: "2.0.0"
+version: "2.0.1"
 doi: 10.5281/zenodo.20149180
 authors:
   - given-names: "Brayden Ross"
