@@ -1,30 +1,32 @@
-# Note to Dane Wachs: draft (fourth version)
+# Murmurations at rank 2: the regulator at fixed leading value, the shape of the Mordell–Weil lattice, and Szpiro's ratio
 
-> **Unsent.** This draft was never sent. On 2026-12-24 Brayden decided not to send any of these drafts, and to
-> post them here, labeled unsent, as a record.
+*A note by Brayden Ross Sanders, written with AI assistance (Claude Code) and not reviewed by anyone. It began on
+2026-12-24 as a draft letter, never sent. Later that day it became this plain note, with no addressee.*
 
-**Status:** draft for Brayden to send from his own email, if he chooses. Claude never sends it.
-- **Held**, on Brayden's word of 2026-12-24: "we will just post the notes to other authors and hold them to send for
-  later."
-- **History.**
-  - First drafted 2026-12-24 under the frontiers plan (direction 1, Extend 4).
-  - Second version, after claudechat's review relayed by Brayden:
-    - the regulator first;
-    - his current versions cited;
-    - the failed guesses kept in;
-    - one line about Watkins;
-    - the shape test run again with no bins.
-  - Third version, after the fresh prime-conductor set, where neither result carried over.
-  - Fourth version, after a registered repeat on Cremona's conductors 10,000–99,999, where all three held:
-    - the shape (§2);
-    - the discriminant, now read as Szpiro's ratio (§3);
-    - the regulator (§1).
-  - Corrected on 2026-12-24 (one sentence): §3's last line had said the effect of Szpiro's ratio "fits" Sawin and
-    Sutherland (arXiv 2504.12295). It does not follow from their paper: their density depends only on p/N, and
-    their averages never fix the conductor.
-- **Set W.** The registered test on set W (sealed 2026-12-24 18:19:08) had not finished when this was posted. Its
+**History, dated.**
+- **First version** (2026-12-24), under the frontiers plan (direction 1, Extend 4).
+- **Second version,** after claudechat's review relayed by Brayden:
+  - the regulator first;
+  - the papers' current versions cited;
+  - the failed guesses kept in;
+  - one line about Watkins;
+  - the shape test run again with no bins.
+- **Third version,** after the fresh prime-conductor set, where neither result carried over.
+- **Fourth version,** after a registered repeat on Cremona's conductors 10,000–99,999, where all three held:
+  - the shape (§2);
+  - the discriminant, now read as Szpiro's ratio (§3);
+  - the regulator (§1).
+- **Corrected on 2026-12-24 (one sentence).** §3's last line had said the effect of Szpiro's ratio "fits" Sawin and
+  Sutherland (arXiv 2504.12295). It does not follow from their paper: their density depends only on p/N, and their
+  averages never fix the conductor.
+- **Corrected on 2026-12-24, on conversion to a plain note.** The first open question had said only the abstract of
+  Wachs's local-factors paper (arXiv 2603.22807v2) had been read. The frontier list records that it was read from its
+  LaTeX the same day: it is rank 0 only, with no regulator and no rank 2.
+- **Set W.** The registered test on set W (sealed 2026-12-24 18:19:08) had not finished when this note was written. Its
   result will be added here, whichever way it goes.
-- **It rests on six registrations in `lab/frontiers/`:**
+
+**What it rests on.**
+- **Six registrations in `lab/frontiers/`:**
   - `D1_REGISTRATION.md` (rank 2, held out; 23:46:56 on 12-23);
   - `D1_REGISTRATION_RANK1.md` (rank 1);
   - `D1_REGISTRATION_CLOSENESS.md`, with its amendment (the prime set);
@@ -33,22 +35,14 @@
 - **Every number below is from `lab/frontiers/results/` as of 2026-12-24.** The table at the end marks which ones are
   exploratory.
 
-**To:** Dane Wachs, The University of Arizona. His address is printed on the first page of arXiv 2603.04604 (and of
-2603.22807).
-
-**Subject:** Murmurations at rank 2: the regulator at fixed leading value, the shape of the Mordell–Weil lattice, and
-Szpiro's ratio
-
-**Attach:** `lab/frontiers/results/d1_figure.png`
-
 ---
 
-Dear Dane Wachs,
+**Where it starts.** This extends Dane Wachs's two papers, both as revised on 9 October 2026:
+- "BSD Invariants and Murmurations of Elliptic Curves" (arXiv 2603.04604v3);
+- "Murmurations, Periods, and Local Factors" (arXiv 2603.22807v2).
 
-I am an amateur who has been reading your "BSD Invariants and Murmurations of Elliptic Curves" (arXiv 2603.04604v3) and
-"Murmurations, Periods, and Local Factors" (2603.22807v2), both as revised on 9 October 2026. The first notes that "the
-conditioning on L(E,1) was not repeated at rank ≥ 1". With AI assistance I carried that conditioning to ranks 2 and 1,
-with each test registered before its data were opened. Two short questions are at the end.
+The first notes that "the conditioning on L(E,1) was not repeated at rank ≥ 1". With AI assistance, that conditioning
+was carried here to ranks 2 and 1, with each test registered before its data were opened.
 
 **Setup.**
 - **Profile of a curve:** the mean of a_p over 15 bins of p/N, up to 0.15.
@@ -62,14 +56,15 @@ with each test registered before its data were opened. Two short questions are a
     PARI.
   - **Rank 1:** Cremona, conductors 100,000–199,999; 221,906 curves.
 - **Checks:** every BSD identity holds to 4·10⁻¹⁶.
+- **Figure:** [`d1_figure.png`](../lab/frontiers/results/d1_figure.png), set A only.
 
 **1. The regulator at fixed leading value.**
 - It moves the profile: z = 27 on A and 19 at rank 1. On B, registered as a repeat along A's curve, z = 11.8, at the
   same size as on A.
-- Your 2603.22807v2 shows that coarse conditioning can make such effects. With smooth controls and no bins it gives
-  27.9 on A, and 19.5 with the Tamagawa product also held.
+- Wachs's 2603.22807v2 shows that coarse conditioning can make such effects. With smooth controls and no bins the
+  regulator's effect gives 27.9 on A, and 19.5 with the Tamagawa product also held.
 - By BSD, at fixed leading value the regulator varies inversely with Ω·∏c_p·|Ш|/|T|². So this is the
-  murmuration-scale counterpart of your period–trace correlation at fixed L(E,1): an extension, not a discovery.
+  murmuration-scale counterpart of Wachs's period–trace correlation at fixed L(E,1): an extension, not a discovery.
 - A registered guess, that its curves at ranks 1 and 2 would match, failed (correlation −0.43; figure, right).
 - On P it is not shown (z = 1.8), at a fifth to a half of A's size.
 
@@ -98,10 +93,11 @@ with each test registered before its data were opened. Two short questions are a
 - Sawin and Sutherland's density (arXiv 2504.12295) neither implies nor rules this out: it depends only on p/N, and
   their averages never fix the conductor.
 
-**Two questions.**
-1. **Is either of these known?** That at fixed conductor, Szpiro's ratio changes the murmuration (with a distinct one
-   at σ = 1), or that at fixed regulator the shape of the rank-2 lattice does. I have read only the abstract of your
-   local-factors paper. If it or another paper already covers this, a pointer would be enough.
+**Open questions.**
+1. **Is either of these known?**
+   - That at fixed conductor, Szpiro's ratio changes the murmuration, with a distinct one at σ = 1.
+   - That at fixed regulator, the shape of the rank-2 lattice does.
+   - Wachs's 2603.22807v2, read from its LaTeX, is rank 0 only and has neither; another paper might.
 2. **The turn at moderate primes.** At conductors near 10⁵, a_p correlates with the leading value positively at
    p ≤ 7, as the series for L^(r)(E,1) suggests. Then the sign turns: at rank 1 from about p = 40, and at rank 2 from
    p = 11.
@@ -109,24 +105,15 @@ with each test registered before its data were opened. Two short questions are a
      at about −0.5, and the turn comes later when g1 is small.
    - That looks like the explicit formula. Is that the whole story, and is there a paper that treats it?
 
-Even a one-line answer to either would help me a great deal.
-
-The registrations, scripts and outputs are on one page. They were made with AI help (Claude Code) and have not been
-reviewed by anyone: https://github.com/TiredofSleep/trinity-infinity-geometry/tree/main/lab/frontiers
-
-With thanks for your papers,
-Brayden Ross Sanders
-
-P.S. I also have a short question for Mark Watkins about §6.4 of "Some heuristics about elliptic curves". If you know a
-current address for him, I would be grateful.
+The registrations, scripts and outputs are in [`lab/frontiers/`](../lab/frontiers/).
 
 ---
 
-**What each sentence rests on** (so you can answer a follow-up yourself; "A" = set C in the files, "B" = set S):
+**What each claim rests on** (paths in `lab/frontiers/`; "A" = set C in the files, "B" = set S):
 
 | claim | where |
 |---|---|
-| his versions, the quote | arXiv abstract pages, 2026-12-24: 2603.04604v3 and 2603.22807v2, both 9 Oct 2026. The quote is line 834 of v3's LaTeX source. 2603.22807v2's abstract names "artefacts of decile conditioning" |
+| the papers' versions, the quote | arXiv abstract pages, 2026-12-24: 2603.04604v3 and 2603.22807v2, both 9 Oct 2026. The quote is line 834 of v3's LaTeX source. 2603.22807v2's abstract names "artefacts of decile conditioning"; it was also read from its LaTeX (`FRONTIERS.md`, "Literature, rechecked 2026-12-24") |
 | regulator at fixed leading value: A 27.2, rank 1 19.2; curves −0.433 | `results/d1_registered_test_heldout.txt`, `results/d1_rank1_test.txt` (registered) |
 | B 11.8, same size (1.03) | `results/d1_small_S.txt` (registered R3) |
 | no bins 27.9; 19.5 with Tamagawa held | `results/d1_posthoc_R3c.txt` (exploratory) |
@@ -140,13 +127,5 @@ current address for him, I would be grateful.
 | B 12.35, 0.90 of A's size, curve +0.966 | `results/d1_small_S.txt` (registered DISC) |
 | σ = 1 murmuration: A +0.934 / +0.508 | `results/d1_posthoc_P.txt` (exploratory) |
 | B +0.907 / +0.540 | `results/d1_small_S.txt` (registered secondary prediction) |
+| Sawin and Sutherland neither imply nor rule out the Szpiro effect | arXiv 2504.12295v2, read 2026-12-24; `FRONTIERS.md`, "Two outside works checked" |
 | the turn at moderate primes; the lowest zero | `results/d1_check_small_primes*.txt` (exploratory; part 4's guesses were stated in its script before it ran) |
-
-**Before sending:**
-- [ ] Push the set-B results first: the link points to them. The frontiers folder was pushed at 3c5e594, before set B.
-      That is your call.
-- [ ] Read it aloud once, and change anything that does not sound like you. Send only what you can stand behind.
-- [ ] Take his address from the first page of arXiv 2603.04604. Do not guess it.
-- [ ] Attach the figure (`lab/frontiers/results/d1_figure.png`). It shows set A only.
-- [ ] If a reply comes, save it (or a note of what he said) with the date. A reply from a named expert is one of the
-      outside gates in the grounding rule.

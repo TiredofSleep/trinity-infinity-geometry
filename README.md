@@ -1,5 +1,12 @@
 # Trinity Infinity Geometry
 
+**Search terms:** elliptic curves, murmurations, Mordell-Weil lattice, rank two, regulator, canonical height,
+Birch and Swinnerton-Dyer (BSD), Szpiro ratio, Tamagawa numbers, Cremona tables, Stein-Watkins database, LMFDB,
+PARI/GP, exponential sums, Kloosterman sums, Airy moments, Sato-Tate, modular forms, Galois representations,
+magic squares, OEIS, Steiner systems, magic sets, qudit magic states, T gate, Wigner negativity, Erdős problems,
+flow cytometry panel design, pre-registration, negative results, reproducible research, paradoxes, mathematics
+education.
+
 **One result, in standard terms.** For odd n, the determinant of the n × n magic square returned by MATLAB's
 `magic(n)` (de la Loubère's siamese square) is
 

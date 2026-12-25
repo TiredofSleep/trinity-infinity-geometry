@@ -2,6 +2,8 @@
 
 Written 2026-12-23 by Claude (chat) for Claude Code. Add-on to `handoff_2026-12-23b.zip`; its standing rules still apply
 (Brayden sends everything; commit or push only when he asks; his email stays private; re-run before quoting a number).
+Since 2026-12-24 Brayden contacts no one: the drafts once meant for other authors are plain notes with no addressee,
+in [`../../notes/`](../../notes/).
 
 **What this is.** Brayden asked for a pass over current applications and open problems where an outside,
 pattern-based eye might help, pushed as far as chat could take it, then handed to you "to kill or extend".
@@ -219,16 +221,16 @@ registration, the outcome and what was read after the run.
 - **A puzzle, unexplained.** At both ranks the sum of a_p over p < 200 falls as the leading value rises (rank
   correlations −0.24 and −0.32). Column 44 is PARI's L'(E,1) exactly, so the data are not the problem; my
   understanding is.
-- **Next.** Extend 4 goes ahead (Q2 ≥ 3): a one-page draft for the author of arXiv 2603.04604, in
-  `../../submissions/` (git-ignored). Sending it is Brayden's call.
+- **Next.** Extend 4 goes ahead (Q2 ≥ 3): a one-page draft for the author of arXiv 2603.04604.
 
-**Extend 4, done (2026-12-24).** The note is `../../submissions/7_note_to_wachs.md`.
+**Extend 4, done (2026-12-24).** It began as a draft letter and is now a plain note with no addressee:
+[`../../notes/7_rank2_murmurations.md`](../../notes/7_rank2_murmurations.md).
 - It was revised the same afternoon after claudechat's review:
   - the regulator first;
-  - his current versions, 2603.04604v3 and 2603.22807v2 (both 9 October 2026);
-  - one question at the end;
-  - a P.S. asking for Watkins's address.
-- **Held** by Brayden: "we will just post the notes to other authors and hold them to send for later."
+  - the current versions of the two papers, 2603.04604v3 and 2603.22807v2 (both 9 October 2026);
+  - one question at the end.
+- Brayden held it that day, and decided the same night to contact no one. It was never sent. It became a plain note,
+  with two dated corrections.
 
 **Extend 5, Brayden's prediction: registered at 12:37:54 and run as registered (2026-12-24).**
 `D1_REGISTRATION_CLOSENESS.md` holds the registration, the outcome and what was read after the run.
@@ -494,7 +496,8 @@ stripped lattice and lived in the corrections, the shape effect would be bad-pri
   - With Tamagawa held, C puts most of the effect in the correction part. The question is therefore open in that
     form, not closed.
 - **What it changed.**
-  - The held note to Wachs will not say "bad-prime structure seen through the lattice".
+  - The rank-2 note ([`../../notes/7_rank2_murmurations.md`](../../notes/7_rank2_murmurations.md)) will not say
+    "bad-prime structure seen through the lattice".
   - The registration on fresh curves (`D1_REGISTRATION_BADPRIMES.md`) names both directions for the dose-response,
     since the prediction sent with the hypothesis ("grows") had gone the other way on opened data by the time it was
     sealed.
@@ -513,6 +516,36 @@ trace of set W. It makes exact the hypothesis Brayden sent that evening.
 - **Power, stated first.** W passes a gap of 1.78 or more with 80% probability. It cannot show that a gap is absent.
 - **A bug found on the way and fixed before sealing.** cypari's polrootsreal returns 64-bit roots whatever the
   precision. That made the first height-difference bounds too generous on 127 curves. The registration describes it.
+
+**Two outside works checked (2026-12-24, night; from Brayden's novelty search).**
+- **Sawin and Sutherland (arXiv 2504.12295v2): the discriminant effect does not follow from their density.**
+  - Their murmuration density is a function of u = p/N alone.
+  - The conductor enters only through local factors at each prime. These depend on whether reduction there is good,
+    multiplicative or additive, never on how often p divides Δ.
+  - Their averages run over the whole family ordered by naive height, with N varying inside the average. They never
+    fix the conductor; the only conditions are prime conductor, and small primes not dividing N.
+  - So their formula neither implies nor rules out a discriminant effect at fixed conductor.
+  - Their height-ordered and conductor-ordered densities differ only at the prime 3, because the naive height uses the
+    short Weierstrass model, not through |Δ|. "Where D1 stands (after set S)" below calls their density the nearest
+    outside work; that holds only in this weak sense.
+  - One route stays open (a reading here, not theirs). Their density depends on the family's average traces at small
+    primes, so if curves of one conductor with different Szpiro ratios differ there, a discriminant effect could
+    follow. That is untested.
+- **Mladenovski's census: it overlaps with D1 in the shapes only.**
+  - The reference: T. Mladenovski, "A Reproducible Census of Rank-Two Mordell–Weil Lattice Shapes for Elliptic
+    Curves of Conductor Below 50,000", preprint v0.3.4, Zenodo, 23 November 2026, doi:10.5281/zenodo.24484370.
+    doi:10.5281/zenodo.24484369 resolves to the same record.
+  - It computes the same shape coordinate as D1, y = √det G / h1 of the Gauss-reduced height lattice. It covers all
+    23,612 rank-2 curves of Cremona's tables below conductor 50,000, part of set S's range, with Cremona's generators
+    accepted.
+  - It compares their distribution with the hyperbolic measure and with Watkins's §6.4. Its y tail is short: 21% have
+    y ≥ 2, against 47.7% under the hyperbolic measure.
+  - It is descriptive. It has no murmurations or a_p, and no Tamagawa numbers, bad primes, Szpiro's ratio or local
+    heights.
+  - It reads Cremona's allgens points [X:Y:Z] as (X/Z, Y/Z), which is right for those files. D1's Cremona data use
+    weighted triples (X/Z², Y/Z³); on 10001a1 only that reading lies on the curve.
+  - It also reports that Watkins's §6.4 tail fractions differ between arXiv v2 (35.4, 9.4, 1.7 and 0.2% for
+    y ≥ 2, 4, 8, 16) and his hosted copy (35.6, 9.7, 1.97 and 0.35%).
 
 **Where D1 stands (2026-12-24, after set S).** This replaces the two "Where D1 stands" summaries above.
 - **The lattice shape moves the murmuration of Cremona's rank-2 curves.**
@@ -535,7 +568,8 @@ trace of set W. It makes exact the hypothesis Brayden sent that evening.
 - **Next.**
   - A registered test of S1 on unseen curves with |Δ| = N. The Stein–Watkins package on disk also lists 1,000
     all-conductor tables (a.000–a.999). They are still packed and unopened; only the 100 prime tables were extracted.
-  - An outside reader. The held note to Wachs is the natural gate.
+  - An outside reader. None is being sought: since 2026-12-24 Brayden contacts no one. The rank-2 findings are in a
+    plain note, [`../../notes/7_rank2_murmurations.md`](../../notes/7_rank2_murmurations.md).
 
 ---
 
@@ -797,8 +831,9 @@ Robertson and Saracino 2008; the lower bound comes from a semidefinite certifica
     this cover gives at that size, as their manuscript says.
   - Not checked: their Lean proofs (the continuum cut-cell lemma is not formalised; Lean proves a weaker integer form,
     and the exhaustive check here covers widths ≤ 14 only), and Theorem C (δ3 = 117/2192, Toledo's claim).
-  - Their project asks for independent checks and gives a contact address in its README. Offering this result is
-    Brayden's call.
+  - Their project asks for independent checks. This one is not being offered, since Brayden contacts no one
+    (2026-12-24). It is written up as a plain note,
+    [`../../notes/8_erdos_1186_recheck.md`](../../notes/8_erdos_1186_recheck.md).
 - **#1186 is dropped under the kill rule.** Two sessions have ended in neither a Lean-checked statement nor an OEIS
   extension. The OEIS route is closed in practice: A121385 was extended to n = 95 by Carlos Toledo in November 2026,
   with certificates (OEIS revision 31). The problem is crowded: Quana Labs, Toledo, and the forum.
