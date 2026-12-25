@@ -34,6 +34,13 @@ committed just before this ledger, added one line.
 - **Set W's three predictions were scored after its run** (commit `7195d8c`): the primary not decided, the
   dose-response and the step died. Sections 2 and 9 still count them as unscored (class B); `tally.log` counts them
   as scored, with their registration pushed before the scoring commit (class A).
+- **Round 12 of the shapes tower added six rows after its run** (registration `719cb2f`, pushed before set X was
+  unpacked; outcome `437312b`): the primary, C, D and Brayden's sentence in three registered forms (E1–E3), all
+  held. Sections 2 and 9 do not include them; `tally.log` does, as class A.
+  - The three E rows are one sentence of Brayden's, from round 1. The ledger counts them as three rows, as it
+    counts every part of a multi-part test; THE_METHOD.md gives the count both ways.
+  - `census/evidence.py` now gives set W's rows class A as well, as the committed evidence file already did. Run
+    again, it reproduces that file exactly.
 
 ## 2. Totals (every count is a count of CSV rows)
 

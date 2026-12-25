@@ -17,11 +17,11 @@ literature check · paradox classification
   before anything runs. AI writes the code and the proofs. A second, separately written program and blind AI
   referees check them. The literature decides what counts as new. Every failure is kept.
 - **What it produced.** From October to December 2026: the eight results on the [front page](README.md), five of
-  them with proofs, and a scored record of predictions ([§3](#3-the-record)). For 214 predictions the registration
-  was public on GitHub before the scoring commit: 151 held, 47 died, and 16 were inconclusive or not decided.
-  Counting all 336 scored predictions, including 102 that entered git with their outcome already written: 222 held
-  and 96 died. Predictions in Brayden's own words mostly died: 5 held and 9 died. The results came from the exact
-  work those words pointed to.
+  them with proofs, and a scored record of predictions ([§3](#3-the-record)). For 220 predictions the registration
+  was public on GitHub before the scoring commit: 157 held, 47 died, and 16 were inconclusive or not decided.
+  Counting all 342 scored predictions, including 102 that entered git with their outcome already written: 228 held
+  and 96 died. Predictions in Brayden's own words died more often than they held: 8 held and 9 died, and three of
+  the 8 are one sentence tested three ways. The results came from the exact work those words pointed to.
 - **The contrast.** From January to September 2026 the same person worked with AI without these gates. Nothing
   specific to that work survived an audit ([§4](#4-before-and-after)).
 - **What is new.** Each gate is known on its own. What we did not find anywhere else is the source of the hypotheses
@@ -140,18 +140,18 @@ Every registered prediction and calibration that a census of the repository foun
 written. [`method/tally.py`](method/tally.py) re-reads every one of those lines and counts them; its output is
 [`method/tally.log`](method/tally.log). The ledger was built by an AI agent reading each registration file, and its
 judgment calls are in [`method/LEDGER_NOTES.md`](method/LEDGER_NOTES.md). The counts include set W's three
-predictions, scored on the night of 24 December 2026.
+predictions, scored on the night of 24 December 2026, and round 12's six, scored on 25 December.
 
-**Registered in public before scoring.** For 214 predictions the registration was pushed to GitHub before the
-commit that scored it. Of those, 151 held, 47 died, 6 were inconclusive and 10 not decided. Git shows when a file
+**Registered in public before scoring.** For 220 predictions the registration was pushed to GitHub before the
+commit that scored it. Of those, 157 held, 47 died, 6 were inconclusive and 10 not decided. Git shows when a file
 reached GitHub. It cannot show that nothing ran before.
 
 **Everything scored.**
-- **456 rows:** 356 predictions, and 100 calibrations (checks that an instrument works), 98 of them run and scored.
-- **336 scored predictions:** 222 held, 96 died, 7 were inconclusive and 11 not decided. Another 19 were registered
+- **462 rows:** 362 predictions, and 100 calibrations (checks that an instrument works), 98 of them run and scored.
+- **342 scored predictions:** 228 held, 96 died, 7 were inconclusive and 11 not decided. Another 19 were registered
   but never scored, and one was withdrawn by a referee.
 - "Partly held" counts as died (10 rows).
-- **Beyond the 214:**
+- **Beyond the 220:**
   - 4 registrations were committed before the scoring commit and pushed with it;
   - 9 were committed after the run, with sha256 seals that still match the text;
   - 7 were committed after the run, with only file times;
@@ -162,21 +162,25 @@ reached GitHub. It cannot show that nothing ran before.
 
 | source | held | died | inconclusive or not decided | registered, never scored |
 |---|---|---|---|---|
-| Brayden's own predictions, in Brayden's words | 5 | 9 | 1 | 8 |
+| Brayden's own predictions, in Brayden's words | 8 | 9 | 1 | 8 |
 | Brayden's rule, made exact by the AI | 10 | 6 | 1 | 0 |
 | Brayden's sentence, made exact by the AI | 6 | 2 | 0 | 0 |
-| the AI, by name | 16 | 19 | 1 | 1 |
+| the AI, by name | 19 | 19 | 1 | 1 |
 | not attributed in the text; in the October threads a claude.ai chat proposed the tests | 185 | 60 | 15 | 10 |
 
 **What this says, and what it does not.**
-- **Brayden's own predictions mostly died:** of the 14 that were decided, 5 held and 9 died; of those registered in
-  public first, 2 held and 4 died. Brayden's rules and sentences, once made exact, did better: 16 held and 8 died.
-  The intuitions worked as directions more than as predictions. The results came from the exact work they pointed
-  to, and the dead predictions stay in the record.
+- **Brayden's own predictions died more often than they held:** of the 17 that were decided, 8 held and 9 died; of
+  those registered in public first, 5 held and 4 died.
+  - Three of the 8 are one sentence of round 1, "Larger numbers make a long thin triangle less and less likely",
+    which round 12 tested in three registered forms on fresh curves. Counting those three as one: 6 held and 9
+    died, and in public first 3 held and 4 died.
+  - Brayden's rules and sentences, once made exact, did better: 16 held and 8 died.
+  - The intuitions worked as directions more than as predictions. The results came from the exact work they
+    pointed to, and the dead predictions stay in the record.
 - **A held share is not a skill score.** Many predictions were safe: classical facts checked again, or a method
   confirming what it must. Nothing here says how often a guess with no intuition behind it would have held.
-- **Numerical bars held less often than structural claims:** 73 held and 43 died, against 149 held and 53 died.
-- **Of Brayden's 40 scored predictions, 21 have git evidence that the registration came first.**
+- **Numerical bars held less often than structural claims:** 79 held and 43 died, against 149 held and 53 died.
+- **Of Brayden's 43 scored predictions, 24 have git evidence that the registration came first.**
 
 **A slip the count found.** The October record, "44 of 71 held", was an addition slip: 41 of 70 plus 3 of 3 is 44 of
 73. It also still counted a set the referee had withdrawn, and it left out two held predictions. Corrected, it is 45 of

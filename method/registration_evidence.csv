@@ -411,6 +411,12 @@ MW.R11.R1,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-23_the_squared_l
 MW.R11.R2,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-23_the_squared_lead.md,held,A: registration commit pushed before the scoring commit,4621405,e714480
 MW.R11.R3,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-23_the_squared_lead.md,held,A: registration commit pushed before the scoring commit,4621405,e714480
 MW.R11.R4,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-23_the_squared_lead.md,died,A: registration commit pushed before the scoring commit,4621405,e714480
+MW.R12.primary,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-25_thin_share_bad_primes.md,held,A: registration commit pushed before the scoring commit,719cb2f,437312b
+MW.R12.C,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-25_thin_share_bad_primes.md,held,A: registration commit pushed before the scoring commit,719cb2f,437312b
+MW.R12.D,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-25_thin_share_bad_primes.md,held,A: registration commit pushed before the scoring commit,719cb2f,437312b
+MW.R12.E1,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-25_thin_share_bad_primes.md,held,A: registration commit pushed before the scoring commit,719cb2f,437312b
+MW.R12.E2,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-25_thin_share_bad_primes.md,held,A: registration commit pushed before the scoring commit,719cb2f,437312b
+MW.R12.E3,lab/mordell_weil_shapes/registered/REGISTERED_2026-12-25_thin_share_bad_primes.md,held,A: registration commit pushed before the scoring commit,719cb2f,437312b
 GL.G1a,lab/generation_loop/PREREG.md,died,E: imported into git with its outcome already written (no git evidence),,
 GL.G1b,lab/generation_loop/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
 GL.G2a,lab/generation_loop/PREREG.md,held,E: imported into git with its outcome already written (no git evidence),,
