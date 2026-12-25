@@ -150,7 +150,7 @@ were opened first:
 
 - **Not a coarse-bin leak.** With finer regulator bins, the leak shrinks: inside strata, the rank correlation of y
   with the regulator goes from −0.053 at 5 bins to −0.005 at 50. The statistic does not move (0.114 to 0.116). So this
-  is not the coarse-bin artefact Wachs found in his own decile tables (see the literature note below).
+  is not the coarse-bin artefact Wachs found in their own decile tables (see the literature note below).
 - **Sha is 1 on all 177,747 curves**, so it cannot carry anything here.
 - **The same signal in other words.** At fixed regulator, the smallest height gives z 5.8. A more elongated lattice
   at fixed regulator has a shorter shortest vector, which is a point of smaller height.
@@ -189,8 +189,8 @@ log Reg = log L* + 2 log tors − log Ω − log Tam holds to 1.8e-15 on every c
     at every p ≤ 31). No regulator, no rank 2.
   - It shows that a sign flip in its own first version was an artefact of decile conditioning. That is why the bin
     checks above were run.
-- **His function-field paper** (arXiv 2603.13802) has a Mordell–Weil lattice (E8 over F_q(t)), in a different setting.
-- **Nearest neighbour.** R3's nearest neighbour is his rank-0 period-at-fixed-L(E,1) correlation. R3 is that theme at
+- **Wachs's function-field paper** (arXiv 2603.13802) has a Mordell–Weil lattice (E8 over F_q(t)), in a different setting.
+- **Nearest neighbour.** R3's nearest neighbour is Wachs's rank-0 period-at-fixed-L(E,1) correlation. R3 is that theme at
   rank 2, at murmuration scale (p/N up to 0.15) instead of fixed small p: an extension, not a discovery.
 - Nothing found touches S1.
 
@@ -234,13 +234,13 @@ registration, the outcome and what was read after the run.
 
 **Extend 5, Brayden's prediction: registered at 12:37:54 and run as registered (2026-12-24).**
 `D1_REGISTRATION_CLOSENESS.md` holds the registration, the outcome and what was read after the run.
-- **His words:** "The shape effect on murmurations is an admissibility effect: it tracks how close the smallest height
+- **Brayden's words:** "The shape effect on murmurations is an admissibility effect: it tracks how close the smallest height
   sits to its floor for that curve, and at fixed closeness, raw elongation adds nothing."
 - **Made exact.**
   - Closeness κ = ĥ_min / log|Δ_min|. This is Lang's floor; its unknown constant cancels.
   - Half 1: the effect follows κ.
   - Half 2: at fixed conductor, regulator and κ, the elongation y adds nothing.
-- **The set he named cannot split the two halves.**
+- **The set Brayden named cannot split the two halves.**
   - On the Stein–Watkins prime tables |Δ| = N. So at fixed conductor and regulator, κ and y are one variable.
   - The decision was therefore made on Cremona's held-out set, where the floor moves at fixed conductor. That set was
     opened before, but κ was never computed on it.
@@ -253,7 +253,7 @@ registration, the outcome and what was read after the run.
 - **claudechat's check of S1, by a method with no bins, passed.**
   - With smooth controls and no strata, z is 7.5. It is 7.1 with the leading value also controlled, and 6.6–8.1
     across 5 to 11 knots.
-  - So the shape effect is not a binning artefact. This was the worry his 2603.22807v2 raises about decile conditioning.
+  - So the shape effect is not a binning artefact. This was the worry Wachs's 2603.22807v2 raises about decile conditioning.
 - **Read after the run (exploratory).**
   - Both C tests move only the discriminant once their controls are taken out.
   - At fixed conductor, regulator and smallest height, the size of the minimal discriminant moves the profile:
@@ -322,15 +322,15 @@ registration, the outcome and what was read after the run.
   - It is very likely the explicit formula, so it is not new. The note now asks whether that is the whole story, and
     for a reference.
 
-**Brayden's prediction (2026-12-23):** passed. His words: "skip the predictions".
+**Brayden's prediction (2026-12-23):** passed. Brayden's words: "skip the predictions".
 
 **Brayden's prediction (2026-12-24):** missed, on the set where it can be decided.
 - The shape effect is not the closeness of the smallest height to Lang's floor.
 - The floor's own variable, the discriminant, turned out to carry a large effect of its own (exploratory).
 
-**Extend 6, Brayden's second prediction: registered at 13:32:12 (2026-12-24).** Its origin, in his words: "suggested
+**Extend 6, Brayden's second prediction: registered at 13:32:12 (2026-12-24).** Its origin, in Brayden's words: "suggested
 by Claude in chat, adopted by Brayden". `D1_REGISTRATION_SYMMETRIC.md` holds the registration.
-- **His words:** "The shape effect also concentrates near the symmetric shapes (square and hexagonal) and is weakest in
+- **Brayden's words:** "The shape effect also concentrates near the symmetric shapes (square and hexagonal) and is weakest in
   the interior of the shape map. Test it separately from the first prediction, on the same fresh set, and raise the bar
   for both since there are now two."
 - **Made exact.** At fixed conductor, regulator *and elongation*, do the lattices nearest the square or hexagonal shape
@@ -548,7 +548,7 @@ trace of set W. It makes exact the hypothesis Brayden sent that evening.
   - It reads Cremona's allgens points [X:Y:Z] as (X/Z, Y/Z), which is right for those files. D1's Cremona data use
     weighted triples (X/Z², Y/Z³); on 10001a1 only that reading lies on the curve.
   - It also reports that Watkins's §6.4 tail fractions differ between arXiv v2 (35.4, 9.4, 1.7 and 0.2% for
-    y ≥ 2, 4, 8, 16) and his hosted copy (35.6, 9.7, 1.97 and 0.35%).
+    y ≥ 2, 4, 8, 16) and Watkins's hosted copy (35.6, 9.7, 1.97 and 0.35%).
 
 **Where D1 stands (2026-12-24, after set S; superseded by "after set W" below).** This replaced the two "Where D1
 stands" summaries above.
@@ -679,7 +679,7 @@ One thing seen and not looked up: below the magic angle the excess tracks roughl
    does not give the lines. Read the paper, plot them, and test one registered guess about which angle ratios land on them.
    Public data: NIMS MDR "Robust flat bands in twisted trilayer graphene moiré quasicrystals".
 
-**Brayden's prediction (2026-12-23):** passed. His words: "skip the predictions".
+**Brayden's prediction (2026-12-23):** passed. Brayden's words: "skip the predictions".
 
 **Closed under the kill rule (Claude Code, 2026-12-24).** This session produced only a reproduction (extend 1, the
 convergence check). Extend 2 is a reproduction by its own wording ("Published; reproduce and cite"). For extend 3,
@@ -791,7 +791,7 @@ messages of the four mutually unbiased bases. `scripts/d3_zero_set_proof.py`, `r
   - Away from gap 0 the n → 1 multi-entropy has no general method, and integer-n moments do not stand in for it. For
     the colour-singlet code word, Z₃ = 0 and Z₄ = −35/(2¹²·3¹⁵), so the Rényi multi-entropy is infinite at n = 3
     and not real at n = 4. **This reproduces published values**: Tasuki (arXiv 2611.34715) and the Omega Institute
-    note he cites (github.com/the-omega-institute/trureturing, 2026-11-21). The values were computed here first and
+    note that paper cites (github.com/the-omega-institute/trureturing, 2026-11-21). The values were computed here first and
     then found there. The check here is an exact loop expansion (`scripts/d3_singlet_moments.py`,
     `results/d3_singlet_moments.txt`).
 
@@ -820,11 +820,13 @@ handoff asked for a proof or a citation, and whether they are the only zeros. `s
     ac = d, and their commutator phase is ω^(ac) = 1. There are σ(d) of them, and each gives d states.
   - At 3, 9 and 27 levels that is 12, 117 and 1,080; at 5, 7, 15 and 25, it is 30, 56, 360 and 775. Every one was
     built, and each has gap below 4·10⁻¹⁵ bits.
-  - At powers of three, σ(3ⁿ) = 1 + 3 + … + 3ⁿ, the handoff's count of lines.
-- **The largest gap is (1 − 1/d) log₂(d + 1).**
+  - At powers of three, σ(3ⁿ) = 1 + 3 + … + 3ⁿ, as the handoff noted. At nine levels the 13 are the chat's 12 cyclic
+    "lines" (108 states) and one subgroup that is not cyclic (9 states).
+- **The gap is at most (1 − 1/d) log₂(d + 1).**
   - Ξ(0) = 1/d always, and the other d² − 1 entries give the most entropy when they are equal.
   - That happens exactly when |⟨ψ|D_u|ψ⟩|² = 1/(d + 1) for every u ≠ 0, which is the definition of a
-    Weyl–Heisenberg SIC fiducial. At d = 3 it is the colour singlet's 4/3 bits in the table above.
+    Weyl–Heisenberg SIC fiducial. At d = 3 it is the colour singlet's 4/3 bits in the table above. Whether such a
+    fiducial exists at every d is Zauner's conjecture, open in general and not taken up here.
   - Random messages stay below it: 1.965 against 2.068 at d = 5, 2.748 against 2.953 at d = 9, 4.198 against 4.629
     at d = 27.
 - **Checked numerically.** The formula matches the direct computation within 3.1·10⁻⁸ bits at d = 3, 5, 7, 9 and
@@ -847,7 +849,7 @@ answered Part E.** Direction 1 is lattice work and is not affected.
 *Part E answered (2026-12-23):* "part e has no limits, this is a research program with an open end". This
 direction is no longer held by Part E.
 
-**Brayden's prediction (2026-12-23):** passed. His words: "skip the predictions".
+**Brayden's prediction (2026-12-23):** passed. Brayden's words: "skip the predictions".
 
 ---
 
@@ -868,11 +870,11 @@ proof search, the AI labs are sweeping the list, and several on the shortlist ar
 **Kill rule.** Dead unless Brayden picks one problem. If he does: one problem, two sessions, ends in a Lean-checked
 statement or a computed OEIS extension, otherwise dropped.
 
-**Brayden's pick (2026-12-23):** #1186, read from his question. His words, verbatim: "376 503 and 406 101 and 588
+**Brayden's pick (2026-12-23):** #1186, read from Brayden's question. The words, verbatim: "376 503 and 406 101 and 588
 may come from a unique new way of resolving 2 sets of 2 plus one... for one in 3...  1186 might be helped by proof
-panel?" ("proof panel" is ProofPanel, the panel-design tool in `orthojump/`.) The first part is his own new reading
+panel?" ("proof panel" is ProofPanel, the panel-design tool in `orthojump/`.) The first part is Brayden's own new reading
 of five problems; it is written up, made exact where it can be, in `TWO_PAIRS_AND_ONE.md`.
-His prediction for #101 (same day) held on both curve pairs, as worded, with no gain in the count; see that page.
+Brayden's prediction for #101 (same day) held on both curve pairs, as worded, with no gain in the count; see that page.
 
 **#1186, session 1 (Claude Code, 2026-12-23).** δ3 is the least number of one-colour 3-term progressions, per n²,
 over two-colourings of 1..n. The refereed bounds are 1675/32768 ≈ 0.051117 ≤ δ3 ≤ 117/2192 ≈ 0.053376 (Parrilo,
