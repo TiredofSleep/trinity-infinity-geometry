@@ -13,8 +13,11 @@ identifiers:
     value: 10.5281/zenodo.20149180
     description: "Zenodo concept DOI of this repository (all versions)"
   - type: doi
+    value: 10.5281/zenodo.25626325
+    description: "v2.0.1 (2026-12-25): corrections, the method page and the set W result"
+  - type: doi
     value: 10.5281/zenodo.25620406
-    description: "v2.0.0 (December 2026): the results made with AI, listed honestly"
+    description: "v2.0.0 (2026-12-24): the results made with AI, listed honestly"
   - type: doi
     value: 10.5281/zenodo.20149181
     description: "v1.0.0 snapshot (2026-05-13) of the earlier table-based program, archived 2026-09-23"
