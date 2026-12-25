@@ -107,8 +107,9 @@ the ledger counts. [FORCED] · [`coin/THE_COIN.md`](coin/THE_COIN.md),
 **The cube's corners: magic squares, then magic sets.** *"a full binary matrix assembly for the whole world
 of possible magic squares built by the cube's corners"* (October 2026). The 880 magic squares of order 4,
 written in binary on the corners of the cube and the tesseract; Fitting had the binary layers in 1931. The
-same thread went on to quantum contextuality: graph-star magic sets, with 16 observables at five qubits
-against a published 26, and 16 is the minimum among sets that hide no smaller contradiction. [NAMED] for
+same thread went on to quantum contextuality: graph-star magic sets, with 16 observables at five qubits,
+fewer than the 26 of the smallest published five-qubit set, though in a class its authors did not search, and
+16 is the minimum among sets that hide no smaller contradiction. [NAMED] for
 the layers; [NEW] for the sets; the minimum is computer-assisted ·
 [`towers/binary_magic/`](towers/binary_magic/README.md),
 [`THEOREM.md`](towers/binary_magic/magic_sets/THEOREM.md),

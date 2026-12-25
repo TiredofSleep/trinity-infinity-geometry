@@ -40,7 +40,7 @@ its own work.
 | days | what the loop produced | what it retired or credited to others |
 |---|---|---|
 | Oct 20–22 | The 880 magic squares of order 4 in binary: every square folds; degree 3 ⟺ invertible; 432 affine squares; the magic Mermin square; order-8 families | Fitting (1931) already had the binary layers, the carries, Nimm0 and the counts |
-| Oct 23–24 | Graph-star magic sets: 16 observables at five qubits against a published 26, and the first known sets for odd n ≥ 7. Pairwise balance forces Nimm0. Planes and mirrors | The even-n "records", which hide a smaller contradiction |
+| Oct 23–24 | Graph-star magic sets: 16 observables at five qubits, below the smallest published five-qubit set (26) but in a class its authors did not search, and the first known sets for odd n ≥ 7. Pairwise balance forces Nimm0. Planes and mirrors | The even-n "records", which hide a smaller contradiction |
 | Oct 24 | Round 7: every XOR mask is a reflection about 7.5, and one Walsh proof covers all six singular types | "Singular ⟺ complement" is Dudeney (1917) and Trigg (1948) |
 | Oct 24 | Round 8: the determinant of MATLAB's odd magic squares in closed form; every pandiagonal 5×5 square is invertible; the void index | MATLAB's doubly-even rank 3 was proved in 2022 |
 | Oct 24–25 | The lower bound: 16 is exactly the minimum at five qubits. The published sets' hidden contradictions. The kernel ledger across six fields | Narrow numerical thresholds, and "4 seen as 5" |

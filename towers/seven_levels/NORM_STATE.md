@@ -172,6 +172,10 @@ The bookkeeping closes: q + (p − 1)(p² + p + 1)q = q² points, and the values
   states fixed by Clifford subgroups has been computed for single qudits of 2, 3 and 5 levels (Erew and Goldstein;
   Jain and Prakash), without this structure. Searches on 2026-11-10 and 12 found no use of the Gauss and Kloosterman
   machinery to compute magic. If a specialist knows one, the credit moves.
+  - *Found on 2026-12-24:* a later record uses the same machinery for one qudit. Mittermeier (Zenodo
+    10.5281/zenodo.25422439, 20 December 2026, after this page was posted) shows that the torus-fixed states of one
+    qudit have Kloosterman Wigner values, gets the semicircle law from Katz's theorem, and finds the same 8/(3π)
+    limit in the mana. Theorems 1 and 2 here, on three wheels, are not in its abstract.
 - **Not proved:** that ψ_c is the most negative state on three wheels of 3 or of 7. That is a search result
   ([README](README.md) §11 and §12). On three wheels of 5 it is not the most negative state.
 - **Checked** by [`verify_norm_state.py`](verify_norm_state.py), whose output is in

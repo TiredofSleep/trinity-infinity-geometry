@@ -9,6 +9,10 @@ Kloosterman sums · Sato–Tate law · Weil representation · oscillator states 
 
 **Status:** a draft, not submitted. Submission is the author's call.
 
+**Later work, found 2026-12-24.** Mittermeier (Zenodo 10.5281/zenodo.25422439, 20 December 2026) proves the
+semicircle law and the 8/(3π) limit for one qudit's torus-fixed states, by Katz's theorem. That overlaps Table 2's
+law for those states, so any later version of this draft would cite it.
+
 **Target:** arXiv quant-ph, the author's choice (2026-11-14), cross-listed to math.NT. The introduction leads with
 magic-state resource theory and the third-level gates of fault-tolerant qudit computing; the number theory comes
 after, as the tool.

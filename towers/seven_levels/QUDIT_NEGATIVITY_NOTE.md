@@ -112,6 +112,9 @@ state's value. Equality holds only at the T states of the best class (c ∈ {3, 
 S ≤ S*₅ = 1.97757582130854208841…, with equality exactly on one orbit of 500 states, which are not T states.
 - The 500 match Feng and Luo's count [FL26]. The maximizer's only symmetry is an antiunitary reflection, and
   re-centred it is odd. No integer polynomial of degree at most 24 fits S*₅.
+- This is the optimum among diagonal states. Over all states, pure or mixed, the maximum is higher: Jain and
+  Prakash's state, S = 2.11335, which no diagonal state reaches. Mittermeier proved it maximal (Zenodo, 20 December
+  2026).
 - The proof generalizes the p = 7 program. The program certifies the boxes around the 20 maximizers in D itself:
   every E keeps its sign, the interval Hessian is negative definite, a Krawczyk test finds exactly one critical
   point, and the symmetries map one certified point into every other box. It examined 629 676 boxes in 11 seconds

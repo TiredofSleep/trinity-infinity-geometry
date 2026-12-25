@@ -111,9 +111,11 @@ proof checker: the Lean 4 kernel accepts that the 16-observable set is a magic s
 literature we could read; some results turned out to be known, and they are credited.</p>
 <ul class="results">
 <li><span class="tag">Quantum contextuality · proved; the minimum computer-assisted</span><strong>Small genuine magic
-sets for every odd number of qubits.</strong> 3n + 1 observables on n qubits: 16 at five qubits, against a published
-record of 26 (Trandafir, Lisoněk and Cabello, <em>PRL</em> 2022). Among genuine sets that hide no smaller
-contradiction, 16 is the minimum at five qubits. <a href="https://github.com/TiredofSleep/trinity-infinity-geometry/blob/main/towers/binary_magic/magic_sets/THEOREM.md">The theorem</a></li>
+sets for every odd number of qubits.</strong> 3n + 1 observables on n qubits: 16 at five qubits, fewer than any
+five-qubit set listed by Trandafir, Lisoněk and Cabello (<em>PRL</em> 2022), whose smallest have 26. That compares
+listed examples, not proven minima: their exhaustive search covered a class the graph star lies outside, and it is not
+vertex-transitive, which their closing challenge asks for. Among genuine sets that hide no smaller contradiction, 16
+is the minimum at five qubits. <a href="https://github.com/TiredofSleep/trinity-infinity-geometry/blob/main/towers/binary_magic/magic_sets/THEOREM.md">The theorem</a></li>
 <li><span class="tag">Linear algebra · proved</span><strong>The determinant of MATLAB's odd magic squares, in closed
 form:</strong> (−1)<sup>(n−1)/2</sup> · n<sup>n−1</sup> · (n² + 1)/2 · ∏<sub>O</sub> (n<sup>|O|</sup> −
 (−1)<sup>|O|</sup>), over the orbits O of k ↦ 2k on the nonzero residues mod n. So magic(n) is never singular for odd
@@ -123,13 +125,16 @@ odd n up to 101; four papers on regular magic squares of odd order are still unr
 <li><span class="tag">Qudit quantum computing · computer-assisted proofs</span><strong>The best diagonal magic states
 of one qudit, at 5 and 7 levels.</strong> At 7 levels the T gate's state has the largest Wigner negativity of all
 diagonal states, which answers Feng and Luo's open question there. At 5 the optimum is one orbit of 500 states, the
-ones Feng and Luo found. Each proof was done twice, by separately written programs: one with its own interval
+ones Feng and Luo found. These are optima among diagonal states only: the most magic five-level state of all is Jain
+and Prakash's, which is not diagonal, and Mittermeier proved it maximal (December 2026). Each proof was done twice,
+by separately written programs: one with its own interval
 arithmetic, one in Arb. <a href="https://github.com/TiredofSleep/trinity-infinity-geometry/blob/main/towers/seven_levels/PREREG.md">Rounds 29 to 33</a></li>
 <li><span class="tag">Magic states · number theory · proved</span><strong>The exact magic of algebraic qudit
 states.</strong> A cubic-phase state's Wigner function is a Walsh spectrum, so none reaches the negativity ceiling.
 The norm state's Wigner values are Kloosterman sums, so its negativity tends to 8/(3π) of the ceiling. The oscillator
 states follow the Sato–Tate law, with exact moments that carry modular forms; one count in a fifth moment is measured,
-not proved. The flat profile was known (Alltop 1980; Damski et al. 2026).
+not proved. The flat profile was known (Alltop 1980; Damski et al. 2026). Later, Mittermeier (December 2026) proved
+the semicircle law and the 8/(3π) limit for one qudit's torus-fixed states.
 <a href="https://github.com/TiredofSleep/trinity-infinity-geometry/blob/main/towers/seven_levels/NORM_STATE.md">The norm state</a>,
 <a href="https://github.com/TiredofSleep/trinity-infinity-geometry/blob/main/towers/seven_levels/TORUS_MOMENTS.md">the torus moments</a></li>
 <li><span class="tag">Arithmetic geometry · proved, unreviewed</span><strong>The determinants of the Airy

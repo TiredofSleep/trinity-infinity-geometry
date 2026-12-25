@@ -707,6 +707,13 @@ run ([`PREREG.md`](PREREG.md)), and all five held.
 - **Good, not best** [measured]. The states lie close together: S/√p spreads by about 0.14/√p at each prime. So the
   best of them settles near 86% of the ceiling, between the average random state (80%) and the best states found by
   search from 7 to 31 (89 to 90%). None beats a known winner. At 5 one of them is the winner: Jain and Prakash's state.
+- *Later work, found 2026-12-24* [NAMED]. Mittermeier (Zenodo 10.5281/zenodo.25422439, 20 December 2026) proves, for
+  the torus-fixed states (one eigenvector per torus), the law this round measured for all the eigenvectors: their
+  Wigner values are Kloosterman sums, Katz's theorem gives the semicircle law, and the mana is
+  ½ ln p + ln(8/(3π)) + o(1), against ½ ln p − ½ ln(π/2) for typical random states. The record also reports, as
+  this round found, that at 5 a torus eigenvector has the most magic of all, and that at 7, 11 and 13 none does. It
+  identifies the non-split case at p ≡ 3 (mod 4) with the MUB-balanced state of Amburg, Sharma, Sussman and
+  Wootters (2014).
 - **The two wheels again.** The non-split torus's best beats the split torus's at 65 of the 77 primes, as round 8's
   turning-wheel advantage suggested.
 - [READING] The author's one wheel and many wheels meet here. The states of one wheel's two tori and the norm state on
@@ -1087,6 +1094,9 @@ project, the statements and evidence are in a short note in standard terms:
   - Every diagonal state on five levels has S ≤ 1.97757582130854…, with equality exactly on one orbit of 500
     states, which matches Feng and Luo's count. The maximizer is odd about a point, and no integer polynomial of
     degree at most 24 fits its value.
+  - *Checked again, 2026-12-24:* this is the optimum among diagonal states. Over all states the maximum is higher:
+    Jain and Prakash's state, S = 2.11335 (mana 0.74828), which Mittermeier proved maximal in December 2026
+    ([`diagonal_optimum/OPTIMUM.md`](diagonal_optimum/OPTIMUM.md), Standing).
   - The program certifies the neighbourhoods of the maximizers itself: fixed signs, a negative definite
     interval Hessian, and a Krawczyk test. 629 676 boxes, 11 seconds.
   - The same program reproduces Li and Luo's theorem at 3, and the theorem at 7 without the hand-proved lemma.
@@ -1126,6 +1136,7 @@ project, the statements and evidence are in a short note in standard terms:
   - the strange and Norrell states, their shared largest mana, and the thauma's ranking (Veitch et al. 2014;
     Wang, Wilde and Su 2020; Jain and Prakash 2020);
   - Jain and Prakash's five-level maximum, found by their search. Round 3's count makes its symmetric part exact;
+    Mittermeier proved it the maximum over all states, pure or mixed (Zenodo, 20 December 2026);
   - that a state fixed by a group of Clifford operations is stationary for mana, with the list of such states for
     two, three and five levels (Erew and Goldstein 2025);
   - the tools round 4 borrows: Samuelson's inequality, Good and Turing's estimate of the unseen, and the sign of
@@ -1135,6 +1146,8 @@ project, the statements and evidence are in a short note in standard terms:
   - the norm and the quadratic character of a finite field;
   - Kloosterman sums, Weil's bound on them, Davenport and Hasse's theorem on Gauss sums of lifted characters, and
     Katz's theorem that the Kloosterman angles follow the Sato–Tate law;
+  - later work, found 2026-12-24: Mittermeier's proof of the semicircle law and the 8/(3π) limit for one qudit's
+    torus-fixed states (December 2026), and Amburg, Sharma, Sussman and Wootters's MUB-balanced states (2014);
   - flat states for every p^n as fiducials of product Weyl–Heisenberg mutually unbiased bases, from Alltop's cubic
     phases (Alltop 1980; Klappenecker and Rötteler 2004) and a Galois ring at 3 (Damski, Bistroń, Ponterio,
     Czartowski and Życzkowski 2026);

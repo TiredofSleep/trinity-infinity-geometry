@@ -112,7 +112,8 @@ and the scores were added after, losses included.
 **[`magic_sets/`](magic_sets/README.md): the lens on an open problem.** Trandafir, Lisoněk and Cabello (PRL 2022)
 asked for genuine n-qubit magic sets with few observables.
 - **Graph stars.** For an odd cycle, they give a critical, genuine n-qubit magic set with 3n + 1 observables:
-  16 at n = 5, where the published smallest has 26. They also give the first known sets for odd n ≥ 7.
+  16 at n = 5, below the smallest published five-qubit set (26), though in a class the paper did not search
+  exhaustively. They also give the first known sets for odd n ≥ 7.
   ([`magic_sets/THEOREM.md`](magic_sets/THEOREM.md), *proved*.)
 - **Checked three ways:** by the chat's code, by an independent referee agent, and here by a third
   implementation, [`magic_sets/independent_star_check.py`](magic_sets/independent_star_check.py). Each

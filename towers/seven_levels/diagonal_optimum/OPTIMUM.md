@@ -147,6 +147,12 @@ Nothing is formally verified in a proof assistant, and no human referee has chec
 - **p = 5** is new as far as we know. Feng and Luo found 500 gates beating the T gate [FL26]. Here the optimal
   states are proved to be exactly one orbit of 500, with their value enclosed to 10⁻¹³, and to 4·10⁻¹⁷ by the
   second proof.
+  - *Checked again, 2026-12-24.* Mittermeier (Zenodo 10.5281/zenodo.25420756, 20 December 2026) proves Jain and
+    Prakash's conjecture: over all five-level states, pure or mixed, the largest mana is sinh⁻¹(3 + √5) − ln 5 =
+    0.74828, that is S = 2.11335, attained by exactly 500 pure states in one Clifford orbit. That answers a
+    different question. The diagonal optimum here, S*₅ = 1.97758 (mana 0.68187), is lower, so no maximizer of
+    the all-states problem is diagonal, and the two sets of 500 states are different. Neither result implies the
+    other.
 - **p = 7** is the theorem of [`../t7_rigorous/`](../t7_rigorous/RIGOROUS.md), now proved three times: there, by
   `bb7.exe`, and in Arb.
 

@@ -26,9 +26,14 @@ Eight results: five with proofs, two measurements on data, and one check of anot
 its proof or its registered test, and to a script that re-checks it.
 
 1. **Small genuine magic sets for every odd number of qubits** (quantum contextuality).
-   - On n qubits they use 3n + 1 observables: 16 at five qubits, where the published record is 26 (Trandafir,
-     Lisoněk and Cabello, *PRL* 129, 200401, 2022).
-   - Among genuine sets that hide no smaller contradiction, 16 is the minimum at five qubits.
+   - On n qubits they use 3n + 1 observables. At five qubits that is 16, fewer than any five-qubit set listed by
+     Trandafir, Lisoněk and Cabello (*PRL* 129, 200401, 2022), whose smallest have 26, or 27 among vertex-transitive
+     sets.
+   - That compares listed examples, not proven minima. Their exhaustive search covered only sets in which every
+     observable lies in four contexts of four or five observables. The graph star lies outside that class: its
+     observables lie in two or four contexts, and its contexts have six. It is not vertex-transitive either, which
+     is what their closing challenge asks for, so it does not answer that challenge.
+   - Among genuine sets that hide no smaller contradiction, 16 is the minimum at five qubits (our own search).
    - *Status:* proved; the minimum is computer-assisted. The Lean 4 kernel checks that the 16-observable set is a
      magic set.
    - [The theorem](towers/binary_magic/magic_sets/THEOREM.md) · [the lower bound](towers/binary_magic/magic_sets/LOWER_BOUND.md)
@@ -44,6 +49,10 @@ its proof or its registered test, and to a script that re-checks it.
    - At 7 levels the T gate's state has the largest Wigner negativity of all diagonal states. That answers Feng and
      Luo's open question there.
    - At 5 levels the optimum is one orbit of 500 states, the states Feng and Luo found.
+   - These are optima among diagonal states only. The most magic five-level state of all is not diagonal: it is
+     Jain and Prakash's (mana 0.7483, against 0.6819 for the diagonal optimum). Mittermeier proved it the maximum
+     over all states, pure or mixed (Zenodo, 20 December 2026). That maximum is also attained by exactly 500
+     states; they are not these.
    - At 5, 11, 17, 23, 29, 31, 37 and 43, explicit diagonal states beat the T gate. At 13 and 19 searches found none.
    - *Status:* computer-assisted proofs at 5 and 7, each done twice by separately written programs: one with its own
      interval arithmetic, one in Arb's ball arithmetic. Both reproduce Li and Luo's theorem at 3.
@@ -57,6 +66,8 @@ its proof or its registered test, and to a script that re-checks it.
    - *Status:* proved, except one count in a fifth moment, which is measured.
      - The flat profile was known (Alltop 1980; Damski et al. 2026). The mechanism is close kin to Gurevich and
        Hadani's.
+     - Later, Mittermeier (Zenodo, 20 December 2026) proved, for one qudit's torus-fixed states, the law measured
+       here in November: Kloosterman Wigner values, the semicircle law by Katz's theorem, and the 8/(3π) limit.
      - A draft paper, not submitted, is in [`towers/seven_levels/paper/`](towers/seven_levels/paper/README.md).
    - [The norm state](towers/seven_levels/NORM_STATE.md) · [the torus moments](towers/seven_levels/TORUS_MOMENTS.md)
 5. **The determinants of the Airy moments** (arithmetic geometry).

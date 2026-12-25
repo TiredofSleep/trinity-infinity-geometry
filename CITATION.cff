@@ -26,7 +26,8 @@ abstract: >-
   text, and AI-written scripts re-check every claim. No human expert has
   reviewed it. Eight results are listed with how firmly each stands: small
   genuine magic sets for every odd number of qubits (16 observables at five
-  qubits, against a published 26); a closed form for the determinant of
+  qubits, fewer than any five-qubit set in the source paper, though outside
+  the class its search covered); a closed form for the determinant of
   MATLAB's odd magic squares (OEIS A160523); computer-assisted proofs of the
   best diagonal magic states of one qudit at 5 and 7 levels (at 7, the T gate);
   the exact Wigner negativity of algebraic qudit states, through Walsh spectra,

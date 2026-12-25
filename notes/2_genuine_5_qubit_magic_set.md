@@ -4,8 +4,18 @@
 2026-11-16 as a draft letter, never sent. On 2026-12-24 it became this plain note, with no addressee.*
 
 It concerns "Irreducible magic sets for n-qubit systems" by Trandafir, Lisoněk and Cabello (Phys. Rev. Lett. 129,
-200401 (2022); arXiv:2202.13141), and its open problem: genuine magic sets with few observables. The paper's title is
-given as the draft quoted it; it has not been checked again against the journal page.
+200401 (2022); arXiv:2202.13141), and the question of genuine magic sets with few observables. The paper's title is
+given as the draft quoted it; it matches the arXiv listing (checked 2026-12-24).
+
+**A correction, 2026-12-24.** The comparison with the paper's 26 needs its conditions.
+- The paper's exhaustive search covered only sets in which every observable lies in exactly four contexts, each of
+  four or five observables. It found none with fewer than 19 observables there. The set below lies outside that
+  class: its observables lie in two or four contexts, and its contexts have six.
+- The paper's 26-observable set comes from a table of examples found by another method. The paper does not claim it
+  is minimal, and it lies outside the searched class too.
+- The challenge the paper closes with asks for vertex-transitive sets with few observables (so far MS4-21 and
+  MS5-27). The set below is not vertex-transitive, so it does not answer that challenge.
+- So 16 is fewer than any five-qubit set the paper lists. It beats no minimum the paper proved.
 
 **The set.** Take a 5-cycle with vertices 0 to 4 and edges 01, 02, 13, 24, 34. Put one qubit on each vertex. The
 16 observables are:

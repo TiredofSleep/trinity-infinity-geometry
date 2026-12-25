@@ -7,7 +7,8 @@ proof).
 **The result:** graph stars. Any connected even-degree graph with an odd number of edges gives a genuine
 |V|-qubit magic set (Theorem A). The set is critical (no smaller clash hidden inside) exactly when the graph
 is a cycle (Theorem B). So odd cycles give critical genuine n-qubit sets with 3n + 1 observables for every odd
-n: 16 at n = 5 (published 26), and new for n ≥ 7. The n = 3 member is the Mermin pentagram. The even-n
+n: 16 at n = 5 (below the smallest published five-qubit set, 26, in a class the paper did not search; see
+[`THEOREM.md`](THEOREM.md)), and new for n ≥ 7. The n = 3 member is the Mermin pentagram. The even-n
 members (e.g. 20 at n = 6) aren't critical, so they aren't fair records.
 
 | script | what it does |

@@ -16,8 +16,10 @@ bottom.
 ## The open problem
 Trandafir, Lisoněk & Cabello (PRL 129, 200401, 2022; arXiv:2202.13141) found the first magic sets that are
 *genuine* to n = 4, 5, 6 qubits. Genuine means "irreducible to any magic set with a smaller number of
-qubits". They called finding them, "and especially finding the ones with minimum number of observables", an
-open challenge.
+qubits". They close with a challenge about vertex-transitive sets: for each n, finding the irreducible
+vertex-transitive magic sets, "and especially finding the ones with minimum number of observables" (so far
+MS4-21 and MS5-27). The graph star is not vertex-transitive, so it does not answer that challenge as posed.
+*Correction, 2026-12-24:* this page used to read the challenge as one about genuine sets in general.
 
 | n | smallest genuine set known before | graph star (this note) |
 |---|---|---|
@@ -27,6 +29,13 @@ open challenge.
 | 6 | 35 (MS6-35) | 20, genuine only in the literal sense: **not critical** (it contains a padded pentagram), so **not a fair record** |
 | 7, 9, 11, … (odd) | none published | **3n + 1** observables, n + 2 contexts, critical |
 | 8, 10, … (even) | none published | 3n + 2, literal sense only, not critical |
+
+**What the comparison means (added 2026-12-24).** The 20, 26 and 35 are the smallest sets in the paper's Table II,
+examples it found by reducing larger structures; the paper does not claim they are minimal. Its exhaustive search
+covered only sets in which every observable lies in exactly four contexts, each of four or five observables, and it
+found none with fewer than 19 observables there. The graph star (observables in two or four contexts, contexts of
+six) lies outside that class, and so do those three examples themselves (each has contexts of three, and
+observables in two, eight or ten contexts). So the table compares listed examples, not proven minima.
 
 ## Construction
 Let G = (V, E) be a **connected simple graph, every vertex of even degree, with an odd number of edges**. Put
@@ -177,6 +186,6 @@ cases they leave; `LOWER_BOUND.md`). So the C₅ graph star is optimal in that c
   - The C_n graph star is in their class as well: its Gram space is {0, actual}, so no reduction to fewer qubits
     exists, and context-minimal implies observable-minimal.
   - **Every comparison names its notion of minimal:** 16 observables against 26 holds *within the paper's
-    observable-minimal class*. Our lower bound, 16 as the exact minimum at n = 5, covers *context-minimal sets
-    only* (`LOWER_BOUND.md`).
+    observable-minimal class*, and it compares listed examples, not proven minima (see the note under the table).
+    Our lower bound, 16 as the exact minimum at n = 5, covers *context-minimal sets only* (`LOWER_BOUND.md`).
 - **Before any claim:** finish those readings, and ask the authors.

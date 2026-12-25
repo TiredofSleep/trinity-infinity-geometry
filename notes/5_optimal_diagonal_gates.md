@@ -11,6 +11,8 @@
 - 2026-11-21: the optimum at 5 is proved too: one orbit of 500 states. That is Feng and Luo's own case, so the first
   observation leads with it.
 - 2026-11-24: the theorems at 3, 5 and 7 are proved a second time, by a separate program in Arb's ball arithmetic.
+- 2026-12-24: the optimum at 5 is among diagonal states only. Over all states, pure or mixed, the maximum is Jain and
+  Prakash's state, which is not diagonal; Mittermeier proved it maximal (Zenodo, 20 December 2026). See below.
 - The full statements, tables and evidence are in
   [`QUDIT_NEGATIVITY_NOTE.md`](../towers/seven_levels/QUDIT_NEGATIVITY_NOTE.md).
 
@@ -26,6 +28,9 @@ Wigner-negative diagonal gate exactly when p = 3 or p ≡ 1 (mod 3). From 29 on 
   - The optimal states form exactly one orbit of 500 under the diagonal Clifford group, matching Feng and Luo's count.
   - The optimum's one symmetry is an antiunitary reflection.
   - A second, separately written program, in Arb's ball arithmetic, proves it again.
+  - This is the optimum among diagonal states. The all-states maximum is higher: Σ|W| = 2.11335 (mana 0.74828),
+    Jain and Prakash's conjectured value, proved by Mittermeier (Zenodo 10.5281/zenodo.25420756, 20 December 2026)
+    and attained by 500 states that are not diagonal. The diagonal optimum has mana 0.68187.
 - **At p = 7 the T gate is proved optimal.**
   - A computer-assisted branch and bound over every phase vector shows Σ|W| ≤ 2.4503041185 for every diagonal state
     on seven levels, with equality only at the best class of T states.
