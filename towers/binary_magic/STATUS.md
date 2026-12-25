@@ -55,8 +55,10 @@ Details are in `NOVELTY.md`.
 6. Lower bounds beyond n = 5, and for the wider observable-minimal class.
 
 ## Dead ends, with evidence
-See [`../../GRAVEYARD.md`](../../GRAVEYARD.md). Of the pre-registered real predictions, 44 of 71 held, by the
-chat's tally. Broad structural predictions mostly held; narrow numerical thresholds mostly lost.
+See [`../../GRAVEYARD.md`](../../GRAVEYARD.md). Of the pre-registered real predictions, 45 of 74 held. (The
+chat's tally said 44 of 71, an addition slip corrected on 2026-12-24 in
+[`../kernel_ledger/robustness/PREREG.md`](../kernel_ledger/robustness/PREREG.md).) Broad structural predictions
+mostly held; narrow numerical thresholds mostly lost.
 
 ## Check everything
 ```

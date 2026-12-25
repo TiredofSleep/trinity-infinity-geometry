@@ -841,7 +841,8 @@ Both fifth moments are exact ([`TORUS_MOMENTS.md`](TORUS_MOMENTS.md) §8, Theore
   Γ0(N), and it reproduces the four weight-4 eta products of levels 5, 6, 8 and 9. It was written because LMFDB
   answered a burst of queries with a captcha, which this work does not try to get past.
 - **Round 17** tested both formulas, the double octic and the curve at primes where they were not found
-  ([`PREREG.md`](PREREG.md); [`fifth_moments.py`](fifth_moments.py) `test`). Six of seven held.
+  ([`PREREG.md`](PREREG.md); [`fifth_moments.py`](fifth_moments.py) `test`). Six of seven held as computed; by the
+  round's own precision rule, three of those six (the operator half) count as inconclusive.
   - The double octic and the curve held blind to 601, in exact arithmetic.
   - The operators matched both formulas at every prime from 409 to 509, but missed the registered precision bar, so
     that half is inconclusive.
@@ -1206,7 +1207,8 @@ project, the statements and evidence are in a short note in standard terms:
   wheels of 3, 5 and 7 (exhaustive at 3 and 5), though not from 11 on. Round 14 held one of six, the forced Smith
   chart: its other five guesses died, and the deaths are kept. Round 16 held six of six: the sixth moment and the
   fourth free cumulant are exact, with modular forms in them. Round 15 held eight of eight: every moment reduces
-  to polygon counts, only the non-crossing pairings survive, and the corrections are free. Round 17 held six of seven:
+  to polygon counts, only the non-crossing pairings survive, and the corrections are free. Round 17 held six of seven
+  as computed, three of them inconclusive by its own precision rule:
   the fifth moments are exact, the double octic and the curve held blind in exact arithmetic, and the operator checks
   at 409 to 509 matched but missed their precision bar. Round 18 held three of three: J4, and with it the fourth free
   cumulant, is proved, by Landen's transformation and quartic Jacobi sums. Round 19 held two of three. Its dictionary

@@ -109,8 +109,9 @@ stands. "Not found elsewhere" means not found in the literature we checked; it i
 | About a quarter of singular 5×5 squares have no structural cause, yet they occur 3× as often as chance predicts | Measured | Fresh samples of 40,000 to 65,000 squares; cause open |
 | The universe came from nothing | Outside the fence | No test reaches it at that scale |
 
-Every prediction was registered before its run, and 44 of 71 held. Broad structural claims mostly held;
-narrow numerical thresholds mostly lost.
+Every prediction was registered before its run, and 45 of 74 held (corrected on 2026-12-24 from 44 of 71, an
+addition slip; see [`robustness/PREREG.md`](robustness/PREREG.md)). Broad structural claims mostly held; narrow
+numerical thresholds mostly lost.
 
 ## Open questions
 

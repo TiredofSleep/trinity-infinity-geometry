@@ -40,4 +40,5 @@
 | R5 | symmetry-paid mechanism stiffens linearly when the mirror breaks: slope 0.99 | **held** |
 | R6 | the audit labels cyclobutadiene's modes bought (2) and the goblet-type modes paid by pairing (2), matching the literature | **held** |
 
-**Tally:** 3 of 3 real (R2, R3, R5). Running record: **44 of 71**.
+**Tally:** 3 of 3 real (R2, R3, R5). Running record: ~~44 of 71~~ **44 of 73** (corrected on 2026-12-24: 41 of 70
+plus 3 of 3; with magic_sets T6 withdrawn and magic_sets round 11 counted, the record is 45 of 74).

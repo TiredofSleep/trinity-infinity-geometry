@@ -79,8 +79,11 @@ its own work.
 | Nov 16, the proof | The author: "2 and 3, the proof first". The rule became Theorem 8. On the hyperplane the cubic's Jacobian ring has no antisymmetric part, and its symmetric part is a single power series in t. Griffiths' residues turn that into the antisymmetric part of the cohomology, which is the measured piece (checked directly by twisted point counts at 5 and 7). The cubic's singular points mod l are sign vectors, all ordinary double points, at every prime from 5 up, and in the good model at 3. Each orbit of them gives the piece one vanishing cycle, and Picard–Lefschetz turns it over exactly when the critical value has odd valuation. The determinant is unramified at 2, which fixes its sign. So the coins hold at every k, and complex conjugation fixes every middle class, round 27's one assumption. Read again, Chuang's thesis already holds the local picture at primes from 5 up, in another model; the prime 3 and the global determinant are new. Then the theorem's first five new determinants, V29 to V39, were registered and read blind: five of five held | Credited: Deligne (SGA 7, Picard–Lefschetz); Griffiths; Chuang (the local picture at p ≥ 5); Yun (the Kloosterman shape) |
 
 From October 20 to 25 the loop produced four results at the research frontier and about a dozen smaller ones.
-- 44 of 71 pre-registered predictions held. Broad structural predictions mostly held; narrow numerical
-  thresholds mostly lost.
+- 45 of 74 pre-registered predictions held. Until 2026-12-24 this line said 44 of 71. The running record had an
+  addition slip (41 of 70 plus 3 of 3 printed as 44 of 71), still counted a set the referee withdrew, and left out
+  two held predictions; the correction is in
+  [`towers/kernel_ledger/robustness/PREREG.md`](towers/kernel_ledger/robustness/PREREG.md). Broad structural
+  predictions mostly held; narrow numerical thresholds mostly lost.
 - About thirty claims went to the graveyard, each with its evidence.
 - Every test suite in the repository still passes.
 
