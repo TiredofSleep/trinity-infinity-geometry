@@ -3,6 +3,7 @@ title: "Trinity Infinity Geometry: the integers 0-9 as shapes, and the towers of
 message: "If you use this work, please cite it using the metadata from this file."
 type: software
 version: "2.0.0"
+doi: 10.5281/zenodo.20149180
 authors:
   - given-names: "Brayden Ross"
     family-names: "Sanders"
@@ -11,6 +12,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.20149180
     description: "Zenodo concept DOI of this repository (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.25620406
+    description: "v2.0.0 (December 2026): the results made with AI, listed honestly"
   - type: doi
     value: 10.5281/zenodo.20149181
     description: "v1.0.0 snapshot (2026-05-13) of the earlier table-based program, archived 2026-09-23"

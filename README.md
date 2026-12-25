@@ -352,9 +352,11 @@ repository's log.
 
 See [`CITATION.cff`](CITATION.cff).
 - **This repository's DOI for all its versions on Zenodo** is
-  [10.5281/zenodo.20149180](https://doi.org/10.5281/zenodo.20149180).
-- **Its only version there so far** is v1.0.0 ([10.5281/zenodo.20149181](https://doi.org/10.5281/zenodo.20149181),
-  May 2026), a snapshot of the earlier, archived program. To cite current work, cite this repository and the
-  commit.
+  [10.5281/zenodo.20149180](https://doi.org/10.5281/zenodo.20149180). It resolves to the latest version.
+- **v2.0.0** (December 2026; the results listed above):
+  [10.5281/zenodo.25620406](https://doi.org/10.5281/zenodo.25620406).
+- **v1.0.0** (May 2026): [10.5281/zenodo.20149181](https://doi.org/10.5281/zenodo.20149181), a snapshot of the
+  earlier, archived program.
+- For work added after v2.0.0, cite this repository and the commit.
 - **A correction.** Until 2026-12-24 this page gave 10.5281/zenodo.18852047 as the umbrella DOI. That record is a
   release of a different repository.
