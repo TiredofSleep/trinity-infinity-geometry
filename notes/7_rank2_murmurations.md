@@ -22,16 +22,17 @@
 - **Corrected on 2026-12-24, on conversion to a plain note.** The first open question had said only the abstract of
   Wachs's local-factors paper (arXiv 2603.22807v2) had been read. The frontier list records that it was read from its
   LaTeX the same day: it is rank 0 only, with no regulator and no rank 2.
-- **Set W.** The registered test on set W (sealed 2026-12-24 18:19:08) had not finished when this note was written. Its
-  result will be added here, whichever way it goes.
+- **Fifth version, after the registered test on set W** (sealed 2026-12-24 18:19:08, run once at 23:43). Where the
+  shape effect lives came out NOT DECIDED; §4 gives the outcome.
 
 **What it rests on.**
-- **Six registrations in `lab/frontiers/`:**
+- **The registrations in `lab/frontiers/`:**
   - `D1_REGISTRATION.md` (rank 2, held out; 23:46:56 on 12-23);
   - `D1_REGISTRATION_RANK1.md` (rank 1);
   - `D1_REGISTRATION_CLOSENESS.md`, with its amendment (the prime set);
   - `D1_REGISTRATION_SYMMETRIC.md`;
-  - `D1_REGISTRATION_SMALL.md` (the repeat; registered 15:30:04 on 12-24, before the data were downloaded).
+  - `D1_REGISTRATION_SMALL.md` (the repeat; registered 15:30:04 on 12-24, before the data were downloaded);
+  - `D1_REGISTRATION_BADPRIMES.md` (set W; sealed 18:19:08 on 12-24, before any trace of W).
 - **Every number below is from `lab/frontiers/results/` as of 2026-12-24.** The table at the end marks which ones are
   exploratory.
 
@@ -54,6 +55,9 @@ was carried here to ranks 2 and 1, with each test registered before its data wer
     Each was registered as a projection on A's own curve.
   - **P:** the Stein–Watkins prime-conductor tables, 5·10⁵ ≤ N < 2·10⁷; 16,967 curves, with generators computed in
     PARI.
+  - **W:** the Stein–Watkins tables a.005–a.019, composite conductors 5·10⁵ ≤ N < 2·10⁶; 571,279 curves, each basis
+    proved to generate the group modulo torsion. A selected set: the tables come from a search, not a census like
+    Cremona's.
   - **Rank 1:** Cremona, conductors 100,000–199,999; 221,906 curves.
 - **Checks:** every BSD identity holds to 4·10⁻¹⁶.
 - **Figure:** [`d1_figure.png`](../lab/frontiers/results/d1_figure.png), set A only.
@@ -93,6 +97,22 @@ was carried here to ranks 2 and 1, with each test registered before its data wer
 - Sawin and Sutherland's density (arXiv 2504.12295) neither implies nor rules this out: it depends only on p/N, and
   their averages never fix the conductor.
 
+**4. Where the shape effect lives (set W, registered).**
+- **The hypothesis** (sent by Brayden on 2026-12-24): the shape effect lives where a generator sits off the identity
+  component at some bad prime.
+- **The test.** On W: the shape effect where some generator sits off the identity components (G1, 540,167 curves)
+  minus where none does (G0, 31,112). It was registered before any trace of W, with a minimum size of half A's effect.
+- **NOT DECIDED.** The gap is +1.23 ± 0.45 (z 2.7): shown, but not shown to reach the minimum. That is the outcome;
+  W cannot settle the question.
+- On W, G0 shows no effect (+0.03 ± 0.44); the opened sets had given −2.28. On G1 the shape effect is 1.26 ± 0.08
+  times A's (z 15.8; recorded, not tested).
+- **The effect falls as the bad-prime corrections take more of the naive height** (registered, z −7.6). The
+  prediction as sent, that it grows, died.
+- **Stripped lattice or corrections.** With the Tamagawa product held, W puts part of the effect in each: +1.71 ± 0.20
+  and +1.24 ± 0.10. The sets disagree on that split. W's stripped slope is 2.4 sd above A's, and 3.7 sd below that of
+  the first look at 100,000–199,999. So which piece carries it stays open.
+- **W is a selected set.** Effect sizes on it may differ from Cremona's for that reason alone.
+
 **Open questions.**
 1. **Is either of these known?**
    - That at fixed conductor, Szpiro's ratio changes the murmuration, with a distinct one at σ = 1.
@@ -128,4 +148,5 @@ The registrations, scripts and outputs are in [`lab/frontiers/`](../lab/frontier
 | σ = 1 murmuration: A +0.934 / +0.508 | `results/d1_posthoc_P.txt` (exploratory) |
 | B +0.907 / +0.540 | `results/d1_small_S.txt` (registered secondary prediction) |
 | Sawin and Sutherland neither imply nor rule out the Szpiro effect | arXiv 2504.12295v2, read 2026-12-24; `FRONTIERS.md`, "Two outside works checked" |
+| W: NOT DECIDED, gap +1.23 ± 0.45; G0 +0.03; G1 1.26, z 15.8; falls, z −7.6; pieces +1.71 ± 0.20, +1.24 ± 0.10 | `D1_REGISTRATION_BADPRIMES.md` (its Outcome section), `results/d1w_test.txt` (registered; G0, G1 and the pieces recorded, no decision) |
 | the turn at moderate primes; the lowest zero | `results/d1_check_small_primes*.txt` (exploratory; part 4's guesses were stated in its script before it ran) |

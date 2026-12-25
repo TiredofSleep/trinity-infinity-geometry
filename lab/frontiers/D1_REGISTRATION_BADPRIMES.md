@@ -332,3 +332,80 @@ Written after the power table, before any trace.
   4. Append the outcome below the last line, leaving everything above it unchanged.
 
 Saved 2026-12-24 18:19:08 CST. sha256 of this file as saved (everything above this line): 7aeabdf1308fc636eadf24a7a9db0e3ac9e6841ba0c76f717a2007723efc6f55. sha256 at registration: scripts/d1w_test.py: 56d28370c2e554862ac57341ca81134e0b55d5ca1c589490eb28b15fb3e8face; scripts/d1w_traces.py: fa1fd505e2a42ac4182bb500124d40a50458c6f2e8e5e1fc577960eea756d1d4; scripts/d1w_stage1.py: 2ab206d3b42769d42a8580187f70673ed6466bfbe9f5e9449d51840c1efe2e42; scripts/d1w_inputs.py: 2de354f3387f15126f44e395b74eff41b1246687825cd7bc6be650968e09b54b; scripts/d1w_stage2.py: 3aeed71c9b4afd8d4d0edfdd860b0885b37e5d0d2f0e367286d7ad4967b8452d; scripts/d1_saturation.py: 6d97302eed5716a99c723fd2111bb13435fabcd7609c6bc93636cbc40eefee4c; scripts/d1_local_heights.py: 4696ad24880a8d2f6a914049827ee828d90e1356d9ab267e9af74a857eade66a; scripts/d1_local_pieces.py: 003b47ebd227b153fdf8fcf16f83fdb00c6fee0f8fa614ce66cddc629a96d935; scripts/d1w_power.py: 91909c7edf866272b2600259a97fbb18137b9707a20e6deb8c716db97a476553; scripts/d1_posthoc_mechanism.py: ea010921167440beb798abd1bafd0ea0bd397d3d0956c4a80af3020f13b994a1; scripts/d1_szpiro_lib.py: 2d881ff1067f646edf79ee537953dbfb512164670aff8de156e0e775d804ea67; scripts/d1_closeness_test.py: 4fd91ac709c0220bd4a959184c268e8e86959319e562023d56870ef35e9a414c; scripts/d1_registered_test.py: 03ebd8ea77ea05ae7139fd7790efbf5ca30ae403c63ade7cf179199cb7797ddf; results/d1w_power.txt: d2207d6b4afdcf274fc733dee32de3ab1058117022281981f1bc39078e70cd94. sha256 of stage 2's output (s2_005.jsonl to s2_019.jsonl joined in order, 571332 lines, kept outside the repository): 7154245faeb48e4ed872459fad0c625af6d96de7cf91d5b75c01999023398f42. No trace of set W exists.
+
+---
+
+## Outcome (added after the run, 2026-12-24)
+
+**The run.** `python d1w_test.py run C.npz W_DIR`, run once, from 23:43:50 to 23:47:27 CST. Its whole output is
+`results/d1w_test.txt`.
+
+**Checked before the run.**
+- Everything above the seal line still hashes to `7aeabdf1…`. The seal hashes the text above that line, without
+  the newline that ends it.
+- Every script and result named in the seal still matches its hash. `results/d1w_power.txt` was hashed as saved
+  here, with CRLF line ends. Git stores it with LF, so a copy checked out from GitHub hashes to `e7e33b6d…` unless
+  its line ends are converted back.
+- Stage 2's output still hashes to `7154245f…` (571,332 lines).
+- The traces: 15 tables, 571,279 curves, the number stage 2 kept. Each table first checked a_p against point counts
+  at the primes below 60 on 20 curves: 4,295 of 4,295 agreed. No trace job logged an error.
+
+**What it found.**
+- **Set W:** 571,332 curves. 53 were incomplete at stage 2: 32 with fewer than two independent points, 20 with
+  saturation not proved, 1 error. None had its rank not proved 2, and none had an analytic Sha that is not a square.
+  571,279 were kept.
+- **PRIMARY: NOT DECIDED.** D = R(G1) − R(G0) = +1.232 ± 0.449, z +2.73.
+  - (D − 0.5)/sd = +1.63, below the bar of 2, so it does not pass.
+  - D + 2 sd = 2.13 is not below 0.5, so it does not fail.
+  - A gap is shown (D/sd ≥ 2), but not that it reaches 0.5.
+- **SECONDARY 1: FALLS, so the prediction as sent (GROWS) died.** Dr = −1.506 ± 0.199, z −7.63. The thirds of ρ:
+  +1.70, +1.61, +0.19, falling. The opened direction held.
+- **SECONDARY 2: DROPPED; the prediction that the step repeats died.** R(|Δ|/N = 4) = −0.542 ± 1.136, z −0.52.
+- **THE SPLIT: not split.** A = +0.640 ± 1.178 (z +0.52); B = +0.828 ± 1.262 (z +0.68).
+  - The wording rule applies only if the primary passes. It did not.
+  - So the write-up claims neither "a Tamagawa number above 1" nor "a generator off the simplest component".
+- **Recorded, no decision:**
+  - R(G0) +0.031 ± 0.441. R(G1) +1.263 ± 0.080 (z +15.83). R(T1) −0.204 ± 0.466. R(T2) +1.258 ± 0.081.
+  - T2 and G0 +0.623 ± 1.174. The ratio-1 group alone +0.393 ± 0.696. T1 above ratio 1 +0.293 ± 0.751.
+  - The step inside T1 +1.499 ± 2.082, and inside T2 +1.240 ± 1.471.
+  - Beside the primary, by Tamagawa numbers: R(T2) − R(T1) = +1.462 ± 0.476, z +3.09. Under the primary's rule this
+    would pass, narrowly: (D − 0.5)/sd = 2.02. It was registered to decide nothing on its own. T1 lies inside G0,
+    and G1 inside T2, so the two comparisons share most of their curves.
+  - The pieces of the shape on G1 (all 540,167 curves; the stripped matrix is positive on every one):
+    - with s(log N) and s(log Reg): log y0 +3.118 ± 0.207, δ +0.743 ± 0.097;
+    - with s(log Tamagawa) added: log y0 +1.713 ± 0.202, δ +1.243 ± 0.098.
+- **Realized sds, with the predicted ones in brackets:**
+  - G0 0.441 (0.443), G1 0.080 (0.081), T1 0.466 (0.480), T2 0.081 (0.081), T2 and G0 1.174 (1.187);
+  - the thirds 0.142, 0.140, 0.146 (0.141, 0.140, 0.146); |Δ|/N = 4 1.136 (1.165);
+  - D 0.449 (0.451), Dr 0.199 (0.203), A 1.178 (1.190), B 1.262 (1.280).
+  - All are within 3% of the prediction.
+
+**Against my expectations above.**
+- Primary: I gave PASSES about 65%. It came out NOT DECIDED with a gap shown, the case I called most of the rest.
+- Dose-response: FALLS, as I expected (80%).
+- The step: DROPPED. I had given REPEATS 35%.
+- The split: not split, as I expected (65%).
+- Both pieces stayed positive, as I expected.
+
+**What it means, and its limits.**
+- **"Not decided" is the outcome.** It is not a pass and not a failure: W cannot show whether the gap reaches half
+  of C's effect.
+- **The opened gap of 3.49 came mostly from G0,** at −2.28 on opened data. On W, G0 gives +0.03 ± 0.44, and the gap
+  is about the size of G1's own effect. That is the power table's third row (G0 without any effect, G1 at its opened
+  +1.21), where passing had probability 0.34 and a shown gap about 0.75.
+- **The shape effect itself is present on W (recorded, not tested).** On G1, 95% of W, it is 1.26 ± 0.08 times C's
+  effect along C's curve, z 15.8.
+- **The pieces: the sets still disagree.**
+  - With Tamagawa held, W puts part of the effect in the stripped shape (+1.71 ± 0.20) and part in the corrections
+    (+1.24 ± 0.10). Both are well away from zero.
+  - W's stripped slope lies 2.4 sd above C's (+0.64 ± 0.40), 1.6 sd below S's (+2.96 ± 0.76) and 3.7 sd below F's
+    (+4.40 ± 0.70).
+  - W's correction slope lies 3.2 sd below C's (+1.76 ± 0.13), 1.2 sd below S's (+1.55 ± 0.23) and 2.4 sd above
+    F's (+0.66 ± 0.22).
+  - W is close to the opened pooled values (+1.75 and +1.49), but it does not match any one set.
+  - Without Tamagawa, W's correction slope equals the opened one (+0.74), and its stripped slope is smaller
+    (+3.12 ± 0.21 against +4.66 ± 0.31, 4.1 sd apart).
+  - So which piece carries the effect, once Tamagawa is held, stays open.
+- **W is a selected set.** The Stein–Watkins tables list the curves found by a search over Weierstrass equations
+  with small coefficients, not every curve of each conductor as Cremona's tables do. Effect sizes on W may differ
+  from Cremona's for that reason alone.

@@ -98,7 +98,8 @@ its proof or its registered test, and to a script that re-checks it.
    - Both held again, registered in advance, on a second range of Cremona's tables.
    - *Status:* measured, not proved, and limited.
      - On the Stein–Watkins prime-conductor curves the shape effect went the other way.
-     - A third registered test is running.
+     - On fresh Stein–Watkins curves of composite conductor the shape effect was present (recorded, not tested). A
+       third registered test there, of where the effect lives, came out not decided.
      - It may be known. The regulator's effect extends Wachs's work and is not claimed as new.
    - [The registrations](lab/frontiers/FRONTIERS.md) · [the note](notes/7_rank2_murmurations.md)
 8. **A check of someone else's result: Erdős problem #1186** (combinatorics).

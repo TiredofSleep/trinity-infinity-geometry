@@ -516,6 +516,9 @@ trace of set W. It makes exact the hypothesis Brayden sent that evening.
 - **Power, stated first.** W passes a gap of 1.78 or more with 80% probability. It cannot show that a gap is absent.
 - **A bug found on the way and fixed before sealing.** cypari's polrootsreal returns 64-bit roots whatever the
   precision. That made the first height-difference bounds too generous on 127 curves. The registration describes it.
+- **Outcome (run once, 2026-12-24, 23:43–23:47 CST): primary NOT DECIDED; dose-response FALLS; the step DROPPED; not
+  split.** The registration's Outcome section and `results/d1w_test.txt` give every line. "Where D1 stands (after set
+  W)" below sums it up.
 
 **Two outside works checked (2026-12-24, night; from Brayden's novelty search).**
 - **Sawin and Sutherland (arXiv 2504.12295v2): the discriminant effect does not follow from their density.**
@@ -547,7 +550,8 @@ trace of set W. It makes exact the hypothesis Brayden sent that evening.
   - It also reports that Watkins's §6.4 tail fractions differ between arXiv v2 (35.4, 9.4, 1.7 and 0.2% for
     y ≥ 2, 4, 8, 16) and his hosted copy (35.6, 9.7, 1.97 and 0.35%).
 
-**Where D1 stands (2026-12-24, after set S).** This replaces the two "Where D1 stands" summaries above.
+**Where D1 stands (2026-12-24, after set S; superseded by "after set W" below).** This replaced the two "Where D1
+stands" summaries above.
 - **The lattice shape moves the murmuration of Cremona's rank-2 curves.**
   - It is registered on two disjoint sets: held out at conductors 2·10⁵–5·10⁵ (z 6.2), and repeated at 10⁴–10⁵
     (z 6.1 along C's pattern, with the same curve).
@@ -568,6 +572,48 @@ trace of set W. It makes exact the hypothesis Brayden sent that evening.
 - **Next.**
   - A registered test of S1 on unseen curves with |Δ| = N. The Stein–Watkins package on disk also lists 1,000
     all-conductor tables (a.000–a.999). They are still packed and unopened; only the 100 prime tables were extracted.
+  - An outside reader. None is being sought: since 2026-12-24 Brayden contacts no one. The rank-2 findings are in a
+    plain note, [`../../notes/7_rank2_murmurations.md`](../../notes/7_rank2_murmurations.md).
+
+**Where D1 stands (2026-12-24, after set W).** This replaces the summaries above.
+- **The lattice shape moves the murmuration of rank-2 curves.**
+  - Registered on two disjoint ranges of Cremona's tables: held out at conductors 2·10⁵–5·10⁵ (z 6.2), and repeated
+    at 10⁴–10⁵ (z 6.1 along C's pattern, with the same curve).
+  - On set W, fresh Stein–Watkins curves of composite conductor 5·10⁵–2·10⁶, it is present at 1.26 ± 0.08 times C's
+    size on the 95% of curves with a generator off the identity components (z 15.8; recorded, not tested).
+  - On the Stein–Watkins prime-conductor curves (set P) it went the other way (z −2.8).
+  - It is the one effect here that the BSD formula does not contain.
+- **Where it lives is not decided.**
+  - Set W's registered primary, the hypothesis Brayden sent (the effect lives where a generator sits off the identity
+    components), came out NOT DECIDED. The gap is shown (+1.23 ± 0.45, z 2.7), but not shown to reach the
+    registered minimum, half of C's effect.
+  - The opened gap of 3.49 came mostly from G0's −2.28. W did not repeat it: G0 gives +0.03 ± 0.44.
+  - "Not decided" is the outcome, not a near pass: W cannot settle it.
+  - The split between "a Tamagawa number above 1" and "a generator off the simplest component" was not made, so
+    neither is claimed.
+- **The effect falls as the bad-prime corrections grow** (registered on W, z −7.6). The prediction as sent, that it
+  grows, died. On W the fall sits in the top third of the correction share (+1.70, +1.61, +0.19).
+- **The |Δ|/N = 4 step is dropped** (W, z −0.5).
+- **Which piece carries it stays open: the sets still disagree.**
+  - On W, with s(log N) and s(log Reg): the stripped shape +3.12 ± 0.21, the corrections +0.74 ± 0.10. With the
+    Tamagawa product also held: +1.71 ± 0.20 and +1.24 ± 0.10. Both pieces carry part of it.
+  - With Tamagawa held, W's stripped slope lies 2.4 sd above C's (+0.64 ± 0.40), 1.6 sd below S's (+2.96 ± 0.76) and
+    3.7 sd below F's (+4.40 ± 0.70). Its correction slope lies 3.2 sd below C's (+1.76 ± 0.13) and 2.4 sd above F's
+    (+0.66 ± 0.22).
+- **W is a selected set.** The Stein–Watkins tables come from a search, not a complete census like Cremona's, so
+  effect sizes on W may differ for that reason alone.
+- **The discriminant effect is registered.**
+  - At fixed conductor, regulator and smallest height, Szpiro's ratio moves the murmuration.
+  - At its floor, the |Δ| = N curves have a murmuration of their own, replicated on S.
+  - Sawin and Sutherland's density does not imply it ("Two outside works checked", above).
+- **The regulator moves the profile in every set.** Its part beyond the leading value (R3) holds on Cremona's
+  curves at both conductor ranges and at ranks 2 and 1. It was not shown on P.
+- **Brayden's two predictions of 12-24: closeness missed; symmetric shapes not decided.**
+- **Not checked for novelty yet.** Before anything is called new, check the murmuration literature again (Wachs,
+  Sawin–Sutherland, Zubrilina, He–Lee–Oliver–Pozdnyakov and their followers) and the OpenAI math release.
+- **Next.**
+  - A registered test of S1 on unseen curves with |Δ| = N.
+  - The all-conductor Stein–Watkins tables from a.020 up (conductors from 2,000,000) are still packed and unopened.
   - An outside reader. None is being sought: since 2026-12-24 Brayden contacts no one. The rank-2 findings are in a
     plain note, [`../../notes/7_rank2_murmurations.md`](../../notes/7_rank2_murmurations.md).
 
