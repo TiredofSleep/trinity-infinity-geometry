@@ -389,6 +389,8 @@ FR.FAM.F3a,lab/frontiers/D1_REGISTRATION_FAMILY.md,not_decided,A: registration c
 FR.FAM.F3b,lab/frontiers/D1_REGISTRATION_FAMILY.md,died,A: registration commit pushed before the scoring commit,3303742,2bb7bf0
 FR.FAM.rival,lab/frontiers/D1_REGISTRATION_FAMILY.md,died,A: registration commit pushed before the scoring commit,3303742,2bb7bf0
 FR.FAM.F1,lab/frontiers/D1_REGISTRATION_FAMILY.md,withdrawn,A: registration commit pushed before the scoring commit,3303742,2bb7bf0
+FR.FAM.B1,lab/frontiers/D1_REGISTRATION_FAMILY.md,held,A: registration commit pushed before the scoring commit,3303742,0c5873a
+FR.FAM.B2,lab/frontiers/D1_REGISTRATION_FAMILY.md,held,A: registration commit pushed before the scoring commit,3303742,0c5873a
 MW.R1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_thin_triangles.md,held,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
 MW.R2,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_thin_triangles_2.md,held,E: imported into git with its outcome already written (no git evidence),81297a4,81297a4
 MW.R3.H1,lab/mordell_weil_shapes/registered/REGISTERED_2026-11-20_honeycomb_limit.md,unscored,"E': imported, never scored",81297a4,81297a4

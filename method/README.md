@@ -4,7 +4,7 @@ The scored record behind [`../THE_METHOD.md`](../THE_METHOD.md) §3.
 
 | file | what it is |
 |---|---|
-| [`predictions_ledger.csv`](predictions_ledger.csv) | one row per registered prediction or calibration found in the repository (476 rows): its file, the line where the outcome is written, the date, the round, who it came from, the outcome and the kind |
+| [`predictions_ledger.csv`](predictions_ledger.csv) | one row per registered prediction or calibration found in the repository (478 rows): its file, the line where the outcome is written, the date, the round, who it came from, the outcome and the kind |
 | [`tally.py`](tally.py) | re-reads every outcome line, flags any row whose line does not carry its outcome, and counts the ledger |
 | [`tally.log`](tally.log) | the output of `tally.py` |
 | [`LEDGER_NOTES.md`](LEDGER_NOTES.md) | how the ledger was built: conventions, judgment calls, scoring inconsistencies found in the repository, and the git audit |

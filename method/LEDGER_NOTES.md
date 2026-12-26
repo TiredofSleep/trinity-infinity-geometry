@@ -61,7 +61,11 @@ committed just before this ledger, added one line.
   - The rival is the chat's (source ai): died.
   - F1 is recorded as withdrawn, the ledger's second withdrawn row: the chat's own addendum withdrew it before
     registration. It counts in no held/died total.
-  - **Still to come:** Part B's B1 and B2 (source ai), after its run on set X.
+- **Part B of the same registration added two rows after its run** (run at 21:43:21, after the push at 17:57:12;
+  outcome `0c5873a`). Sections 2 and 9 do not include them either; `tally.log` does, as class A (fixed entry
+  `FR.FAM.B`).
+  - B1 and B2 are Claude Code's rules (source ai), as the registration says. Both held: z 10.66 with a_p/√p, and
+    4.73 above raw a_p's 5.93.
 
 ## 2. Totals (every count is a count of CSV rows)
 
