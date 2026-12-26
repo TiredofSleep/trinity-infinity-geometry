@@ -614,8 +614,8 @@ stands" summaries above.
 - **Next.**
   - A registered test of S1 on unseen curves with |Δ| = N.
   - The all-conductor Stein–Watkins tables a.020–a.049 (conductors 2 to 5 million) were opened on 2026-12-25 for
-    round 12 of the shapes tower, which looked at shapes and bad primes, not at a_p. The tables from a.050 up are
-    still packed and unopened.
+    round 12 of the shapes tower, which looked at shapes and bad primes, not at a_p. Extend 9's Part B then used the
+    a_p of a.020–a.024; a.025–a.049 have none computed yet. The tables from a.050 up are still packed and unopened.
   - An outside reader. None is being sought: since 2026-12-24 Brayden contacts no one. The rank-2 findings are in a
     plain note, [`../../notes/7_rank2_murmurations.md`](../../notes/7_rank2_murmurations.md).
 
@@ -644,7 +644,16 @@ below the seal of `D1_REGISTRATION_FAMILY.md`; the output is `results/d1_family_
   do not describe it, and other readings stay open. Why the optimal curve carries as much as the thinnest is not
   tested.
 - Claude Code's predictions: three of four right; it expected the rival to hold.
-- Part B (a_p/√p or raw a_p, on set X) runs when its traces finish.
+
+**Extend 9, Part B run as registered (2026-12-25, 21:43:21 to 21:44:35, after the push at 17:57:12).** The outcome is
+below Part A's in `D1_REGISTRATION_FAMILY.md`; the output is `results/d1x_test.txt`.
+- On set X's tables a.020–a.024 (174,449 curves whose a_p had never been computed): z 10.66 with a_p/√p and 5.93
+  with raw a_p.
+- **B1 held and B2 held.** The shape effect at fixed conductor and regulator is there in a_p/√p, and dividing by √p
+  shows it more clearly than the raw trace does: z 4.73 higher, where the rule needed 2.
+- Claude Code's predictions: both right. Both z came out above the power figures (6.93 and 3.75).
+- Later tests of the shape effect can register a_p/√p. Conductor and regulator are held only coarsely here, and the
+  bad primes are in the profile; neither is separated out.
 
 ---
 

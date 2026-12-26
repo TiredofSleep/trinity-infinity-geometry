@@ -1,0 +1,4 @@
+tables 020, 021, 022, 023, 024: 174449 curves kept (round 12's rule)
+  a_p/sqrt(p) (U1, decides): observed 0.00038  null 0.00013 +- 0.00002  z  10.66
+  raw a_p (reported)       : observed 0.1211  null 0.0536 +- 0.0114  z   5.93
+  verdicts: B1 held; B2 held

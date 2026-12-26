@@ -24,6 +24,7 @@
   LaTeX the same day: it is rank 0 only, with no regulator and no rank 2.
 - **Fifth version, after the registered test on set W** (sealed 2026-12-24 18:19:08, run once at 23:43). Where the
   shape effect lives came out NOT DECIDED; §4 gives the outcome.
+- **Sixth version, after two registered tests on 2026-12-25** (sealed 17:14:54, run at 17:58 and 21:43): §5.
 
 **What it rests on.**
 - **The registrations in `lab/frontiers/`:**
@@ -113,6 +114,19 @@ was carried here to ranks 2 and 1, with each test registered before its data wer
   the first look at 100,000–199,999. So which piece carries it stays open.
 - **W is a selected set.** Effect sizes on it may differ from Cremona's for that reason alone.
 
+**5. Which lattice carries it, and which statistic shows it (2026-12-25, registered).**
+- **The family test.** In Cremona's rank-2 isogeny classes whose curves do not all share one shape (23,011 classes,
+  profile of a_p/√p): z 4.62 for the optimal curve, 0.60 for the class's roundest lattice, 4.52 for its thinnest.
+  - So the effect sits in the thin lattice and the optimal curve, not in the round one. Why the optimal curve
+    carries as much as the thinnest is not tested.
+  - Brayden's two sentences about it, each a reply to a question the chat wrote, were "Roundest and thinnest are
+    two sides of the coin, with optimal being the edge" and "zero is never truly reached". As the chat made them
+    exact, they did not hold: two readings died, one was not decided.
+- **Which statistic.** On fresh Stein–Watkins curves (tables a.020–a.024, conductors 2 to 2.5 million, 174,449
+  curves whose a_p had never been computed), the shape effect at fixed conductor and regulator is there with
+  a_p/√p (z 10.66) and with raw a_p (z 5.93). Dividing by √p shows it more clearly, as registered.
+  - Conductor and regulator are held only coarsely (deciles and quintiles), and the bad primes are in the profile.
+
 **Open questions.**
 1. **Is either of these known?**
    - That at fixed conductor, Szpiro's ratio changes the murmuration, with a distinct one at σ = 1.
@@ -149,4 +163,6 @@ The registrations, scripts and outputs are in [`lab/frontiers/`](../lab/frontier
 | B +0.907 / +0.540 | `results/d1_small_S.txt` (registered secondary prediction) |
 | Sawin and Sutherland neither imply nor rule out the Szpiro effect | arXiv 2504.12295v2, read 2026-12-24; `FRONTIERS.md`, "Two outside works checked" |
 | W: NOT DECIDED, gap +1.23 ± 0.45; G0 +0.03; G1 1.26, z 15.8; falls, z −7.6; pieces +1.71 ± 0.20, +1.24 ± 0.10 | `D1_REGISTRATION_BADPRIMES.md` (its Outcome section), `results/d1w_test.txt` (registered; G0, G1 and the pieces recorded, no decision) |
+| family test: optimal 4.62, roundest 0.60, thinnest 4.52 (23,011 classes) | `D1_REGISTRATION_FAMILY.md` (Outcome of Part A), `results/d1_family_test.txt` (registered) |
+| set X: a_p/√p z 10.66, raw a_p z 5.93 (174,449 curves) | `D1_REGISTRATION_FAMILY.md` (Outcome of Part B), `results/d1x_test.txt` (registered) |
 | the turn at moderate primes; the lowest zero | `results/d1_check_small_primes*.txt` (exploratory; part 4's guesses were stated in its script before it ran) |

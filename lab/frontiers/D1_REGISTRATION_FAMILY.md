@@ -304,3 +304,49 @@ before the run. The whole output is `results/d1_family_test.txt`.
 
 **For the ledger,** as registered above: F2, F3a and F3b as Brayden's sentences made exact, the rival as Claude
 (chat)'s, F1 as withdrawn. No novelty is claimed.
+
+## Outcome of Part B (added after the run, 2026-12-25)
+
+**The run.** `python d1x_test.py S2_DIR TRACES_DIR 020 021 022 023 024`, run once, from 21:43:21 to 21:44:35 CST, at
+below-normal priority. This file and its scripts reached GitHub at 17:57:12, before the run. The whole output is
+`results/d1x_test.txt`.
+
+**Checked before the run.**
+- Everything above the seal line still hashes to `269cd6b9…`, and all 15 files named in the seal still match.
+- The traces ran from 17:16 to 20:58: after the seal, partly before the push. The trace script prints counts and
+  timings only.
+- Tables a.020–a.024 hold 35,614, 34,876, 34,978, 34,542 and 34,439 curves: 174,449, the count registered above.
+- Each table first checked a_p against point counts at the primes below 60 on 20 curves: 271 of 271, 283 of 283, 287
+  of 287, 284 of 284 and 290 of 290 agreed. No trace job logged an error.
+
+**What it found, on set X (174,449 curves).**
+- a_p/√p: z 10.66 (observed 0.00038, the shuffles 0.00013 ± 0.00002).
+- Raw a_p: z 5.93 (observed 0.1211, the shuffles 0.0536 ± 0.0114).
+- **B1: HELD.** z 10.66; the rule needed at least 3.
+- **B2: HELD.** z(a_p/√p) − z(raw) = 4.73; the rule needed at least 2.
+
+**Against Claude Code's predictions above.**
+- B1 holds and B2 holds: both as predicted.
+- Both z came out above the power figures: 10.66 against 6.93 ± 1.29 (2.9 sd above), 5.93 against 3.75 ± 1.27 (1.7 sd
+  above), and the difference, 4.73, against +3.17 ± 0.67 (2.3 sd above). The registration warned that the figures may
+  understate (the model's own check ran 0.4 to 0.5 low) and that set X is another population.
+
+**What it means, and its limits.**
+- **On curves whose a_p had never been computed, the shape effect at fixed conductor and regulator is there in
+  a_p/√p, and dividing by √p shows it more clearly than the raw trace does.** Later tests of the effect can register
+  a_p/√p as their statistic.
+- z measures the distance from the shuffles, not the size of the effect. B2 compares the two z, as registered. Why
+  the divided trace shows the effect more clearly is not tested here.
+- Conductor and regulator are held only coarsely (deciles and quintiles), as registered. What varies inside a stratum
+  is not removed.
+- The profile includes the bad primes, as registered. Round 12 found that the thin share follows the bad-prime
+  structure; whether this effect comes through the bad primes is not tested here.
+- Only set X's tables a.020–a.024: Stein–Watkins curves with conductors 2,000,000–2,499,999, rank 2 proved, analytic
+  Sha a square. Tables a.025–a.049 stay uncomputed for later tests.
+- The chat matched its reading of Brayden's sine-wave remark, the reading Brayden chose ("I meant the first one",
+  13:50), to a_p = 2√p cos θ_p: the wave is the coin's turning. a_p/√p = 2 cos θ_p is that turning without the size
+  √p. The day's predictions record the choice as a reading, not a test (row 4 of `PREDICTIONS_2026-12-25.md`), and B2
+  does not test it. It says only that, on this set, the turning shows the effect more clearly than the raw trace.
+- No novelty is claimed.
+
+**For the ledger,** as registered above: B1 and B2 as Claude's (source ai).
