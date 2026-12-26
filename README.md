@@ -114,7 +114,8 @@ with the known results we re-derived and credited. Every failure is in [`GRAVEYA
 
 **If you can use any of this,** use it.
 - Text is under CC BY-SA 4.0 and code under GPL-3.0-or-later ([`LICENSE`](LICENSE)). Both need attribution.
-- The exception is [`orthojump/`](orthojump/README.md), whose rights are all reserved.
+- The exceptions are [`orthojump/`](orthojump/README.md), whose rights are all reserved, and
+  [`lab/coherence_router/`](lab/coherence_router/README.md), which is non-commercial.
 - Errors can be reported as GitHub issues. Corrections are kept and dated.
 
 **Where things are:**
@@ -123,7 +124,7 @@ with the known results we re-derived and credited. Every failure is in [`GRAVEYA
 |---|---|
 | [`towers/`](towers/README.md) | most of the results above, each floor starting from the base |
 | [`base/`](base/README.md), [`coin/`](coin/README.md) | the teaching frame: the integers 0–9 as shapes, and paradoxes as coins |
-| [`lab/`](lab/) | registered tests on elliptic-curve data, side strands, and fenced readings |
+| [`lab/`](lab/) | registered tests on elliptic-curve data, side strands, and fenced readings (its `coherence_router/` folder is non-commercial) |
 | [`notes/`](notes/README.md) | plain notes on other authors' work, never sent |
 | [`orthojump/`](orthojump/README.md) | a closed side project on flow cytometry panels, all rights reserved |
 | [`GRAVEYARD.md`](GRAVEYARD.md), [`graveyard/`](graveyard/) | what failed, with the evidence that killed it |
@@ -147,6 +148,7 @@ with the known results we re-derived and credited. Every failure is in [`GRAVEYA
 | combinatorics: Erdős problem #1186, a check of another project's certificates | [`notes/8_erdos_1186_recheck.md`](notes/8_erdos_1186_recheck.md) |
 | geometry: energy, the Platonic solids, the dodecahedron | [`THE_LENS.md`](THE_LENS.md), [`base/SYMMETRY_AND_ENERGY.md`](base/SYMMETRY_AND_ENERGY.md) |
 | flow cytometry and single-cell panel design (closed side project) | [`orthojump/`](orthojump/README.md) |
+| dynamical systems: telling chaos from oscillation in a time series (a teaching tool; its classifier test failed) | [`lab/coherence_router/`](lab/coherence_router/README.md) |
 | mathematics education: the base, the towers, the coin | [`base/`](base/README.md), [`towers/`](towers/README.md), [`coin/`](coin/README.md) |
 | fenced: physics and biology readings, each with its test | [`lab/FENCED_READINGS.md`](lab/FENCED_READINGS.md), [`lab/genetic_code/`](lab/genetic_code/README.md) |
 
@@ -201,7 +203,8 @@ The whole lens, part by part, in the author's words: [`THE_LENS.md`](THE_LENS.md
 
 **Author:** Brayden Ross Sanders / 7SiTe LLC · Hot Springs, Arkansas ·
 **License:** [CC BY-SA 4.0](LICENSE) for content, [GPL-3.0-or-later](LICENSE) for code, except
-[`orthojump/`](orthojump/LICENSE) (all rights reserved)
+[`orthojump/`](orthojump/LICENSE) (all rights reserved) and [`lab/coherence_router/`](lab/coherence_router/LICENSE)
+(non-commercial)
 
 ### Why towers on one base
 
@@ -341,6 +344,10 @@ with AI — is the essay [`WHAT_SURVIVED.md`](WHAT_SURVIVED.md).
   three-body chaos.
   - It is mostly published physics, restated.
   - The code loses when the heat gives no flag.
+- [`coherence_router/`](lab/coherence_router/README.md): a small teaching tool that fits "the next value is a
+  quadratic function of the last two" to a series and says how that rule behaves.
+  - Its registered held-out test went against it as a classifier: a textbook baseline did better, 72% to 61%.
+  - Carried forward on 25 December from the archived All-or-Nothing-E repository.
 - [Fenced physics readings](lab/FENCED_READINGS.md) from October 2026. Each comes with the exact piece inside it,
   checked, and the test that would decide it. None is a premise.
 - Fenced tests that died or stay open:

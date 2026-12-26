@@ -1,0 +1,23 @@
+series                                                right   labels given (share of 200 trials)
+logistic, chaotic (r 3.6-4.0, Lyapunov > 0.2)          100%   MOLECULAR 100%
+logistic, period 2 (r 3.05-3.40)                         2%   VOID 76%, MOLECULAR 22%, CELLULAR 2%
+logistic, settles to a fixed point (r 1.5-2.8)          13%   CELLULAR 87%, CRYSTAL 13%
+same chaos, in other units (x*1000 + 5000)             100%   MOLECULAR 100%
+same chaos, 2% measurement noise                        83%   MOLECULAR 83%, CELLULAR 8%, FLOW 6%, ORGANIC 4%
+Henon map (chaos, two variables)                        88%   MOLECULAR 88%, CELLULAR 6%, FLOW 6%, ORGANIC 2%
+Lorenz system (chaos, three variables)                   0%   CELLULAR 100%
+sine wave (period 8-40 samples)                         80%   CELLULAR 80%, ORGANIC 20%
+sine wave + 5% noise                                    68%   CELLULAR 68%, ORGANIC 32%
+white noise (uniform 0-1)                               n/a   CRYSTAL 70%, CELLULAR 30%
+white noise (Gaussian)                                  n/a   CRYSTAL 74%, CELLULAR 26%
+smooth noise (AR1, memory 0.9)                          n/a   CELLULAR 100%
+random walk                                             n/a   ORGANIC 62%, CELLULAR 32%, FLOW 2%, MOLECULAR 2%, SPARK 1%
+steady reading with jitter (50 +- 1)                    n/a   CRYSTAL 50%, VOID 41%, CELLULAR 8%
+
+R^2 of the quadratic next-value fit (median over 200 trials): how much of the series the model explains
+  logistic, chaotic (r 3.6-4.0, Lyapunov > 0.2)      1.000
+  Henon map (chaos, two variables)                   0.921
+  Lorenz system (chaos, three variables)             0.742
+  sine wave (period 8-40 samples)                    0.912
+  white noise (uniform 0-1)                          0.006
+  random walk                                        0.966

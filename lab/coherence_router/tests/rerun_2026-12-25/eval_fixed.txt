@@ -1,0 +1,18 @@
+series                                              before  after   labels after repair
+logistic, chaotic (r 3.6-4.0, Lyapunov > 0.2)         100%   100%   MOLECULAR 100%
+logistic, period 2 (r 3.05-3.40)                        2%   100%   CELLULAR 100%
+logistic, settles to a fixed point (r 1.5-2.8)         13%   100%   CRYSTAL 76%, ORGANIC 24%
+same chaos, in other units (x*1000 + 5000)            100%   100%   MOLECULAR 100%
+same chaos, 2% measurement noise                       83%    82%   MOLECULAR 82%, CELLULAR 8%, FLOW 5%, ORGANIC 3%, VOID 2%
+Henon map (chaos, two variables)                       88%    87%   MOLECULAR 87%, CELLULAR 6%, FLOW 6%, ORGANIC 2%
+Lorenz system (chaos, three variables)                  0%     0%   ORGANIC 100%
+sine wave (period 8-40 samples)                        80%    19%   FLOW 41%, ORGANIC 40%, CELLULAR 19%
+sine wave + 5% noise                                   68%    22%   ORGANIC 46%, FLOW 33%, CELLULAR 22%
+white noise (uniform 0-1)                               0%   100%   UNMODELLED 100%
+white noise (Gaussian)                                  0%   100%   UNMODELLED 100%
+smooth noise (AR1, memory 0.9)                         n/a    n/a   ORGANIC 100%
+random walk                                            n/a    n/a   FLOW 47%, ORGANIC 26%, CELLULAR 26%, SPARK 1%
+steady reading with jitter (50 +- 1)                    0%   100%   UNMODELLED 100%
+mean over the 12 classes with a right answer: before 44%, after 76%
+units check, repaired: same label after x*37 + 50 in 200 of 200
+repo's own test cases, repaired: r=3.8 -> MOLECULAR | r=3.2 -> CELLULAR | constant -> CRYSTAL | sinusoid -> CELLULAR

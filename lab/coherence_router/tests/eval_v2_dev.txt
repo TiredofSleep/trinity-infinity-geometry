@@ -1,0 +1,16 @@
+series                                       truth             orig  fixed    v2  basel
+logistic, chaotic                            chaotic           100%   100%  100%   100%   v2: chaotic 100%
+same chaos, other units                      chaotic           100%   100%  100%   100%   v2: chaotic 100%
+same chaos, 2% noise                         chaotic            84%    83%   81%   100%   v2: chaotic 81%, periodic 17%, other 2%
+Henon map                                    chaotic            90%    88%  100%   100%   v2: chaotic 100%
+Lorenz system                                chaotic             0%     0%    0%   100%   v2: periodic 100%
+logistic, period 2, settled                  periodic            6%   100%  100%   100%   v2: periodic 100%
+sine wave                                    periodic           80%    22%  100%   100%   v2: periodic 100%
+sine wave + 5% noise                         periodic           67%    22%   87%   100%   v2: periodic 87%, driven 13%
+logistic, settles to a fixed point           settles            11%   100%  100%   100%   v2: settles 100%
+white noise, uniform                         noise               0%   100%  100%   100%   v2: noise 100%
+white noise, Gaussian                        noise               0%   100%  100%   100%   v2: noise 100%
+steady reading with jitter                   noise               0%   100%  100%   100%   v2: noise 100%
+smooth noise (AR1, memory 0.9)               driven              0%     0%  100%     0%   v2: driven 100%
+random walk                                  driven              0%     0%   53%     0%   v2: driven 53%, periodic 43%, other 4%
+MEAN over classes with one right answer                         38%    65%   87%    86%

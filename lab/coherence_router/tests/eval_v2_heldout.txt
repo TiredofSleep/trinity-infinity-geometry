@@ -1,0 +1,18 @@
+series                                       truth             orig  fixed    v2  basel
+Rossler system (chaos, 3 variables)          chaotic             0%     0%    0%     0%   v2: periodic 100%
+Mackey-Glass (chaos with a delay)            chaotic             0%     0%    0%   100%   v2: periodic 100%
+Ikeda map (chaos, 2 variables)               chaotic             0%     0%    0%    96%   v2: noise 100%
+sine map (chaos, 1 variable, not quadratic)  chaotic            91%    90%    5%    98%   v2: other 94%, chaotic 5%, periodic 1%
+Henon map + 5% noise                         chaotic            79%    80%   98%   100%   v2: chaotic 98%, periodic 2%
+logistic, period 4, settled                  periodic           99%   100%  100%   100%   v2: periodic 100%
+two sines, incommensurate periods            periodic           67%    18%  100%   100%   v2: periodic 100%
+square wave                                  periodic          100%     0%  100%    14%   v2: periodic 100%
+sawtooth                                     periodic           85%     0%   38%     2%   v2: other 62%, periodic 38%
+van der Pol oscillator                       periodic          100%   100%  100%   100%   v2: periodic 100%
+damped ring-down to rest                     settles             0%   100%  100%   100%   v2: settles 100%
+exponential approach to a level              settles             0%    90%  100%   100%   v2: settles 100%
+heavy-tailed noise (Student t, 3)            noise               0%   100%  100%   100%   v2: noise 100%
+random walk with drift                       driven              0%     0%   14%     0%   v2: periodic 57%, other 29%, driven 14%
+smoothed noise (MA 3)                        (no single answer)                             v2: noise 65%, periodic 27%, driven 8% | baseline: noise 98%, chaotic 2%
+noisy oscillator (AR2)                       (no single answer)                             v2: periodic 100% | baseline: periodic 98%, chaotic 2%
+MEAN over classes with one right answer                         44%    48%   61%    72%

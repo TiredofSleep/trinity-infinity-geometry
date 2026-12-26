@@ -1,0 +1,11 @@
+(1) period 2, started at 0.3 with its transient: {'CELLULAR': 200}
+(2) sine wave                          labelled CELLULAR 132/200; of those, fitted map's orbit had settled to a single point: 107/132
+(2) smooth noise (AR1 0.9)             labelled CELLULAR 200/200; of those, fitted map's orbit had settled to a single point: 200/200
+(2) Lorenz-like slow drift (AR1 0.98)  labelled CELLULAR 139/200; of those, fitted map's orbit had settled to a single point: 115/139
+(3) the same 200-sample Gaussian noise series in different units:
+    x*1 + 0    : CELLULAR
+    x*0.01 + 0.5  : CELLULAR
+    x*1 + 50   : CELLULAR
+    x*10 + 500  : CELLULAR
+    x*0.001 + 0    : CRYSTAL
+    Gaussian noise, label at offset 0 vs offset 50, 200 series: {'CRYSTAL->CRYSTAL': 86, 'CRYSTAL->VOID': 54, 'CELLULAR->VOID': 27, 'CELLULAR->CELLULAR': 17, 'CELLULAR->CRYSTAL': 15, 'CRYSTAL->CELLULAR': 1}

@@ -32,6 +32,12 @@ code and run it to reproduce its results; any other use needs written permission
 that folder is licensed under CC BY-SA 4.0 or the GPL by this file. Code by others inside it
 keeps its own license ([`orthojump/THIRD_PARTY_NOTICES.md`](orthojump/THIRD_PARTY_NOTICES.md)).
 
+**Exception: the [`lab/coherence_router/`](lab/coherence_router/) folder.** It is under its own
+license, [`lab/coherence_router/LICENSE`](lab/coherence_router/LICENSE): non-commercial. You may
+use, copy and modify it for personal and educational purposes; commercial use needs written
+permission, as that file says. Nothing in that folder is licensed under CC BY-SA 4.0 or the GPL
+by this file.
+
 ---
 
 Copyright © 2025–2026 Brayden Ross Sanders / 7SiTe LLC.

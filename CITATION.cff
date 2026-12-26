@@ -47,7 +47,8 @@ abstract: >-
   table-based program, which did not survive its audit, is archived at the
   tag archive-2026-09-24.
   Text is under CC BY-SA 4.0 and code under GPL-3.0-or-later; the orthojump/
-  folder is a separate project, all rights reserved (see LICENSE).
+  folder is a separate project, all rights reserved, and lab/coherence_router/
+  is non-commercial (see LICENSE).
 keywords:
   - "AI-assisted mathematics"
   - "AI for math"
