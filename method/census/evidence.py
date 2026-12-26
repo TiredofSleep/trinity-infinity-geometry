@@ -17,7 +17,7 @@ fixed = {  # prefix -> (class, registration commit, scoring commit)
     "MW.R9.": (A, "81297a4", "bb96062"), "MW.R10.": (A, "4ca6f7d", "d5bf7d5"), "MW.R11.": (A, "4621405", "e714480"),
     "MW.R12.": (A, "719cb2f", "437312b"),
     "BM.MS.L3full": (A, "cd2b2d6", "ba146fa (partial), fd3bab1 (final)"), "BM.MS.L4": (A, "cd2b2d6", "ba146fa"),
-    "BM.MS.L0": (F, "cd2b2d6", ""), "FR.W.": (A, "6136c3a", "7195d8c"),
+    "BM.MS.L0": (F, "cd2b2d6", ""), "FR.W.": (A, "6136c3a", "7195d8c"), "FR.FAM.": (A, "3303742", "2bb7bf0"),
     "FR.SM.": (C, "ec07756", "ec07756"), "FR.SYM.": (C, "3c5e594", "3c5e594"), "FR.CL.": (C, "3c5e594", "3c5e594"),
     "FR.D1.": (D, "3c5e594", "3c5e594"), "FR.RK1.": (D, "3c5e594", "3c5e594"), "FR.TP.": (D, "3c5e594", "3c5e594"),
 }

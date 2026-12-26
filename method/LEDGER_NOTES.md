@@ -53,8 +53,15 @@ committed just before this ledger, added one line.
     outcomes.
   - **Left out, with the reason:** "I meant the first one" and "4 is 2 pairs plus one" are readings, not tests; the
     law-of-large-numbers remark was said, not registered; the chat's C6 is already FR.D1.shape.
-  - **Still to come:** Brayden's two sentences behind the family test (F2, F3a, F3b; "[author: sentence made
-    exact]"), the chat's rival, and Part B's B1 and B2, after `lab/frontiers/D1_REGISTRATION_FAMILY.md` runs.
+- **The family test (Part A of `lab/frontiers/D1_REGISTRATION_FAMILY.md`) added five rows after its run**
+  (registration `3303742`, pushed at 17:57:12 before the run; outcome `2bb7bf0`). Sections 2 and 9 do not include
+  them; `tally.log` does, as class A (`census/evidence.py` has the fixed entry).
+  - F2, F3a and F3b are "[author: sentence made exact]", as the registration says: Brayden's two sentences, each a
+    reply to a question the chat wrote, read exactly by the chat. F2 and F3b died; F3a was not decided.
+  - The rival is the chat's (source ai): died.
+  - F1 is recorded as withdrawn, the ledger's second withdrawn row: the chat's own addendum withdrew it before
+    registration. It counts in no held/died total.
+  - **Still to come:** Part B's B1 and B2 (source ai), after its run on set X.
 
 ## 2. Totals (every count is a count of CSV rows)
 
