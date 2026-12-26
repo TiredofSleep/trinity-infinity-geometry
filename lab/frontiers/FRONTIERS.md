@@ -634,6 +634,18 @@ file is left as it was.)
 - **A dead method, kept.** Power by drawing with replacement inflates z (duplicates keep their labels, the null splits
   them). It gave z +1.6 and more on data with no effect, and is replaced by a checked simulation.
 
+**Extend 9, Part A run as registered (2026-12-25, 17:58:34 to 17:59:59, after the push at 17:57:12).** The outcome is
+below the seal of `D1_REGISTRATION_FAMILY.md`; the output is `results/d1_family_test.txt`.
+- On S and C pooled (23,011 classes): z 4.62 for the optimal curve, 0.60 for the roundest lattice, 4.52 for the
+  thinnest.
+- **F2 died, F3b died, F3a was not decided, and the rival died.** The rival needed the optimal curve between the
+  faces; it came out 0.10 above the thinnest.
+- So the effect is in the thin face and the optimal curve, not in the round face. Brayden's sentences, as made exact,
+  do not describe it, and other readings stay open. Why the optimal curve carries as much as the thinnest is not
+  tested.
+- Claude Code's predictions: three of four right; it expected the rival to hold.
+- Part B (a_p/√p or raw a_p, on set X) runs when its traces finish.
+
 ---
 
 ## 2. Twisted graphene and the least geometry a wound band can carry

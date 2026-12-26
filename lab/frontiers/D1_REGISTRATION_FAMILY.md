@@ -234,3 +234,73 @@ From the simulation's majority outcomes:
 
 ---
 Saved 2026-12-25 17:14:54 CST. sha256 of this file as saved (everything above this line, trailing newlines removed, LF line ends as stored in git): 269cd6b96d29724b23754608e979f14c4fc1b5ebf0c0466ad874f33920f989a8. sha256 at registration (LF line ends, paths from lab/frontiers/): scripts/d1_family_classes.py: 49e53f0d23d276db4e04a8315543a1bb0c0a9dd13c611b3e68fffd667ceb95db; scripts/d1_family_traces.py: 37dc8752af4335b17a14398e6e8edca6fdda52c26da8bc3f9c4918091e4af2f8; scripts/d1_family_test.py: e87b440eaa72328ec96ff83552576ece440fd6db857ca504fa46d5e29f386768; scripts/d1_family_power.py: 37e06031c9fd933e2ee6a182c6d2745546a0ef04a592e6ee530190b616f0b0d8; scripts/d1x_traces.py: 02a13a09ade74fb89ec6a7b77361d9a9ed8e8f222a5f3116781e893ba09fe7fc; scripts/d1x_test.py: 95ac32a5b0d7ee34cb6f6b5de4f049b583c4642ab2e214599e0bc67f2eeed7a4; scripts/d1x_power.py: c6e1a19310356897deac6f580571d97d60b06df24ba7b0f7ad1e45bf79f21177; results/d1_family_classes.txt: 863c4033614659932c6d7d756f43a713a7a5103025930a1e5868699faf8ebae6; results/d1_family_power.txt: ea26a788f10c61459b1dd537c57187650d23ea8633492272e8072a237eb170ca; results/d1_family_power_bootstrap_DEAD.txt: fc00aaf6c710bb81c7da12e3e2110d67bc968966dac072e094c6fe61567df1c9; results/d1x_power.txt: 6399c1899c2ce5abb5c05cda77b0f7b4478713f90fc5c530f5cad2133ff314de; results/d1x_power_bootstrap_DEAD.txt: 348ebbb1891ed199227e5234b08a0e39cb3605f5d198cc0d42247406431eccb8; results/d1x_pipeline_W.txt: 3f6c8ec4951374d77289717443356fc063866a46b37ac5e990bb543c0856c11d; chat_2026-12-25/family_test/FAMILY_REGISTRATION.md: 603a86256a173457c461b1a8fa7b66c6572d75053cb51d9be82e69532ff0224d; chat_2026-12-25/triangle_coin/coin_harmonics.py: 5883f96d29b3744947039a14db28a13c8798d74f3d9f71f9e00d93199182f5a4. No trace of S, C or set X had been computed for these tests.
+
+---
+
+## Outcome of Part A (added after the run, 2026-12-25)
+
+**The run.** `python d1_family_test.py classes_S.npz traces_S.npz classes_C.npz traces_C.npz classes_first.npz
+traces_first.npz`, run once, from 17:58:34 to 17:59:59 CST. This file and its scripts reached GitHub at 17:57:12,
+before the run. The whole output is `results/d1_family_test.txt`.
+
+**A slip in the title.** It says "extend 8". Set W's registration is extend 8, so this one is extend 9, as
+`FRONTIERS.md` numbers it. The text above the seal is left as sealed.
+
+**Checked before the run.**
+- Everything above the seal line still hashes to `269cd6b9…`, and all 15 files named in the seal still match.
+- The traces: 4,794 classes for S, 5,996 for the first look and 18,217 for C, the counts in the table of sets. Each
+  set first checked a_p against point counts at the primes below 60 on 20 classes: 282 of 282, 264 of 264 and 279 of
+  279 agreed. No trace job logged an error.
+
+**What it found, on S and C pooled (23,011 classes, a_p/√p), the set that decides.**
+- z: 4.62 for the optimal curve, 0.60 for the roundest lattice, 4.52 for the thinnest lattice.
+- **F2: DIED.** The two faces' z differ by 3.92; the rule needed less than 2.
+- **F3a: NOT DECIDED.** The correlation is +0.317: not negative, so it cannot hold, and below the overlap-keeping
+  null's 97.5% point (+0.540), so it does not die.
+  - The nulls' 2.5% and 97.5% points: −0.525 and +0.525 (independent shuffles), −0.520 and +0.540 (overlap-keeping).
+- **F3b: DIED.** z(optimal), 4.62, is above both faces' z.
+- **The rival: DIED.** The thinnest face leads the roundest by 3.92, but z(optimal) does not lie between the faces: it
+  is 0.10 above the thinnest.
+- **F1, withdrawn by the draft's addendum:** its criterion, z(optimal) at least 2 above both faces, is not met (4.62
+  against 4.52).
+- The roundest lattice gives a class the same third as the optimal curve does in 44.3% of classes, the thinnest in
+  31.6%. Unrelated labels would agree in about one in three.
+
+**Recorded, no decision.**
+
+| Set | Classes | z optimal | z roundest | z thinnest | F3a correlation | The same rules would give |
+|---|---|---|---|---|---|---|
+| S alone | 4,794 | 3.28 | −0.46 | 2.87 | +0.327 | F2 died, F3a not decided, F3b died, the rival died |
+| C alone | 18,217 | 2.24 | 0.90 | 3.19 | +0.205 | F2 died, F3a not decided, F3b died, the rival held |
+| first look | 5,996 | 1.87 | 0.54 | 2.26 | +0.514 | F2 held, F3a not decided, F3b died, the rival died |
+
+- Raw a_p on S and C pooled: z 2.98 for the optimal curve, 0.42 for the roundest lattice, 1.27 for the thinnest.
+- The first look gives the same values as the recomputation in `results/d1_family_power.txt`.
+
+**Against Claude Code's predictions above.**
+- F2 dies, F3b dies, F3a not decided: as predicted.
+- The rival holds: wrong. The optimal curve came out level with the thinnest lattice, not below it.
+- Against the power figures: the simulation expected z 5.72 ± 1.42 (optimal), 1.57 ± 1.20 (roundest) and 6.56 ± 1.31
+  (thinnest), and F3a +0.31 ± 0.21. All four results lie within 1.6 sd of that; the thinnest fell furthest short
+  (−1.6 sd). The rival held in 66% of the simulated runs.
+
+**What it means, and its limits.**
+- **On these classes the shape effect is in the thin face and in the optimal curve, not in the round face.**
+  - The thinnest lattice and the optimal curve carry it about equally (z 4.52 and 4.62). The roundest lattice carries
+    none that this test can see (z 0.60).
+  - No reading written before the run predicted that. The optimal curve is the roundest lattice in 56.5% of these
+    classes and the thinnest in 40.1%, yet it carries the effect as strongly as the thinnest. Why is not tested here.
+  - The 57% and 39% written above the seal are the first look's shares (57.4% and 39.3%, from the chat's count). On
+    S and C pooled they are 56.5% and 40.1%.
+- **Brayden's two sentences, as made exact here, do not describe it.** The faces are not equal (F2), and the edge is
+  not weaker than both faces (F3b). The strongest form of the reading, faces of opposite sign (F3a), is not decided:
+  the correlation came out positive, inside both nulls. Other readings of the sentences stay open.
+- **The rival came closest and still died,** by 0.10 in z, far less than the noise in each z (about 1.3). The rule
+  decides it as written.
+- **Limits.** Only Cremona's rank-2 classes whose curves do not all share one shape, at conductors 10,000–99,999 and
+  200,000–499,999. The optimal arm repeats part of the registered shape effect, which was measured on optimal curves
+  with raw a_p.
+- **Part B** runs when set X's traces finish.
+
+**For the ledger,** as registered above: F2, F3a and F3b as Brayden's sentences made exact, the rival as Claude
+(chat)'s, F1 as withdrawn. No novelty is claimed.
