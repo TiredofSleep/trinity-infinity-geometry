@@ -1,0 +1,7 @@
+certificate: 17 coefficients a_0, a_2, .., a_32; Q(t) = t - P(t) has degree 32
+  Sturm (sympy, exact): real roots of Q in [0, 2]: 0;   Q(0) = 154371501118996497/144115188075855872000000 > 0: True
+  Bernstein coefficients (exact rationals): all positive on 37 subintervals of [0, 2]: True
+  a0 = 0.8418792910  (8/(3 pi) = 0.8488263632)   C = 4.5562628630
+  at q1 = 19683: left side 0.8094015966 > right side 0.7979453687: True (square roots and pi replaced by rational bounds in the safe direction)
+  (this certificate would already work from q = 10782; the proof uses q >= 19683, and 3^8 = 6561 is below that, so the qutrit cases k <= 8 are done exhaustively)
+certificate verified

@@ -1,0 +1,17 @@
+k=5 (q=243, 241 characters): largest |sum|/sqrt q over (2j - 2 floor(j/3)) = 0.444 (j = 2); over (2j + 1) = 0.355
+   j:                  1     2     3     4     5     6     7     8     9    10    11    12
+   largest/sqrt q:  0.06  1.77  1.72  2.06  2.25  2.10  2.07  2.64  2.46  2.89  3.89  3.05
+   2j-2floor(j/3):     2     4     4     6     8     8    10    12    12    14    16    16
+k=6 (q=729, 727 characters): largest |sum|/sqrt q over (2j - 2 floor(j/3)) = 0.515 (j = 4); over (2j + 1) = 0.392
+   j:                  1     2     3     4     5     6     7     8     9    10    11    12
+   largest/sqrt q:  0.04  1.96  2.00  3.09  3.49  3.45  2.51  2.96  3.07  3.00  3.90  3.78
+   2j-2floor(j/3):     2     4     4     6     8     8    10    12    12    14    16    16
+k=7 (q=2187, 2185 characters): largest |sum|/sqrt q over (2j - 2 floor(j/3)) = 0.504 (j = 5); over (2j + 1) = 0.386
+   j:                  1     2     3     4     5     6     7     8     9    10    11    12
+   largest/sqrt q:  0.02  1.93  1.97  2.61  4.03  3.27  2.39  4.94  2.70  3.21  6.18  2.55
+   2j-2floor(j/3):     2     4     4     6     8     8    10    12    12    14    16    16
+k=8 (q=6561, 6559 characters): largest |sum|/sqrt q over (2j - 2 floor(j/3)) = 0.642 (j = 4); over (2j + 1) = 0.434
+   j:                  1     2     3     4     5     6     7     8     9    10    11    12
+   largest/sqrt q:  0.01  1.99  1.99  3.85  4.78  4.28  4.31  3.97  3.97  4.17  4.54  4.00
+   2j-2floor(j/3):     2     4     4     6     8     8    10    12    12    14    16    16
+every sum is within the characteristic-3 dimension, so within the bound the proof uses

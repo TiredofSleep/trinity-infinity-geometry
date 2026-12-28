@@ -1,0 +1,80 @@
+Checks behind TORUS_RESULT.md: the oscillator (split-torus) states of SL(2, F_q), q = 3^k, on k qutrits,
+8/(3 pi) = 0.848826   sqrt(2/pi) = 0.797885
+
+A) the formula sum|W| = (3 + S)/q against the states' own Wigner functions
+  k= 1 s=     1: Wigner 1.666666666667  formula 1.666666666667  (all 3 fibres 1.666666666667)   F(0) = 2/q: 2.000000000000/q   |Phi(0)| = 1.000000000000
+  k= 2 s=     1: Wigner 2.613257016194  formula 2.613257016194  (all 9 fibres 2.613257016194)   F(0) = 2/q: 2.000000000000/q   |Phi(0)| = 1.000000000000
+  k= 2 s=     4: Wigner 2.333333333333  formula 2.333333333333  (all 9 fibres 2.333333333333)   F(0) = 2/q: 2.000000000000/q   |Phi(0)| = 1.000000000000
+  k= 3 s=     1: Wigner 4.150823183363  formula 4.150823183363  (all 27 fibres 4.150823183363)   F(0) = 2/q: 2.000000000000/q   |Phi(0)| = 1.000000000000
+  k= 3 s=    13: Wigner 4.481481481481  formula 4.481481481481  (all 27 fibres 4.481481481481)   F(0) = 2/q: 2.000000000000/q   |Phi(0)| = 1.000000000000
+  k= 5 s=     1: Wigner 13.218518127161  formula 13.218518127161  (all 243 fibres 13.218518127161)   F(0) = 2/q: 2.000000000000/q   |Phi(0)| = 1.000000000000
+  k= 5 s=   121: Wigner 12.860082304527  formula 12.860082304527  (all 243 fibres 12.860082304527)   F(0) = 2/q: 2.000000000000/q   |Phi(0)| = 1.000000000000
+  k= 8 s=     1: Wigner 68.964870753689  formula 68.964870753689   F(0) = 2/q: 2.000000000000/q   |Phi(0)| = 1.000000000000
+  k= 8 s=  3280: Wigner 68.502514860540  formula 68.502514860540   F(0) = 2/q: 2.000000000000/q   |Phi(0)| = 1.000000000000
+  k=12 s=     1: Wigner 618.752131597806  formula 618.752131597806   F(0) = 2/q: 2.000000000000/q   |Phi(0)| = 0.999999999976
+  k=12 s=265720: Wigner 618.742357100788  formula 618.742357100788   F(0) = 2/q: 2.000000000000/q   |Phi(0)| = 1.000000000000
+  every case agrees: largest difference 1.1e-13 (k = 1..12; all fibres for k <= 5, fibres 0 and 1 above; the other fibres are equal by the Clifford x -> lambda x)   [4 s]
+
+A2) the two identities the proof imports, checked pointwise at field elements (not only as sorted values):
+    Phi_chi(t) = (g(chi) chi(-1)/q) Hyp(t),  Hyp(t) = sum_{x1 x2 = t y} psi(x1 + x2 - y) conj chi(y)  (Katz's type (2,1), upstairs 1, 1, downstairs chi),  g(chi) = sum_x chi(x) psi(x);   and for chi of order 2:  Phi(2m) = psi(m) chi(-1) K(1, m^2/4)
+  hypergeometric identity: 42 characters (all nontrivial for k <= 3, a sample at k = 4), largest difference 2.2e-14;  Kummer's identity for the Legendre state, k = 1..4: largest difference 1.5e-14   [4 s]
+
+B) the Legendre state in exact integers:  sum|W| = (3 + S)/q,  S = sum_{m != 0} |K(1, m^2)| = 2 sum over nonzero squares
+   k   q          S            share     Haar share  M = S/((q-1)sqrt q)  beats sqrt(2(q+1)/pi) exactly   checks
+   1          3             2   0.910684  0.683013   0.577350            True   sum K = 1, sum K^2 = q^2-q-1, K^2 <= 4q: True; rounding 0e+00; Kummer 0e+00
+   2          9            18   0.666667  0.730469   0.750000            False   sum K = 1, sum K^2 = q^2-q-1, K^2 <= 4q: True; rounding 2e-16; Kummer 0e+00
+   3         27           118   0.829684  0.758907   0.873427            True   sum K = 1, sum K^2 = q^2-q-1, K^2 <= 4q: True; rounding 2e-15; Kummer 2e-15
+   4         81           606   0.814815  0.775395   0.841667            True   sum K = 1, sum K^2 = q^2-q-1, K^2 <= 4q: True; rounding 4e-15; Kummer 4e-15
+   5        243          3122   0.812977  0.784908   0.827588            True   sum K = 1, sum K^2 = q^2-q-1, K^2 <= 4q: True; rounding 1e-14; Kummer 7e-15
+   6        729         16698   0.842672  0.790395   0.849512            True   sum K = 1, sum K^2 = q^2-q-1, K^2 <= 4q: True; rounding 3e-14; Kummer 1e-14
+   7       2187         87078   0.848186  0.793561   0.851793            True   sum K = 1, sum K^2 = q^2-q-1, K^2 <= 4q: True; rounding 6e-13; Kummer 3e-14
+   8       6561        449442   0.843781  0.795389   0.845833            True   sum K = 1, sum K^2 = q^2-q-1, K^2 <= 4q: True; rounding 6e-13; Kummer 9e-14
+   9      19683       2346326   0.848594  0.796444   0.849715            True   sum K = 1, sum K^2 = q^2-q-1, K^2 <= 4q: True; rounding 8e-12; Kummer 1e-13
+  10      59049      12196058   0.849344  0.797053   0.849979            True   sum K = 1, sum K^2 = q^2-q-1, K^2 <= 4q: True; rounding 8e-12; Kummer 2e-13
+  11     177147      63250090   0.847960  0.797404   0.848326            True   sum K = 1, sum K^2 = q^2-q-1, K^2 <= 4q: True; rounding 7e-11; Kummer 6e-13
+  12     531441     328825054   0.848547  0.797607   0.848757            True   sum K = 1, sum K^2 = q^2-q-1, K^2 <= 4q: True; rounding 6e-11; Kummer 1e-12
+  13    1594323    1709168134   0.848905  0.797724   0.849025            True   sum K = 1, sum K^2 = q^2-q-1, K^2 <= 4q: True; rounding 8e-10; Kummer 2e-12
+  14    4782969    8878095810   0.848668  0.797792   0.848738            True   sum K = 1, sum K^2 = q^2-q-1, K^2 <= 4q: True; rounding 3e-09; Kummer check run only to k = 13
+  the Legendre state is at or below the Haar mean at k = [2] and above it at every other k from 1 to 14 (where it beats Wendel's bound the comparison is exact in integers)   [24 s]
+
+C) every nontrivial character (k <= 9 all of them; k = 10 one per orbit of s -> 3s, s -> -s, which leave S unchanged)
+D) and the Katz-Deligne bound, tested: max over characters and 1 <= j <= 24 of |sum_{x != 0} U_2j(t_x / 2)| / ((2j+1) sqrt q), t_x = |Phi(x)|/sqrt q
+  k= 1 q=     3:      1 characters (1 computed): share min 0.9107  mean 0.9107  max 0.9107   Haar 0.6830   at or below Haar: 0   below Wendel's bound: 0   symmetry check 0e+00   Katz ratio max 0.257 (j = 1)   [24 s]
+  k= 2 q=     9:      7 characters (7 computed): share min 0.6071  mean 0.7296  max 0.8066   Haar 0.7305   at or below Haar: 3   below Wendel's bound: 3   symmetry check 0e+00   Katz ratio max 0.260 (j = 2)   [24 s]
+         the characters at or below Haar at k = 2: s = [2, 4, 6]
+  k= 3 q=    27:     25 characters (25 computed): share min 0.7509  mean 0.7884  max 0.8297   Haar 0.7589   at or below Haar: 6   below Wendel's bound: 6   symmetry check 7e-14   Katz ratio max 0.409 (j = 2)   [24 s]
+         the characters at or below Haar at k = 3: s = [1, 3, 9, 17, 23, 25]
+  k= 4 q=    81:     79 characters (79 computed): share min 0.7853  mean 0.8143  max 0.8582   Haar 0.7754   at or below Haar: 0   below Wendel's bound: 0   symmetry check 3e-13   Katz ratio max 0.363 (j = 4)   [24 s]
+         smallest ratio sum|W| / Haar mean over the characters: 1.011021
+  k= 5 q=   243:    241 characters (241 computed): share min 0.8130  mean 0.8339  max 0.8512   Haar 0.7849   at or below Haar: 0   below Wendel's bound: 0   symmetry check 2e-12   Katz ratio max 0.355 (j = 2)   [24 s]
+         smallest ratio sum|W| / Haar mean over the characters: 1.032889
+  k= 6 q=   729:    727 characters (727 computed): share min 0.8272  mean 0.8413  max 0.8558   Haar 0.7904   at or below Haar: 0   below Wendel's bound: 0   symmetry check 1e-11   Katz ratio max 0.392 (j = 2)   [24 s]
+         smallest ratio sum|W| / Haar mean over the characters: 1.044410
+  k= 7 q=  2187:   2185 characters (2185 computed): share min 0.8359  mean 0.8451  max 0.8516   Haar 0.7936   at or below Haar: 0   below Wendel's bound: 0   symmetry check 6e-11   Katz ratio max 0.386 (j = 2)   [26 s]
+         smallest ratio sum|W| / Haar mean over the characters: 1.051920
+  k= 8 q=  6561:   6559 characters (6559 computed): share min 0.8420  mean 0.8467  max 0.8510   Haar 0.7954   at or below Haar: 0   below Wendel's bound: 0   symmetry check 2e-10   Katz ratio max 0.434 (j = 5)   [46 s]
+         smallest ratio sum|W| / Haar mean over the characters: 1.057726
+  k= 9 q= 19683:  19681 characters (19681 computed): share min 0.8448  mean 0.8477  max 0.8501   Haar 0.7964   at or below Haar: 0   below Wendel's bound: 0   symmetry check 2e-09   Katz ratio max 0.401 (j = 2)   [234 s]
+         smallest ratio sum|W| / Haar mean over the characters: 1.060172
+  k=10 q= 59049:  59047 characters (2979 computed): share min 0.8465  mean 0.8482  max 0.8498   Haar 0.7971   at or below Haar: 0   below Wendel's bound: 0   symmetry check 0e+00   Katz ratio max 0.421 (j = 4)   [321 s]
+         smallest ratio sum|W| / Haar mean over the characters: 1.061778
+  so every nontrivial oscillator state beats the Haar mean for 4 <= k <= 10; the Katz-Deligne bound held in every case (ratio <= 1)
+
+E) the certified minorant and the inequality for every k >= 9
+  LP at q1 = 3^9 = 19683, J = 16 (degree 32 in t): largest grid overshoot 7.12e-08; shift delta = 1.071e-06
+  exact checks of P(t) < t on [0, 2] (so P(t) < |t| on [-2, 2]):  Q = t - P has 0 real roots in [0, 2] (sympy, Sturm), Q(0) = 1.071e-06 > 0;  Bernstein subdivision: all positive on 37 pieces
+  a0 = 0.84187929   C = sum_j (2j+1)|a_2j| = 4.55626286
+  at q1: a0 - C sqrt(q1)/(q1-1) = 0.80940160  >  sqrt(2/pi) sqrt(q1(q1+1))/(q1-1) = 0.79794537:  True
+  both sides are monotone in q (left increasing, right decreasing), so the inequality holds for every q >= q1:
+    k= 9: every nontrivial character has M >= 0.80940; needed 0.79795
+    k=10: every nontrivial character has M >= 0.82313; needed 0.79790
+    k=11: every nontrivial character has M >= 0.83105; needed 0.79789
+    k=12: every nontrivial character has M >= 0.83563; needed 0.79789
+    k=15: every nontrivial character has M >= 0.84068; needed 0.79788
+    k=20: every nontrivial character has M >= 0.84180; needed 0.79788
+    k=30: every nontrivial character has M >= 0.84188; needed 0.79788
+    k=9: smallest M over the characters (section C) 0.84595 >= the bound 0.80940: True
+    k=10: smallest M over the characters (section C) 0.84719 >= the bound 0.82313: True
+  coefficients written to minorant_coefficients.txt   [323 s]
+
+all checks passed
