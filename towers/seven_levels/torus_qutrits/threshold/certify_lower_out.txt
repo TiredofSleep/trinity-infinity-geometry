@@ -1,0 +1,6 @@
+q1 = 10700:  P < |t| on [-2, 2] (Sturm: 0 roots, Q(0) > 0: True, Bernstein on 37 pieces: True);  0.79782812 > 0.79799642: False   ->  not certified
+q1 = 10800:  P < |t| on [-2, 2] (Sturm: 0 roots, Q(0) > 0: True, Bernstein on 37 pieces: True);  0.79803257 > 0.79799539: True   ->  certified
+q1 = 10900:  P < |t| on [-2, 2] (Sturm: 0 roots, Q(0) > 0: True, Bernstein on 37 pieces: True);  0.79823420 > 0.79799437: True   ->  certified
+q1 = 11000:  P < |t| on [-2, 2] (Sturm: 0 roots, Q(0) > 0: True, Bernstein on 37 pieces: True);  0.79843308 > 0.79799337: True   ->  certified
+
+the smallest q1 tried that the certificate covers: 10800.  So every odd prime power q >= 10800 is covered, and the survey must check every odd prime power below it.
