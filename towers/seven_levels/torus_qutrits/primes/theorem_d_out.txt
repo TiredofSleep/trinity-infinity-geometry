@@ -1,0 +1,103 @@
+PART 1. The inputs
+prime_blocks_summary.txt: 2428 (p, k, face) lines; every p^k < 9500 with p >= 5 and the extra sizes [(5, 6), (5, 7), (5, 8), (7, 5), (7, 6), (11, 4), (13, 4)] present: True
+losing single sizes, stretch (survey to 10993; none from 79 on, ../threshold/THRESHOLD.md): [5, 7, 9, 11, 13, 17, 19, 23, 25, 27, 29, 31, 37, 41, 43, 47, 49, 61, 73]
+losing single sizes, turn (survey to 10993; none from 59 on, ../hecke/HECKE_RESULT.md):  [3, 5, 7, 9, 11, 13, 17, 19, 25, 29, 53]
+  each summary line's loser count agrees with these lists: True
+the ceiling Q(t) >= |t| (degree 48; Bernstein on 16 pieces: True): b0 = 0.8507296766, C' = 4.0871846118
+
+PART 2. (a) For p >= 5, no type of two or more cycles has every one-line eigenstate beating the Haar mean
+  the largest smallest-rho of any computed block: 0.848057  (p = 5, k = 8, face -)
+  every block of size >= 9500 has rho <= X(9500) = 0.892667, and X(9500)^2 = 0.796854 < sqrt(2/pi) = 0.797885: True
+  so every block's smallest rho is at most 0.892667 (True), and the worst states of any two cycles multiply to less than sqrt(2/pi) < h_n.
+  The single cycles: n+ has every one-line state winning iff p^n is off the stretch list, n- iff off the turn list.
+
+PART 3. (b) Every eigenvector
+  a + cycle's plane E holds |0>; with any product eigenvector v of the other cycles, S <= p^((n-1)/2) < sqrt(2/pi) p^(n/2) since 1/p < 2/pi: True.
+  The cycles' eigenspaces of a type with no + cycle are all lines, so every eigenvector wins iff every one-line state does: by (a), only n- can, and it does iff p^n is off the turn list.
+
+PART 4. One-qudit passengers: largest rho of a one-qudit torus state, against (3/8) sqrt(2 pi) = 0.939986
+  p = 3: the strange state, 5/(3 sqrt 3) = 0.962250 (both one-qutrit tori; ../cycles/THEOREM_C.md)
+  p = 5: 0.945121, face -, S = 2.113354446701 (the orbit of s = 1, 2 state(s))
+  the next largest: 0.928479 (p = 7 +), 0.918196 (p = 11 -), 0.910698 (p = 17 -), 0.900759 (p = 41 -), 0.898613 (p = 19 -), 0.891968 (p = 29 -)
+  every other computed block (any k) stays below it: True;  every block of size >= 9500 too (X(9500) < (3/8) sqrt(2 pi), exact): True
+
+PART 5. The edge: types of two or more cycles with some one-line state winning, every prime p >= 5
+  For p >= 9500: every block has rho <= X(9500) and X(9500)^2 < sqrt(2/pi), so no such type has a winning state, at any n.
+  For each p < 9500: a big cycle has length >= K_p; any two big cycles lose; a big cycle beside anything but one exceptional small cycle loses; and from n = N_p on, types of small cycles only lose (rate argument).
+  p =    5: K = 6, N = 8, exceptional: ['1-'];  mixed: n = 2: 1- 1- (1.1084); n = 3: 1- 1- 1- (1.0560); n = 3: 2+ 1- (1.0222); n = 3: 2- 1- (1.0645); n = 4: 2- 1- 1- (1.0077); n = 4: 2- 2- (1.0158); n = 4: 3+ 1- (1.0247); n = 4: 3- 1- (1.0328); n = 5: 4+ 1- (1.0251); n = 5: 4- 1- (1.0191); n = 6: 5+ 1- (1.0132); n = 6: 5- 1- (1.0137); n = 7: 6+ 1- (1.0099); n = 7: 6- 1- (1.0090); n = 8: 7+ 1- (1.0072); n = 8: 7- 1- (1.0074); n = 9: 8+ 1- (1.0063); n = 9: 8- 1- (1.0063)
+  p =    7: K = 7, N = 9, exceptional: none;  mixed: n = 2: 1+ 1+ (1.0750); n = 2: 1+ 1- (1.0691); n = 2: 1- 1- (1.0633); n = 3: 1+ 1+ 1+ (1.0024); n = 3: 1+ 2- (1.0131); n = 3: 2+ 1+ (1.0220); n = 3: 2+ 1- (1.0164); n = 3: 2- 1- (1.0076); n = 4: 1+ 3- (1.0033); n = 4: 3+ 1+ (1.0014)
+  p =   11: K = 5, N = 6, exceptional: none;  mixed: n = 2: 1- 1- (1.0545); n = 3: 2- 1- (1.0035)
+  p =   17: K = 4, N = 5, exceptional: none;  mixed: n = 2: 1- 1- (1.0386)
+  p =   19: K = 4, N = 5, exceptional: none;  mixed: n = 2: 1- 1- (1.0114)
+  p =   41: K = 3, N = 3, exceptional: none;  mixed: n = 2: 1- 1- (1.0167)
+  primes below 9500 with no mixed type of two or more cycles at any n: 1169 of 1175; the smallest are [13, 23, 29, 31, 37, 43, 47, 53]
+  primes with an exceptional cycle (an edge that can last): [5]
+  for p >= 7 the edge is finite: the largest n of a mixed type is 4 (p = [7])
+  closest calls: a mixed type's best state at 1.0014 H (p = 7, n = 4, 3+ 1+); an all-lose type's bound at 0.9996 H (p, n, type = (5, 4, '1- 1- 1- 1-'))
+  undecided types: 0;  near-ties (within 1e-9): 0
+  (the argument multiplies bounds below 1: the largest rho of any block is 0.945121 < 1: True)
+  p = 5 from n = 8 on: the only types left are (n-1)+ 1- and (n-1)- 1-, a big cycle beside the one-ququint turn torus.
+    n = 8 .. 9 (big blocks computed through 5^8): both mixed: True
+    n >= 10: every one-line state of a cycle on k >= 9 ququints has rho >= 0.84480722 (the floor, ququint_minorant_coefficients.txt, Bernstein on 17 pieces: True); times the best ququint state it beats the Haar mean: True; times any other ququint state it loses (Part 6).  So both are mixed at every n.
+
+PART 6. The three kinds, counted from the block bounds (all win / mixed / all lose), and the ququint edge
+  p = 5:
+      n  types  all win  mixed  all lose   mixed types of two or more cycles
+      1      2        0      1         1   
+      2      5        0      3         2   1- 1-
+      3     10        2      3         5   2+ 1-, 2- 1-, 1- 1- 1-
+      4     20        2      4        14   3+ 1-, 3- 1-, 2- 2-, 2- 1- 1-
+      5     36        2      2        32   4+ 1-, 4- 1-
+      6     65        2      2        61   5+ 1-, 5- 1-
+      7    110        2      2       106   6+ 1-, 6- 1-
+      8    185        2      2       181   7+ 1-, 7- 1-
+  p = 7:
+      n  types  all win  mixed  all lose   mixed types of two or more cycles
+      1      2        0      2         0   
+      2      5        1      4         0   1+ 1+, 1+ 1-, 1- 1-
+      3     10        2      5         3   2+ 1+, 1+ 1+ 1+, 2+ 1-, 1+ 2-, 2- 1-
+      4     20        2      2        16   3+ 1+, 1+ 3-
+      5     36        2      0        34   
+      6     65        2      0        63   
+      7    110        2      0       108   
+  p = 11:
+      n  types  all win  mixed  all lose   mixed types of two or more cycles
+      1      2        0      2         0   
+      2      5        2      1         2   1- 1-
+      3     10        2      1         7   2- 1-
+      4     20        2      0        18   
+      5     36        2      0        34   
+  p = 13:
+      n  types  all win  mixed  all lose   mixed types of two or more cycles
+      1      2        0      2         0   
+      2      5        2      0         3   
+      3     10        2      0         8   
+      4     20        2      0        18   
+      5     36        2      0        34   
+  p = 5, the types (n-1)+/- 1-: how many one-line states win (exactly, from the full lists of blocks.py)
+    the one-ququint turn torus: S = 1.8661408512 (s = 2, 2 state(s)), S = 1.9888543820 (s = 3, 1 state(s)), S = 2.1133544467 (s = 1, 2 state(s))
+    n = 2: 1+ 1-: 0 of 15 win (0.0000);  1- 1-: 8 of 25 win (0.3200)
+    n = 3: 2+ 1-: 12 of 115 win (0.1043);  2- 1-: 19 of 125 win (0.1520)
+    n = 4: 3+ 1-: 108 of 615 win (0.1756);  3- 1-: 138 of 625 win (0.2208)
+    n = 5: 4+ 1-: 794 of 3115 win (0.2549);  4- 1-: 944 of 3125 win (0.3021)
+    n = 6: 5+ 1-: 5966 of 15615 win (0.3821);  5- 1-: 6050 of 15625 win (0.3872)
+    n = 7: 6+ 1-: 31246 of 78115 win (0.4000) = exactly the best state;  6- 1-: 31250 of 78125 win (0.4000) = exactly the best state
+    n = 8: 7+ 1-: 156246 of 390615 win (0.4000) = exactly the best state;  7- 1-: 156250 of 390625 win (0.4000) = exactly the best state
+    the best ququint state's fraction of the five: 2/5 = 0.4000
+    n = 7: smallest big state x best ququint state = 1.001092 H (6+ 1-), 1.002087 H (6- 1-)
+    n = 8: smallest big state x best ququint state = 1.003726 H (7+ 1-), 1.003687 H (7- 1-)
+    n = 9: smallest big state x best ququint state = 1.004503 H (8+ 1-), 1.004552 H (8- 1-)
+    n = 9: 8+ 1-: smallest big state x best ququint state = 1.004503 H, largest big state x second ququint state = 0.947009 H: exactly the best state wins: True
+    n = 9: 8- 1-: smallest big state x best ququint state = 1.004552 H, largest big state x second ququint state = 0.946976 H: exactly the best state wins: True
+    n >= 10: the floor makes every state carrying the best ququint state win (Part 5); every block on 6 or more ququints has rho <= X(9500), and X(9500) x (second ququint state)/sqrt 5 < sqrt(2/pi): True.
+    So from n = 7 on, in both types exactly the states carrying the best ququint state win: two fifths of them.
+
+PART 7. The sorting for every n from 5 on
+  types of n cycles' lengths and signs, n = 5 .. 12: [36, 65, 110, 185, 300, 481, 752, 1165]
+  single cycles: p^n >= 5^5 > 73, the largest losing size, so n+ and n- have every one-line state winning: True
+  p = 5, every n >= 5: all win = {n+, n-};  mixed = {(n-1)+ 1-, (n-1)- 1-};  all lose = every other type (T(n) - 4)
+  p >= 7, every n >= 5: all win = {n+, n-};  all lose = every other type (T(n) - 2)
+  (p = 3, n >= 8, Theorem C': all win = {n+, n-, (n-1)+ 1+, (n-1)- 1+};  mixed = {(n-1)+ 1-, (n-1)- 1-})
+  the tables of Part 6 agree from n = 5 on (p = 5 through n = 8, p = 7 through 7, p = 11 and 13 at 5): True
+
+all steps hold: True   [38 s]

@@ -1,0 +1,24 @@
+A) the first rung, exactly (Parseval), on every one-line state of both faces:
+  q =     5 = 5^1: 3 oscillator states, rung 1 = -1 - 1/q to 2.2e-16;  5 Hecke states, rung 1 = 1 - 1/q to 2.0e-15
+  q =    25 = 5^2: 23 oscillator states, rung 1 = -1 - 1/q to 4.9e-15;  25 Hecke states, rung 1 = 1 - 1/q to 6.1e-15
+  q =   125 = 5^3: 123 oscillator states, rung 1 = -1 - 1/q to 2.5e-14;  125 Hecke states, rung 1 = 1 - 1/q to 2.0e-14
+  q =   625 = 5^4: 623 oscillator states, rung 1 = -1 - 1/q to 7.6e-14;  625 Hecke states, rung 1 = 1 - 1/q to 1.1e-13
+  q =     7 = 7^1: 5 oscillator states, rung 1 = -1 - 1/q to 1.3e-15;  7 Hecke states, rung 1 = 1 - 1/q to 1.9e-15
+  q =    49 = 7^2: 47 oscillator states, rung 1 = -1 - 1/q to 7.3e-15;  49 Hecke states, rung 1 = 1 - 1/q to 1.5e-14
+  q =    11 = 11^1: 9 oscillator states, rung 1 = -1 - 1/q to 1.6e-15;  11 Hecke states, rung 1 = 1 - 1/q to 1.7e-15
+  q =   121 = 11^2: 119 oscillator states, rung 1 = -1 - 1/q to 1.9e-14;  121 Hecke states, rung 1 = 1 - 1/q to 1.7e-14
+  q =   169 = 13^2: 167 oscillator states, rung 1 = -1 - 1/q to 1.6e-14;  169 Hecke states, rung 1 = 1 - 1/q to 3.1e-14
+  2256 states, largest error 1.1e-13: True
+
+B) linear program at q1 = 5^9 = 1953125: J = 48 (degree 96), 42000 grid points in [0, 2], margin P(t) <= t - 2e-05
+  floating point: a0 = 0.84793497, |a2| = 0.510133, C2 = 4.370199, L(q1) = 0.84480722   [3 s]
+  rounded to multiples of 2^-44 and saved to ququint_minorant_coefficients.txt; Q(t) = t - P(t) has degree 96
+  Bernstein coefficients (exact rationals): all positive on 17 subintervals of [0, 2] (finest 2^-9 of the whole): True
+  Sturm (sympy, exact): real roots of Q in [0, 2]: 0;   Q(0) = 2.000e-05 > 0: True
+  a0 = 0.8479349725  (8/(3 pi) = 0.8488263632),  |a2| = 0.5101333835,  C2 = 4.3701985483
+
+C) at q1 = 5^9: every one-line state of a cycle on k >= 9 ququints has rho >= L(q1) = 0.8448072176;
+  times rho_1 >= 0.9451208397 (the best ququint state, S_1 = 2.11335444670113) this is >= 0.7984449069
+  > sqrt(2/pi) sqrt(1 + 1/(5 q1)) <= 0.7978846017: True   (rational bounds in the safe direction)
+  (this certificate would already work from q = 1380421; the proof uses q >= 5^9, since the blocks up to 5^8 are computed exhaustively in prime_blocks.py)
+certificate verified   [72 s]
