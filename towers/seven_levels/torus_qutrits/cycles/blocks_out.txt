@@ -1,0 +1,28 @@
+one cycle on k qutrits, q = 3^k, k = 1 .. 10: every one-line eigenstate of the split torus (+) and the non-split torus (-)
+rho = S / sqrt(q);  ratio = S / Haar mean;  the Haar mean is 2 Gamma(q/2 + 1)/(sqrt(pi) Gamma(q/2 + 1/2))
+ k      q face states orbits         min S        max S    min rho   max rho  min ratio losers     check
+ 1      3    +      1      1    1.66666667   1.66666667   0.962250  0.962250   1.111111      0    agrees   [0 s]
+ 1      3    -      3      2    1.48803387   1.66666667   0.859117  0.962250   0.992023      2    agrees   [0 s]
+ 2      9    +      7      3    2.21424480   2.61325702   0.738082  0.871086   0.899757      3    agrees   [0 s]
+ 2      9    -      9      3    2.43657311   2.77777778   0.812191  0.925926   0.990100      4    agrees   [0 s]
+ 3     27    +     25      5    4.15082318   4.48148148   0.798826  0.862462   0.991955      6    agrees   [0 s]
+ 3     27    -     27      6    4.21349662   4.67179403   0.810888  0.899087   1.006933      0    agrees   [0 s]
+ 4     81    +     79     13    7.28254535   7.86542334   0.809172  0.873936   1.011021      0    agrees   [0 s]
+ 4     81    -     81     11    7.41852128   7.92197607   0.824280  0.880220   1.029898      0    agrees   [0 s]
+ 5    243    +    241     25   12.86008230  13.41759317   0.824975  0.860739   1.032889      0    agrees   [0 s]
+ 5    243    -    243     26   12.93847056  13.51851852   0.830003  0.867213   1.039185      0    agrees   [0 s]
+ 6    729    +    727     67   22.50731434  23.25186971   0.833604  0.861180   1.044410      0    agrees   [0 s]
+ 6    729    -    729     63   22.65496180  23.21770545   0.839073  0.859915   1.051261      0    agrees   [0 s]
+ 7   2187    +   2185    157   39.25515415  39.97510036   0.839406  0.854801   1.051920      0    agrees   [0 s]
+ 7   2187    -   2187    158   39.34583359  39.97579883   0.841345  0.854816   1.054350      0    agrees   [0 s]
+ 8   6561    +   6559    423   68.36198529  69.08176974   0.843975  0.852861   1.057726      0    agrees   [0 s]
+ 8   6561    -   6561    411   68.39532663  69.11161430   0.844387  0.853230   1.058242      0    agrees   [0 s]
+ 9  19683    +  19681   1097  118.67721927 119.41999462   0.845905  0.851200   1.060172      0       new   [2 s]
+      the stretch's exhaustive minimum M = (q S - 3)/((q - 1) sqrt q) = 0.845947;  ../TORUS_RESULT.md check E has 0.84595: agrees
+ 9  19683    -  19683   1098  118.68957189 119.49159670   0.845993  0.851710   1.060282      0       new   [3 s]
+10  59049    +  59047   2979  205.86470177 206.65095451   0.847180  0.850415   1.061778      0       new   [13 s]
+      the stretch's exhaustive minimum M = (q S - 3)/((q - 1) sqrt q) = 0.847194;  ../TORUS_RESULT.md check E has 0.84719: agrees
+10  59049    -  59049   2955  205.83571271 206.65424629   0.847061  0.850429   1.061628      0       new   [25 s]
+
+checks: |Phi(0)| = 1 and |K(0)| = 1 to 1e-7 at every size; min S/Haar agrees with the face pages' surveys to 6 decimals where they cover the size (k <= 8); the stretch minima at 9 and 10 agree with TORUS_RESULT.md
+all checks passed: True   [25 s]

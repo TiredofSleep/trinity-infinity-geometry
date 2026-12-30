@@ -1,0 +1,102 @@
+PART 1. Every signed cycle type of n qutrits, n = 1 .. 10, from the block values (one-line eigenstates only)
+ratio = S / Haar mean.  A type 'wins' when every one of its one-line eigenstates has ratio > 1.
+n =  1:   2 types; every one-line state wins in 1: 1+ (1 states, min ratio 1.1111)
+        every one-line state loses in 0 types;  the best one-line state of any type: ratio 1.1111 (1+)
+          1+              1 states,    0 lose, ratio 1.1111 .. 1.1111
+          1-              3 states,    2 lose, ratio 0.9920 .. 1.1111
+n =  2:   5 types; every one-line state wins in 2: 1+ 1+ (1 states, min ratio 1.1287), 1+ 1- (3 states, min ratio 1.0078)
+        every one-line state loses in 0 types;  the best one-line state of any type: ratio 1.1287 (1+ 1+)
+          2+              7 states,    3 lose, ratio 0.8998 .. 1.0619
+          2-              9 states,    4 lose, ratio 0.9901 .. 1.1287
+          1+ 1+           1 states,    0 lose, ratio 1.1287 .. 1.1287
+          1+ 1-           3 states,    0 lose, ratio 1.0078 .. 1.1287
+          1- 1-           9 states,    4 lose, ratio 0.8998 .. 1.1287
+n =  3:  10 types; every one-line state wins in 2: 3- (27 states, min ratio 1.0069), 1+ 1+ 1+ (1 states, min ratio 1.1064)
+        every one-line state loses in 0 types;  the best one-line state of any type: ratio 1.1165 (3-)
+          3+             25 states,    6 lose, ratio 0.9920 .. 1.0710
+          3-             27 states,    0 lose, ratio 1.0069 .. 1.1165
+          1+ 2-           9 states,    4 lose, ratio 0.9705 .. 1.1064
+          2+ 1+           7 states,    3 lose, ratio 0.8819 .. 1.0409
+          2+ 1-          21 states,   17 lose, ratio 0.7874 .. 1.0409
+          2- 1-          27 states,   22 lose, ratio 0.8665 .. 1.1064
+          1+ 1+ 1+        1 states,    0 lose, ratio 1.1064 .. 1.1064
+          1+ 1+ 1-        3 states,    2 lose, ratio 0.9878 .. 1.1064
+          1+ 1- 1-        9 states,    8 lose, ratio 0.8819 .. 1.1064
+          1- 1- 1-       27 states,   26 lose, ratio 0.7874 .. 1.1064
+n =  4:  20 types; every one-line state wins in 3: 4+ (79 states, min ratio 1.0110), 4- (81 states, min ratio 1.0299), 1+ 1+ 1+ 1+ (1 states, min ratio 1.0712)
+        every one-line state loses in 1 types;  the best one-line state of any type: ratio 1.0998 (4-)
+n =  5:  36 types; every one-line state wins in 3: 5+ (241 states, min ratio 1.0329), 5- (243 states, min ratio 1.0392), 1+ 1+ 1+ 1+ 1+ (1 states, min ratio 1.0329)
+        every one-line state loses in 14 types;  the best one-line state of any type: ratio 1.0858 (5-)
+n =  6:  65 types; every one-line state wins in 3: 6+ (727 states, min ratio 1.0444), 6- (729 states, min ratio 1.0513), 1+ 5- (243 states, min ratio 1.0006)
+        every one-line state loses in 44 types;  the best one-line state of any type: ratio 1.0790 (6+)
+n =  7: 110 types; every one-line state wins in 4: 7+ (2185 states, min ratio 1.0519), 7- (2187 states, min ratio 1.0543), 1+ 6- (729 states, min ratio 1.0118), 6+ 1+ (727 states, min ratio 1.0052)
+        every one-line state loses in 100 types;  the best one-line state of any type: ratio 1.0712 (7-)
+        winners and losers both in 6: 6+ 1- (1454 of 2181 lose), 1+ 1+ 5- (232 of 243 lose), 1+ 5- 1- (718 of 729 lose), 6- 1- (1458 of 2187 lose), 5- 2- (2176 of 2187 lose), 5- 1- 1- (2176 of 2187 lose)
+n =  8: 185 types; every one-line state wins in 4: 8+ (6559 states, min ratio 1.0577), 8- (6561 states, min ratio 1.0582), 1+ 7- (2187 states, min ratio 1.0146), 7+ 1+ (2185 states, min ratio 1.0123)
+        every one-line state loses in 179 types;  the best one-line state of any type: ratio 1.0693 (8-)
+        winners and losers both in 2: 7+ 1- (4370 of 6555 lose), 7- 1- (4374 of 6561 lose)
+n =  9: 300 types; every one-line state wins in 4: 9+ (19681 states, min ratio 1.0602), 9- (19683 states, min ratio 1.0603), 1+ 8- (6561 states, min ratio 1.0183), 8+ 1+ (6559 states, min ratio 1.0178)
+        every one-line state loses in 294 types;  the best one-line state of any type: ratio 1.0674 (9-)
+        winners and losers both in 2: 8+ 1- (13118 of 19677 lose), 8- 1- (13122 of 19683 lose)
+n = 10: 481 types; every one-line state wins in 4: 10+ (59047 states, min ratio 1.0618), 10- (59049 states, min ratio 1.0616), 1+ 9- (19683 states, min ratio 1.0203), 9+ 1+ (19681 states, min ratio 1.0202)
+        every one-line state loses in 475 types;  the best one-line state of any type: ratio 1.0659 (10-)
+        winners and losers both in 2: 9+ 1- (39362 of 59043 lose), 9- 1- (39366 of 59049 lose)
+   [0 s]
+
+PART 2. The proof for every n >= 7: exactly four types win, (n,+), (n,-), (n-1,+)(1,+) and (n-1,-)(1,+)
+Notation: rho_b = (smallest S of cycle b) / sqrt(3^k).  Wendel's inequality (stretch page, Theorem 4) gives
+sqrt(2Q/pi) < H(Q) < sqrt(2(Q+1)/pi).  Every pure state has sum|W| <= sqrt(d), so every rho_b <= 1.
+
+(a) One cycle, (n, +) and (n, -): every oscillator state beats the Haar mean at every odd prime power from 79 on
+    (../threshold/THRESHOLD.md) and every Hecke state from 59 on (../hecke/HECKE_RESULT.md); 3^7 = 2187.  Here, for
+    the sizes computed: 7+ min ratio 1.0519, 7- min ratio 1.0543, 8+ min ratio 1.0577, 8- min ratio 1.0582, 9+ min ratio 1.0602, 9- min ratio 1.0603, 10+ min ratio 1.0618, 10- min ratio 1.0616
+
+(b) One cycle of length k = n - 1 beside one strange qutrit, (k, +/-)(1, +).  The strange qutrit is the only one-line
+    eigenstate of (1, +), with S = 5/3, so the type's states are phi x strange with S = (5/3) S(phi).
+    k =  6, face +: (5/3) min S / H(3^7) = 1.005214 > 1: True   (computed block values)
+    k =  6, face -: (5/3) min S / H(3^7) = 1.011808 > 1: True   (computed block values)
+    k =  7, face +: (5/3) min S / H(3^8) = 1.012287 > 1: True   (computed block values)
+    k =  7, face -: (5/3) min S / H(3^8) = 1.014626 > 1: True   (computed block values)
+    k =  8, face +: (5/3) min S / H(3^9) = 1.017823 > 1: True   (computed block values)
+    k =  8, face -: (5/3) min S / H(3^9) = 1.018319 > 1: True   (computed block values)
+    k =  9, face +: (5/3) min S / H(3^10) = 1.020159 > 1: True   (computed block values)
+    k =  9, face -: (5/3) min S / H(3^10) = 1.020265 > 1: True   (computed block values)
+    k = 10, face +: (5/3) min S / H(3^11) = 1.021699 > 1: True   (computed block values)
+    k = 10, face -: (5/3) min S / H(3^11) = 1.021555 > 1: True   (computed block values)
+    k >= 11: the stretch page's minorant (P < |t| re-checked: Sturm 0 roots, Bernstein True)
+    bounds every state of either face: rho >= ((q-1)/q) a0 - C/sqrt(q) (both faces obey the rung bound (2j+1) sqrt q).
+    It is enough that rho > (3/5) sqrt(2(3 + 1/q)/pi); the left side rises with q and the right side falls, and at
+    q1 = 3^11: 0.83104919 > 0.82918674: True   (exact rationals, a0 = 0.841879, C = 4.556263)
+
+(c) Every other type has a losing one-line state: the product of its cycles' worst states.
+    u* = the largest rho_b over cycles of length >= 2.  Length 2 .. 10 (computed): 0.847180 (at 10+).
+    Length >= 11: the majorant (Q > |t| re-checked by Bernstein on 16 pieces: True) bounds every
+    state, not only the worst: rho <= b0 + C'/sqrt(q) + 3/q^(3/2) <= 0.86044057 from q1 = 3^11 on.
+    So u* <= 0.86044057.
+    (c1) all n >= 7 cycles of length 1: product <= (5/(3 sqrt 3))^n <= (25/27)^(7/2) = 0.763865 < sqrt(2/pi) = 0.797885: True
+    (c2) two cycles of length >= 2: product <= u*^2 = 0.740358 < sqrt(2/pi): True
+    (c3) one cycle of length >= 2 and two or more of length 1 (each rho <= 5/(3 sqrt 3)): product <= u* (25/27) = 0.796704 < sqrt(2/pi): True
+    (c4) one cycle of length n - 1 >= 2 and one (1, -): product <= u* rho(1,-) <= u* (1.49/sqrt 3) = 0.740196 < sqrt(2/pi): True   (rho(1,-) = 0.859117)
+    In each case the product of the worst states has S <= (bound) 3^(n/2) < sqrt(2/pi) 3^(n/2) < H(3^n).
+    The types left are (n, +/-), one cycle, and (n-1, +/-)(1, +): (a) and (b).
+
+Part 1 at n = 7 .. 10 finds exactly these four types: True
+
+PART 3. Every eigenvector, not only the one-line ones.  A + cycle of length k also has the plane E (EDGE_RESULT.md),
+which holds |0>.  Every eigenspace with an E factor holds a product vector |0> x (vectors of the other cycles), with
+S <= 1 * 3^((n-k)/2) <= 3^((n-1)/2) < sqrt(2/pi) 3^(n/2) < H(3^n), since 1/3 < 2/pi.  So a type has every eigenvector
+beating the Haar mean exactly when it has no + cycle and every one-line state wins.
+    n =  1: none
+    n =  2: none
+    n =  3: ['3-']
+    n =  4: ['4-']
+    n =  5: ['5-']
+    n =  6: ['6-']
+    n =  7: ['7-']
+    n =  8: ['8-']
+    n =  9: ['9-']
+    n = 10: ['10-']
+    so: from 3 qutrits on, exactly one type, the cyclic torus (n, -) of order 3^n + 1, has every eigenvector beating
+    the Haar mean (n <= 10 here; n >= 7 by Part 2, whose four types include only one without a + cycle): True
+
+all steps hold: True   [1 s]

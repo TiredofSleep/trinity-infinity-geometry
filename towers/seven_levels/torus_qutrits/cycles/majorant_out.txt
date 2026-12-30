@@ -1,0 +1,9 @@
+linear program at q1 = 3^11 = 177147: J = 24 (degree 48), 42000 grid points in [0, 2], margin Q(t) >= t + 1e-05
+  floating point: b0 = 0.85072968, C' = 4.087185, b0 + C'/sqrt(q1) = 0.86044053   [1 s]
+rounded to multiples of 2^-44 and saved to majorant_coefficients.txt; R(t) = Q(t) - t has degree 48
+  Bernstein coefficients (exact rationals): all positive on 16 subintervals of [0, 2] (finest 2^-6 of the whole): True
+  Sturm (sympy, exact): real roots of R in [0, 2]: 0;   R(0) = 6.184e-02 > 0: True
+  b0 = 0.8507296766  (8/(3 pi) = 0.8488263632),  C' = 4.0871846118
+  at q1 = 177147: b0 + C'/sqrt(q1) + 3/q1^(3/2) <= 0.8604405692  <  (27/25) sqrt(2/pi) >= 0.8617153257: True   (rational bounds in the safe direction)
+  (this certificate would already work from q = 138421; the proof uses q >= 3^11, since the blocks up to 3^10 are computed exhaustively in blocks.py)
+certificate verified   [4 s]
