@@ -1,0 +1,48 @@
+PART 1. The size condition 2 S^2 > q for every one-line state of one cycle
+  computed: 9503 qutrit orbits (k = 1 .. 10; every orbit of every block: True) and 2428 blocks (p, k, face) with p >= 5 (every block with q < 9500, 2414 of them, present with all its states: True)
+  the smallest S/sqrt(q) is 0.734228, at (p, k, face) = (7, 1, '+');  1/sqrt 2 = 0.707107;  2 rho^2 = 1.078181 > 1: True
+  from q = 9500 on, every p: Theorem D's floor (degree 96; t - P(t) > 0 on [0, 2] by Bernstein coefficients on 17 pieces: True) gives rho >= L(9500) = 0.802955, and 2 L^2 > 1 in exact rationals: True
+  (L(q) = (q-1)/q a0 - |a2| (1 + 1/q)/q - C2/sqrt q, with a0 = 0.847935, |a2| = 0.510133 and C2 = 4.370199; every term rises with q)
+
+PART 2. No Wigner zeros, beside the proof: the smallest |Phi_chi(x)|, x != 0, and |K_lambda(n)|, n != 0, over every one-line state at every odd prime power q < 2200
+  349 sizes;  the smallest |Phi| is 7.4287e-08 (p, k = (1019, 1)); the smallest |K| is 2.0062e-07 (p, k = (1993, 1));  the smallest value over the rounding scale 1e-13 q, at any size: 729 (at (1019, 1, '+')), above 100: True   [20 s]
+  recomputed to 40 digits, face +: |Phi| at p = 1019, character 104, column 2: 7.4286690649104800147e-8, the float value 7.428668692844e-08; they agree to 1e-11: True
+  recomputed to 40 digits, face -: |K| at p = 1993, character 419, column 396: 2.0061850505737043326e-7, the float value 2.006185102713e-07; they agree to 1e-11: True
+
+PART 3. Erew and Goldstein's matrices, rebuilt; every state's whole sign-operator spectrum against Lemma 2's bound
+  (4.16a) one qutrit, the Hadamard's eigenstates (strange, H+, H-): the turn face: 3 one-line states;  each printed row matches one of the rebuilt rows as a list of entries (worst 3.7e-04, printed to 0.001): True;  every state is the top eigenvector of its sign operator, has no Wigner zero, and every other eigenvalue is at most sqrt(d - S^2) in size: True
+      S = 1.488034:  row [ 1.488034 -0.821367 -0.333333];  spectrum [ 1.488034 -0.333333 -0.821367];  sqrt(d - S^2) = 0.886428
+      S = 1.488034:  row [-0.821367  1.488034 -0.333333];  spectrum [ 1.488034 -0.333333 -0.821367];  sqrt(d - S^2) = 0.886428
+      S = 1.666667:  row [0.333333 0.333333 1.666667];  spectrum [1.666667 0.333333 0.333333];  sqrt(d - S^2) = 0.471405
+  (4.43) one ququint, the eigenstates of B': the turn face: 5 one-line states;  each printed row matches one of the rebuilt rows as a list of entries (worst 4.4e-06, printed to 2e-05): True;  every state is the top eigenvector of its sign operator, has no Wigner zero, and every other eigenvalue is at most sqrt(d - S^2) in size: True
+      S = 2.113354:  row [ 2.113354 -0.018927 -0.294427  0.148318  0.651682];  spectrum [ 2.113354  0.651682  0.148318 -0.018927 -0.294427];  sqrt(d - S^2) = 0.730570
+      S = 2.113354:  row [-0.018927  2.113354 -0.294427  0.651682  0.148318];  spectrum [ 2.113354  0.651682  0.148318 -0.018927 -0.294427];  sqrt(d - S^2) = 0.730570
+      S = 1.988854:  row [-0.694427 -0.694427  1.988854 -0.2      -0.2     ];  spectrum [ 1.988854 -0.2      -0.2      -0.694427 -0.694427];  sqrt(d - S^2) = 1.021987
+      S = 1.866141:  row [ 0.004468 -0.498895  1.094427  1.866141 -0.266141];  spectrum [ 1.866141  1.094427  0.004468 -0.266141 -0.498895];  sqrt(d - S^2) = 1.231876
+      S = 1.866141:  row [-0.498895  0.004468  1.094427 -0.266141  1.866141];  spectrum [ 1.866141  1.094427  0.004468 -0.266141 -0.498895];  sqrt(d - S^2) = 1.231876
+  (4.44) one ququint, the Hadamard's eigenstates, the one-line block: the stretch face: 3 one-line states;  each printed row matches one of the rebuilt rows as a list of entries (worst 3.4e-06, printed to 2e-05): True;  every state is the top eigenvector of its sign operator, has no Wigner zero, and every other eigenvalue is at most sqrt(d - S^2) in size: True
+      S = 1.831073:  row [ 1.831073 -0.6      -0.631073];  spectrum [ 1.831073  0.933346 -0.133346 -0.6      -0.631073];  sqrt(d - S^2) = 1.283421
+      S = 1.800000:  row [0.2 1.8 0.2];  spectrum [ 1.8       0.694427  0.2       0.2      -1.094427];  sqrt(d - S^2) = 1.326650
+      S = 1.831073:  row [-0.631073 -0.6       1.831073];  spectrum [ 1.831073  0.933346 -0.133346 -0.6      -0.631073];  sqrt(d - S^2) = 1.283421
+  (4.16c) one qutrit, the T states (no torus): the printed row against the spectrum of the sign operator: S = 1.586257;  spectrum [ 1.586257  0.101802 -0.688059] against the printed row [1.586, -0.688, 0.102] (worst 2.6e-04, printed to 0.001);  sqrt(d - S^2) = 0.695550;  Lemma 2's bound holds and T is a strict local maximum: True
+
+PART 5. Corollary N: the norm state on three qudits of size p, at every odd prime p < 2000
+  302 primes;  the formula's negativity (S - 1)/2 matches NORM_STATE.md's table at 3, 5, 7, 11, 13 and 17: True;  the smallest rho is 0.827260, at p = 13;  at the largest prime, 1999, rho = 0.848453 (the limit 8/(3 pi) = 0.848826);  every rho > 1/sqrt 2: True   [3 s]
+  p = 3, d = 27: S = 4.777777778 (the formula: 4.777777778);  smallest |W| d^2 3.0000;  |M psi - S psi| 3.2e-16;  top eigenvalue 4.777778, next 0.111111, smallest -0.555556;  sqrt(d - S^2) = 2.042753;  all as the corollary says: True
+  p = 5, d = 125: S = 9.505448584 (the formula: 9.505448584);  smallest |W| d^2 1.9098;  |M psi - S psi| 3.5e-16;  top eigenvalue 9.505449, next 0.964984, smallest 0.155016;  sqrt(d - S^2) = 5.886123;  all as the corollary says: True
+  p = 7, d = 343: S = 16.804456744 (the formula: 16.804456744);  smallest |W| d^2 7.7694;  |M psi - S psi| 6.7e-16;  top eigenvalue 16.804457, next 0.487992, smallest -0.679977;  sqrt(d - S^2) = 7.785257;  all as the corollary says: True
+
+PART 4. The chain
+  Lemma 1 (a Wigner zero rules out a local maximum; with no zeros, the simple top eigenvector of the sign operator is a
+  strict local maximum): proved on the page.
+  Lemma 2 (every other eigenvalue of the sign operator is at most sqrt(d - S^2) in size): proved on the page; seen on
+  every one-line state of sign_operator_check_out.txt (True) and on every state of Part 3 (True).
+  Lemma 3 (no one-line torus state has a Wigner zero): proved on the page, by a congruence; Part 2's numbers: True.
+  The size condition (every one-line state of one cycle has S > sqrt(q/2)): Part 1: True (smallest rho 0.734228, at (7, 1, '+')).
+  So every one-line state of one cycle is the top eigenvector of its sign operator, and every other eigenvalue is
+  smaller in size.  A one-line state of a maximal torus is a product over the torus's cycles (at one prime or several),
+  and its sign operator is the product of theirs, so it is again the top eigenvector, with every other eigenvalue
+  smaller in size (Lemma 4).  It has no Wigner zero.  So it is a strict local maximum of sum|W|, and of mana.
+  Corollary N (the norm state, every odd prime p < 2000): Part 5: True.
+
+all steps hold: True   [25 s]

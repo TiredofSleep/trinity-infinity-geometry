@@ -1,0 +1,61 @@
+Part 1. The climb from random starts.  Columns: prime p; qudits n; dimension d; starts; distinct end values (to 1e-7) with counts, largest first; the best end value; the best one-line torus state of that size (its type); their difference.
+
+  p =  3  n = 1  d =   3   100 random starts:  1.6666667 x52, 1.5862568 x45, 1.4880339 x3
+      best end value 1.6666666667 (rho 0.962250);  the six largest end values are strict local maxima: True (3 of 3);  best torus state 1.6666666667 (1-);  best - torus = +6.66e-16;  best known 1.666667 (round 3), best - known = +6.66e-16;  median steps 3   [0 s]
+  p =  3  n = 1  d =   3   100 Clifford-eigenvector starts:  1.6666667 x46, 1.5862568 x8, 1.4880339 x38, 1.0000000 x8
+      best end value 1.6666666667 (rho 0.962250);  the six largest end values are strict local maxima: False (3 of 4);  best torus state 1.6666666667 (1-);  best - torus = +2.22e-16;  best known 1.666667 (round 3), best - known = +2.22e-16;  median steps 2   [0 s]
+  p =  5  n = 1  d =   5   200 random starts:  2.1133544 x8, 2.1097869 x13, 2.0890762 x22, 2.0574804 x17, 2.0532014 x16, 2.0524423 x6, 2.0328523 x5, 2.0301400 x12, ... (51 values)
+      best end value 2.1133544467 (rho 0.945121);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 2.1133544467 (1-);  best - torus = +2.22e-15;  best known 2.113354 (round 3, Jain and Prakash), best - known = +4.47e-07;  median steps 3   [0 s]
+  p =  5  n = 1  d =   5   200 Clifford-eigenvector starts:  2.1133544 x27, 2.1097869 x5, 2.0890762 x5, 2.0574804 x1, 2.0532014 x8, 2.0524423 x1, 2.0328523 x1, 2.0294184 x4, ... (37 values)
+      best end value 2.1133544467 (rho 0.945121);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 2.1133544467 (1-);  best - torus = +4.44e-16;  best known 2.113354 (round 3, Jain and Prakash), best - known = +4.47e-07;  median steps 2   [0 s]
+  p =  7  n = 1  d =   7   300 random starts:  2.4594445 x2, 2.4592323 x2, 2.4518349 x5, 2.4517566 x1, 2.4468350 x5, 2.4429123 x1, 2.4415430 x3, 2.4338825 x1, ... (272 values)
+      best end value 2.4594445397 (rho 0.929583);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 2.4565241940 (1+);  best - torus = +2.92e-03;  best known 2.465044 (round 3), best - known = -5.60e-03;  median steps 4   [0 s]
+  p =  7  n = 1  d =   7   300 Clifford-eigenvector starts:  2.4594445 x3, 2.4592323 x1, 2.4565242 x6, 2.4518349 x2, 2.4517566 x1, 2.4431404 x53, 2.4429123 x2, 2.4388524 x4, ... (66 values)
+      best end value 2.4594445397 (rho 0.929583);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 2.4565241940 (1+);  best - torus = +2.92e-03;  best known 2.465044 (round 3), best - known = -5.60e-03;  median steps 2   [0 s]
+  p = 11  n = 1  d =  11   300 random starts:  3.0495156 x1, 3.0493115 x1, 3.0333332 x1, 3.0225934 x1, 3.0124913 x1, 3.0122310 x1, 3.0029070 x1, 2.9942794 x1, ... (300 values)
+      best end value 3.0495156371 (rho 0.919464);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 3.0453123957 (1-);  best - torus = +4.20e-03;  best known 3.065172 (round 3), best - known = -1.57e-02;  median steps 5   [0 s]
+  p = 11  n = 1  d =  11   300 Clifford-eigenvector starts:  3.0453124 x20, 3.0353788 x1, 3.0247622 x1, 3.0242164 x1, 3.0217619 x1, 3.0059105 x1, 3.0022580 x1, 2.9905250 x20, ... (93 values)
+      best end value 3.0453123957 (rho 0.918196);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 3.0453123957 (1-);  best - torus = +4.00e-15;  best known 3.065172 (round 3), best - known = -1.99e-02;  median steps 2   [0 s]
+  p = 13  n = 1  d =  13   300 random starts:  3.3238563 x1, 3.3034870 x1, 3.2470477 x1, 3.2367086 x1, 3.2245745 x1, 3.2187441 x1, 3.2166743 x1, 3.2159274 x1, ... (300 values)
+      best end value 3.3238562786 (rho 0.921872);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 3.2104571497 (1-);  best - torus = +1.13e-01;  best known 3.337044 (round 4), best - known = -1.32e-02;  median steps 6   [0 s]
+  p = 13  n = 1  d =  13   300 Clifford-eigenvector starts:  3.2704042 x1, 3.2654208 x1, 3.2416178 x1, 3.2412880 x1, 3.2396611 x1, 3.2236772 x1, 3.2200428 x1, 3.2167712 x1, ... (70 values)
+      best end value 3.2704042294 (rho 0.907047);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 3.2104571497 (1-);  best - torus = +5.99e-02;  best known 3.337044 (round 4), best - known = -6.66e-02;  median steps 2   [0 s]
+  p =  3  n = 2  d =   9   500 random starts:  2.7777778 x6, 2.7186928 x1, 2.7094660 x1, 2.7090596 x1, 2.7079652 x1, 2.7076641 x1, 2.7075777 x1, 2.7049019 x1, ... (483 values)
+      best end value 2.7777777778 (rho 0.925926);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 2.7777777778 (1- 1-);  best - torus = +2.22e-15;  best known 2.777778 (round 9), best - known = +2.66e-15;  median steps 4   [1 s]
+  p =  3  n = 2  d =   9   500 Clifford-eigenvector starts:  2.7777778 x99, 2.7335930 x1, 2.7321025 x1, 2.7186870 x1, 2.7120337 x1, 2.7094660 x1, 2.7079652 x2, 2.7070430 x1, ... (139 values)
+      best end value 2.7777777778 (rho 0.925926);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 2.7777777778 (1- 1-);  best - torus = +1.78e-15;  best known 2.777778 (round 9), best - known = +2.22e-15;  median steps 2   [1 s]
+  p =  5  n = 2  d =  25   300 random starts:  4.3949706 x1, 4.3833374 x1, 4.3685150 x1, 4.3471920 x1, 4.3445828 x1, 4.3430540 x1, 4.3426509 x1, 4.3396077 x1, ... (300 values)
+      best end value 4.3949706240 (rho 0.878994);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 4.5021670112 (2-);  best - torus = -1.07e-01;  best known 4.533874 (round 9), best - known = -1.39e-01;  median steps 12   [1 s]
+  p =  5  n = 2  d =  25   300 Clifford-eigenvector starts:  4.5021670 x7, 4.4485980 x1, 4.4263698 x16, 4.4252351 x1, 4.4224375 x1, 4.4219988 x1, 4.4202986 x16, 4.4084997 x1, ... (113 values)
+      best end value 4.5021670112 (rho 0.900433);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 4.5021670112 (2-);  best - torus = +2.66e-15;  best known 4.533874 (round 9), best - known = -3.17e-02;  median steps 2   [1 s]
+  p =  3  n = 3  d =  27   300 random starts:  4.7739272 x5, 4.7511864 x1, 4.7476146 x1, 4.7427120 x1, 4.7419107 x1, 4.6782687 x1, 4.6773182 x1, 4.6459798 x1, ... (296 values)
+      best end value 4.7739271744 (rho 0.918743);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 4.6717940283 (3-);  best - torus = +1.02e-01;  best known 4.777778 (round 9, the norm state), best - known = -3.85e-03;  median steps 14   [2 s]
+  p =  3  n = 3  d =  27   300 Clifford-eigenvector starts:  4.7739272 x10, 4.7511864 x1, 4.7438042 x1, 4.7397258 x1, 4.7198593 x1, 4.7091800 x1, 4.7045641 x1, 4.6911937 x1, ... (92 values)
+      best end value 4.7739271744 (rho 0.918743);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 4.6717940283 (3-);  best - torus = +1.02e-01;  best known 4.777778 (round 9, the norm state), best - known = -3.85e-03;  median steps 2   [2 s]
+  p =  7  n = 2  d =  49   150 random starts:  5.9622842 x1, 5.9463953 x1, 5.9439777 x1, 5.9416943 x1, 5.9407609 x1, 5.9373338 x1, 5.9340594 x1, 5.9336611 x1, ... (150 values)
+      best end value 5.9622842325 (rho 0.851755);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 6.1522469855 (2+);  best - torus = -1.90e-01;  best known 6.438506 (round 9), best - known = -4.76e-01;  median steps 25   [4 s]
+  p =  7  n = 2  d =  49   150 Clifford-eigenvector starts:  6.1522470 x8, 6.1112206 x1, 6.1083329 x1, 6.1050912 x1, 6.0938511 x1, 6.0898675 x1, 6.0883781 x1, 6.0809371 x1, ... (71 values)
+      best end value 6.1522469855 (rho 0.878892);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 6.1522469855 (2+);  best - torus = +1.33e-14;  best known 6.438506 (round 9), best - known = -2.86e-01;  median steps 2   [4 s]
+  p =  3  n = 4  d =  81   100 random starts:  7.5704625 x1, 7.5619912 x1, 7.5619271 x1, 7.5589051 x1, 7.5588458 x1, 7.5571699 x1, 7.5543216 x1, 7.5507514 x1, ... (100 values)
+      best end value 7.5704624882 (rho 0.841162);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 7.9219760685 (4-);  best - torus = -3.52e-01;  best known 8.259259 (round 9), best - known = -6.89e-01;  median steps 46   [11 s]
+  p =  3  n = 4  d =  81   100 Clifford-eigenvector starts:  8.2592593 x1, 8.1627668 x1, 8.1624462 x1, 8.1621893 x1, 8.1621060 x1, 8.1618136 x1, 8.1499778 x1, 8.1467273 x1, ... (75 values)
+      best end value 8.2592592593 (rho 0.917695);  the six largest end values are strict local maxima: True (6 of 6);  best torus state 7.9219760685 (4-);  best - torus = +3.37e-01;  best known 8.259259 (round 9), best - known = -3.55e-15;  median steps 44   [18 s]
+
+Part 2. Erew and Goldstein's qutrit eigenstates: sum|W|, the eigenvalues of the sign operator, Lemma 2's bound, and products.
+  strange (|1> - |2>)/sqrt2              S = 1.666667;  min |W| 0.1667;  eigenvalues of M [1.666667 0.333333 0.333333];  |M v - S v| 6.3e-16;  sqrt(3 - S^2) = 0.471405
+  Norrell (-|0> + 2|1> - |2>)/sqrt6      S = 1.666667;  min |W| 0.1667;  eigenvalues of M [ 1.666667  0.333333 -0.333333];  |M v - S v| 3.3e-16;  sqrt(3 - S^2) = 0.471405
+  T (xi|0> + |1> + conj xi|2>)/sqrt3     S = 1.586257;  min |W| 0.0977;  eigenvalues of M [ 1.586257  0.101802 -0.688059];  |M v - S v| 4.6e-16;  sqrt(3 - S^2) = 0.695550
+  strange  x strange   S = 2.777778 (= S1 S2: True);  top eigenvalue of M 2.777778;  next 0.555556;  smallest 0.111111;  a strict local maximum: True
+  strange  x Norrell   S = 2.777778 (= S1 S2: True);  top eigenvalue of M 2.777778;  next 0.555556;  smallest -0.555556;  a strict local maximum: True
+  strange  x T         S = 2.643761 (= S1 S2: True);  top eigenvalue of M 2.643761;  next 0.528752;  smallest -1.146765;  a strict local maximum: True
+  Norrell  x Norrell   S = 2.777778 (= S1 S2: True);  top eigenvalue of M 2.777778;  next 0.555556;  smallest -0.555556;  a strict local maximum: True
+  Norrell  x T         S = 2.643761 (= S1 S2: True);  top eigenvalue of M 2.643761;  next 0.528752;  smallest -1.146765;  a strict local maximum: True
+  T        x T         S = 2.516211 (= S1 S2: True);  top eigenvalue of M 2.516211;  next 0.473426;  smallest -1.091439;  a strict local maximum: True
+
+Part 3. Round 9's best state on four qutrits (negativity 98/27, S = 223/27), found again from Clifford-eigenvector starts.
+  reached after 2 climbs:  S = 8.259259259259, 223/27 = 8.259259259259;  a strict local maximum by random moves: True
+  its Wigner values: 81 W = n/1840 with n an integer (largest misfit 9.1e-13); n and the number of points: {-224: 1920, -77: 1440, 154: 1440, 217: 960, 301: 720, 517: 80, 1840: 1}
+  its sign operator: 27 lambda an integer (largest misfit 3.7e-13); 27 lambda and multiplicities: {-53: 1, -17: 19, -1: 40, 7: 20, 223: 1}
+  its brightest point, 81 W = 1, is a centre;  the 80 points with n = 517, with the centre: closed under addition (a subspace of 81 points): True;  isotropic for the symplectic form: True;  so a Lagrangian subspace: True
+
+done   [18 s]
