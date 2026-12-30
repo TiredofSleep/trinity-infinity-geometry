@@ -133,7 +133,7 @@ One curiosity, with no reading attached: at 5 qutrits the total is 3125/243 = (5
 
 - **The Legendre state is not above random at every size.** At 2 qutrits, S = 7/3 against 2.4609. The plan had assumed it was; the run caught it.
 - **Some characters lose below 4 qutrits.** At 2 and 3 qutrits, 3 of 7 and 6 of 25 are at or below the Haar mean. From 4 on, none are.
-- **Not covered.** The Hecke states (the non-split torus: norm-one characters of F_{q²}) are not covered. A Kloosterman-type sheaf should handle them the same way; this was not done.
+- **Not covered.** The Hecke states (the non-split torus: norm-one characters of F_{q²}) are not covered. A Kloosterman-type sheaf should handle them the same way; this was not done. **Done since (2026-12-29):** [`hecke/HECKE_RESULT.md`](hecke/HECKE_RESULT.md) proves them the same way. Their sheaf is this page's, rescaled and twisted, and every Hecke state beats the Haar mean at every odd prime-power size from 59 on.
 
 ## Literature checked (2026-12-27)
 

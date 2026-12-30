@@ -1,0 +1,12 @@
+a_2 = 8/(5 pi) = 0.509296;  rung 1 alone predicts mean M(turn) - mean M(stretch) = 2 a_2/(q - 1)
+     q  mean M turn  mean M stretch       gap  2a2/(q-1)  gap/pred  turn bar extra
+    19     0.883889        0.830947   0.05294    0.05659     0.936         0.02549
+    29     0.870761        0.830009   0.04075    0.03638     1.120         0.01326
+    53     0.860829        0.839334   0.02150    0.01959     1.097         0.00528
+   101     0.855526        0.843293   0.01223    0.01019     1.201         0.00199
+   211     0.851960        0.847389   0.00457    0.00485     0.943         0.00066
+   401     0.850508        0.847390   0.00312    0.00255     1.224         0.00025
+  1009     0.849332        0.848411   0.00092    0.00101     0.912         0.00006
+  2003     0.849211        0.848636   0.00057    0.00051     1.129         0.00002
+
+measured gap / rung-1 prediction: from 0.912 to 1.224 at these 8 primes.  The turn's extra bar is smaller than the rung-1 gain by a factor of about sqrt(q)/2.

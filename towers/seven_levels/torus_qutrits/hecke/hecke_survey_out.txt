@@ -1,0 +1,59 @@
+the Hecke states (a non-split torus of SL(2, F_q)): every eigenvector of the chirp, against the Haar mean
+columns: q, p, k, tau, states, losing states, min S/Haar mean, min S/sqrt q, mean S/sqrt q, edge cat S, most distinct W values (about eight states checked per size), checks
+     3     3  1      0      3      2    0.992023    0.859117    0.893495   1.666667        3   ok   [  0.1 s]
+     5     5  1      1      5      2    0.995275    0.834564    0.889762   1.647214        5   ok   [  0.0 s]
+     7     7  1      3      7      2    0.975306    0.806380    0.854004   1.641994        7   ok   [  0.0 s]
+     9     3  2      7      9      4    0.990100    0.812191    0.848539   1.666667        9   ok   [  0.0 s]
+    11    11  1      5     11      2    0.993863    0.811192    0.860939   1.638789       11   ok   [  0.0 s]
+    13    13  1      3     13      2    0.978409    0.795800    0.842053   1.638172       13   ok   [  0.0 s]
+    25     5  2      3     25      4    0.977691    0.787922    0.841705   1.647214       25   ok   [  0.0 s]
+    27     3  3      3     27      0    1.006933    0.810888    0.842690   1.666667       27   ok   [  0.0 s]
+    29    29  1      8     29      2    0.991578    0.798014    0.847138   1.636931       29   ok   [  0.0 s]
+    49     7  2      8     49      0    1.006892    0.807492    0.844882   1.641994       49   ok   [  0.0 s]
+    53    53  1      3     53      2    0.994670    0.797384    0.847179   1.636713       53   ok   [  0.0 s]
+    81     3  4      2     81      0    1.029898    0.824280    0.846788   1.666667       81   ok   [  0.0 s]
+   121    11  2     13    121      0    1.036506    0.828723    0.849018   1.638789      121   ok   [  0.1 s]
+   125     5  3      2    125      0    1.030747    0.824064    0.847140   1.647214      125   ok   [  0.1 s]
+   169    13  2      7    169      0    1.029319    0.822494    0.848397   1.638172      169   ok   [  0.3 s]
+   243     3  5      3    243      0    1.039185    0.830003    0.848192   1.666667      243   ok   [  0.9 s]
+   289    17  2      3    289      0    1.040362    0.830807    0.847867   1.637527      289   ok   [  1.3 s]
+   343     7  3      7    343      0    1.047006    0.835999    0.848912   1.641994      343   ok   [  2.0 s]
+   361    19  2     21    361      0    1.045365    0.834658    0.848197   1.637346      361   ok   [  2.4 s]
+   529    23  2     24    529      0    1.044506    0.833789    0.848362   1.637115      529   ok   [  8.3 s]
+   625     5  4      2    625      0    1.050611    0.838602    0.848519   1.647214      625   ok   [ 15.3 s]
+   729     3  6      2    729      0    1.051261    0.839073    0.848845   1.666667      729   ok   [ 24.9 s]
+   841    29  2      1    841      0    1.050130    0.838132    0.848512   1.636931      841   ok   [ 29.5 s]
+   961    31  2     33    961      0    1.049882    0.837902    0.848645   1.636892      961   ok   [ 40.8 s]
+
+round 11 check at p = 5: min S/sqrt p 0.834564 (logged 0.834564), mean 0.889762 (logged 0.889762): agree
+round 11 check at p = 7: min S/sqrt p 0.806380 (logged 0.806380), mean 0.854004 (logged 0.854004): agree
+round 11 check at p = 11: min S/sqrt p 0.811192 (logged 0.811192), mean 0.860939 (logged 0.860939): agree
+round 11 check at p = 13: min S/sqrt p 0.795800 (logged 0.795800), mean 0.842053 (logged 0.842053): agree
+round 11 check at p = 29: min S/sqrt p 0.798014 (logged 0.798014), mean 0.847138 (logged 0.847138): agree
+round 11 check at p = 53: min S/sqrt p 0.797384 (logged 0.797384), mean 0.847179 (logged 0.847179): agree
+
+  q =     3: state     0  parity +1   S / Haar mean = 0.992023
+  q =     3: state     1  parity +1   S / Haar mean = 0.992023
+  q =     5: state     3  parity -1   S / Haar mean = 0.995275
+  q =     5: state     4  parity -1   S / Haar mean = 0.995275
+  q =     7: state     0  parity +1   S / Haar mean = 0.975306
+  q =     7: state     3  parity +1   S / Haar mean = 0.975306
+  q =     9: state     0  parity +1   S / Haar mean = 0.990100
+  q =     9: state     2  parity +1   S / Haar mean = 0.990100
+  q =     9: state     3  parity +1   S / Haar mean = 0.990100
+  q =     9: state     4  parity +1   S / Haar mean = 0.990100
+  q =    11: state     0  parity +1   S / Haar mean = 0.993863
+  q =    11: state     5  parity +1   S / Haar mean = 0.993863
+  q =    13: state     8  parity -1   S / Haar mean = 0.978409
+  q =    13: state    10  parity -1   S / Haar mean = 0.978409
+  q =    25: state    19  parity -1   S / Haar mean = 0.977691
+  q =    25: state    20  parity -1   S / Haar mean = 0.977691
+  q =    25: state    22  parity -1   S / Haar mean = 0.977691
+  q =    25: state    24  parity -1   S / Haar mean = 0.977691
+  q =    29: state     0  parity +1   S / Haar mean = 0.991578
+  q =    29: state     2  parity +1   S / Haar mean = 0.991578
+  q =    53: state    10  parity +1   S / Haar mean = 0.994670
+  q =    53: state    24  parity +1   S / Haar mean = 0.994670
+
+sizes with a losing Hecke state: [3, 5, 7, 9, 11, 13, 25, 29, 53]
+all checks passed: True

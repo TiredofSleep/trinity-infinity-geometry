@@ -1,0 +1,11 @@
+the saved minorant (degree 32): a0 = 0.84187929, C = 4.55626286
+P < |t| on [-2, 2]: Sturm finds 0 roots of t - P(t) in [0, 2], t - P(0) > 0: True, Bernstein positive on 37 pieces: True
+at q1 = 10800:  a0 - C sqrt(q1)/(q1 - 1) = 0.79803257  >  sqrt(2/pi) sqrt(q1 (q1 + 1))/(q1 - 1) = 0.79799539:  True   (exact rationals)
+
+the bars it has to beat (floating point, for reading only):
+  q =  10800:  turn T'_q = 0.79797603,  stretch T_q = 0.79797424,  Wendel's bound 0.79799539
+  q =  10801:  turn T'_q = 0.79797602,  stretch T_q = 0.79797424,  Wendel's bound 0.79799538
+  q =  19683:  turn T'_q = 0.79793487,  stretch T_q = 0.79793415,  Wendel's bound 0.79794537
+  q =  59049:  turn T'_q = 0.79790138,  stretch T_q = 0.79790124,  Wendel's bound 0.79790483
+
+certified: every Hecke state beats the Haar mean at every odd prime power q >= 10800.  The left side grows with q and the right side falls, so the one check at q1 covers every larger q; the survey covers every q below it.
