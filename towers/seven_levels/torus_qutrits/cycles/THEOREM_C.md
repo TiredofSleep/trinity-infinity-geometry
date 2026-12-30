@@ -1,6 +1,6 @@
-# Many qutrits: which tori win. Proved (2026-12-29)
+# Many qutrits: which tori win. Proved (2026-12-29; Theorem C′ 2026-12-30)
 
-Exploration on Brayden's request ("yes, keep going", 2026-12-29). This is not a sealed round. The two face pages, [`../TORUS_RESULT.md`](../TORUS_RESULT.md) and [`../hecke/HECKE_RESULT.md`](../hecke/HECKE_RESULT.md), read k qutrits as one field F_{3^k}. This page asks the same question for every torus of n qutrits, including the ones that split the qutrits into several fields. The expectation was written first: [`EXPECTATION.md`](EXPECTATION.md).
+Exploration on Brayden's request ("yes, keep going", 2026-12-29). Theorem C′ and the section on uses followed on 2026-12-30 ("keep going... are there applications for this?"). This is not a sealed round. The two face pages, [`../TORUS_RESULT.md`](../TORUS_RESULT.md) and [`../hecke/HECKE_RESULT.md`](../hecke/HECKE_RESULT.md), read k qutrits as one field F_{3^k}. This page asks the same question for every torus of n qutrits, including the ones that split the qutrits into several fields. The expectation was written first: [`EXPECTATION.md`](EXPECTATION.md).
 
 ## What stands
 
@@ -45,10 +45,31 @@ Write S = Σ|W| for the sum of the absolute Wigner values of a pure state of n q
    - The strange qutrit has 5/(3√3) = 0.9623.
    - The Haar mean approaches √(2/π) = 0.7979.
    - One big cycle with one strange qutrit gives 0.8168, above. With two strange qutrits it gives 0.7860, below. Two big cycles give 0.7205.
+7. **The other side and the edge (Theorem C′, [`coin.py`](coin.py)).** From 8 qutrits on, the types sort into three kinds, exactly as follows:
+   - **all win:** the four types of Theorem C;
+   - **mixed (the edge):** exactly (n−1)+ 1− and (n−1)− 1−. The 1− cycle has three one-line states: the strange state, and two others with S = 1.4880. The third of the states that carry the strange qutrit win; the other two thirds lose;
+   - **all lose:** every other type. That is 179 of the 185 types at 8 qutrits, and 475 of 481 at 10.
+
+   Below 8 qutrits the edge is wider:
+
+| qutrits | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| all win | 1 | 2 | 2 | 3 | 3 | 3 | 4 | 4 | 4 | 4 |
+| mixed | 1 | 3 | 8 | 16 | 19 | 18 | 6 | 2 | 2 | 2 |
+| all lose | 0 | 0 | 0 | 1 | 14 | 44 | 100 | 179 | 294 | 475 |
+
+   The first type to lose entirely is 2+ 2+, at 4 qutrits.
 
 ## The coin on many qutrits
 
-Both faces win as one cycle once the field is large: 3 qutrits for the turn, 4 for the stretch. The edge is where whole eigenspaces lose. Every + cycle carries the plane E, and E holds a stabilizer state. So the turn face alone keeps every vector. The irreducible torus is the one torus that preserves no smaller piece of phase space, and every one of its eigenstates beats random.
+From 8 qutrits on the coin is classified, both sides and the edge (Theorem C′). Here a big cycle is one of 4 or more qutrits.
+- **The winning side** is one big cycle, alone or with one strange qutrit beside it.
+- **The losing side** is everything else: two big cycles, or one with two or more qutrits outside it, or only small cycles.
+- **The edge** is one big cycle beside a one-qutrit turn cycle. There the passenger decides: the strange state wins, and its two siblings lose.
+
+Both faces, stretch and turn, land on the winning side as one cycle once the field is large: from 3 qutrits on for the turn, from 4 for the stretch.
+
+The plane E is a second edge, for whole eigenspaces. Every + cycle carries it, and it holds a stabilizer state. So only a torus with no + cycle can have every eigenvector win, and only one does: the single turn cycle n−, the irreducible torus. It preserves no smaller piece of phase space, and every one of its eigenstates beats random.
 
 ## The proof
 
@@ -105,6 +126,23 @@ Both faces win as one cycle once the field is large: 3 qutrits for the turn, 4 f
 
 **The corollary.** Take a type with a + cycle b. Pair b's plane E with any eigenspace of the other cycles. That gives an eigenspace holding |0⟩_b ⊗ v for some product vector v, with S ≤ 1·3^{(n−k)/2} ≤ 3^{(n−1)/2} < √(2/π)·3^{n/2}, since 1/3 < 2/π. So a type has every eigenvector beating the Haar mean exactly when it has no + cycle and every one-line state wins. By the table and Theorem C, that leaves only n−, from 3 qutrits on.
 
+**Theorem C′, for n ≥ 8** ([`coin.py`](coin.py)). Let s_k be the largest S/√(3^k) over the one-line states of a cycle of length k, on either face.
+- Computed: s₁ = 0.962250, s₂ = 0.925926, s₃ = 0.899087, s₄ = 0.880220, s₅ = 0.867213, s₆ = 0.861180, then from 0.854816 down to 0.850429 at k = 10.
+- From 11 on the majorant gives s_k ≤ 0.8604406.
+- A type whose product of s_k is below √(2/π) loses entirely, since H(3^n) > √(2/π)·3^{n/2}.
+
+The cases:
+- **(1)** Two cycles of length ≥ 4: product ≤ 0.880220² = 0.774786.
+- **(2)** Exactly one, with three or more qutrits outside it, all in cycles of length ≤ 3. Each such cycle costs at least the rate r = max(s₁, s₂^{1/2}, s₃^{1/3}) = 0.965163 per qutrit. So the product is ≤ 0.880220 · r³ = 0.791394.
+- **(3)** Exactly one, with at most two qutrits outside it. Since n ≥ 8, it has length ≥ 6.
+  - No qutrit outside: that is n±.
+  - One: that is (n−1)± 1±.
+  - Two, as one 2-cycle or two 1-cycles: product ≤ 0.861180 · 25/27 = 0.797389. This is the tightest step.
+- **(4)** No cycle of length ≥ 4: product ≤ r⁸ = 0.753017.
+- **(5)** The mixed types (n−1)± 1−. The 1− cycle's three states have S = 5/3, 1.4880 and 1.4880. With the strange state every product wins: that is step (b) of Theorem C. With either other state every product loses: ≤ 0.8604406 · 0.859117 = 0.739219.
+
+Every comparison involving a certificate is in exact rationals. Computed values enter with 10⁻⁹ added in the safe direction.
+
 ## Checks (all pass)
 
 - **A. [`blocks.py`](blocks.py)** (25 s): both faces, k = 1 to 10.
@@ -121,6 +159,7 @@ Both faces win as one cycle once the field is large: 3 qutrits for the turn, 4 f
 - **D. [`theorem_c.py`](theorem_c.py)** (1 s): Parts 1–3 and every inequality of the proof.
   - It re-checks both polynomials: the minorant by Sturm and Bernstein, the majorant by Bernstein.
   - Output: [`theorem_c_out.txt`](theorem_c_out.txt).
+- **E. [`coin.py`](coin.py)** (1 s): the three kinds counted for n ≤ 10, and every step of Theorem C′. Output: [`coin_out.txt`](coin_out.txt).
 
 ## The expectation, scored
 
@@ -132,6 +171,8 @@ Both faces win as one cycle once the field is large: 3 qutrits for the turn, 4 f
 4. **9 and 10 qutrits: held**, exactly the four types.
 
 The scratch first look's table for n ≤ 8 is reproduced exactly.
+
+**The addendum, written before `coin.py`: held.** It was a plan more than a forecast. Its numbers came from block values already computed, and the one-third split was already in Part 1's data at 8 to 10 qutrits. What it risked was that the case split would close for every n ≥ 8. It did, with the tightest step where the plan put it: 0.797389 against 0.797885.
 
 ## Dead ends and limits
 
@@ -146,7 +187,24 @@ The scratch first look's table for n ≤ 8 is reproduced exactly.
 - **Two coincidences, unexplained.**
   - The best Hecke value equals the best value on the plane E at 3, 9 and 27: 5/3, 25/9 and 4.6718. At 9 that is also (5/3)², two strange qutrits.
   - At 5 qutrits the worst 5+ state equals (5/3)⁵, five strange qutrits.
-- **Mixed types, observed but not proved.** At 8, 9 and 10 qutrits, every type outside the four, except the two (n−1)± 1−, has all its one-line states losing. In those two, φ ⊗ strange wins and the rest lose. At 7 qutrits six types are mixed.
+- **Mixed types: proved from 8 qutrits on (Theorem C′).** The first look only saw them. At 7 qutrits six types are mixed: 6+ 1−, 6− 1−, 5− 2−, 5− 1+ 1+, 5− 1+ 1− and 5− 1− 1−. Below that the edge is wider still.
+
+## What it could be used for
+
+There is no engineering use today, and nothing below is tested here.
+
+The gain over random is modest. On many qutrits a big cycle's states approach 8/(3π), against √(2/π) for the Haar mean. That is about 6.4% more Σ|W|, or log 1.064 ≈ 0.06 more mana (mana is log Σ|W|). On few qutrits the gain is larger: the strange qutrit beats the Haar mean by 11%.
+
+Where it could matter:
+
+- **Exact benchmark states for magic.** This is a family on any number of qutrits whose Σ|W| is known exactly, sitting just above a typical state. Tools that estimate magic from experiments or from samples need references like this.
+- **The cost of classical simulation.** A quasiprobability simulator estimates a circuit's outcome probabilities by sampling. The number of samples it needs grows as the square of the circuit's total negativity (Pashayan, Wallman and Bartlett, PRL 115, 070501, 2015). For a Clifford circuit with stabilizer measurements, that total is the product of the inputs' Σ|W|. Theorem C′ says which Clifford-symmetric inputs are reliably costlier than typical states, and which are reliably cheaper.
+- **Targets for distillation.** Distillation targets are often eigenstates of a Clifford symmetry; the qubit's T-type state is one (Bravyi and Kitaev, PRA 71, 022316, 2005). Averaging a noisy input over the symmetry makes it commute with the symmetry. When the eigenspaces are lines, that makes it a mixture of the eigenstates.
+  - The Coxeter torus has 3ⁿ + 1 elements, and its eigenspaces are all lines. So averaging over it turns any state into a mixture of its eigenstates, and by the corollary every one of them beats random.
+  - The qudit protocols found in this page's searches aim at single-qudit states, for example Campbell, Anwar and Browne (PRX 2, 041021, 2012), in every odd prime dimension. None aimed at many-qutrit torus eigenstates turned up.
+- **Magic and chaos.** The Coxeter torus is exactly the group of symplectic maps that commute with one cat map, a generator of the torus. So its eigenstates are that map's Hecke eigenstates, the objects of arithmetic quantum chaos: Kurlberg and Rudnick (Duke Math. J. 103, 2000) on one qudit, Gurevich and Hadani on many.
+  - Those works ask how the eigenstates spread over phase space; this page asks how magic they are. For the irreducible torus, every eigenstate beats random.
+  - That sits beside a wider link between magic and chaos (for example Leone, Oliviero and Hamma, PRL 128, 050402, 2022). It is one exact family, not evidence about chaos in general.
 
 ## Is it new?
 
@@ -164,17 +222,19 @@ What this adds:
 - (b) Theorem C;
 - (c) the complete list for n ≤ 6;
 - (d) the corollary: from 3 qutrits on, the irreducible (Coxeter) torus is the only torus with every eigenvector beating random;
-- (e) the turn face at 9 and 10 qutrits, and the ceiling certificate.
+- (e) the turn face at 9 and 10 qutrits, and the ceiling certificate;
+- (f) Theorem C′: the three kinds for every n ≥ 8.
 
 None of these turned up in the literature checked.
 
-## Literature checked (2026-12-29)
+## Literature checked (2026-12-29 and 2026-12-30)
 
 - Gurevich and Hadani, arXiv:math/0612765 and arXiv:0708.0755: abstracts and introductions read (later sections only in summary).
 - Mittermeier's three Zenodo records: the public metadata, one concept record by one author. The text of 25422439 was read for the face pages.
 - Web searches on maximal tori of the Clifford group and the magic or mana of their eigenstates on many qudits; on eigenvectors of tori in the Weil representation of Sp(2n, F_p) and Wigner negativity; and on classifications of multi-qutrit Clifford eigenstates. Found: Jain and Prakash; Erew and Goldstein; Veitch and coauthors (arXiv:1307.7171) on negativity as a resource; Mittermeier.
 - github.com/openai/math, searched for "Weil representation", "Clifford group", "symplectic group", "qutrit", "magic state", "stabilizer state", "maximal torus" and "finite field Weil". Its Weil-representation files are adelic theta work. No qutrit magic, Clifford group or torus-eigenstate work.
 - The face pages' and the edge page's lists, unchanged.
+- For the section on uses (2026-12-30): web searches confirming the citations of Pashayan, Wallman and Bartlett; Campbell, Anwar and Browne; Leone, Oliviero and Hamma; Kurlberg and Rudnick; and Bravyi and Kitaev. Only their abstracts and listings were seen.
 
 ## Run it
 
@@ -184,5 +244,6 @@ From this folder, with numpy, scipy, sympy and mpmath, in this order:
 - `python -I -B -X utf8 structure_check.py 5` (about 30 seconds)
 - `python -I -B -X utf8 majorant.py 24` (a few seconds; writes `majorant_coefficients.txt`)
 - `python -I -B -X utf8 theorem_c.py` (a second or two)
+- `python -I -B -X utf8 coin.py` (a second; Theorem C′)
 
 All run at below-normal priority. Each field is built from an explicit p and k by `../threshold/fieldp.py`, and nothing is factored.

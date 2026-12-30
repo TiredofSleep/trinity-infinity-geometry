@@ -23,3 +23,15 @@
 4. **9 and 10 qutrits in full.** With the block values from item 2, the full list of types at n = 9 and n = 10 will be exactly the four. *Expect: holds.*
 
 **What would change the picture.** A failure in item 1 means the product rule is wrong, and the first look's table with it. A failure in item 2 or item 4 breaks the theorem at 9–11 qutrits.
+
+## Addendum, written before coin.py (2026-12-30)
+
+**Already seen, so not a prediction.** Part 1 of `theorem_c.py` shows the following at 8, 9 and 10 qutrits:
+- exactly two mixed types, (n−1)+ 1− and (n−1)− 1−, where some one-line states win and some lose;
+- every other type outside the four has all of its one-line states losing.
+
+**Expected.** A proof for every n ≥ 8 closes by one case split:
+- at most one cycle can have length ≥ 4;
+- then at most two qutrits can sit outside it.
+
+The tightest step will be a cycle of length 6 beside a 2-cycle, or beside two 1-cycles, at 8 qutrits: 0.861180 × 25/27 = 0.797389, against √(2/π) = 0.797885. In the two mixed types, exactly the third of the states that carry the strange qutrit win.
