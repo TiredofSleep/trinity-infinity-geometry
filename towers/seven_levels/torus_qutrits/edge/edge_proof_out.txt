@@ -1,0 +1,22 @@
+edge_proof.py -- the split torus's two-line eigenspace E = span{|0>, |P0>} (2026-12-29)
+
+A. the eigenspace, 10 sizes up to 81: M implements diag(g, 1/g); the q - 2 stretch states are its eigenvectors with distinct eigenvalues != 1; its eigenvalue-1 space is span{|0>, |P0>}; the Fourier transform swaps |0> and |P0> and inverts M; S(|0>) = S(|P0>) = 1.  worst error 2.3e-15  ok
+B. Theorem E1 against the Wigner function: 12 sizes up to 125, 660 states (239 with A > 1 or B > 1): worst |difference| = 2.7e-14  ok
+C. Lemma E2 at every odd prime p <= 199: J_p <= 1/sin(pi/(2p)), equality at every multiple of pi/p, and J_p = cos(theta - theta_k)/sin(pi/(2p)) on each piece; worst relative error 7.3e-16  ok
+D(a). Theorem E3(a) at every odd prime power 5..400, 12 angles each: no state with A, B <= 1 exceeds 1 + (q-1)/q G(theta) (worst excess 8.9e-15), and A = B attains it (worst 8.9e-15)  ok
+D(b). Theorem E3(b) at every odd prime power 9..2000: max G = (q g0 - 2)/(sqrt q - 1) (worst 1.1e-14), attained at theta = pi (other maximizers above 9: none); the formula at the Fourier-minus state equals S_F (worst 1.8e-14)  ok
+E. Theorem E3(c): states with A > 1 or B > 1 at every odd prime power 7..400 reach at most 0.942 of the bound S2; (d) S2 < S_F at every odd prime power 25..10^6 (failures: none); S2 < sqrt(2q/pi) at every odd prime power 71..10^6 (failures: none)  ok
+F. S_F(9) = 25/9 and S_F(81) = 601/81 exactly.  At q = 5 the largest S over E is 2.10978691121874198657459614715 at theta = 0.5398403454 pi; Mittermeier's (4 + sqrt(25 + 8 sqrt 5))/5 = 2.10978691121874198657459614715; |difference| = 0.0; a search over all of E finds 2.109786911219
+   q =  7: largest S over E = 2.436177 (case A, B <= 1: 2.436177); Mittermeier's interval bound 2.436286; gap 1.1e-04
+   q = 11: largest S over E = 2.972570 (case A, B <= 1: 2.972570); Mittermeier's interval bound 2.972636; gap 6.7e-05
+   q = 13: largest S over E = 3.230585 (case A, B <= 1: 3.230585); Mittermeier's interval bound 3.230615; gap 3.0e-05
+   ok
+G. q =  3: largest S over E from Wigner functions alone 1.6666666667; from the formula 1.6666666667; theta = 1.50000 pi, u = 1.00000 pi/4
+G. q =  5: largest S over E from Wigner functions alone 2.1097869112; from the formula 2.1097869112; theta = 0.53984 pi, u = 1.00000 pi/4
+G. q =  7: largest S over E from Wigner functions alone 2.4361765073; from the formula 2.4361765073; theta = 0.54870 pi, u = 1.00000 pi/4
+G. q =  9: largest S over E from Wigner functions alone 2.7777777778; from the formula 2.7777777778; theta = 0.66667 pi, u = 1.00000 pi/4
+G. q = 11: largest S over E from Wigner functions alone 2.9725696721; from the formula 2.9725696721; theta = 1.00000 pi, u = 1.00000 pi/4
+G. q = 13: largest S over E from Wigner functions alone 3.2305853257; from the formula 3.2305853257; theta = 1.00000 pi, u = 1.00000 pi/4
+   ok
+
+all checks passed: True   [11 s]

@@ -15,7 +15,7 @@ Read one qudit of odd prime-power size q = p^k as the field F_q, as on the stret
 3. **Every size from 59 (Theorem 4′).** Every Hecke state beats the Haar-random mean at every odd prime-power size except 11: 3, 5, 7, 9, 11, 13, 17, 19, 25, 29 and 53, where 30 states lose in all. From 10 800 on, a certificate proves it: the stretch page's polynomial, checked again in exact arithmetic. Below that, a survey of every state at every size up to 10 999, using the formula, covers the rest. Below 1 000 it matches the eigenvector surveys at all 184 sizes.
 4. **On qutrits, from 3 qutrits on.** At 1 qutrit 2 of the 3 Hecke states lose, and at 2 qutrits 4 of the 9. From 3 qutrits on, every one wins. The stretch face needs 4 qutrits.
 
-**Both faces together.** All split tori are conjugate in SL(2, F_q), all non-split tori are too, and Clifford conjugation leaves S unchanged. So with the stretch page, **every one-line eigenstate of every torus of SL(2, F_q) beats the Haar mean on 4 or more qutrits, and on one qudit of every odd prime-power size from 79 on.** The last losses are at 73 on the stretch face and at 53 on the turn. Each split torus also has one eigenspace of dimension 2, which neither page covers.
+**Both faces together.** All split tori are conjugate in SL(2, F_q), all non-split tori are too, and Clifford conjugation leaves S unchanged. So with the stretch page, **every one-line eigenstate of every torus of SL(2, F_q) beats the Haar mean on 4 or more qutrits, and on one qudit of every odd prime-power size from 79 on.** The last losses are at 73 on the stretch face and at 53 on the turn. Each split torus also has one eigenspace of dimension 2, which neither page covers. **Done since (2026-12-29):** [`../edge/EDGE_RESULT.md`](../edge/EDGE_RESULT.md) covers it. Some state in it beats the Haar mean only at the sizes up to 67 and at 81, so at 71, 79 and every size from 83 on, a torus eigenstate beats the Haar mean exactly when its eigenspace is one line.
 
 ## The coin
 
@@ -135,7 +135,7 @@ From 9 qutrits (19 683) on, the certificate covers both faces. From 2 qutrits on
 - **The first survey draft factored q.** It was rewritten to take each field as an explicit p and k.
 - **The first look's guess at why the turn wins sooner pointed the wrong way.** It said the stretch's axes carry tiny Wigner values, a correction of order 1/q. But the axes are why the stretch's formula has 3 where the turn's has 1, and that adds 2/q to the stretch's S, not the turn's. The head start comes from rung 1 instead (The coin, above).
 - **Nothing in the proof runs failed.** Every check passed on its first run.
-- **Not covered.** The 2-dimensional eigenspace of each split torus, where an eigenstate is not one line.
+- **Not covered.** The 2-dimensional eigenspace of each split torus, where an eigenstate is not one line. **Done since (2026-12-29):** [`../edge/EDGE_RESULT.md`](../edge/EDGE_RESULT.md) gives every state in it an exact Σ|W| and finds the best one.
 
 ## Is it new?
 
