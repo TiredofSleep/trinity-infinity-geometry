@@ -26,3 +26,46 @@ So the theorem is expected to hold: **every one-line eigenstate of every maximal
    - on two qutrits the best found is 25/9, two strange states. Confidence: 55%;
    - on three qutrits the best found beats every torus state and every product. Confidence: 40%.
 4. **Products of local maxima.** A tensor product of two local maxima need not be one in general: if both sign operators have a large negative eigenvalue, their product is a large positive one. Expectation: for torus states it never happens (the bound rules it out); among the qutrit eigenstates Erew and Goldstein list, it does not happen either. Confidence: 80%.
+
+## Addendum: the two-line space (written before its computation)
+
+*30 December 2026, after the local-maxima page was pushed (8ad856e), on Brayden's "push it when it passes and keep going". Exploration, not a sealed round.*
+
+### The question
+
+Erew and Goldstein state their conjecture twice. In their introduction and conclusion it is about a *Clifford-stabilizer state*. Their Definition 5 makes that the single state of a one-line stabilized subspace, and Theorem M covers it for tori. Their abstract words it more broadly: stabilized subspaces whose Wigner functions never vanish maximize mana against changes in the orthogonal complement. On that broader reading every state of a larger stabilized subspace counts, if its Wigner function never vanishes. Their tables cover only non-degenerate eigenstates. Of degenerate ones they say only that the states are critical within a constrained subspace.
+
+The first larger case on the tori is the stretch face's two-line eigenspace E of one block of size q, spanned by the two stabilizer states |0⟩ and |+⟩ (see [`../edge/EDGE_RESULT.md`](../edge/EDGE_RESULT.md)). Is every state of E with no Wigner zeros a local maximum of mana against changes orthogonal to E?
+
+### What was already seen before this addendum was written
+
+- **The test.** The sign operator M_ψ of a state ψ in E commutes with the torus, so it maps E and each one-line eigenspace to itself. So against changes orthogonal to E, S changes by ε²(⟨δ|M_ψ|δ⟩ − S)/(1 + ε²). The state passes exactly when every eigenvalue μ of M_ψ on the one-line states is below S.
+- **The eigenvalues depend only on signs.** On the one-line states they are μ = Σ_u sign(W_ψ(u)) W_χ(u), so they depend on ψ only through the sign pattern of its Wigner function. S, on the other hand, falls to 1 as ψ approaches a stabilizer state. So the danger is near |0⟩ and |+⟩.
+- **Two hand calculations**, from a formula derived but not yet checked. At q = 3 the eigenvalue near |0⟩ is ±1/3, far below S ≥ 1. At q = 5, one sign pattern near |0⟩ gives an eigenvalue of about 1.43, above S ≈ 1.
+- **A global inequality.** For every state φ, Σ|W_φ| ≥ Σ_u sign(W_ψ(u)) W_φ(u) = ⟨φ|M_ψ|φ⟩. So if some μ exceeds S, S rises along the whole path toward that one-line state, not only for small steps.
+
+### Expectations for the checks (scored on the results page)
+
+1. **Structure.** For every state of E, the sign operator maps E to itself and acts on each one-line state as a number, which depends only on the sign pattern. Confidence: 95%.
+2. **The formula.** The derived closed formula for those numbers, in terms of the Fourier coefficients of the sign pattern over F_p, matches the brute force as multisets. Confidence: 75%.
+3. **Qutrits.** At 3, 9, 27 and 81 levels, every state of E with no Wigner zeros passes. Confidence: 80%.
+4. **Larger primes.** At every size checked with p ≥ 5, some states of E with no Wigner zeros fail, and they lie near the two stabilizer states. Confidence: 70%.
+5. **The best state of E**, its most magic one, passes at every size checked. Confidence: 85%.
+6. **The failures are robust.** Each failure is confirmed directly from the Wigner function: S rises at every step size along the path. Confidence: 95%.
+7. **A proof for prime powers.** For q = pᵏ with k ≥ 2 and p ≥ 5, the characters that are trivial on F_p give a failure in closed form. Confidence: 70%.
+8. **The failing share of E shrinks as q grows.** Away from the stabilizer states S grows like √q, and the eigenvalues do not. Confidence: 65%.
+
+If 3 and 4 hold, the broad reading is false and the narrow reading stands for tori. The edge is then literally the edge space.
+
+### A slip found before computing (same day, still before any run)
+
+Re-deriving the formula in the stretch face page's own convention showed that the hand calculations above used the wrong phase. The kernel there is e(−my), so the Wigner function of a state of E depends on Tr(xm), not on Tr(2xm). In that convention the eigenvalue on the one-line state of χ is
+
+  μ_χ = Σ σ̂(c) χ((1 + c)/(1 − c)) + (χ(−1)/q)(1 − s_a − s_b + σ(0)),
+
+summed over c in F_p with c ≠ ±1. Here σ̂ is the Fourier transform over F_p of the sign pattern σ(j) on the generic points with Tr(xm) = j, and s_a, s_b are the signs on the two axes. So the two largest Fourier coefficients, c = ±1, drop out. Redone by hand, the largest eigenvalue near |0⟩ at q = 5 is about 0.69, not 1.43, and it is below S. Item 7's construction fails too: near |0⟩ the characters trivial on F_p give at most 1 − 2 Re σ̂(1) < 1.
+
+The items above stay as written and will be scored as written. Revised before computing:
+- **4′.** Near the stabilizer states, a failure needs several higher harmonics (c = ±3, ±5, ...) to line up. So failures are expected only from some prime on, not at 5. Confidence that some prime below 2000 fails: 60%. Confidence that 5 and 7 pass: 75%.
+- **7′.** Withdrawn.
+- **3** (qutrits) is unaffected and becomes a proof: for p = 3 only c = 0 survives, so μ ≤ 1/3 + 2/q ≤ 1 < S. Confidence: 90%.

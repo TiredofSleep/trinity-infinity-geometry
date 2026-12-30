@@ -1,0 +1,93 @@
+two_line.py -- the stretch face's two-line eigenspace: local maxima against changes orthogonal to it (2026-12-30)
+
+tables of v for the 302 odd primes below 2000  [64 s]
+
+Part 1. Brute force: one stretch cycle of k qudits of size p, its two-line eigenspace E.  Per size: the build (Clifford error; |0> and |+> in E);
+  states (Haar-random, then probes: near |0>, near |+>, K = -2 next to cos theta = 0, K = -2 at |alpha| = |beta|); worst misfits (imaginary part of W, M leaking out of E, M off the diagonal on the one-line states, S and the multiset of mu against the formulas); smallest |W| over the mean;
+  passes / fails; verdicts that disagree with the formulas; for failures the smallest rise of S along the path (at eps = 1e-4 ... 3) and the global inequality's slack; for passing states the largest dS/eps^2 under small moves orthogonal to E and the misfit against the quadratic form.
+  p =  3 k = 1 q =   3: build 6.0e-16, 2.5e-16;  162 states;  misfits 2.7e-16 5.6e-16 0.0e+00 1.8e-15 1.7e-16;  min|W|/mean 1.0e-03;  pass 162 fail 0 (none);  disagree 0;  climb inf, slack inf;  moves -0.777, 6.6e-16  ok  [0 s]
+  p =  3 k = 2 q =   9: build 1.5e-15, 1.1e-15;  165 states;  misfits 4.2e-17 1.7e-15 5.3e-16 2.2e-15 7.8e-16;  min|W|/mean 3.2e-04;  pass 165 fail 0 (none);  disagree 0;  climb inf, slack inf;  moves -0.914, 1.1e-15  ok  [0 s]
+  p =  3 k = 3 q =  27: build 1.7e-15, 3.5e-15;  165 states;  misfits 8.3e-18 4.1e-15 9.9e-16 4.0e-15 1.3e-15;  min|W|/mean 3.2e-04;  pass 165 fail 0 (none);  disagree 0;  climb inf, slack inf;  moves -0.823, 1.6e-15  ok  [0 s]
+  p =  3 k = 4 q =  81: build 2.0e-15, 1.9e-14;  165 states;  misfits 2.0e-18 2.3e-14 2.6e-15 7.1e-15 2.2e-15;  min|W|/mean 3.2e-04;  pass 165 fail 0 (none);  disagree 0;  climb inf, slack inf;  moves -1.654, 2.0e-15  ok  [0 s]
+  p =  5 k = 1 q =   5: build 1.8e-15, 1.6e-15;  175 states;  misfits 6.2e-17 2.7e-15 5.1e-16 1.1e-15 2.7e-15;  min|W|/mean 1.2e-04;  pass 175 fail 0 (none);  disagree 0;  climb inf, slack inf;  moves -0.722, 1.1e-15  ok  [0 s]
+  p =  5 k = 2 q =  25: build 1.6e-15, 2.6e-15;  175 states;  misfits 5.6e-18 3.2e-15 3.8e-15 3.1e-15 2.4e-15;  min|W|/mean 1.2e-04;  pass 175 fail 0 (none);  disagree 0;  climb inf, slack inf;  moves -1.288, 1.4e-15  ok  [0 s]
+  p =  5 k = 3 q = 125: build 2.2e-15, 3.8e-14;  175 states;  misfits 9.1e-19 4.7e-14 4.5e-14 1.1e-14 5.8e-15;  min|W|/mean 1.2e-04;  pass 175 fail 0 (none);  disagree 0;  climb inf, slack inf;  moves -1.293, 3.4e-15  ok  [0 s]
+  p =  7 k = 1 q =   7: build 1.6e-15, 1.4e-15;  185 states;  misfits 1.5e-16 2.0e-15 7.7e-16 2.7e-15 2.4e-15;  min|W|/mean 6.0e-05;  pass 185 fail 0 (none);  disagree 0;  climb inf, slack inf;  moves -0.989, 1.2e-15  ok  [0 s]
+  p =  7 k = 2 q =  49: build 1.5e-15, 1.4e-14;  185 states;  misfits 6.5e-18 1.4e-14 1.7e-14 1.1e-14 3.7e-15;  min|W|/mean 5.9e-05;  pass 185 fail 0 (none);  disagree 0;  climb inf, slack inf;  moves -1.354, 2.0e-15  ok  [0 s]
+  p = 11 k = 1 q =  11: build 1.0e-15, 1.7e-15;  205 states;  misfits 7.1e-17 2.3e-15 9.1e-16 3.1e-15 1.0e-15;  min|W|/mean 2.4e-05;  pass 205 fail 0 (none);  disagree 0;  climb inf, slack inf;  moves -0.862, 1.2e-15  ok  [0 s]
+  p = 11 k = 2 q = 121: build 2.3e-15, 3.3e-14;  205 states;  misfits 1.8e-18 4.2e-14 6.0e-14 1.8e-14 7.5e-15;  min|W|/mean 2.4e-05;  pass 205 fail 0 (none);  disagree 0;  climb inf, slack inf;  moves -1.417, 2.6e-15  ok  [0 s]
+  p = 13 k = 1 q =  13: build 1.5e-15, 1.8e-15;  215 states;  misfits 1.3e-16 1.8e-15 3.2e-15 2.7e-15 1.6e-15;  min|W|/mean 8.0e-06;  pass 211 fail 4 (near+ 2, near0 2);  disagree 0;  climb 3.79e-05, slack 3.8e-05;  moves -1.142, 1.2e-15  ok  [0 s]
+  p = 13 k = 2 q = 169: build 2.6e-15, 9.0e-14;  215 states;  misfits 2.3e-18 1.1e-13 8.2e-14 3.0e-14 1.2e-14;  min|W|/mean 1.7e-05;  pass 211 fail 4 (near+ 2, near0 2);  disagree 0;  climb 6.35e-04, slack 6.3e-04;  moves -1.581, 3.7e-15  ok  [1 s]
+  p = 17 k = 1 q =  17: build 1.5e-15, 2.2e-15;  235 states;  misfits 3.0e-17 2.3e-15 3.7e-15 7.5e-15 5.3e-15;  min|W|/mean 1.0e-05;  pass 223 fail 12 (near+ 6, near0 6);  disagree 0;  climb 5.15e-05, slack 5.2e-05;  moves -1.093, 1.1e-15  ok  [0 s]
+  p = 19 k = 1 q =  19: build 1.5e-15, 1.7e-15;  245 states;  misfits 7.5e-17 2.4e-15 5.7e-15 1.2e-14 6.7e-15;  min|W|/mean 8.2e-06;  pass 239 fail 6 (near+ 3, near0 3);  disagree 0;  climb 3.79e-05, slack 3.8e-05;  moves -1.669, 1.2e-15  ok  [0 s]
+  p = 23 k = 1 q =  23: build 1.4e-15, 2.1e-15;  265 states;  misfits 1.3e-16 2.9e-15 6.5e-15 2.5e-14 1.2e-14;  min|W|/mean 5.6e-06;  pass 253 fail 12 (near+ 6, near0 6);  disagree 0;  climb 7.29e-05, slack 7.3e-05;  moves -1.140, 1.9e-15  ok  [0 s]
+
+Part 2. The region analysis from the formulas.  On every sign region of E, the smallest S against the largest mu.
+  the smallest S on a K = -2 region, 1 + 4(q - 1)|cos theta| G(theta)/q^2, against the S formula just inside its edge (p = 5, 7, 11, 13; k = 1, 2): worst misfit 2.4e-12
+  qutrits: only c = 0 survives c != +-1 in F_3, so mu = sighat(0) + lambda(-1) K/q, |sighat(0)| = 1/3:  largest v over patterns and characters 0.333333
+  302 primes 3 <= p < 2000; largest imaginary part of any v: 2.2e-15
+  per prime, k = 1: the largest mu near a stabilizer state (K = 0 | K = -2 next to cos theta = 0), the worst margin over all regions and where; k = 2 the same.  Shown up to 60, then every prime is summarised.
+    p =  3: k = 1: near 0.333333 | 0.333333, worst +0.666667 (near a stabilizer state) passes;   k = 2: near 0.333333 | -0.111111, worst +0.666667 passes
+    p =  5: k = 1: near 0.694427 | 0.490617, worst +0.305573 (near a stabilizer state) passes;   k = 2: near 0.694427 | 0.170617, worst +0.305573 passes
+    p =  7: k = 1: near 0.792355 | 0.333973, worst +0.207645 (near a stabilizer state) passes;   k = 2: near 0.792355 | 0.531474, worst +0.207645 passes
+    p = 11: k = 1: near 0.930810 | 0.672633, worst +0.069190 (near a stabilizer state) passes;   k = 2: near 0.930810 | 0.507344, worst +0.069190 passes
+    p = 13: k = 1: near 1.006239 | 0.613140, worst -0.006239 (near a stabilizer state) FAILS;   k = 2: near 1.006239 | 0.571523, worst -0.006239 FAILS
+    p = 17: k = 1: near 1.100444 | 0.619331, worst -0.100444 (near a stabilizer state) FAILS;   k = 2: near 1.100444 | 0.730058, worst -0.100444 FAILS
+    p = 19: k = 1: near 1.124290 | 0.571686, worst -0.124290 (near a stabilizer state) FAILS;   k = 2: near 1.124290 | 0.671409, worst -0.124290 FAILS
+    p = 23: k = 1: near 1.137702 | 0.740358, worst -0.137702 (near a stabilizer state) FAILS;   k = 2: near 1.137702 | 0.657182, worst -0.137702 FAILS
+    p = 29: k = 1: near 1.144968 | 0.765412, worst -0.144968 (near a stabilizer state) FAILS;   k = 2: near 1.144968 | 0.698825, worst -0.144968 FAILS
+    p = 31: k = 1: near 1.207246 | 0.766443, worst -0.207246 (near a stabilizer state) FAILS;   k = 2: near 1.207246 | 0.828878, worst -0.207246 FAILS
+    p = 37: k = 1: near 1.272490 | 0.857055, worst -0.272490 (near a stabilizer state) FAILS;   k = 2: near 1.272490 | 0.804461, worst -0.272490 FAILS
+    p = 41: k = 1: near 1.181038 | 0.798558, worst -0.181038 (near a stabilizer state) FAILS;   k = 2: near 1.181038 | 0.750967, worst -0.181038 FAILS
+    p = 43: k = 1: near 1.265236 | 0.822100, worst -0.265236 (near a stabilizer state) FAILS;   k = 2: near 1.265236 | 0.776670, worst -0.265236 FAILS
+    p = 47: k = 1: near 1.339593 | 0.869779, worst -0.339593 (near a stabilizer state) FAILS;   k = 2: near 1.339593 | 0.911427, worst -0.339593 FAILS
+    p = 53: k = 1: near 1.164874 | 0.769156, worst -0.164874 (near a stabilizer state) FAILS;   k = 2: near 1.164874 | 0.744989, worst -0.164874 FAILS
+    p = 59: k = 1: near 1.251014 | 0.814972, worst -0.251014 (near a stabilizer state) FAILS;   k = 2: near 1.251014 | 0.848296, worst -0.251014 FAILS
+  k = 1 passes at exactly: [3, 5, 7, 11]
+  k = 1 fails at 298 primes, the first [13, 17, 19, 23, 29, 31]; every prime from 13 to 1999 fails: True
+  k = 2 fails at exactly the same primes: True;  the near-mu of the failing primes runs from 1.006239 (p = 13) to 1.750837 (p = 1733)
+  a failing state has S below its largest mu, so below near + 2/q:  at most 1.751991 (p = 1733) at k = 1 and 1.750838 (p = 1733) at k = 2, over all primes below 2000
+  the characters trivial on F_p^x (expectation item 7): next to a stabilizer state their mu is sigma(0) - 2 Re sighat(1), at most 0.998999 (p = 1999) over 5 <= p < 2000: below 1, so they never fail
+  p =  13: Parseval over the characters, mean of v^2 = 1 - 2|sighat(1)|^2, worst misfit 3.1e-16;  the weight of c = +-1 is 0.8145 to 0.8145 (8/pi^2 = 0.8106);  root-mean-square of v 0.4307;  largest v over the nontrivial characters 1.0062
+  p =  29: Parseval over the characters, mean of v^2 = 1 - 2|sighat(1)|^2, worst misfit 6.7e-16;  the weight of c = +-1 is 0.8114 to 0.8114 (8/pi^2 = 0.8106);  root-mean-square of v 0.4343;  largest v over the nontrivial characters 1.1450
+  p = 101: Parseval over the characters, mean of v^2 = 1 - 2|sighat(1)|^2, worst misfit 5.3e-16;  the weight of c = +-1 is 0.8106 to 0.8106 (8/pi^2 = 0.8106);  root-mean-square of v 0.4352;  largest v over the nontrivial characters 1.2748
+  p = 499: Parseval over the characters, mean of v^2 = 1 - 2|sighat(1)|^2, worst misfit 8.9e-16;  the weight of c = +-1 is 0.8106 to 0.8106 (8/pi^2 = 0.8106);  root-mean-square of v 0.4352;  largest v over the nontrivial characters 1.4971
+  the passing primes at every power: for k >= 2 the largest mu near a stabilizer state, near_2, does not depend on k; every state has S > 1 and every mu <= near_2 + 2/q, so from the first k with near_2 + 2/q <= 1 on, every state of E passes.  Below that k the region analysis decides; it is also run on to q < 10^7.
+    p =  3: near_2 = 0.333333; the bound settles k >= 2; margins (k: smallest S minus largest mu) 1: 0.666667, 2: 0.666667, 3: 0.666667, 4: 0.666667; smallest over k = 1 ... 14: 0.666667 at k = 1 (near a stabilizer state);  every state passes: True
+    p =  5: near_2 = 0.694427; the bound settles k >= 2; margins (k: smallest S minus largest mu) 1: 0.305573, 2: 0.305573, 3: 0.305573, 4: 0.305573; smallest over k = 1 ... 10: 0.305573 at k = 1 (near a stabilizer state);  every state passes: True
+    p =  7: near_2 = 0.792355; the bound settles k >= 2; margins (k: smallest S minus largest mu) 1: 0.207645, 2: 0.207645, 3: 0.207645, 4: 0.207645; smallest over k = 1 ... 8: 0.207645 at k = 1 (near a stabilizer state);  every state passes: True
+    p = 11: near_2 = 0.930810; the bound settles k >= 2; margins (k: smallest S minus largest mu) 1: 0.069190, 2: 0.069190, 3: 0.069190, 4: 0.069190; smallest over k = 1 ... 6: 0.069190 at k = 1 (near a stabilizer state);  every state passes: True
+
+Part 3. Failures rebuilt at larger primes (k = 1): the near-|0> state of the pattern with the largest mu, checked straight from the Wigner function.
+  p =  29: pattern 8: S = 1.001230, largest mu = 1.144968 (formula 1.144968); min|W|/mean 1.1e-04; S rises along the path by at least 9.36e-05; slack 9.4e-05; mu misfit 1.2e-14  ok  [0 s]
+  p = 101: pattern 34: S = 1.001261, largest mu = 1.274771 (formula 1.274771); min|W|/mean 3.1e-05; S rises along the path by at least 3.53e-04; slack 3.5e-04; mu misfit 1.5e-13  ok  [0 s]
+  p = 499: pattern 116: S = 1.001271, largest mu = 1.497136 (formula 1.497136); min|W|/mean 6.3e-06; S rises along the path by at least 1.71e-03; slack 1.7e-03; mu misfit 4.5e-12  ok  [1 s]
+
+Part 4. The most magic state of E (the S formula maximised over E: grid, then Nelder-Mead), against the edge page's maximum (Theorem E3: S_F = 1 + (sqrt q + 1)(g0 - 2/q) from 9 on, g0 = 1/(p sin(pi/(2p))); 5/3 at 3; 2.10978691 at 5; 2.436177 at 7); its largest mu; and, over 1000000 Haar-random states of E per size, the share that fails and the largest S of a failing state.  share = (S - 1)/(sqrt q - 1).
+  q =    3 (p = 3, k = 1): best S = 1.666666667 (edge page 1.666666667), share 0.910684 (g0 0.666667); its largest mu 0.333333: passes True;  failing share 0.00e+00 (0 of 1000000), largest failing S -  ok
+  q =    5 (p = 5, k = 1): best S = 2.109786911 (edge page 2.109786911), share 0.897836 (g0 0.647214); its largest mu 0.490617: passes True;  failing share 0.00e+00 (0 of 1000000), largest failing S -  ok
+  q =    7 (p = 7, k = 1): best S = 2.436176507 (edge page 2.436177000), share 0.872657 (g0 0.641994); its largest mu 0.333973: passes True;  failing share 0.00e+00 (0 of 1000000), largest failing S -  ok
+  q =   11 (p = 11, k = 1): best S = 2.972569672 (edge page 2.972569672), share 0.851484 (g0 0.638789); its largest mu 0.489051: passes True;  failing share 0.00e+00 (0 of 1000000), largest failing S -  ok
+  q =   13 (p = 13, k = 1): best S = 3.230585326 (edge page 3.230585326), share 0.856090 (g0 0.638172); its largest mu 0.579577: passes True;  failing share 1.00e-06 (1 of 1000000), largest failing S 1.005229  ok
+  q =   17 (p = 17, k = 1): best S = 3.663397575 (edge page 3.663397575), share 0.852804 (g0 0.637527); its largest mu 0.795893: passes True;  failing share 5.60e-05 (56 of 1000000), largest failing S 1.100212  ok
+  q =   19 (p = 19, k = 1): best S = 3.851375807 (edge page 3.851375807), share 0.848902 (g0 0.637346); its largest mu 1.187487: passes True;  failing share 6.90e-05 (69 of 1000000), largest failing S 1.123599  ok
+  q =   23 (p = 23, k = 1): best S = 4.188625484 (edge page 4.188625484), share 0.840033 (g0 0.637115); its largest mu 0.589174: passes True;  failing share 6.40e-05 (64 of 1000000), largest failing S 1.135022  ok
+  q =   29 (p = 29, k = 1): best S = 4.626554325 (edge page 4.626554325), share 0.827005 (g0 0.636931); its largest mu 0.937610: passes True;  failing share 9.30e-05 (93 of 1000000), largest failing S 1.142839  ok
+  q =   31 (p = 31, k = 1): best S = 4.759231673 (edge page 4.759231673), share 0.822992 (g0 0.636892); its largest mu 0.827052: passes True;  failing share 1.45e-04 (145 of 1000000), largest failing S 1.207108  ok
+  q =   37 (p = 37, k = 1): best S = 5.127529391 (edge page 5.127529391), share 0.812064 (g0 0.636811); its largest mu 0.801396: passes True;  failing share 1.03e-04 (103 of 1000000), largest failing S 1.272326  ok
+  q =   53 (p = 53, k = 1): best S = 5.959596483 (edge page 5.959596483), share 0.789731 (g0 0.636713); its largest mu 0.934932: passes True;  failing share 6.40e-05 (64 of 1000000), largest failing S 1.147195  ok
+  q =  101 (p = 101, k = 1): best S = 7.816043477 (edge page 7.816043477), share 0.753164 (g0 0.636645); its largest mu 0.937927: passes True;  failing share 1.33e-04 (133 of 1000000), largest failing S 1.269552  ok
+  q =  251 (p = 251, k = 1): best S = 11.588436769 (edge page 11.588436769), share 0.713363 (g0 0.636624); its largest mu 0.917204: passes True;  failing share 1.33e-04 (133 of 1000000), largest failing S 1.374302  ok
+  q =  499 (p = 499, k = 1): best S = 15.764112491 (edge page 15.764112491), share 0.691906 (g0 0.636621); its largest mu 1.173241: passes True;  failing share 1.12e-04 (112 of 1000000), largest failing S 1.407255  ok
+  q =  997 (p = 997, k = 1): best S = 21.672746331 (edge page 21.672746331), share 0.676126 (g0 0.636620); its largest mu 1.044202: passes True;  failing share 9.40e-05 (94 of 1000000), largest failing S 1.483332  ok
+  q = 1999 (p = 1999, k = 1): best S = 30.054272944 (edge page 30.054272944), share 0.664703 (g0 0.636620); its largest mu 1.200432: passes True;  failing share 4.00e-05 (40 of 1000000), largest failing S 1.637647  ok
+  q =    9 (p = 3, k = 2): best S = 2.777777778 (edge page 2.777777778), share 0.888889 (g0 0.666667); its largest mu -0.111111: passes True;  failing share 0.00e+00 (0 of 1000000), largest failing S -  ok
+  q =   25 (p = 5, k = 2): best S = 4.403281573 (edge page 4.403281573), share 0.850820 (g0 0.647214); its largest mu 0.214427: passes True;  failing share 0.00e+00 (0 of 1000000), largest failing S -  ok
+  q =   49 (p = 7, k = 2): best S = 5.809422768 (edge page 5.809422768), share 0.801570 (g0 0.641994); its largest mu 0.571358: passes True;  failing share 0.00e+00 (0 of 1000000), largest failing S -  ok
+  q =  121 (p = 11, k = 2): best S = 8.467115638 (edge page 8.467115638), share 0.746712 (g0 0.638789); its largest mu 0.654340: passes True;  failing share 0.00e+00 (0 of 1000000), largest failing S -  ok
+  q =  169 (p = 13, k = 2): best S = 9.768720861 (edge page 9.768720861), share 0.730727 (g0 0.638172); its largest mu 0.437566: passes True;  failing share 0.00e+00 (0 of 1000000), largest failing S -  ok
+  q =   81 (p = 3, k = 4): best S = 7.419753086 (edge page 7.419753086), share 0.802469 (g0 0.666667); its largest mu 0.358025: passes True;  failing share 0.00e+00 (0 of 1000000), largest failing S -  ok
+  q =  289 (p = 17, k = 2): best S = 12.350910529 (edge page 12.350910529), share 0.709432 (g0 0.637527); its largest mu 0.685166: passes True;  failing share 2.00e-06 (2 of 1000000), largest failing S 1.095895  ok
+
+Part 1 True, Part 2 True, Part 3 True, Part 4 True
+all checks hold: True   [78 s]
