@@ -13,7 +13,7 @@ Write D for the dimension of a register of qudits of odd prime sizes, W for the 
    - Every other eigenvalue of M_ψ is at most √(D − S²) in size.
    - So a state that spans a one-line eigenspace of some group of Clifford operations, with no Wigner zeros and S > √(D/2), is a strict local maximum. No matrix has to be computed.
    - A state whose Wigner function vanishes somewhere is never a local maximum.
-3. **No zeros (Lemma 3).** No one-line torus state has a Wigner zero, at any size. Every Wigner value is either a nonzero constant or, up to a root of unity and a positive factor, a character sum that is ≡ a root of unity modulo a prime above p.
+3. **No zeros (Lemma 3).** No one-line torus state has a Wigner zero, at any size. Every Wigner value is either a nonzero constant or, up to a root of unity and a positive factor, a character sum that is ≡ a root of unity modulo a prime above p. *(Later the same day, Theorem P of [`NO_ZEROS.md`](NO_ZEROS.md) gives this for every Clifford-stabilizer state whose stabilizer has order prime to p, with no character sums.)*
 4. **The size condition.** Every one-line state of one cycle has S > √(q/2). The smallest ρ over all sizes is 0.734228, one qudit of size 7 on the stretch face, against 1/√2 = 0.707107. From q = 9500 on, Theorem D's floor gives ρ ≥ 0.802955.
 5. **Products (Lemma 4).** The sign operator of a product state is the product of the factors' sign operators. Suppose each factor is the top eigenvector of its own, with every other eigenvalue smaller in size than its S. Then so is the product.
    - This carries the size condition from one cycle to every torus.

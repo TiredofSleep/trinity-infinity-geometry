@@ -1,0 +1,98 @@
+no_zeros.py -- no Wigner zeros when the stabilizer's order is prime to p; the dicyclic lines far out (2026-12-30)
+
+Part A. One qudit, 3 <= p <= 23: the projector sum, each term's residue, and the control
+  For each line of ONE_QUDIT.md's families: its stabilizer G in SL(2, p), and the dimension of its joint eigenspace (the trace of the projector sum).  For the one-line ones with |G| prime to p: 'proj' is the projector sum against |psi><psi|, 'W' the Wigner function it gives against the direct one, 'unit' how far |Tr mu(h) A_0| is from 1 and |Tr mu(h) A_u / Tr mu(h) A_0| from 1, 'root' how far that ratio is from a p-th root of unity (h != -1), '-1' how far Tr mu(-1) A_u is from p [u = 0], 'centre' how far |p W(0)| is from 1.  'full': the same projector sum over each line's full stabilizer in the Clifford group, translations included (one_qudit.stab_of), for every line.
+  p = 3: |SL(2, p)| = 24; Tr mu(h): not checked at p = 3 (no det-1 normalization)  [0 s]
+    every h != +-1 of order prime to p (6 elements): unit 4.4e-16, root 3.3e-16
+    stabilizer order prime to p: Fourier + of E x1 (|G| 4); Fourier - of E x1 (|G| 4); torus - x2 (|G| 4)
+      zeros 0;  worst proj 2.2e-16, W 1.7e-16, unit 3.3e-16, root 2.2e-16, minus 8.9e-16, centre 4.4e-16
+    control, stabilizer order divisible by p: stabilizer x1 (|G| 6, 1 with zeros); torus + x1 (|G| 24, 0 with zeros); torus - x1 (|G| 24, 0 with zeros); two-point x2 (|G| 6/24, 0 with zeros)
+    full stabilizers, translations included, all 11 lines: proj 2.7e-16, W 1.7e-16, |trace - 1| 5.6e-16 (largest overlap short of 1: 0.874);  with elements that move the origin: stabilizer x1 (|stab| 18, 1 with zeros); T state (9th roots) x1 (|stab| 3, 0 with zeros); Norell x1 (|stab| 6, 0 with zeros);  for every line with stabilizer order prime to p, the full stabilizer is the one in SL(2, p): True
+    not one-line for their stabilizer in SL(2, p), so their full stabilizers leave SL(2, p) (the T states, Theorem S (c); at p = 3 also the Norell state): T state (9th roots) x1 (|G| 1, joint eigenspace of dimension 3, 0 with zeros); Norell x1 (|G| 3, joint eigenspace of dimension 2, 0 with zeros)
+    ok
+  p = 5: |SL(2, p)| = 120; Tr mu(h) over the 71 elements h != 1 of order prime to p: values [-1, 1], 0 off +-1 (scalar check 5e-16)  [0 s]
+    every h != +-1 of order prime to p (70 elements): unit 4.4e-16, root 4.4e-16
+    stabilizer order prime to p: Fourier + of E x1 (|G| 8); Fourier - of E x1 (|G| 8); torus + x3 (|G| 4/8); torus - x5 (|G| 6/12); dicyclic + order 2 x4 (|G| 8); dicyclic + order 4 x4 (|G| 4); dicyclic - order 3 x3 (|G| 8); dicyclic - order 6 x6 (|G| 4)
+      zeros 0;  worst proj 2.8e-16, W 1.4e-16, unit 4.4e-16, root 4.4e-16, minus 0.0e+00, centre 6.7e-16
+    control, stabilizer order divisible by p: stabilizer x1 (|G| 20, 1 with zeros); two-point x2 (|G| 10, 2 with zeros)
+    full stabilizers, translations included, all 31 lines: proj 3.0e-16, W 1.3e-16, |trace - 1| 5.6e-16 (largest overlap short of 1: 0.951);  with elements that move the origin: stabilizer x1 (|stab| 100, 1 with zeros); T state x1 (|stab| 5, 1 with zeros);  for every line with stabilizer order prime to p, the full stabilizer is the one in SL(2, p): True
+    not one-line for their stabilizer in SL(2, p), so their full stabilizers leave SL(2, p) (the T states, Theorem S (c); at p = 3 also the Norell state): T state x1 (|G| 1, joint eigenspace of dimension 5, 1 with zeros)
+    ok
+  p = 7: |SL(2, p)| = 336; Tr mu(h) over the 239 elements h != 1 of order prime to p: values [-1, 1], 0 off +-1 (scalar check 8e-16)  [0 s]
+    every h != +-1 of order prime to p (238 elements): unit 6.7e-16, root 1.3e-15
+    stabilizer order prime to p: Fourier + of E x1 (|G| 12); Fourier - of E x1 (|G| 12); torus + x5 (|G| 6/12); torus - x7 (|G| 8/16); dicyclic + order 2 x2 (|G| 12); dicyclic + order 3 x3 (|G| 16); dicyclic - order 4 x8 (|G| 16)
+      zeros 0;  worst proj 7.2e-16, W 3.2e-16, unit 6.7e-16, root 8.9e-16, minus 2.2e-16, centre 8.9e-16
+    control, stabilizer order divisible by p: stabilizer x1 (|G| 42, 1 with zeros); two-point x2 (|G| 14, 2 with zeros)
+    full stabilizers, translations included, all 33 lines: proj 7.2e-16, W 3.1e-16, |trace - 1| 7.8e-16 (largest overlap short of 1: 0.930);  with elements that move the origin: stabilizer x1 (|stab| 294, 1 with zeros); T state x3 (|stab| 21, 0 with zeros);  for every line with stabilizer order prime to p, the full stabilizer is the one in SL(2, p): True
+    not one-line for their stabilizer in SL(2, p), so their full stabilizers leave SL(2, p) (the T states, Theorem S (c); at p = 3 also the Norell state): T state x3 (|G| 3, joint eigenspace of dimension 3, 0 with zeros)
+    ok
+  p = 11: |SL(2, p)| = 1320; Tr mu(h) over the 1079 elements h != 1 of order prime to p: values [-1, 1], 0 off +-1 (scalar check 2e-15)  [0 s]
+    every h != +-1 of order prime to p (1078 elements): unit 8.9e-16, root 2.7e-15
+    stabilizer order prime to p: Fourier + of E x1 (|G| 20); Fourier - of E x1 (|G| 20); torus + x9 (|G| 10/20); torus - x11 (|G| 12/24); dicyclic + order 2 x2 (|G| 20); dicyclic - order 4 x4 (|G| 12); dicyclic - order 3 x3 (|G| 8); dicyclic - order 6 x6 (|G| 8); 2T x8 (|G| 24)
+      zeros 0;  worst proj 1.7e-14, W 5.1e-15, unit 8.9e-16, root 1.8e-15, minus 5.6e-17, centre 1.1e-15
+    control, stabilizer order divisible by p: stabilizer x1 (|G| 110, 1 with zeros); two-point x2 (|G| 22, 2 with zeros)
+    full stabilizers, translations included, all 49 lines: proj 1.7e-14, W 5.1e-15, |trace - 1| 1.2e-15 (largest overlap short of 1: 0.959);  with elements that move the origin: stabilizer x1 (|stab| 1210, 1 with zeros); T state x1 (|stab| 11, 1 with zeros);  for every line with stabilizer order prime to p, the full stabilizer is the one in SL(2, p): True
+    not one-line for their stabilizer in SL(2, p), so their full stabilizers leave SL(2, p) (the T states, Theorem S (c); at p = 3 also the Norell state): T state x1 (|G| 1, joint eigenspace of dimension 11, 1 with zeros)
+    ok
+  p = 13: |SL(2, p)| = 2184; Tr mu(h) over the 1847 elements h != 1 of order prime to p: values [-1, 1], 0 off +-1 (scalar check 1e-15)  [1 s]
+    every h != +-1 of order prime to p (1846 elements): unit 8.9e-16, root 2.7e-15
+    stabilizer order prime to p: Fourier + of E x1 (|G| 24); Fourier - of E x1 (|G| 24); torus + x11 (|G| 12/24); torus - x13 (|G| 14/28); dicyclic + order 2 x4 (|G| 24); dicyclic + order 4 x4 (|G| 12); dicyclic + order 3 x3 (|G| 24); 2T x4 (|G| 24)
+      zeros 0;  worst proj 1.6e-14, W 4.4e-15, unit 8.9e-16, root 2.7e-15, minus 1.8e-15, centre 1.3e-15
+    control, stabilizer order divisible by p: stabilizer x1 (|G| 156, 1 with zeros); two-point x2 (|G| 26, 2 with zeros)
+    full stabilizers, translations included, all 47 lines: proj 1.7e-14, W 4.4e-15, |trace - 1| 1.3e-15 (largest overlap short of 1: 0.971);  with elements that move the origin: stabilizer x1 (|stab| 2028, 1 with zeros); T state x3 (|stab| 39, 0 with zeros);  for every line with stabilizer order prime to p, the full stabilizer is the one in SL(2, p): True
+    not one-line for their stabilizer in SL(2, p), so their full stabilizers leave SL(2, p) (the T states, Theorem S (c); at p = 3 also the Norell state): T state x3 (|G| 3, joint eigenspace of dimension 5, 0 with zeros)
+    ok
+  p = 17: |SL(2, p)| = 4896; Tr mu(h) over the 4319 elements h != 1 of order prime to p: values [-1, 1], 0 off +-1 (scalar check 5e-15)  [4 s]
+    every h != +-1 of order prime to p (4318 elements): unit 1.7e-15, root 5.3e-15
+    stabilizer order prime to p: Fourier + of E x1 (|G| 32); Fourier - of E x1 (|G| 32); torus + x15 (|G| 16/32); torus - x17 (|G| 18/36); dicyclic + order 2 x4 (|G| 32); dicyclic + order 4 x4 (|G| 16); dicyclic - order 3 x3 (|G| 12); dicyclic - order 6 x6 (|G| 12); 2T x12 (|G| 24/48); 2O x4 (|G| 48)
+      zeros 0;  worst proj 7.1e-15, W 3.1e-15, unit 1.4e-15, root 5.3e-15, minus 8.9e-16, centre 2.2e-15
+    control, stabilizer order divisible by p: stabilizer x1 (|G| 272, 1 with zeros); two-point x2 (|G| 34, 2 with zeros)
+    full stabilizers, translations included, all 71 lines: proj 7.1e-15, W 3.1e-15, |trace - 1| 2.0e-15 (largest overlap short of 1: 0.983);  with elements that move the origin: stabilizer x1 (|stab| 4624, 1 with zeros); T state x1 (|stab| 17, 1 with zeros);  for every line with stabilizer order prime to p, the full stabilizer is the one in SL(2, p): True
+    not one-line for their stabilizer in SL(2, p), so their full stabilizers leave SL(2, p) (the T states, Theorem S (c); at p = 3 also the Norell state): T state x1 (|G| 1, joint eigenspace of dimension 17, 1 with zeros)
+    ok
+  p = 19: |SL(2, p)| = 6840; Tr mu(h) over the 6119 elements h != 1 of order prime to p: values [-1, 1], 0 off +-1 (scalar check 6e-15)  [7 s]
+    every h != +-1 of order prime to p (6118 elements): unit 1.4e-15, root 8.0e-15
+    stabilizer order prime to p: Fourier + of E x1 (|G| 36); Fourier - of E x1 (|G| 36); torus + x17 (|G| 18/36); torus - x19 (|G| 20/40); dicyclic + order 2 x2 (|G| 36); dicyclic + order 3 x3 (|G| 12); dicyclic - order 4 x4 (|G| 20); 2T x12 (|G| 24)
+      zeros 0;  worst proj 7.7e-15, W 2.2e-15, unit 1.4e-15, root 8.0e-15, minus 3.6e-15, centre 1.2e-15
+    control, stabilizer order divisible by p: stabilizer x1 (|G| 342, 1 with zeros); two-point x2 (|G| 38, 2 with zeros)
+    full stabilizers, translations included, all 65 lines: proj 7.7e-15, W 2.2e-15, |trace - 1| 1.8e-15 (largest overlap short of 1: 0.986);  with elements that move the origin: stabilizer x1 (|stab| 6498, 1 with zeros); T state x3 (|stab| 57, 0 with zeros);  for every line with stabilizer order prime to p, the full stabilizer is the one in SL(2, p): True
+    not one-line for their stabilizer in SL(2, p), so their full stabilizers leave SL(2, p) (the T states, Theorem S (c); at p = 3 also the Norell state): T state x3 (|G| 3, joint eigenspace of dimension 7, 0 with zeros)
+    ok
+  p = 23: |SL(2, p)| = 12144; Tr mu(h) over the 11087 elements h != 1 of order prime to p: values [-1, 1], 0 off +-1 (scalar check 1e-14)  [19 s]
+    every h != +-1 of order prime to p (11086 elements): unit 1.6e-15, root 8.9e-15
+    stabilizer order prime to p: Fourier + of E x1 (|G| 44); Fourier - of E x1 (|G| 44); torus + x21 (|G| 22/44); torus - x23 (|G| 24/48); dicyclic + order 2 x2 (|G| 44); dicyclic - order 4 x8 (|G| 24); dicyclic - order 3 x3 (|G| 16); dicyclic - order 6 x6 (|G| 16); 2T x8 (|G| 24)
+      zeros 0;  worst proj 1.9e-15, W 4.6e-16, unit 1.4e-15, root 8.0e-15, minus 1.3e-15, centre 1.3e-15
+    control, stabilizer order divisible by p: stabilizer x1 (|G| 506, 1 with zeros); two-point x2 (|G| 46, 2 with zeros)
+    full stabilizers, translations included, all 77 lines: proj 2.0e-15, W 4.6e-16, |trace - 1| 1.3e-15 (largest overlap short of 1: 0.991);  with elements that move the origin: stabilizer x1 (|stab| 11638, 1 with zeros); T state x1 (|stab| 23, 1 with zeros);  for every line with stabilizer order prime to p, the full stabilizer is the one in SL(2, p): True
+    not one-line for their stabilizer in SL(2, p), so their full stabilizers leave SL(2, p) (the T states, Theorem S (c); at p = 3 also the Norell state): T state x1 (|G| 1, joint eigenspace of dimension 23, 1 with zeros)
+    ok
+
+Part B. Several qudits: random symplectic elements h, with G = <h, -1> when the order of h is prime to p
+  'proj', 'W', 'unit' and 'root' as in Part A.  'p-divisible' counts the terms where -g fixes a space of dimension 2e > 0, 'size' how far each such |Tr mu(g) A_u| is from 0 or p^e, and 'rou' how far each nonzero conj<psi|mu(g)|psi> Tr(mu(g) A_u)/p^e is from a root of unity of order dividing 4 p |G|.
+  p = 3, 2 qudits: 31 elements of order prime to p with one-line eigenspaces, 177 lines, zeros 0 (smallest |W| D^2 2.518e-01); p-divisible terms 31;  worst proj 1.0e-15, W 2.0e-16, unit 3.6e-15, root 1.8e-15, size 1.3e-15, rou 7.1e-15;  control: 49 elements of order divisible by p, 210 lines, 172 with zeros  [0 s]  ok
+  p = 5, 2 qudits: 22 elements of order prime to p with one-line eigenspaces, 238 lines, zeros 0 (smallest |W| D^2 2.041e-02); p-divisible terms 70;  worst proj 1.3e-15, W 2.1e-16, unit 7.1e-15, root 5.8e-15, size 8.0e-15, rou 1.1e-13;  control: 32 elements of order divisible by p, 161 lines, 161 with zeros  [0 s]  ok
+  p = 7, 2 qudits: 10 elements of order prime to p with one-line eigenspaces, 250 lines, zeros 0 (smallest |W| D^2 1.071e-02); p-divisible terms 22;  worst proj 1.9e-15, W 1.5e-16, unit 6.0e-14, root 1.0e-13, size 2.8e-14, rou 8.5e-13;  control: 13 elements of order divisible by p, 153 lines, 153 with zeros  [0 s]  ok
+  p = 3, 3 qudits: 9 elements of order prime to p with one-line eigenspaces, 103 lines, zeros 0 (smallest |W| D^2 1.461e-01); p-divisible terms 53;  worst proj 1.3e-15, W 1.5e-16, unit 2.2e-14, root 8.8e-15, size 1.2e-14, rou 6.0e-13;  control: 22 elements of order divisible by p, 81 lines, 71 with zeros  [0 s]  ok
+
+Part C. The dicyclic lines of orders 3, 4 and 6 at every prime 5 <= p < 3000, by the fast constructions
+  A class is one value of S.  Below 400 the classes are compared with one_qudit.py's lines (dense eigenvectors).  'rel. min |W|' is the smallest |W| over its mean; Theorem P says it is never 0.
+  family             primes classes         smallest rho  Lemma 2   smallest rho, p > 1000  Lemma 2, p > 1000         rel. min |W|
+  stretch, order 3      207     207   0.757460 (   31)  207/207      0.789642 ( 1009)       127/127         2.01e-06 ( 1399)
+  stretch, order 4      211     421   0.669857 (   29)  420/421      0.773687 ( 1741)       262/262         1.75e-06 ( 2089)
+  turn, order 3         221     221   0.745038 (   17)  221/221      0.794197 ( 1823)       135/135         7.67e-07 ( 2357)
+  turn, order 4         217     217   0.759863 (   11)  217/217      0.800017 ( 2131)       131/131         1.29e-06 ( 1847)
+  turn, order 6         221     221   0.744674 (   59)  221/221      0.791196 ( 2381)       135/135         3.15e-06 ( 2957)
+  the closed form at every point, for every line it describes, at the 17 primes below 100 with a stretch family: 77 lines, worst |W - W_closed| 1.4e-16; every one is one of one_qudit.py's dicyclic lines: True
+  below 400: 191 of 191 (prime, family) pairs have the same classes as one_qudit.py;  largest residual of the turn torus's construction 1.3e-12;  sum W = 1 and p sum W^2 = 1 to 2.2e-15  [157 s]  ok
+
+Part D. The stretch torus's dicyclic lines from the closed form, at every prime 5 <= p < 200000 and just above 1000000
+  stretch, order 3: 8992 lines, 8992 with S > sqrt(p/2); above 1000: 8912 of 8912;  sum W = 1 and p sum W^2 = 1 to 3.3e-15;  smallest rel. min |W| 7.18e-10 (p = 160357)  ok
+    [5, 1000): 80 lines, rho 0.757460 to 0.840983;  [1000, 10000): 531 lines, rho 0.789642 to 0.813841;  [10000, 100000): 4173 lines, rho 0.797860 to 0.807871;  [100000, 200000): 4204 lines, rho 0.800326 to 0.804064;  [1000000, 2000000): 4 lines, rho 0.801680 to 0.802121
+    primes 99000 to 101000: rho 0.800558 to 0.804064
+  stretch, order 4: 17962 lines, 17961 with S > sqrt(p/2); above 1000: 17802 of 17802;  sum W = 1 and p sum W^2 = 1 to 3.3e-15;  smallest rel. min |W| 4.16e-09 (p = 179749)  ok
+    [5, 1000): 160 lines, rho 0.669857 to 0.884939;  [1000, 10000): 1058 lines, rho 0.773687 to 0.804018;  [10000, 100000): 8348 lines, rho 0.783501 to 0.796353;  [100000, 200000): 8388 lines, rho 0.787554 to 0.792468;  [1000000, 2000000): 8 lines, rho 0.789952 to 0.790274
+    primes 99000 to 101000: rho 0.787955 to 0.791883
+  primes just above 1000000: [1000033, 1000081, 1000117, 1000213]  [306 s]
+
+Part A True, Part B True, Part C True, Part D True
+all checks hold: True   [495 s]

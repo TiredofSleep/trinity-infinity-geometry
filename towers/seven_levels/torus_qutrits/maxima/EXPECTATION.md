@@ -132,3 +132,32 @@ By Lemma Z of the products page, the abstract's wording, read literally, is abou
 6. **Exceptional lines** exist only at small p, and every zero-free one passes. Confidence: 60%.
 7. **The qutrit.** Every zero-free Clifford-stabilizer state of one qutrit passes. Confidence: 85%.
 8. **Overall.** Erew and Goldstein's conjecture, read literally, holds on one qudit at every prime tested. Confidence: 55%.
+
+## Addendum: no zeros when the stabilizer's order is prime to p (written before its computation)
+
+*30 December 2026, after the one-qudit page was pushed (65a22e1), on Brayden's "yes, push it and keep going". Exploration, not a sealed round.*
+
+### The question
+
+The one-qudit page left one family open above p = 1000: the dicyclic lines of orders 3, 4 and 6. There was no proof that their Wigner functions never vanish, and none that S > √(p/2). Their smallest Wigner values fall to 9 × 10⁻⁶ of the mean.
+
+### What was already seen before this addendum was written (by hand, not yet checked)
+
+- Let ψ span a one-line joint eigenspace of a group G of Clifford operations on n qudits of odd prime size p, with |G| prime to p. As on the one-qudit page, a translation moves G into Sp(2n, p). Since μ(−1) is the parity operator up to sign and commutes with μ(G), −1 may be added to G.
+- **The projector.** |ψ⟩⟨ψ| = (1/|G|) Σ_(h∈G) conj χ(h) μ(h), where χ is the character of G on ψ. So pⁿ W(u) = (1/|G|) Σ_h conj χ(h) Tr(μ(h) A_u).
+- **Each term.** Tr(μ(h) A_u) ≡ Tr(μ(h) A_0) modulo a prime 𝔓 above p. Write A_u = D(u) A_0 D(u)† and A_0 = ±μ(−1). Then Tr(μ(h) A_u) is ±τ^c Tr(D((h − 1)u) μ(−h)) for some integer c.
+  - If −h fixes no nonzero vector, this trace is a p-th root of unity times Tr μ(−h), and every p-th root of unity is ≡ 1 mod 𝔓.
+  - Otherwise h is semisimple, so the fixed space of −h splits off, and both traces are divisible by p.
+- **So pⁿ W(u) ≡ pⁿ W(0) = ±1 mod 𝔓, and W never vanishes.** This covers the dicyclic lines, the exceptional lines, the Fourier states and the torus lines at every prime, on any number of qudits. It contains Lemma 3 of the local-maxima page.
+- With no zeros, a dicyclic line is a strict local maximum exactly when it is the simple top eigenvector of its sign operator. S > √(p/2) is enough (Lemma 2).
+
+### Expectations for the checks (scored on the results page)
+
+1. **The projector formula.** For every line of the one-qudit brute force at 5 ≤ p ≤ 23, the sum over its full stabilizer reproduces its Wigner function to 10⁻¹². Confidence: 95%.
+2. **The traces.** At 5 ≤ p ≤ 23, Tr μ(h) = ±1 for every h ≠ 1 in SL(2, p) of order prime to p. For h ≠ −1, Tr(μ(h) A_u)/Tr(μ(h) A_0) is a p-th root of unity at every u. Confidence: 90%.
+3. **Two qudits.** On two qudits of sizes 3 and 5, every one-line eigenspace of a random symplectic element of order prime to p has no Wigner zeros. The congruence holds term by term, with the terms divisible by p where −h fixes a vector. Confidence: 85%.
+4. **The control.** Some one-line eigenspaces of Clifford elements of order divisible by p, on one or two qudits, do have zeros. Confidence: 80%.
+5. **The dicyclic lines above 1000.** Every dicyclic line of orders 3, 4 and 6, at every prime 1000 < p < 3000, has S > √(p/2). With the congruence, all of them are strict local maxima. Confidence: 85%.
+6. **Exploratory: the stretch families far out.** At primes near 10⁵, ρ of the stretch torus's dicyclic lines lies between 0.76 and 0.83. Confidence: 60%.
+
+If items 1 to 3 hold, the conjecture for one qudit at a prime p comes down to the spectral condition on the dicyclic lines.
