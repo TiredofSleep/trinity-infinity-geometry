@@ -173,6 +173,7 @@ So for every odd prime p < 2000 and every c, the norm state is a strict local ma
 - **The expectation asked a question the repository had answered.** Rounds 3 and 4 had already found states above the torus states at 7, 11 and 13 levels.
 - **Limits.**
   - Only one-line eigenspaces are covered. On the stretch face, the two-line eigenspace spanned by the stabilizer states of the two axes ([`../edge/EDGE_RESULT.md`](../edge/EDGE_RESULT.md)) is not. Its states are critical by symmetry only against changes orthogonal to it. [`TWO_LINE.md`](TWO_LINE.md) tests them there: they are local maxima at p = 3, 5, 7 and 11, and not at the primes from 13 to 1999. Its best state's fraction of the ceiling tends to 1/(p sin(π/(2p))), below 1/√2. On products of blocks that reading fails at every odd prime ([`PRODUCTS.md`](PRODUCTS.md)). Read literally, the abstract asks for subspaces whose every state has no zeros, and by that page's Lemma Z those are single lines, the case Theorem M covers for tori.
+  - The other one-line stabilized subspaces of one qudit are sorted by their stabilizers in [`ONE_QUDIT.md`](ONE_QUDIT.md). There the conjecture holds for one qudit at every prime below 1000, and above 1000 it is open only for the dicyclic lines of orders 3, 4 and 6.
   - Theorem M is local. It says nothing about the maximum, and the climbs say the torus states are the maximum only at 3, 5 and 9 levels.
   - Lemma 2 is a sufficient condition. A state with S ≤ √(D/2) is not decided by it.
   - Corollary N is proved for p < 2000 only.

@@ -100,3 +100,35 @@ The two-line page tested the state-by-state reading on one block. It holds at p 
 9. **Each failure is confirmed straight from the Wigner function** of the whole state, built from Clifford matrices: S rises at every step size along the path. Confidence: 95%.
 
 If 3 and 5 hold, the state-by-state wording fails at every odd prime. If 1 holds, the abstract's wording is the one-line reading, which Theorem M proves for tori.
+
+## Addendum: one qudit, every Clifford-stabilizer state (written before its computation)
+
+*30 December 2026, after the products page was pushed (3a59cfb), on Brayden's "yes, push it and keep going". Exploration, not a sealed round.*
+
+### The question
+
+By Lemma Z of the products page, the abstract's wording, read literally, is about stabilized subspaces of one line: the Clifford-stabilizer states. Theorem M covers the torus ones. Which other Clifford-stabilizer states does one qudit of prime size p have, and is every one with no Wigner zeros a strict local maximum of mana? An outside read of Erew and Goldstein's paper (30 December) found numerical work on one qutrit, one ququint and small qubit registers, and no list of the one-qudit Clifford-stabilizer states in the parts read.
+
+### What was already seen before this addendum was written (by hand, not yet checked)
+
+- **Which groups can fix a zero-free state.** A state fixed by a Weyl element other than 1 is a stabilizer state, which has zeros. So the stabilizer of a zero-free state maps one-to-one into SL(2, p).
+  - If its order is divisible by p, it holds an element of order p. If that element has a fixed point on phase space, its eigenspaces are |x₀⟩ and the planes span{|x₀ + y⟩, |x₀ − y⟩}, whose states vanish off three columns: zeros for p ≥ 5. If it has no fixed point (a shear followed by a translation off the shear's image), its p eigenvalues are distinct, and its eigenstates are cubic phase states ψ(x) ∝ ω^(ax³ + bx): the qudit T states.
+  - Otherwise, by Dickson's list, the image is cyclic (inside a torus), binary dihedral (inside the normalizer of a torus), or binary tetrahedral, octahedral or icosahedral.
+- **The lines of each kind.**
+  - Cyclic: the torus lines of Theorem M.
+  - Binary dihedral: in E, the two eigenstates φ_F± of the Fourier element. For the torus whose order is divisible by 4 (the stretch torus when p ≡ 1 mod 4, the turn torus when p ≡ 3 mod 4), four states in the span of the two lines of order-4 characters. Index 3 and beyond give no lines, since an element squaring to a scalar has only two eigenvalues.
+  - Exceptional: a line needs a one-dimensional character of multiplicity one, so only small p.
+- **The T states.** Their Wigner values are cubic sums B(2a, c)/p² over c in F_p, each taken p times.
+  - If p ≡ 2 mod 3, cubing is a bijection of F_p, so B(2a, 0) = 0: the T state has zeros.
+  - For every p ≥ 5, Σ_c B⁴ = 2p³ − p² (the s = 0 terms give p², and each s ≠ 0 gives a squared quadratic Gauss sum p). By Hölder, S ≥ (Σ W²)^(3/2)/(Σ W⁴)^(1/2) = p/√(2p − 1), which exceeds √(p/2). So by Lemma 2 of the local-maxima page, every zero-free T state is a strict local maximum.
+
+### Expectations for the checks (scored on the results page)
+
+1. **Nothing else.** A brute-force search at p = 3, 5 and 7, through every pair of Clifford elements (one of them from a list of class representatives), finds no Clifford-stabilizer line outside these families. Confidence: 75%.
+2. **The T states at p ≡ 1 mod 3 have no zeros** at every such prime below 10⁴. Confidence: 70%.
+3. **So they are strict local maxima there.** The fourth moment and the bound p/√(2p − 1) check exactly, and the brute force agrees at small p. Confidence: 95%, given item 2.
+4. **The order-4 dihedral states have no zeros, and S > √(p/2)** at every prime tested, so they pass by Lemma 2. Confidence: 50%.
+5. **φ_F+ passes at every q ≥ 5**, by a bound like φ_F's from about 250 on, and by computation below. Confidence: 70%.
+6. **Exceptional lines** exist only at small p, and every zero-free one passes. Confidence: 60%.
+7. **The qutrit.** Every zero-free Clifford-stabilizer state of one qutrit passes. Confidence: 85%.
+8. **Overall.** Erew and Goldstein's conjecture, read literally, holds on one qudit at every prime tested. Confidence: 55%.
