@@ -69,3 +69,34 @@ The items above stay as written and will be scored as written. Revised before co
 - **4′.** Near the stabilizer states, a failure needs several higher harmonics (c = ±3, ±5, ...) to line up. So failures are expected only from some prime on, not at 5. Confidence that some prime below 2000 fails: 60%. Confidence that 5 and 7 pass: 75%.
 - **7′.** Withdrawn.
 - **3** (qutrits) is unaffected and becomes a proof: for p = 3 only c = 0 survives, so μ ≤ 1/3 + 2/q ≤ 1 < S. Confidence: 90%.
+
+## Addendum: products of blocks (written before its computation)
+
+*30 December 2026, after the two-line page was pushed (8a66e14), on Brayden's "yes, push it and keep going". Exploration, not a sealed round.*
+
+### The question
+
+The two-line page tested the state-by-state reading on one block. It holds at p = 3, 5, 7 and 11 there. Erew and Goldstein's introduction words it for any Clifford-stabilizer state with no Wigner zeros, against changes orthogonal to the stabilized subspace. Does it still hold at 3, 5, 7 and 11 on two or more blocks, where the stabilized subspace is a tensor product such as E ⊗ E?
+
+### What was already seen before this addendum was written
+
+- **Products.** By Lemma 4 of the local-maxima page, the sign operator of φ₁ ⊗ φ₂ is M_φ₁ ⊗ M_φ₂, so its eigenvalues are products.
+- **A leak.** Take φ₁ in block 1's E and φ₂ in block 2's E, so that the stabilized subspace is E ⊗ E. A change ψ ⊗ e, with ψ a one-line state of block 1 and e in block 2's E, is orthogonal to E ⊗ E. On it the sign operator acts by μ(φ₁) times the eigenvalues of M_φ₂ on E. Inside one block those eigenvalues did not count, since E-directions are in the subspace. In a product they do.
+- **The block on E, by hand** (the formula is derived, not yet checked). Near |0⟩, with σ(0) = +1, the sign operator on E has matrix entries 1, (1 + (q − 1)σ(0))/q and 1/√q + ((q − 1)/(p√q)) C̄, where C = Σⱼ σ(j)e^(2πij/p), against the overlap 1/√q of |0⟩ and |+⟩. Its top eigenvalue grows like √q/(p sin(π/(2p))), while S falls to 1. By hand, the largest over the sign patterns is 5/3, 2.110 and 2.436 at q = 3, 5 and 7. These are the best states' values of S at those sizes. It is 2.58 at 9, 4.08 at 27 and 6.64 at 81.
+- **The products near |0⟩ ⊗ |0⟩, by hand.** The largest ratio of an eigenvalue on the complement to S is the largest μ near |0⟩ in block 1 times that top eigenvalue in block 2.
+  - At p = 3, μ ≤ 1/3, so the ratio is about 1.36 for 1 ⊗ 3 qutrits, 0.86 for 1 ⊗ 2 and 25/27 for three single qutrits.
+  - At p = 5, 7 and 11 the largest μ near |0⟩ is 0.694, 0.792 and 0.931, so two single qudits give about 1.47, 1.93 and 2.73.
+
+### Expectations for the checks (scored on the results page)
+
+1. **No zero-free planes.** Every subspace of dimension at least 2 contains a state whose Wigner function vanishes somewhere. The reason: for orthogonal a and b, Σ_u W_a(u)W_b(u) = |⟨a|b⟩|²/D = 0. So the abstract's wording, read literally, covers only one-line subspaces. Confidence: 95%.
+2. **The block on E.** The 2 × 2 formula matches the brute force, and near |0⟩ its top eigenvalue equals the best state's S at 3, 5 and 7. Confidence: 75%.
+3. **Qutrits fail at four.** On 1 ⊗ 3 qutrits, some product state of E ⊗ E with no zeros is not a local maximum against changes orthogonal to E ⊗ E. Confidence: 80%.
+4. **Qutrits pass at three or fewer.** On at most 3 qutrits, every product state with no zeros in every torus eigenspace of dimension at least 2 passes. The closest case by hand is 25/27. Confidence: 55%.
+5. **5, 7 and 11 fail at two qudits**, on E ⊗ E of two single qudits. Confidence: 80%.
+6. **Entangled states.** In the spaces of item 4, random states and states near the stabilizer states pass too. Confidence: 50%.
+7. **The best state of E passes at every q, with a proof.** Its eigenvalues on the one-line states grow at most like log p, and its S grows like √q. Confidence: 75%.
+8. **Best states and one-line states.** Their products pass at every size checked. Confidence: 80%.
+9. **Each failure is confirmed straight from the Wigner function** of the whole state, built from Clifford matrices: S rises at every step size along the path. Confidence: 95%.
+
+If 3 and 5 hold, the state-by-state wording fails at every odd prime. If 1 holds, the abstract's wording is the one-line reading, which Theorem M proves for tori.

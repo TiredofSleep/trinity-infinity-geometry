@@ -101,8 +101,9 @@ The addendum's closing line asked for items 3 and 4. Item 3 held and item 4 died
 - **Limits.**
   - (c) is computed at primes below 2000 only. Item 5 suggests that every larger prime fails too, but that is not proved.
   - (b) at k = 1 rests on floating-point numbers. Its margins are at least 0.069, against rounding near 10⁻¹².
-  - Only one block on the stretch face is covered. The turn face has no two-line eigenspace on one block. Products of blocks and other stabilized subspaces are not tested.
-  - The reading that asks every state of the subspace to have no zeros is not tested: E contains states with zeros.
+  - Only one block on the stretch face is covered. The turn face has no two-line eigenspace on one block. Products of blocks are tested in [`PRODUCTS.md`](PRODUCTS.md): there the reading fails at every odd prime, on two qudits from 5 on and on three qutrits at 3. Other stabilized subspaces are not tested.
+  - Each state of E is tested against changes orthogonal to E. A special state of E, with a larger stabilizer than the torus, has a smaller stabilized subspace, so the reading also asks it to be a local maximum inside E. [`PRODUCTS.md`](PRODUCTS.md) checks that at the sizes it computes, and every special state passes.
+  - The reading that asks every state of the subspace to have no zeros is not tested: E contains states with zeros. By Lemma Z of [`PRODUCTS.md`](PRODUCTS.md), so does every subspace of two or more lines.
   - The failing states all lie next to a stabilizer state and have S below 1.76. The space's magic states, its best state among them, pass.
 
 ## Is it new?

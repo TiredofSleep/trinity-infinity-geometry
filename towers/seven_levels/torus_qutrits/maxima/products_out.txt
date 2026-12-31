@@ -1,0 +1,201 @@
+products.py -- products of torus blocks, read state by state; zero-free subspaces; the best state of E (2026-12-30)
+
+Part A. Lemma Z.  For unit vectors a, b, sum_u W_a(u) W_b(u) = |<a|b>|^2/D.  If a and b are orthogonal, then W_a W_b <= 0 at some point u, so the form |x|^2 W_a + |y|^2 W_b + 2 Re(conj(x) y X) of W at u is not definite, and some state x a + y b vanishes at u.  Random pairs; the zero built from the form's two eigenvectors.
+  D =    3 (p = 3, 1 qudits): identity misfit (times D) 1.7e-16; largest min_u (W_a W_b - |X|^2) (times D^2) -0.820 <= 0; the built state's |W| at u (times D) 4.3e-16  ok
+  D =    9 (p = 3, 2 qudits): identity misfit (times D) 2.5e-16; largest min_u (W_a W_b - |X|^2) (times D^2) -0.414 <= 0; the built state's |W| at u (times D) 2.9e-16  ok
+  D =   27 (p = 3, 3 qudits): identity misfit (times D) 7.0e-17; largest min_u (W_a W_b - |X|^2) (times D^2) -0.221 <= 0; the built state's |W| at u (times D) 2.4e-16  ok
+  D =    5 (p = 5, 1 qudits): identity misfit (times D) 2.8e-16; largest min_u (W_a W_b - |X|^2) (times D^2) -0.588 <= 0; the built state's |W| at u (times D) 3.5e-16  ok
+  D =   25 (p = 5, 2 qudits): identity misfit (times D) 4.3e-17; largest min_u (W_a W_b - |X|^2) (times D^2) -0.229 <= 0; the built state's |W| at u (times D) 2.6e-16  ok
+  D =    7 (p = 7, 1 qudits): identity misfit (times D) 5.3e-16; largest min_u (W_a W_b - |X|^2) (times D^2) -0.482 <= 0; the built state's |W| at u (times D) 4.9e-16  ok
+  D =   49 (p = 7, 2 qudits): identity misfit (times D) 1.3e-16; largest min_u (W_a W_b - |X|^2) (times D^2) -0.137 <= 0; the built state's |W| at u (times D) 1.6e-16  ok
+  D =   11 (p = 11, 1 qudits): identity misfit (times D) 1.9e-16; largest min_u (W_a W_b - |X|^2) (times D^2) -0.333 <= 0; the built state's |W| at u (times D) 3.2e-16  ok
+  D =   13 (p = 13, 1 qudits): identity misfit (times D) 6.8e-17; largest min_u (W_a W_b - |X|^2) (times D^2) -0.368 <= 0; the built state's |W| at u (times D) 2.9e-16  ok
+
+Part B. Lemma E against the brute force: the eigenvalues of the brute-force M (Clifford matrices) compressed to E, against Lemma E's, and its whole spectrum against Lemma E's two with Lemma B's multiset, for 40 random states of E and 20 near |0> or |+> per size.  The Fourier element [[0, -1], [1, 0]] maps E to itself; its eigenvectors there are |0> - |+> and |0> + |+>.
+  q =    3 (p = 3, k = 1): 60 states; on E misfit 8.9e-16, whole spectrum (Lemma E with Lemma B's multiset) 6.7e-16, smallest and largest mu 0.0e+00; smallest |W|/mean 1.8e-04; Fourier maps E to E 2.2e-16, |0> -+ |+> its eigenvectors 4.2e-16  ok
+  q =    9 (p = 3, k = 2): 60 states; on E misfit 8.9e-16, whole spectrum (Lemma E with Lemma B's multiset) 1.8e-15, smallest and largest mu 0.0e+00; smallest |W|/mean 6.6e-04; Fourier maps E to E 4.8e-16, |0> -+ |+> its eigenvectors 3.7e-16  ok
+  q =   27 (p = 3, k = 3): 60 states; on E misfit 2.7e-15, whole spectrum (Lemma E with Lemma B's multiset) 2.2e-15, smallest and largest mu 0.0e+00; smallest |W|/mean 1.0e-04; Fourier maps E to E 1.6e-15, |0> -+ |+> its eigenvectors 8.9e-16  ok
+  q =    5 (p = 5, k = 1): 60 states; on E misfit 1.3e-15, whole spectrum (Lemma E with Lemma B's multiset) 6.7e-16, smallest and largest mu 0.0e+00; smallest |W|/mean 8.9e-05; Fourier maps E to E 9.3e-16, |0> -+ |+> its eigenvectors 5.2e-16  ok
+  q =   25 (p = 5, k = 2): 60 states; on E misfit 3.1e-15, whole spectrum (Lemma E with Lemma B's multiset) 1.8e-15, smallest and largest mu 0.0e+00; smallest |W|/mean 2.6e-04; Fourier maps E to E 8.1e-16, |0> -+ |+> its eigenvectors 1.0e-15  ok
+  q =    7 (p = 7, k = 1): 60 states; on E misfit 2.0e-15, whole spectrum (Lemma E with Lemma B's multiset) 4.0e-15, smallest and largest mu 0.0e+00; smallest |W|/mean 1.6e-06; Fourier maps E to E 9.5e-16, |0> -+ |+> its eigenvectors 6.8e-16  ok
+  q =   49 (p = 7, k = 2): 60 states; on E misfit 5.3e-15, whole spectrum (Lemma E with Lemma B's multiset) 4.4e-15, smallest and largest mu 0.0e+00; smallest |W|/mean 3.5e-04; Fourier maps E to E 1.9e-15, |0> -+ |+> its eigenvectors 8.8e-16  ok
+  q =   11 (p = 11, k = 1): 60 states; on E misfit 1.3e-15, whole spectrum (Lemma E with Lemma B's multiset) 2.2e-15, smallest and largest mu 0.0e+00; smallest |W|/mean 2.2e-05; Fourier maps E to E 9.1e-16, |0> -+ |+> its eigenvectors 3.2e-16  ok
+  q =   13 (p = 13, k = 1): 60 states; on E misfit 2.2e-15, whole spectrum (Lemma E with Lemma B's multiset) 1.8e-15, smallest and largest mu 0.0e+00; smallest |W|/mean 2.1e-04; Fourier maps E to E 6.6e-16, |0> -+ |+> its eigenvectors 5.7e-16  ok
+
+  The states of E critical for S on E (eigenvectors of Lemma E's block inside their part).  A state with a larger stabilizer has a smaller stabilized subspace, so it must also be a local maximum inside E: a 'top' state (own eigenvalue lambda_1) passes there, a 'lower' one (own eigenvalue lambda_2) does not.  Against the one-line states each needs max mu < S.
+  q =    3: 10 top, 0 lower; S = own eigenvalue True; largest mu - S -1.333333
+  q =    9: 6 top, 0 lower; S = own eigenvalue True; largest mu - S -2.222222
+  q =   27: 6 top, 0 lower; S = own eigenvalue True; largest mu - S -3.748984
+  q =   81: 6 top, 0 lower; S = own eigenvalue True; largest mu - S -6.305491
+  q =  243: 6 top, 0 lower; S = own eigenvalue True; largest mu - S -10.709588
+  q =    5: 14 top, 0 lower; S = own eigenvalue True; largest mu - S -0.862871
+  q =   25: 10 top, 0 lower; S = own eigenvalue True; largest mu - S -2.894427
+  q =  125: 10 top, 0 lower; S = own eigenvalue True; largest mu - S -6.894427
+  q =    7: 16 top, 0 lower; S = own eigenvalue True; largest mu - S -1.304789
+  q =   49: 14 top, 0 lower; S = own eigenvalue True; largest mu - S -4.114546
+  q =  343: 14 top, 0 lower; S = own eigenvalue True; largest mu - S -11.515863
+  q =   11: 14 top, 0 lower; S = own eigenvalue True; largest mu - S -1.567241
+  q =  121: 22 top, 0 lower; S = own eigenvalue True; largest mu - S -6.480646
+  q = 1331: 22 top, 0 lower; S = own eigenvalue True; largest mu - S -22.760424
+
+  q = 3: every element D(u) U_g of the one-qutrit Clifford group (g in SL(2, 3), u in F_3^2, 216 elements), and the states of E it fixes up to phase, other than through a scalar on all of E.
+  14 such states; 4 are stabilizer states (with zeros); the 10 others, as (S, other eigenvalue on E, mu): [(1.488034, -0.821367, -0.333333), (1.666667, -0.333333, 0.333333)]; each is critical with own eigenvalue S and passes inside E and against the one-line state: True
+  every state with S = 5/3 is the image of the Norell state under one of the 216 Clifford elements, every state with S = 1/3 + 2/sqrt 3 the image of the Fourier +1 eigenvector, and the strange state is not an image of the Norell state: True
+  On E's Bloch sphere: the 4 stabilizer states are the corners of a regular tetrahedron (every pair at Bloch angle arccos(-1/3)); the 4 states with S = 5/3 sit at the face centres and have the Wigner values of the Norell state (-|0> + 2|1> - |2>)/sqrt 6; the 6 with S = 1/3 + 2/sqrt 3 sit at the edge midpoints and have the Wigner values of the Fourier element's +1 eigenvector.  The stretch face's one-line state (|1> - |2>)/sqrt 2 is the strange state (W = -1/3 once, 1/6 eight times), S = 5/3.  True
+
+Part C. The exact product analysis.  For each factorization, the largest ratio of an eigenvalue on the complement of the stabilized subspace to the product of the factors' infima of S, over every choice of parts (E), critical states (F) and one-line states (L).  Above 1: some product state with no zeros fails.  Two factors in E of equal blocks that are equal, or related by a one-block Clifford map C, give the state a swap-type symmetry, (C^-1 x C) SWAP; its antisymmetric direction joins the complement, with eigenvalue lambda_1 lambda_2 times the other factors' own eigenvalues.
+  p = 3, 1 qudit: 2 factorizations, 0 hold failing product states; with two Clifford-equivalent factors in E: 0 cases, 0 fail
+    E(3)                                 ratio 0.333333  passes (0 of 12 choices fail); top eigenvalue 0.333333 = product of 0.333333, factor(s) [0] off their own eigenspace
+    F(3)                                 ratio 0.200000  passes (0 of 2 choices fail); top eigenvalue 0.333333 = product of 0.333333, factor(s) [0] off their own eigenspace
+  p = 3, 2 qudits: 9 factorizations, 0 hold failing product states; with two Clifford-equivalent factors in E: 1 cases, 0 fail (largest ratio -0.555556)
+    E(3) x E(3)                          ratio 0.555556  passes (0 of 144 choices fail); top eigenvalue 0.555556 = product of 1.666667, 0.333333, factor(s) [1] off their own eigenspace
+    E(3) x F(3)                          ratio 0.453380  passes (0 of 24 choices fail); top eigenvalue 0.674644 = product of -0.821367, -0.821367, factor(s) [1] off their own eigenspace
+    E(3) x L-(3)                         ratio 0.453380  passes (0 of 24 choices fail); top eigenvalue 0.674644 = product of -0.821367, -0.821367, factor(s) [1] off their own eigenspace
+  p = 3, 3 qudits: 30 factorizations, 0 hold failing product states; with two Clifford-equivalent factors in E: 7 cases, 4 fail (largest ratio 1.003893)
+    E(3) x E(3) x E(3)                   ratio 0.925926  passes (0 of 1728 choices fail); top eigenvalue 0.925926 = product of 1.666667, 1.666667, 0.333333, factor(s) [2] off their own eigenspace
+    E(3) x E(9)                          ratio 0.925926  passes (0 of 144 choices fail); top eigenvalue 0.925926 = product of 0.333333, 2.777778, factor(s) [0] off their own eigenspace
+    F(3) x E(9)                          ratio 0.919969  passes (0 of 24 choices fail); top eigenvalue 1.368945 = product of -0.821367, -1.666667, factor(s) [0] off their own eigenspace
+  p = 3, 4 qudits: 85 factorizations, 13 hold failing product states; with two Clifford-equivalent factors in E: 26 cases, 16 fail (largest ratio 2.037037)
+    F(3) x E(27)                         ratio 1.728126  FAILS (11 of 24 choices fail); top eigenvalue 2.571510 = product of -0.821367, -3.130768, factor(s) [0] off their own eigenspace
+        factor 0: critical state of E (top): S = 1.488034, other eigenvalue on E -0.821367, mu up to -0.333333
+        factor 1: E part: pattern 0, axis signs (-1, +1), K = +0, inf S 1.000000 (S -> 1 near |+>); lambda_2, lambda_1 = -3.130768, 3.797435; mu in [-0.333333, -0.333333]
+    L-(3) x E(27)                        ratio 1.728126  FAILS (11 of 24 choices fail); top eigenvalue 2.571510 = product of -0.821367, -3.130768, factor(s) [0] off their own eigenspace
+    E(3) x E(3) x E(3) x E(3)            ratio 1.543210  FAILS (19440 of 20736 choices fail); top eigenvalue 1.543210 = product of 1.666667, 1.666667, 1.666667, 0.333333, factor(s) [3] off their own eigenspace
+    E(3) x E(3) x E(9)                   ratio 1.543210  FAILS (1188 of 1728 choices fail); top eigenvalue 1.543210 = product of 1.666667, 0.333333, 2.777778, factor(s) [1] off their own eigenspace
+    E(3) x F(3) x E(9)                   ratio 1.533282  FAILS (120 of 288 choices fail); top eigenvalue 2.281576 = product of 1.666667, -0.821367, -1.666667, factor(s) [1] off their own eigenspace
+    E(3) x L-(3) x E(9)                  ratio 1.533282  FAILS (120 of 288 choices fail); top eigenvalue 2.281576 = product of 1.666667, -0.821367, -1.666667, factor(s) [1] off their own eigenspace
+    E(3) x E(27)                         ratio 1.498924  FAILS (96 of 144 choices fail); top eigenvalue 1.498924 = product of 0.333333, 4.496771, factor(s) [0] off their own eigenspace
+    E(3) x E(3) x E(3) x F(3)            ratio 1.259388  FAILS (1512 of 3456 choices fail); top eigenvalue 1.874011 = product of 1.666667, -0.821367, 1.666667, -0.821367, factor(s) [3] off their own eigenspace
+    E(3) x E(3) x E(3) x L-(3)           ratio 1.259388  FAILS (1512 of 3456 choices fail); top eigenvalue 1.874011 = product of 1.666667, -0.821367, 1.666667, -0.821367, factor(s) [3] off their own eigenspace
+    E(9) x L+(9)                         ratio 1.190476  FAILS (5 of 36 choices fail); top eigenvalue 2.777778 = product of -1.666667, -1.666667, factor(s) [1] off their own eigenspace
+    E(9) x F(9)                          ratio 1.190476  FAILS (5 of 48 choices fail); top eigenvalue 2.777778 = product of -1.666667, -1.666667, factor(s) [1] off their own eigenspace
+    E(3) x E(3) x L-(9)                  ratio 1.139789  FAILS (144 of 432 choices fail); top eigenvalue 2.959603 = product of 1.666667, 1.666667, 1.065457, factor(s) [2] off their own eigenspace
+    E(9) x L-(9)                         ratio 1.139789  FAILS (8 of 36 choices fail); top eigenvalue 2.959603 = product of 2.777778, 1.065457, factor(s) [1] off their own eigenspace
+    E(3) x E(3) x L+(9)                  ratio 0.977818  passes (0 of 432 choices fail); top eigenvalue 2.281576 = product of 1.666667, -0.821367, -1.666667, factor(s) [2] off their own eigenspace
+    E(3) x E(3) x F(9)                   ratio 0.977818  passes (0 of 576 choices fail); top eigenvalue 2.281576 = product of 1.666667, -0.821367, -1.666667, factor(s) [2] off their own eigenspace
+    E(3) x E(3) x E(3) x L+(3)           ratio 0.925926  passes (0 of 1728 choices fail); top eigenvalue 1.543210 = product of 1.666667, 1.666667, 1.666667, 0.333333, factor(s) [3] off their own eigenspace
+  p = 5, 1 qudit: 2 factorizations, 0 hold failing product states; with two Clifford-equivalent factors in E: 0 cases, 0 fail
+    E(5)                                 ratio 0.694427  passes (0 of 20 choices fail); top eigenvalue 0.694427 = product of 0.694427, factor(s) [0] off their own eigenspace
+    F(5)                                 ratio 0.553633  passes (0 of 6 choices fail); top eigenvalue 1.070228 = product of 1.070228, factor(s) [0] off their own eigenspace
+  p = 5, 2 qudits: 9 factorizations, 4 hold failing product states; with two Clifford-equivalent factors in E: 1 cases, 0 fail (largest ratio 0.424714)
+    E(5) x E(5)                          ratio 1.465093  FAILS (229 of 400 choices fail); top eigenvalue 1.465093 = product of 2.109787, 0.694427, factor(s) [1] off their own eigenspace
+        factor 0: E part: pattern 5, axis signs (+1, +1), K = +0, inf S 1.000000 (S -> 1 near |0> and |+>); lambda_2, lambda_1 = -0.509787, 2.109787; mu in [-0.200000, 0.490617]
+        factor 1: E part: pattern 7, axis signs (+1, +1), K = +0, inf S 1.000000 (S -> 1 near |0> and |+>); lambda_2, lambda_1 = -1.094427, 1.800000; mu in [0.200000, 0.694427]
+    E(5) x L-(5)                         ratio 1.237317  FAILS (17 of 60 choices fail); top eigenvalue 2.309008 = product of 2.109787, 1.094427, factor(s) [1] off their own eigenspace
+    E(5) x F(5)                          ratio 1.168048  FAILS (12 of 120 choices fail); top eigenvalue 2.257953 = product of 2.109787, 1.070228, factor(s) [1] off their own eigenspace
+    E(5) x L+(5)                         ratio 1.075414  FAILS (6 of 40 choices fail); top eigenvalue 1.969162 = product of 2.109787, 0.933346, factor(s) [1] off their own eigenspace
+    E(25)                                ratio 0.694427  passes (0 of 20 choices fail); top eigenvalue 0.694427 = product of 0.694427, factor(s) [0] off their own eigenspace
+    F(5) x L-(5)                         ratio 0.586465  passes (0 of 18 choices fail); top eigenvalue 2.309008 = product of 2.109787, 1.094427, factor(s) [1] off their own eigenspace
+    F(5) x F(5)                          ratio 0.553633  passes (0 of 36 choices fail); top eigenvalue 2.128528 = product of 1.070228, 1.988854, factor(s) [0] off their own eigenspace
+  p = 7, 1 qudit: 2 factorizations, 0 hold failing product states; with two Clifford-equivalent factors in E: 0 cases, 0 fail
+    E(7)                                 ratio 0.792355  passes (0 of 28 choices fail); top eigenvalue 0.792355 = product of 0.792355, factor(s) [0] off their own eigenspace
+    F(7)                                 ratio 0.383059  passes (0 of 8 choices fail); top eigenvalue 0.912006 = product of 0.912006, factor(s) [0] off their own eigenspace
+  p = 7, 2 qudits: 9 factorizations, 4 hold failing product states; with two Clifford-equivalent factors in E: 1 cases, 0 fail (largest ratio 0.203624)
+    E(7) x E(7)                          ratio 1.930317  FAILS (553 of 784 choices fail); top eigenvalue 1.930317 = product of 2.436177, 0.792355, factor(s) [1] off their own eigenspace
+        factor 0: E part: pattern 7, axis signs (+1, +1), K = +0, inf S 1.000000 (S -> 1 near |0> and |+>); lambda_2, lambda_1 = -0.721891, 2.436177; mu in [-0.572291, 0.333973]
+        factor 1: E part: pattern 9, axis signs (+1, +1), K = +0, inf S 1.000000 (S -> 1 near |0> and |+>); lambda_2, lambda_1 = -1.253978, 2.097144; mu in [-0.410891, 0.792355]
+    E(7) x L+(7)                         ratio 1.895311  FAILS (25 of 84 choices fail); top eigenvalue 3.681802 = product of 2.436177, 1.511304, factor(s) [1] off their own eigenspace
+    E(7) x L-(7)                         ratio 1.294715  FAILS (23 of 112 choices fail); top eigenvalue 2.887814 = product of 2.436177, 1.185388, factor(s) [1] off their own eigenspace
+    E(7) x F(7)                          ratio 1.074318  FAILS (4 of 224 choices fail); top eigenvalue 2.209402 = product of -1.648129, -1.340551, factor(s) [1] off their own eigenspace
+    E(49)                                ratio 0.792355  passes (0 of 28 choices fail); top eigenvalue 0.792355 = product of 0.792355, factor(s) [0] off their own eigenspace
+    F(7) x L+(7)                         ratio 0.777986  passes (0 of 24 choices fail); top eigenvalue 3.681802 = product of 2.436177, 1.511304, factor(s) [1] off their own eigenspace
+    F(7) x L-(7)                         ratio 0.531454  passes (0 of 32 choices fail); top eigenvalue 2.725098 = product of 2.298908, 1.185388, factor(s) [1] off their own eigenspace
+  p = 11, 1 qudit: 2 factorizations, 0 hold failing product states; with two Clifford-equivalent factors in E: 0 cases, 0 fail
+    E(11)                                ratio 0.930810  passes (0 of 44 choices fail); top eigenvalue 0.930810 = product of 0.930810, factor(s) [0] off their own eigenspace
+    F(11)                                ratio 0.372615  passes (0 of 8 choices fail); top eigenvalue 0.930810 = product of 0.930810, factor(s) [0] off their own eigenspace
+  p = 11, 2 qudits: 9 factorizations, 4 hold failing product states; with two Clifford-equivalent factors in E: 1 cases, 0 fail (largest ratio -0.025233)
+    E(11) x E(11)                        ratio 2.728356  FAILS (1573 of 1936 choices fail); top eigenvalue 2.728356 = product of 2.931162, 0.930810, factor(s) [1] off their own eigenspace
+        factor 0: E part: pattern 11, axis signs (+1, +1), K = +0, inf S 1.000000 (S -> 1 near |0> and |+>); lambda_2, lambda_1 = -1.112980, 2.931162; mu in [-0.513136, 0.672633]
+        factor 1: E part: pattern 15, axis signs (+1, +1), K = +0, inf S 1.000000 (S -> 1 near |0> and |+>); lambda_2, lambda_1 = -1.723878, 2.498051; mu in [-0.586583, 0.930810]
+    E(11) x L+(11)                       ratio 1.832191  FAILS (111 of 220 choices fail); top eigenvalue 4.865242 = product of 2.931162, 1.659834, factor(s) [1] off their own eigenspace
+    E(11) x F(11)                        ratio 1.505419  FAILS (60 of 352 choices fail); top eigenvalue 3.733189 = product of -2.124256, -1.757411, factor(s) [1] off their own eigenspace
+    E(11) x L-(11)                       ratio 1.342656  FAILS (35 of 264 choices fail); top eigenvalue 3.612307 = product of 2.931162, 1.232380, factor(s) [1] off their own eigenspace
+    E(121)                               ratio 0.930810  passes (0 of 44 choices fail); top eigenvalue 0.930810 = product of 0.930810, factor(s) [0] off their own eigenspace
+    F(11) x L+(11)                       ratio 0.625073  passes (0 of 40 choices fail); top eigenvalue 4.901242 = product of 2.952851, 1.659834, factor(s) [1] off their own eigenspace
+    F(11) x F(11)                        ratio 0.502229  passes (0 of 64 choices fail); top eigenvalue 3.088492 = product of -1.757411, -1.757411, factor(s) [0, 1] off their own eigenspace
+  one-line states' sign operators (brute force): build 1.8e-15, eigenspaces preserved 9.6e-15, own eigenvalue = S 1.8e-15, spectrum = the blocks' union 1.2e-14, smallest |W|/mean 1.5e-02
+  p = 3: the fewest qudits with a failing product state: 4 (any factors); 3 (two Clifford-equivalent factors in E)
+    E(3) x E(3) x E(3)                   (a pair equivalent) ratio 1.003893
+    E(3) x E(3) x E(3)                   (a pair equivalent) ratio 1.003893
+    E(3) x E(3) x E(3)                   (a pair equivalent) ratio 1.003893
+    E(3) x E(3) x E(3)                   (all three equal) ratio 1.003893
+  p = 5: the fewest qudits with a failing product state: 2 (any factors); none up to 2 (two Clifford-equivalent factors in E)
+  p = 7: the fewest qudits with a failing product state: 2 (any factors); none up to 2 (two Clifford-equivalent factors in E)
+  p = 11: the fewest qudits with a failing product state: 2 (any factors); none up to 2 (two Clifford-equivalent factors in E)
+
+Part D. Straight from the Wigner function of the whole state.  The stabilized subspace V is the joint eigenspace of the blocks' torus generators (Clifford matrices) holding the state; the test is the top eigenvalue of M on the complement of V; a failure is followed along that eigenvector at every step size.
+  E(3) x E(3) x E(3) x E(3) (D = 81): dim V 16 (= the tensor product 1.7e-15); S 1.035980883 (formula 1.035980883); top eigenvalue on the complement 1.543209877 (formula 1.543209877); ratio 1.489612; S rises by at least 6.65e-04 along the path, slack 6.7e-04; smallest |W|/mean 1.2e-11  ok
+      block of 1 qudit(s): alpha|0> + beta|+> with beta/alpha = 1.155e+03 e^(-i 1.0000 pi), inside its part: True
+      block of 1 qudit(s): alpha|0> + beta|+> with beta/alpha = 1.155e+03 e^(-i 1.0000 pi), inside its part: True
+      block of 1 qudit(s): alpha|0> + beta|+> with beta/alpha = 1.155e+03 e^(-i 1.0000 pi), inside its part: True
+      block of 1 qudit(s): alpha|0> + beta|+> with beta/alpha = 9.889e-01 e^(-i 1.1733 pi), inside its part: True
+  E(3) x E(3) x E(9) (D = 81): dim V 8 (= the tensor product 9.3e-16); S 1.101560280 (formula 1.101560280); top eigenvalue on the complement 1.543209877 (formula 1.543209877); ratio 1.400931; S rises by at least 5.01e-04 along the path, slack 5.0e-04; smallest |W|/mean 7.1e-09  ok
+      block of 1 qudit(s): alpha|0> + beta|+> with beta/alpha = 1.155e+03 e^(-i 1.0000 pi), inside its part: True
+      block of 1 qudit(s): alpha|0> + beta|+> with beta/alpha = 9.889e-01 e^(-i 1.1733 pi), inside its part: True
+      block of 2 qudit(s): alpha|0> + beta|+> with beta/alpha = 2.140e-02 e^(-i 0.5067 pi), inside its part: True
+  E(3) x E(27) (D = 81): dim V 4 (= the tensor product 4.2e-16); S 1.110380652 (formula 1.110380652); top eigenvalue on the complement 1.498923626 (formula 1.498923626); ratio 1.349919; S rises by at least 2.49e-04 along the path, slack 2.5e-04; smallest |W|/mean 5.7e-06  ok
+      block of 1 qudit(s): alpha|0> + beta|+> with beta/alpha = 9.889e-01 e^(-i 1.1733 pi), inside its part: True
+      block of 3 qudit(s): alpha|0> + beta|+> with beta/alpha = 1.305e-02 e^(-i 0.5067 pi), inside its part: True
+  E(5) x E(5) (D = 25): dim V 4 (= the tensor product 5.0e-16); S 1.002710702 (formula 1.002710702); top eigenvalue on the complement 1.465093398 (formula 1.465093398); ratio 1.461133; S rises by at least 3.36e-04 along the path, slack 3.4e-04; smallest |W|/mean 4.7e-07  ok
+      block of 1 qudit(s): alpha|0> + beta|+> with beta/alpha = 2.764e-04 e^(-i 1.6000 pi), inside its part: True
+      block of 1 qudit(s): alpha|0> + beta|+> with beta/alpha = 8.944e-04 e^(-i 2.0000 pi), inside its part: True
+  E(7) x E(7) (D = 49): dim V 4 (= the tensor product 6.1e-16); S 1.002472976 (formula 1.002472976); top eigenvalue on the complement 1.930317216 (formula 1.930317216); ratio 1.925555; S rises by at least 5.14e-04 along the path, slack 5.1e-04; smallest |W|/mean 1.6e-07  ok
+      block of 1 qudit(s): alpha|0> + beta|+> with beta/alpha = 1.682e-04 e^(-i 1.5714 pi), inside its part: True
+      block of 1 qudit(s): alpha|0> + beta|+> with beta/alpha = 6.811e-04 e^(-i 1.8571 pi), inside its part: True
+  E(11) x E(11) (D = 121): dim V 4 (= the tensor product 3.7e-16); S 1.002559341 (formula 1.002559341); top eigenvalue on the complement 2.728355721 (formula 2.728355721); ratio 2.721391; S rises by at least 8.79e-04 along the path, slack 8.8e-04; smallest |W|/mean 4.4e-08  ok
+      block of 1 qudit(s): alpha|0> + beta|+> with beta/alpha = 8.582e-05 e^(-i 1.5455 pi), inside its part: True
+      block of 1 qudit(s): alpha|0> + beta|+> with beta/alpha = 5.786e-04 e^(-i 1.9091 pi), inside its part: True
+
+  Three qutrits, two Clifford-equivalent factors.  The part of E around theta = 0 (|beta/alpha| any) holds phi_F+ = (|0> + |+>)/norm and reaches |0> and |+>.  On it M acts on E with eigenvalues 1/3 +- 2/sqrt 3 (eigenvectors |0> +- |+>) and on the third line by -1/3.  For psi = phi (x) phi (x) phi the qutrit permutations fix psi, so the stabilized subspace lies in the symmetric part of E (x) E (x) E, and (v1 (x) v2 - v2 (x) v1) (x) v2 is orthogonal to it, with eigenvalue lambda_1 lambda_2^2 = 11(2 sqrt 3 - 1)/27 = 1.003893 > 1.  So psi fails once S(phi)^3 < 11(2 sqrt 3 - 1)/27.
+  the part: pattern 4, axis signs (+1, +1), K = 0, inf S 1.0; Lemma E's eigenvalues -0.821367205046, 1.488033871713 (1/3 -+ 2/sqrt 3: True); mu -0.333333333333
+  independent check (textbook phase-point operators, |beta/alpha| = 1e-4): spectrum of M_phi -0.821367205046, -0.333333333333, 1.488033871713 = 1/3 - 2/sqrt 3, -1/3, 1/3 + 2/sqrt 3; <psi|M|psi> = S(phi)^3 = 1.000461897982; the direction's value 1.003893250612; smallest |W(phi)| 1.92e-05  ok
+  at theta = 0, S(phi)^3 < 11(2 sqrt 3 - 1)/27 exactly when |beta/alpha| < 8.426416e-04 or |beta/alpha| > 1186.7441 (S is unchanged by |beta/alpha| -> 1/|beta/alpha|, the Fourier element swapping |0> and |+>, and increases up to 1; grid of 4001 points from 1e-9 to 1e9)  ok
+    phi (x) phi (x) phi: |beta/alpha| 1e-4 (phi' 2e-4 at theta 0.2), inside True; stabilized by the listed maps to 4.4e-16; dim V 4; S 1.000461897982 (formula 1.000461897982); top eigenvalue on the complement 1.003893250612 (11(2 sqrt 3 - 1)/27 = 1.003893250612); ratio 1.003430; the explicit direction: value 1.003893250612, overlap with V 1.4e-16; S rises by at least 3.75e-04 along the path, slack 3.8e-04; smallest |W|/mean 5.2e-12  ok
+    phi (x) F phi (x) phi': |beta/alpha| 1e-4 (phi' 2e-4 at theta 0.2), inside True; stabilized by the listed maps to 7.0e-16; dim V 6; S 1.000609715128 (formula 1.000609715128); top eigenvalue on the complement 1.003893250612 (11(2 sqrt 3 - 1)/27 = 1.003893250612); ratio 1.003282; the explicit direction: value 1.003893250612, overlap with V 4.6e-16; S rises by at least 3.09e-04 along the path, slack 3.1e-04; smallest |W|/mean 6.6e-12  ok
+    phi (x) phi (two qutrits): |beta/alpha| 1e-4 (phi' 2e-4 at theta 0.2), inside True; stabilized by the listed maps to 4.4e-16; dim V 3; S 1.000307908287 (formula 1.000307908287); top eigenvalue on the complement 0.273789068349; ratio 0.273705: passes  ok
+
+  Random product states (each factor in E random on its Bloch sphere or near a stabilizer state; each line factor any one-line state): the top eigenvalue on the complement against Part C's formula.
+  p = 3, 2/3 qudits: 84 product states, formula misfit 3.1e-15; largest ratio 0.900115; 0 fail  ok
+  p = 5, 2 qudits: 18 product states, formula misfit 1.8e-15; largest ratio 1.222004; 3 fail  ok
+  p = 7, 2 qudits: 18 product states, formula misfit 6.2e-15; largest ratio 1.770277; 5 fail  ok
+
+  p = 3, at most 3 qutrits: entangled states of the spaces with two or more factors in E (Haar-random in V, and near each product of stabilizer states in V), and products of equal states with their swap symmetry (V then the symmetric part).
+    E(3) x E(3)                  dim V 4: 140 states with no zeros (0 skipped), largest ratio 0.435635, 0 fail
+    E(9) x E(3)                  dim V 4: 100 states with no zeros (0 skipped), largest ratio 0.635833, 0 fail
+    E(3) x E(3) x E(3)           dim V 8: 380 states with no zeros (0 skipped), largest ratio 0.660461, 0 fail
+    E(3) x E(3) x L+(3)          dim V 4: 140 states with no zeros (0 skipped), largest ratio 0.514840, 0 fail
+    E(3) x E(3) x L-(3)          dim V 4: 280 states with no zeros (0 skipped), largest ratio 0.917256, 0 fail
+    entangled states of the symmetric part of 2 copies of E(3): dim 3, 440 states, largest ratio 0.486852, 0 fail
+    entangled states of the symmetric part of 3 copies of E(3): dim 4, 440 states, largest ratio 0.736183, 0 fail
+    2 equal factors in E(3): dim V 3, 80 states, largest ratio 0.552945, 0 fail
+    3 equal factors in E(3): dim V 4, 76 states, largest ratio 0.991877, 0 fail
+    3 equal factors in E(3) and one other: dim V 6, 80 states, largest ratio 0.752946, 0 fail
+
+Part E. The Fourier-minus state phi_F = (|0> - |+>)/norm.  It is in the K = -2 part of the pattern holding theta = pi (q >= 5).  There Lemma E's block is [[1, h], [h, 1]] with h real, so its eigenvectors are |0> -+ |+>, and lambda_1 = (1 - h)/(1 - g) must equal S_F = 1 + (sqrt q + 1)(g0 - 2/q).  The test: every mu and lambda_2 smaller in size than S_F.  For k >= 2 the mu are at most max |v| + 2/q, and S_F grows with k.
+  every prime p < 2000: lambda_1 = S_F to 7.4e-16 (relative), eigenvector |0> - |+> to 6.3e-16; smallest margin S_F - max(|mu|, |lambda_2|) at k = 1 (p >= 11) 2.208367 (p = 11), at k = 2 2.222222 (p = 3); imaginary part of v 2.0e-15
+  the bound: sum_(c != +-1) |sighat(c)| <= 2 ln((p - 1)/2) + 1/p at every p < 2000: True; and 1 + (sqrt p + 1)(2/pi - 2/p) - 2 ln((p - 1)/2) - 3/p is positive and increasing from 107 to 10^12 (smallest 0.0412 at 107): True  ok
+
+  The best states of E at q = 3, 5, 7, 9, 11, 13, 17, 19, 23, 25, 27 (all maximizers of the S formula): each must be critical with own eigenvalue S = lambda_1, and every mu and lambda_2 smaller in size than S.
+  q =   3: S = 1.666666667, 4 maximizer(s): theta 1.0000 pi, |beta/alpha| 0.5774: lambda_1 - S +2.2e-16, largest other size 0.333333; theta -0.5000 pi, |beta/alpha| 1.0000: lambda_1 - S -2.2e-16, largest other size 0.333333; theta -1.0000 pi, |beta/alpha| 1.7321: lambda_1 - S +6.7e-16, largest other size 0.333333; theta 0.5000 pi, |beta/alpha| 1.0000: lambda_1 - S -4.4e-16, largest other size 0.333333
+  q =   5: S = 2.109786911, 2 maximizer(s): theta -0.5398 pi, |beta/alpha| 1.0000: lambda_1 - S -8.9e-16, largest other size 0.509787; theta 0.5398 pi, |beta/alpha| 1.0000: lambda_1 - S -8.9e-16, largest other size 0.509787
+  q =   7: S = 2.436176507, 2 maximizer(s): theta -0.5487 pi, |beta/alpha| 1.0000: lambda_1 - S -1.3e-15, largest other size 0.721891; theta 0.5487 pi, |beta/alpha| 1.0000: lambda_1 - S -1.3e-15, largest other size 0.721891
+  q =   9: S = 2.777777778, 3 maximizer(s): theta 0.6667 pi, |beta/alpha| 1.0000: lambda_1 - S -1.8e-15, largest other size 0.555556; theta 1.0000 pi, |beta/alpha| 1.0000: lambda_1 - S +0.0e+00, largest other size 0.555556; theta -0.6667 pi, |beta/alpha| 1.0000: lambda_1 - S -4.4e-16, largest other size 0.555556
+  q =  11: S = 2.972569672, 1 maximizer(s): theta -1.0000 pi, |beta/alpha| 1.0000: lambda_1 - S -8.9e-16, largest other size 0.764203
+  q =  13: S = 3.230585326, 1 maximizer(s): theta 1.0000 pi, |beta/alpha| 1.0000: lambda_1 - S -8.9e-16, largest other size 0.813640
+  q =  17: S = 3.663397575, 1 maximizer(s): theta -1.0000 pi, |beta/alpha| 1.0000: lambda_1 - S -8.9e-16, largest other size 0.870908
+  q =  19: S = 3.851375807, 1 maximizer(s): theta 1.0000 pi, |beta/alpha| 1.0000: lambda_1 - S -1.3e-15, largest other size 1.187487
+  q =  23: S = 4.188625484, 1 maximizer(s): theta -1.0000 pi, |beta/alpha| 1.0000: lambda_1 - S +1.8e-15, largest other size 1.088309
+  q =  25: S = 4.403281573, 1 maximizer(s): theta -1.0000 pi, |beta/alpha| 1.0000: lambda_1 - S +0.0e+00, largest other size 1.268854
+  q =  27: S = 4.671794028, 1 maximizer(s): theta -1.0000 pi, |beta/alpha| 1.0000: lambda_1 - S +0.0e+00, largest other size 1.486609
+  The largest lambda_1 over the parts that reach |0>, against the best S (expectation item 2): 3: 1.666666667 against 1.666666667 (equal); 5: 2.109786911 against 2.109786911 (equal); 7: 2.436176507 against 2.436176507 (equal); 9: 2.581520882 against 2.777777778; 11: 2.931162306 against 2.972569672; 13: 3.135105830 against 3.230585326; 27: 4.082316922 against 4.671794028
+
+  Brute force (Clifford matrices): the whole spectrum of M for phi_F and for products of best states and one-line states.  The state must be the top eigenvector with a simple eigenvalue S, every other eigenvalue smaller in size: a strict local maximum in every direction.
+  phi_F: 9: S 2.777778, next size 0.555556; 27: S 4.671794, next size 1.486609; 81: S 7.419753, next size 4.135802; 25: S 4.403282, next size 1.268854; 125: S 8.688396, next size 5.425969; 49: S 5.809423, next size 2.607067; 11: S 2.972570, next size 0.764203; 121: S 8.467116, next size 5.222596; 13: S 3.230585, next size 0.813640; 169: S 9.768721, next size 6.516046; 17: S 3.663398, next size 0.870908; 19: S 3.851376, next size 1.187487; 23: S 4.188625, next size 1.088309
+  products: best(3) x best(3): S 2.777778, next size 0.555556; best(5) x best(5): S 4.451201, next size 1.075542; best(7) x best(7): S 5.934956, next size 1.758653; phi_F(9) x best(3): S 4.629630, next size 0.925926; phi_F(9) x phi_F(9): S 7.716049, next size 1.543210; phi_F(27) x best(3): S 7.786323, next size 2.477681; phi_F(11) x phi_F(11): S 8.836170, next size 2.271646; phi_F(9) x L+(3): S 4.629630, next size 0.925926; phi_F(9) x L-(3): S 4.133427, next size 2.281576; best(5) x L+(5): S 3.797616, next size 2.309008; phi_F(25) x L+(5): S 7.925907, next size 4.819071; best(5) x L-(5): S 4.196059, next size 1.465093; phi_F(25) x L-(5): S 8.757486, next size 3.057758; phi_F(9) x L-(9): S 7.212843, next size 2.959603
+
+Part F. Two single qudits at every prime p >= 5.  Take phi_1 next to |0> in a part with sigma(0) = +1 (both axes positive, K = 0) and phi_2 next to |0> in a K = 0 part of any pattern m.  Both have S -> 1.  The change v_1 (x) psi_chi (v_1 the top eigenvector of M_1 on E, psi_chi a one-line state of qudit 2) is orthogonal to E (x) E, with eigenvalue lambda_1 v_m(chi).  So E (x) E holds failing states once R_p = (largest lambda_1 over the sigma(0) = +1 patterns)(near_1) > 1, near_1 the two-line page's largest v over the patterns and the nontrivial characters.  Below 2000: R_p computed.  From 191 on: lambda_1 >= (1 + |h|)/(1 + 1/sqrt p) with |h| >= (2(p - 1)/pi - 1)/sqrt p, and, for every pattern, the largest nontrivial v >= |sighat(3)| - 1/p - 2 L(p)/(p - 1), |sighat(3)| = 1/(p sin(3 pi/(2p))) >= 2/(3 pi), L(p) <= 2 ln((p - 1)/2) + 1/p.
+  every prime 5 <= p < 2000: R_p > 1 at each: True (smallest 1.465093, at p = 5; R_5 = 1.465093, R_7 = 1.930317, R_11 = 2.728356, R_13 = 3.154666); the three bounds hold at every one, for every pattern: True  [66 s]
+  the bound F(p) = [(sqrt p - 1)/(sqrt p + 1) + 2(sqrt p - 1)/pi][2/(3 pi) - 1/p - 2 L(p)/(p - 1)]: both factors positive and increasing from 191 to 10^12, F(191) = 1.002367 > 1, F(10^12) = 135095.0: True
+
+Part A True, Part B True, Part C True, Part D True, Part E True, Part F True
+all checks hold: True   [80 s]
