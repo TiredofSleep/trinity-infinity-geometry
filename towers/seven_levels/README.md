@@ -753,6 +753,11 @@ magic. Six predictions were registered with the script, [`cubic_magic.py`](cubic
   it has no zeros, and it is a strict local maximum of mana at every odd prime. So are the norm state and a twisted
   CCZ state. On three wheels, a cubic state has no zeros whenever the Hasse invariant of its cubic part is nonzero
   ([`torus_qutrits/maxima/CCZ.md`](torus_qutrits/maxima/CCZ.md)).
+- **Update, 1 January 2027: where the zeros fall** [FORCED; computed]. On three wheels each Wigner value of a cubic
+  state is a sum over p cubic surfaces, and a zero is a point where all p of them have Frobenius trace 0 on their 27
+  lines. When p is 1 more than a multiple of 3, the zeros of the supersingular states never fill a line through the
+  origin and never sit at the origin. None was found from 31 to 97, and why they stop is open
+  ([`torus_qutrits/maxima/LINES.md`](torus_qutrits/maxima/LINES.md)).
 
 ## 15. Round 14: the triangle, the planes and the Smith chart [FORCED; measured; READING]
 

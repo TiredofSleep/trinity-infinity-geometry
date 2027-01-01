@@ -223,3 +223,56 @@ Theorem P covers stabilizers of order prime to p. On one qudit, the zero-free st
     - The Fermat cubic is zero-free exactly at 7 and 13. Confidence: 95%.
     - At 5 and 11, K(0) = −p a_p for every curve, so the supersingular ones have zeros. Confidence: 95%.
     - At 7 and 13, at least half of the curves are zero-free. Confidence: 50%.
+
+## Addendum: the 27 lines on the fibre surfaces (written before its computation)
+
+*1 January 2027, after `ccz.py` was pushed (94d4068) and before `lines.py` existed. Exploration on Brayden's "yes, keep going", not a sealed round. Here p ≡ 1 mod 3 unless a line says otherwise.*
+
+### Setting
+
+- The state is a smooth Weierstrass cubic f₃ = m(y²z − x³ − Axz² − Bz³) on three qudits, with m a cube-class multiplier. E is the curve f₃ = 0, and a_p = p + 1 − #E(F_p).
+- For b ∈ F_p³ and c ∈ F_p, N_b(c) counts the z ∈ F_p³ with 2f₃(z) + b·z = c. So Φ(b) = Σ_c N_b(c) ω^c.
+- The projective closure of that fibre is the cubic surface X_{b,c}: 2f₃(z) + (b·z)w² − cw³ = 0 in P³. Its plane w = 0 cuts out E, so N_b(c) = #X_{b,c}(F_p) − #E(F_p).
+- Put T(b,c) = (N_b(c) − p² − a_p)/p. When X_{b,c} is smooth, the point count of a cubic surface makes T(b,c) the trace of Frobenius on the E₆ part of its Picard lattice. That trace is read off the 27 lines.
+
+### What was seen before this addendum
+
+Three scratch scripts ran, at 7 and 13 only.
+- **The value at b = 0** matched Φ(0) = −p a_p + 2p Re(χ(2) g(χ̄) t_χ) for every state printed. Here χ is a cubic character, g(χ̄) is its Gauss sum, and t_χ = p⁻¹ Σ χ(f₃(P)) over the projective plane. |t_χ| was 1 on every supersingular curve printed and √3 on the j = 0 curves.
+- **Zeros by line type.** The lines L_b: b·z = 0 of the plane were sorted by how they meet E: three rational points, one, none, tangent, or flex tangent. The zeros of the supersingular states never fell on a three-point line or on the flex tangent. They never fell on both halves b and νb of one line (ν a non-square).
+- **W(E₆) on the 27 lines** (order 51840). Nineteen pairs (trace on E₆, rational lines) occur. The elements that fix a tritangent trio act on it in one of three ways, with these possible traces:
+  - each line fixed: −2, 0, 1, 2, 3, 4, 6;
+  - two lines swapped: −2 to 2;
+  - a 3-cycle: −3 to 1.
+
+Derived by hand, not yet checked by machine:
+- **Integrality.** T(b,c) is always an integer, by the Chevalley–Warning congruence of Theorem H.
+- **Zeros.** Φ(b)/p = Σ_c T(b,c) ω^c and Σ_c T(b,c) = −a_p. So, for p ≥ 5, b is a zero exactly when a_p = 0 and T(b,c) = 0 for every c.
+- **Singular fibres.** X_{b,c} is singular exactly when c is a critical value of z ↦ 2f₃(z) + b·z. There are at most eight over F̄_p, in pairs ±c. c = 0 is one exactly when L_b is tangent to E.
+- **The Eckardt fibre.** For b ≠ 0, the point (0:0:0:1) lies on X_{b,0}. Its tangent plane b·z = 0 cuts out three lines through it: the cone over L_b ∩ E. The map w ↦ −w preserves X_{b,0}, and twisting by it gives X_{νb,0}. Counting points on the lines through the origin gives T(b,0) + T(νb,0) = 2(r_b − 1), with r_b = #(L_b ∩ E)(F_p).
+- **The line sum.** For b ≠ 0 and any c, Σ_{μ≠0} T(μb, c) = M_b(c) − p − a_p − T(0,c). Here M_b(c) counts the points z of the plane b·z = 0 with 2f₃(z) = c.
+- **No full lines.** Suppose Φ(μb) = 0 for every μ ≠ 0. Then the line sum at c = 0 forces r_b = 1 and a_p = 0. At c ≠ 0 it forces τ_b = t_χ, where τ_b = Σ χ(f₃) over the rational points of L_b.
+  - On a flex tangent the count M_b(c) is 0 or 3p, which is too far from p.
+  - Otherwise |τ_b|² = p, while every T(0,c) ≥ −3 gives |t_χ| ≤ 3.
+  - At p = 7, |t_χ|² = 7 would make the three values T(0,c) either {1, 4, −5} or {−1, −4, 5}. No element of W(E₆) has trace −4 or ±5.
+  - So at no p ≡ 1 mod 3 does a line through the origin (0 removed) lie in the zero set.
+- **Which Frobenius.** The cubic surfaces with E as a hyperplane section correspond to homomorphisms from the E₆ weight lattice to E. Those with Frobenius w number det(p − a_p w + w²) on E₆. So, over all such surfaces, the Frobenius is not uniform on W(E₆): it is weighted by that determinant.
+
+### Expectations (scored on the results page)
+
+12. **The dictionary**, at 7 and 13, every b and c. It covers the supersingular states and nine ordinary ones at each prime: y² = x³ + 1, y² = x³ + ν and one more curve, each with its three cube classes.
+    - T(b,c) is an integer, Σ_c T(b,c) ω^c equals Φ(b)/p, and every zero has T(b,·) = 0. Confidence: 99%.
+    - The singular fibres sit exactly at the rational critical values. c = 0 is among them exactly when L_b is tangent. Confidence: 95%.
+    - Every smooth fibre's pair (T, rational lines) is one of the 19 pairs of W(E₆). Confidence: 95%.
+13. **The Eckardt fibre**, at 7, 13 and 19, every b ≠ 0.
+    - T(b,0) + T(νb,0) = 2(r_b − 1). Confidence: 99%.
+    - For L_b not tangent, T(b,0) lies in the trace set above for the way Frobenius acts on the three lines. Confidence: 90%.
+14. **The line sum** holds for every b ≠ 0 and every c at 7, 13 and 19. Confidence: 99%.
+15. **No full lines.** The proof survives checking, and no state tested at any prime of this addendum has a line of zeros. Confidence: 90%.
+16. **Nineteen, by line type.** The zeros at 19 have not yet been sorted this way.
+    - No zero of a supersingular state at 19 falls on a three-point line or on a flex tangent. Confidence: 60%.
+    - If a zero b does fall on a three-point line, then T(νb,0) = 4 and X_{νb,0} has exactly 15 rational lines. This is forced by item 13 and the trace table. Confidence: 95%.
+17. **Larger primes.** Supersingular states at 43, 61, 67, 73, 79 and 97:
+    - no zeros at all. Confidence: 80%.
+    - |t_χ| = 1 on every supersingular state tested, so b = 0 is never a zero. Confidence: 75%.
+18. **Exploratory: which Frobenius classes.** Pool the smooth fibres of the supersingular states, at 7 and separately at 13. The distribution of T there is closer, in total variation, to W(E₆) weighted by det(p − a_p w + w²) than to the uniform W(E₆). Confidence: 40%.

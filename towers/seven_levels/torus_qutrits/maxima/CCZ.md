@@ -230,7 +230,7 @@ Beyond what was registered, at 5, 7, 11 and 13 a Weierstrass state was zero-free
 ## Dead ends and limits
 
 - **The fourth moment cannot do it.** Hölder with the exact second and fourth moments gives Σ_t |K(t)| ≥ (p^(3/2)/√2)(1 − 3/(4p) + …), just below what Lemma 2 needs. The linear program shows this is no accident: through degree 4 the best possible bound is exactly the threshold. The sixth moment, a modular form's coefficients, was needed.
-- **No formula for Φ(0) at p ≡ 1 mod 3.** A scratch probe found Φ(0)/a_p to differ from curve to curve, at 7, 13 and 19. Where the supersingular states' zeros sit at these primes is open.
+- **No formula for Φ(0) at p ≡ 1 mod 3.** A scratch probe found Φ(0)/a_p to differ from curve to curve, at 7, 13 and 19. Where the supersingular states' zeros sit at these primes is open. *Later (2027-01-01):* [`LINES.md`](LINES.md) gives Φ(0) in closed form through a cubic character sum, and proves it is never 0 at these primes. It also proves that the zeros never fill a line through the origin, and sorts them by the 27 lines of the fibre surfaces. Why they stop after 19 is still open.
 - **The converse of Theorem H fails** at 19, 31 and 37 (item 4). So on three qudits, "zero-free" is not the same as "H ≢ 0".
 - **Only three qudits.**
   - On two qudits, (F − c)^(p−1) has degree up to 3(p − 1), more than 2(p − 1). So several monomials survive Step 1's sum, with coefficients that depend on b and c, and there is no uniform congruence. Zeros do occur there.
