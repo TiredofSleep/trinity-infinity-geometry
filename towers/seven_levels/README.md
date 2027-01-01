@@ -749,6 +749,10 @@ magic. Six predictions were registered with the script, [`cubic_magic.py`](cubic
   ceiling: the semicircle's 0.849 again.
   - [READING] A coin by p mod 3: the best two-wheel cubic splits into three rational lines when p is 2 more than a
     multiple of 3, and has one rational root when p is 1 more, at all seven primes from 5 to 23.
+- **Update, 31 December 2026: the CCZ-type state at every prime** [FORCED]. Its Wigner values are Kloosterman sums, so
+  it has no zeros, and it is a strict local maximum of mana at every odd prime. So are the norm state and a twisted
+  CCZ state. On three wheels, a cubic state has no zeros whenever the Hasse invariant of its cubic part is nonzero
+  ([`torus_qutrits/maxima/CCZ.md`](torus_qutrits/maxima/CCZ.md)).
 
 ## 15. Round 14: the triangle, the planes and the Smith chart [FORCED; measured; READING]
 

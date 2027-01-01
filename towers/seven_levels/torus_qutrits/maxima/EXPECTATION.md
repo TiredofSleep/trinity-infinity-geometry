@@ -161,3 +161,65 @@ The one-qudit page left one family open above p = 1000: the dicyclic lines of or
 6. **Exploratory: the stretch families far out.** At primes near 10⁵, ρ of the stretch torus's dicyclic lines lies between 0.76 and 0.83. Confidence: 60%.
 
 If items 1 to 3 hold, the conjecture for one qudit at a prime p comes down to the spectral condition on the dicyclic lines.
+
+## Addendum: the qudit CCZ state and the cubic-phase states (written before its computation)
+
+*31 December 2026, after the no-zeros page was pushed (cf03be7), on Brayden's "yes, no worries on the download... keep going". Exploration, not a sealed round.*
+
+### The question
+
+Theorem P covers stabilizers of order prime to p. On one qudit, the zero-free states it misses are the T states at p ≡ 1 mod 3 (Theorem T). On n qudits the T states have relatives: the cubic-phase states ψ_f = p^(−n/2) Σ_x ω^(f(x)) |x⟩, for f a cubic polynomial on F_p^n. Each is a Clifford-stabilizer state, since the diagonal gate of f turns every shift into a Clifford operation. Their stabilizers have order divisible by p. The best known is the CCZ state, f = x₁x₂x₃ on three qudits. Erew and Goldstein tested single qutrits and ququints. Which cubic-phase states have no zeros, and are those strict local maxima of mana?
+
+### What was already seen before this addendum was written (by hand and in one scratch computation, not yet checked)
+
+- **The Wigner function.** For a cubic polynomial f with cubic part f₃, f(x + z) − f(x − z) = 2∇f(x)·z + 2f₃(z). So W(x, m) = p^(−2n) K(2∇f(x) + m), with K(b) = Σ_z ω^(2f₃(z) + b·z). For each x, the map m ↦ b is one-to-one, so every value K(b) appears exactly pⁿ times, and S = p^(−n) Σ_b |K(b)|.
+- **The CCZ state.** Summing over z₃ first gives K(b) = p·Kl(b₁, −b₂b₃/2) when b₃ ≠ 0, with Kl(a, c) = Σ_(z≠0) ω^(az + c/z), and K(b) = p(p[b₁ = 0] + p[b₂ = 0] − 1) when b₃ = 0. So
+  S = p^(−2) [(p − 1)² Σ_(t≠0) |K(t)| + 6(p − 1)² + 2p − 1],
+  with K(t) = Kl(1, t), the Kloosterman sum. At p = 3 this gives S = 41/9 and ρ = 0.877.
+- **No zeros.** Every Kloosterman sum is ≡ p − 1 ≡ −1 modulo a prime above p, since ω^k ≡ 1 there. The values at b₃ = 0 are p times −1, p − 1 or 2p − 1. So K(b)/p ≡ −1 at every b, and the CCZ state has no Wigner zeros at any odd prime, p = 3 included. It is critical (criticality by symmetry, on the local-maxima page), so by Lemma 2 it is a strict local maximum wherever S > √(p³/2).
+- **Hölder falls just short.** With the exact moments Σ_t K(t)² = p² − p − 1 and Σ_t K(t)⁴ = 2p³ − 3p² − 3p − 1, Hölder gives Σ_t |K(t)| ≥ (p^(3/2)/√2)(1 − 3/(4p) + ...), just below what Lemma 2 needs. A scratch linear program shows why. Among distributions on [−2, 2] with the semicircle's moments through degree 4, the smallest mean of |x| is exactly 1/√2. Through degree 6 it is 0.753197, and through degree 8 it is 0.788675.
+- **The sixth moment is classical.** Σ_t K(t)⁶ = 5p⁴ − 10p³ − (b(p) + 9)p² − 5p − 1, with b(p) the coefficients of (η(τ)η(2τ)η(3τ)η(6τ))² (Hulek, Spandaw, van Geemen and van Straten). This repository checked it at every prime to 199 (`verify_sixth_moment.py`). With Deligne's bound |b(p)| ≤ 2p^(3/2), a degree-6 polynomial minorant of |x| on [−2, 2] should prove S > √(p³/2) for all large p.
+- **Two qudits, by hand.** For a binary cubic form f, split F_p² into the lines through 0. Then K(b) = −p + p·#{rational roots v of f with b·v = 0} + Σ C(2f(v), b·v) over the other lines, with C(a, c) = Σ_t ω^(at³ + ct), the one-qudit T-state sum. Hence:
+  - f = x²y has zeros at every odd p: K(b) = 0 whenever −b₂/2 is a non-square.
+  - At p ≡ 2 mod 3, C(a, 0) = 0, so K(0) = p(r − 1), with r the number of rational roots. The forms with exactly one rational root have a zero at b = 0.
+- **Literature (searched 2026-12-31).** No source found that links the CCZ state's Wigner function to Kloosterman sums, or that treats zeros of cubic-phase Wigner functions. Meyer, Šupić, Markham and Grosshans (arXiv:2405.14367) write the Wigner function of a Bell state turned by a one-qudit cubic gate as a one-variable cubic sum.
+
+### Expectations for the checks (scored on the results page)
+
+1. **The formula.** For random cubic polynomials on two and three qudits at p = 3, 5 and 7, W(x, m) = p^(−2n) K(2∇f(x) + m) matches the direct Wigner function to 10⁻¹². Confidence: 95%.
+2. **CCZ, closed form.** At p = 3, 5, 7 and 11 the Kloosterman form matches the CCZ state's direct Wigner function to 10⁻¹², there are no zeros, and S matches the formula above. Confidence: 95%.
+3. **CCZ, spectrum.** At p = 3, 5 and 7 the CCZ state is the simple top eigenvector of its sign operator, so a strict local maximum of mana by the whole spectrum. Confidence: 90%.
+4. **CCZ, every prime.** A degree-6 minorant with the exact moments and Deligne's bound proves S > √(p³/2) for every prime p ≥ p₀ with p₀ ≤ 1000, and direct computation covers 3 ≤ p < p₀. So the CCZ state is a strict local maximum of mana at every odd prime. Confidence: 75%.
+5. **CCZ far out.** At the primes from 99 000 to 101 000, ρ of the CCZ state is within 0.005 of 8/(3π) = 0.848826. Confidence: 80%.
+6. **Exploratory: two qudits.** Representatives of every type of binary cubic form, at every prime from 3 to 23:
+   - x²y has zeros at every prime, and at p ≡ 2 mod 3 the one-root type has a zero at b = 0. Confidence: 95%.
+   - Each of the other types has zeros at some prime from 3 to 23. Confidence: 50%.
+   - Every zero-free one is a strict local maximum by its whole spectrum, as the conjecture says. Confidence: 70%.
+
+## Addendum: three-qudit cubic forms, nodes and cusps (written before its computation)
+
+*31 December 2026, the same day, after Parts A to C of `ccz.py` ran (CCZ strict by its spectrum at 3, 5, 7 and 11) and while its Part D ran. Nothing below had been computed. Exploration, not a sealed round.*
+
+### What was seen by hand before this addendum
+
+- **Forms linear in one variable.** Suppose the cubic part is f₃(z) = z₃ g(z₁, z₂) + h(z₁, z₂), with g a binary quadratic form and h a binary cubic form. Summing over z₃ gives K(b) = p Σ ω^(2h(z′) + b′·z′), over the points z′ = (z₁, z₂) with g(z′) = −b₃/2. Since ω ≡ 1 modulo a prime above p, K(b)/p is congruent there to the number of those points.
+  - *g nondegenerate.* The number is p − 1 or 2p − 1 when −det g is a square, and p + 1 or 1 when it is not. So K(b)/p ≡ −η(−det g) = ±1, and the state has no Wigner zeros at any odd prime, whatever h is. CCZ is g = z₁z₂, h = 0.
+  - *g of rank 1,* say g = z₁². The set is empty when −b₃/2 is a non-square, so K(b) = 0 there: zeros at every odd prime, whatever h is.
+  - For p ≠ 3, f₃ has this shape in some coordinates exactly when the plane cubic f₃ = 0 has a rational singular point, with tangent cone g = 0. So a rational node gives no zeros and a rational cusp gives zeros.
+- **The twisted CCZ state,** g = z₁² − εz₂² with ε a non-square, h = 0. The circle-sum lemma of `verify_sixth_moment.py` gives K(b) ∈ {p(p + 1), −p K(t), p}. Hence S = p^(−2) [(p² − 1)(1 + Σ_t |K(t)|) + p²]. This exceeds the CCZ state's S by 2(p − 1)(Σ_t |K(t)| − 2p + 3)/p², which is ≥ 0 whenever Σ_t |K(t)| ≥ 2p − 3. At p = 3 both are 41/9.
+- **Smooth cubics.** At p ≡ 2 mod 3, cubing is one-to-one on F_p, so K(0) = −p a_p, with a_p = p + 1 − #E(F_p) for the curve E: f₃ = 0. A smooth cubic then has a zero at b = 0 exactly when it is supersingular. The Fermat cubic x³ + y³ + z³ gives a product of three one-qudit cubic-phase states. By Theorem T of the one-qudit page, it is zero-free exactly when p ≡ 1 mod 3.
+
+### Expectations (scored on the results page)
+
+7. **Nodes.** For random h, with g = z₁z₂ and with g = z₁² − εz₂², at p = 3, 5, 7 and 11: no zeros. Confidence: 95%.
+8. **Cusps.** With g = z₁² and random h, at the same primes: zeros at every prime. Confidence: 95%.
+9. **The twisted CCZ state.**
+   - Its S formula matches the direct Wigner function at p = 3, 5, 7 and 11, with no zeros, and it is strict by its whole spectrum there.
+   - Σ_t |K(t)| ≥ 2p − 3 at every prime 3 ≤ p < 2·10⁵.
+   - So, with the CCZ result, it is a strict local maximum at every odd prime.
+   Confidence: 90%.
+10. **Nodes, strictness.** Every random nodal example at p = 3, 5 and 7 is strict by its whole spectrum, as the conjecture says. Confidence: 60%.
+11. **Exploratory: smooth cubics.** Weierstrass cubics y²z − x³ − axz² − bz³ (4a³ + 27b² ≠ 0), each cube class, at p = 5, 7, 11 and 13; and the Fermat cubic.
+    - The Fermat cubic is zero-free exactly at 7 and 13. Confidence: 95%.
+    - At 5 and 11, K(0) = −p a_p for every curve, so the supersingular ones have zeros. Confidence: 95%.
+    - At 7 and 13, at least half of the curves are zero-free. Confidence: 50%.
