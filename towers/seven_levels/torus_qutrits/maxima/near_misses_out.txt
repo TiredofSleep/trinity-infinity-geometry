@@ -1,0 +1,88 @@
+near_misses.py -- how close the supersingular cubic-phase states come to a Wigner zero (2027-01-01)
+D(b) = sum_c T(b,c)^2 >= 0, with equality exactly at the zeros; over b its mean is p - 1
+
+p = 7: 2 supersingular curves up to (u^4 A, u^6 B)
+    A= 1 B= 0 j= 6: zeros  48; nearest miss D =  4 = 0.667 (p - 1), with 4 of the 7 slices off trace 0; sd 1.755 sqrt p; zero is 1.29 sd below the mean; checks True
+    A= 3 B= 0 j= 6: zeros  54; nearest miss D =  4 = 0.667 (p - 1), with 4 of the 7 slices off trace 0; sd 1.755 sqrt p; zero is 1.29 sd below the mean; checks True
+    [0 s]
+p = 13: 2 supersingular curves up to (u^4 A, u^6 B)
+    A= 1 B= 4 j= 5: zeros  30; nearest miss D =  4 = 0.333 (p - 1), with 4 of the 13 slices off trace 0; sd 1.977 sqrt p; zero is 1.68 sd below the mean; checks True
+    A= 4 B= 6 j= 5: zeros  36; nearest miss D =  4 = 0.333 (p - 1), with 4 of the 13 slices off trace 0; sd 1.750 sqrt p; zero is 1.90 sd below the mean; checks True
+    [0 s]
+p = 19: 4 supersingular curves up to (u^4 A, u^6 B)
+    A= 1 B= 0 j=18: zeros   0; nearest miss D =  4 = 0.222 (p - 1), with 4 of the 19 slices off trace 0; sd 1.909 sqrt p; zero is 2.16 sd below the mean; checks True
+    A= 2 B= 0 j=18: zeros   0; nearest miss D =  4 = 0.222 (p - 1), with 4 of the 19 slices off trace 0; sd 1.909 sqrt p; zero is 2.16 sd below the mean; checks True
+    A= 2 B= 3 j= 7: zeros   0; nearest miss D =  4 = 0.222 (p - 1), with 4 of the 19 slices off trace 0; sd 1.829 sqrt p; zero is 2.26 sd below the mean; checks True
+    A= 2 B=16 j= 7: zeros  18; nearest miss D =  4 = 0.222 (p - 1), with 4 of the 19 slices off trace 0; sd 1.985 sqrt p; zero is 2.08 sd below the mean; checks True
+    [0 s]
+p = 31: 6 supersingular curves up to (u^4 A, u^6 B)
+    A= 1 B= 0 j=23: zeros   0; nearest miss D =  8 = 0.267 (p - 1), with 8 of the 31 slices off trace 0; sd 1.944 sqrt p; zero is 2.77 sd below the mean; checks True
+    A= 1 B= 6 j= 2: zeros   0; nearest miss D =  8 = 0.267 (p - 1), with 8 of the 31 slices off trace 0; sd 1.944 sqrt p; zero is 2.77 sd below the mean; checks True
+    A= 1 B=25 j= 2: zeros   0; nearest miss D =  8 = 0.267 (p - 1), with 8 of the 31 slices off trace 0; sd 1.944 sqrt p; zero is 2.77 sd below the mean; checks True
+    A= 3 B= 0 j=23: zeros   0; nearest miss D =  8 = 0.267 (p - 1), with 8 of the 31 slices off trace 0; sd 1.944 sqrt p; zero is 2.77 sd below the mean; checks True
+    A= 3 B= 9 j= 4: zeros   0; nearest miss D =  8 = 0.267 (p - 1), with 8 of the 31 slices off trace 0; sd 1.895 sqrt p; zero is 2.84 sd below the mean; checks True
+    A= 3 B=22 j= 4: zeros   0; nearest miss D =  4 = 0.133 (p - 1), with 4 of the 31 slices off trace 0; sd 1.991 sqrt p; zero is 2.71 sd below the mean; checks True
+    [1 s]
+p = 37: 2 supersingular curves up to (u^4 A, u^6 B)
+    A= 1 B= 5 j= 8: zeros   0; nearest miss D = 12 = 0.333 (p - 1), with 12 of the 37 slices off trace 0; sd 1.912 sqrt p; zero is 3.10 sd below the mean; checks True
+    A= 3 B= 3 j= 8: zeros   0; nearest miss D =  8 = 0.222 (p - 1), with 8 of the 37 slices off trace 0; sd 1.993 sqrt p; zero is 2.97 sd below the mean; checks True
+    [0 s]
+p = 43: 4 supersingular curves up to (u^4 A, u^6 B)
+    A= 1 B= 0 j= 8: zeros   0; nearest miss D = 12 = 0.286 (p - 1), with 12 of the 43 slices off trace 0; sd 1.959 sqrt p; zero is 3.27 sd below the mean; checks True
+    A= 2 B= 0 j= 8: zeros   0; nearest miss D = 16 = 0.381 (p - 1), with 16 of the 43 slices off trace 0; sd 1.959 sqrt p; zero is 3.27 sd below the mean; checks True
+    A= 2 B=15 j=41: zeros   0; nearest miss D = 12 = 0.286 (p - 1), with 12 of the 43 slices off trace 0; sd 1.924 sqrt p; zero is 3.33 sd below the mean; checks True
+    A= 2 B=28 j=41: zeros   0; nearest miss D = 12 = 0.286 (p - 1), with 12 of the 43 slices off trace 0; sd 1.994 sqrt p; zero is 3.21 sd below the mean; checks True
+    [2 s]
+p = 61: 6 supersingular curves up to (u^4 A, u^6 B)
+    A= 1 B=30 j=50: zeros   0; nearest miss D = 24 = 0.400 (p - 1), with 24 of the 61 slices off trace 0; sd 1.947 sqrt p; zero is 3.95 sd below the mean; checks True
+    A= 2 B=21 j= 9: zeros   0; nearest miss D = 20 = 0.333 (p - 1), with 20 of the 61 slices off trace 0; sd 1.922 sqrt p; zero is 4.00 sd below the mean; checks True
+    A= 2 B=24 j=41: zeros   0; nearest miss D = 20 = 0.333 (p - 1), with 20 of the 61 slices off trace 0; sd 1.971 sqrt p; zero is 3.90 sd below the mean; checks True
+    A= 3 B=12 j=50: zeros   0; nearest miss D = 16 = 0.267 (p - 1), with 16 of the 61 slices off trace 0; sd 1.996 sqrt p; zero is 3.85 sd below the mean; checks True
+    A= 6 B=16 j= 9: zeros   0; nearest miss D = 22 = 0.367 (p - 1), with 19 of the 61 slices off trace 0; sd 2.020 sqrt p; zero is 3.80 sd below the mean; checks True
+    A= 6 B=27 j=41: zeros   0; nearest miss D = 24 = 0.400 (p - 1), with 24 of the 61 slices off trace 0; sd 1.971 sqrt p; zero is 3.90 sd below the mean; checks True
+    [12 s]
+p = 67: 4 supersingular curves up to (u^4 A, u^6 B)
+    A= 1 B= 0 j=53: zeros   0; nearest miss D = 20 = 0.303 (p - 1), with 20 of the 67 slices off trace 0; sd 1.974 sqrt p; zero is 4.08 sd below the mean; checks True
+    A= 1 B=27 j=66: zeros   0; nearest miss D = 22 = 0.333 (p - 1), with 19 of the 67 slices off trace 0; sd 2.018 sqrt p; zero is 4.00 sd below the mean; checks True
+    A= 1 B=40 j=66: zeros   0; nearest miss D = 28 = 0.424 (p - 1), with 28 of the 67 slices off trace 0; sd 1.929 sqrt p; zero is 4.18 sd below the mean; checks True
+    A= 2 B= 0 j=53: zeros   0; nearest miss D = 24 = 0.364 (p - 1), with 18 of the 67 slices off trace 0; sd 1.974 sqrt p; zero is 4.08 sd below the mean; checks True
+    [12 s]
+p = 73: 4 supersingular curves up to (u^4 A, u^6 B)
+    A= 1 B=14 j=56: zeros   0; nearest miss D = 28 = 0.389 (p - 1), with 28 of the 73 slices off trace 0; sd 1.955 sqrt p; zero is 4.31 sd below the mean; checks True
+    A= 3 B= 6 j=56: zeros   0; nearest miss D = 28 = 0.389 (p - 1), with 28 of the 73 slices off trace 0; sd 1.996 sqrt p; zero is 4.22 sd below the mean; checks True
+    A= 5 B=15 j= 9: zeros   0; nearest miss D = 24 = 0.333 (p - 1), with 24 of the 73 slices off trace 0; sd 2.017 sqrt p; zero is 4.18 sd below the mean; checks True
+    A=11 B= 4 j= 9: zeros   0; nearest miss D = 24 = 0.333 (p - 1), with 24 of the 73 slices off trace 0; sd 1.935 sqrt p; zero is 4.36 sd below the mean; checks True
+    [19 s]
+p = 79: 10 supersingular curves up to (u^4 A, u^6 B)
+    A= 1 B= 0 j=69: zeros   0; nearest miss D = 32 = 0.410 (p - 1), with 26 of the 79 slices off trace 0; sd 1.978 sqrt p; zero is 4.44 sd below the mean; checks True
+    A= 1 B= 5 j=21: zeros   0; nearest miss D = 28 = 0.359 (p - 1), with 28 of the 79 slices off trace 0; sd 1.978 sqrt p; zero is 4.44 sd below the mean; checks True
+    A= 1 B=24 j=17: zeros   0; nearest miss D = 24 = 0.308 (p - 1), with 24 of the 79 slices off trace 0; sd 2.015 sqrt p; zero is 4.35 sd below the mean; checks True
+    A= 1 B=55 j=17: zeros   0; nearest miss D = 32 = 0.410 (p - 1), with 32 of the 79 slices off trace 0; sd 1.940 sqrt p; zero is 4.52 sd below the mean; checks True
+    A= 1 B=74 j=21: zeros   0; nearest miss D = 32 = 0.410 (p - 1), with 20 of the 79 slices off trace 0; sd 1.978 sqrt p; zero is 4.44 sd below the mean; checks True
+    A= 3 B= 0 j=69: zeros   0; nearest miss D = 32 = 0.410 (p - 1), with 32 of the 79 slices off trace 0; sd 1.978 sqrt p; zero is 4.44 sd below the mean; checks True
+    A= 3 B= 5 j=64: zeros   0; nearest miss D = 28 = 0.359 (p - 1), with 16 of the 79 slices off trace 0; sd 1.997 sqrt p; zero is 4.39 sd below the mean; checks True
+    A= 3 B=21 j=15: zeros   0; nearest miss D = 32 = 0.410 (p - 1), with 32 of the 79 slices off trace 0; sd 2.015 sqrt p; zero is 4.35 sd below the mean; checks True
+    A= 3 B=58 j=15: zeros   0; nearest miss D = 28 = 0.359 (p - 1), with 28 of the 79 slices off trace 0; sd 1.940 sqrt p; zero is 4.52 sd below the mean; checks True
+    A= 3 B=74 j=64: zeros   0; nearest miss D = 32 = 0.410 (p - 1), with 32 of the 79 slices off trace 0; sd 1.959 sqrt p; zero is 4.48 sd below the mean; checks True
+    [67 s]
+p = 97: 4 supersingular curves up to (u^4 A, u^6 B)
+    A= 1 B=22 j=20: zeros   0; nearest miss D = 40 = 0.417 (p - 1), with 40 of the 97 slices off trace 0; sd 1.966 sqrt p; zero is 4.96 sd below the mean; checks True
+    A= 2 B=34 j=20: zeros   0; nearest miss D = 40 = 0.417 (p - 1), with 40 of the 97 slices off trace 0; sd 1.997 sqrt p; zero is 4.88 sd below the mean; checks True
+    A= 5 B=37 j= 1: zeros   0; nearest miss D = 40 = 0.417 (p - 1), with 34 of the 97 slices off trace 0; sd 1.951 sqrt p; zero is 5.00 sd below the mean; checks True
+    A= 7 B=16 j= 1: zeros   0; nearest miss D = 44 = 0.458 (p - 1), with 44 of the 97 slices off trace 0; sd 2.013 sqrt p; zero is 4.84 sd below the mean; checks True
+    [69 s]
+
+Summary: p, curves with zeros, nearest miss D (over the curves), sd / sqrt p, (p - 1) / sd
+  p =  7: zeros on 2 of 2; nearest miss 4; sd 1.75 to 1.75 sqrt p; a zero is 1.29 to 1.29 sd below the mean
+  p = 13: zeros on 2 of 2; nearest miss 4; sd 1.75 to 1.98 sqrt p; a zero is 1.68 to 1.90 sd below the mean
+  p = 19: zeros on 1 of 4; nearest miss 4; sd 1.83 to 1.99 sqrt p; a zero is 2.08 to 2.26 sd below the mean
+  p = 31: zeros on 0 of 6; nearest miss 4 to 8; sd 1.90 to 1.99 sqrt p; a zero is 2.71 to 2.84 sd below the mean
+  p = 37: zeros on 0 of 2; nearest miss 8 to 12; sd 1.91 to 1.99 sqrt p; a zero is 2.97 to 3.10 sd below the mean
+  p = 43: zeros on 0 of 4; nearest miss 12 to 16; sd 1.92 to 1.99 sqrt p; a zero is 3.21 to 3.33 sd below the mean
+  p = 61: zeros on 0 of 6; nearest miss 16 to 24; sd 1.92 to 2.02 sqrt p; a zero is 3.80 to 4.00 sd below the mean
+  p = 67: zeros on 0 of 4; nearest miss 20 to 28; sd 1.93 to 2.02 sqrt p; a zero is 4.00 to 4.18 sd below the mean
+  p = 73: zeros on 0 of 4; nearest miss 24 to 28; sd 1.93 to 2.02 sqrt p; a zero is 4.18 to 4.36 sd below the mean
+  p = 79: zeros on 0 of 10; nearest miss 24 to 32; sd 1.94 to 2.02 sqrt p; a zero is 4.35 to 4.52 sd below the mean
+  p = 97: zeros on 0 of 4; nearest miss 40 to 44; sd 1.95 to 2.01 sqrt p; a zero is 4.84 to 5.00 sd below the mean
+every residue of 7, 13 and 19 mod 4, 5, 8 and 9 recurs among 31 to 97: True
+all checks hold: True   [183 s]

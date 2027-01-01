@@ -50,7 +50,7 @@ Here f₃ is a smooth ternary cubic form, E is its curve f₃ = 0 in the plane, 
    The other supersingular curves at 19 have no zeros. Those are A = 1 and A = 2 with B = 0 (j = 1728), and A = 2, B = 3 (j = 7), the quadratic twist of the last row's curve.
    - **A zero on a three-point line** [FORCED]. If b is a zero and L_b is a three-point line, then X_(νb,0) has Frobenius trace 4. So its Frobenius is a reflection of W(E₆), and the surface has exactly 15 rational lines. This is what happens at 19 [computed].
    - **The other two types** [FORCED]. On a no-point line, a zero b has T(νb,0) = −2, so νb is not a zero. On a one-point line, T(b,0) and T(νb,0) vanish together.
-   - **The zeros stop.** No supersingular state at 31, 37, 43, 61, 67, 73, 79 or 97 has a zero [computed]. That is 120 states, and every value with |Φ(b)| < 0.05p was tested exactly. Why they stop is open.
+   - **The zeros stop.** No supersingular state at 31, 37, 43, 61, 67, 73, 79 or 97 has a zero [computed]. That is 120 states, and every value with |Φ(b)| < 0.05p was tested exactly. Why they stop is open, but the nearest misses move steadily away from zero as p grows (Dead ends, below).
 5. **Which Frobenius classes** [computed, exploratory]. Pool the smooth fibres of the supersingular states. The distribution of T is closer, in total variation, to W(E₆) weighted by det(p − a_p w + w²) than to the uniform W(E₆): 0.0640 against 0.0700 at 7, and 0.0373 against 0.0412 at 13. The ordinary states show the same more strongly: 0.0522 against 0.1171 at 7, and 0.0471 against 0.0776 at 13. Neither model fits closely.
 
 ## The proofs
@@ -217,7 +217,7 @@ Eleven of twelve held. The failure is the bet on where the zeros at 19 would sit
 
 ## Checks
 
-`lines.py` runs every check below and writes [`lines_out.txt`](lines_out.txt). It is one process at below-normal priority, and takes about 15 minutes.
+`lines.py` runs every check below but the last, and writes [`lines_out.txt`](lines_out.txt). It is one process at below-normal priority, and takes about 15 minutes.
 - **Part A, W(E₆).** The group was generated from six simple reflections on Z⁷ with the form diag(1, −1⁶). It has order 51840 and 25 characteristic polynomials on E₆. There are 19 pairs (trace, fixed lines) and 45 tritangent trios. The Eckardt involution has trace −2 and fixes 3 lines.
   - The pairs used in the proof of Theorem O: no fixed line goes with traces −3 to 1, and 3 fixed lines with −2, 0, 1 and 2. The 240 elements with 9 fixed lines all have trace 3, and only the identity fixes all 27.
   - The elements fixing a trio number 192 (each line fixed), 576 (a swap) and 384 (a 3-cycle).
@@ -248,11 +248,22 @@ Eleven of twelve held. The failure is the bet on where the zeros at 19 would sit
 - **Part G** [after the run], t_χ against the flexes.
   - Every smooth Weierstrass curve at 7, 13, 19, 31, 37 and 43: |t_χ|² = #E(F_p)[3], with no exception among the 4 608 curves. 2 Re t_χ ≡ #E(F_p) mod 3, and t_χ = 1 on all 264 supersingular curves.
   - 300 random smooth ternary cubics at each of 7, 13, 19 and 31, with seed 20270102: |t_χ|² equals the number of rational flexes, which was 0 for 334 of them, 1 for 743, 3 for 118 and 9 for 5. In all 866 with a rational flex, the values c_P lie in one cube class, as the proof of Theorem O says.
+- **Near misses** ([`near_misses.py`](near_misses.py), writing [`near_misses_out.txt`](near_misses_out.txt); about 3 minutes). These are the 48 supersingular curves at 7, 13, 19 and 31 to 97, one per (u⁴A, u⁶B) orbit.
+  - D(b) is a whole number at every b, and its mean is p − 1.
+  - D(0) = 2(p − 1), as Lemma 5(i) gives.
+  - The zero counts are those of Parts B to E. At each nearest miss, T was recounted directly.
 
 ## Dead ends and limits
 
 - **Item 16's first bet failed.** At 19 the only zeros sit on three-point lines. By the trio counts that is the least likely home: trace 0 is 12 of 192 there, against 288 of 576 on one-point lines. So those counts do not predict where the zeros fall.
 - **Why the zeros stop after 19 is open.** The lines give constraints, not a count. A zero needs all p fibres of one b to have trace 0 at once. But Propositions 3 and 4 tie the fibres together, so no independence estimate applies. Nothing here predicts the 48 zeros at 7 or their absence at 31.
+  - **The near misses** [computed, [`near_misses.py`](near_misses.py)]. Brayden asked whether it is "something that primes below 19 have that primes above 19 don't" (2027-01-01).
+  - Let D(b) = Σ_c T(b,c)². It is a whole number, and 0 exactly at a zero. Over b its mean is exactly p − 1 (Parseval). Its standard deviation stays between 1.75√p and 2.02√p at all eleven primes from 7 to 97.
+  - So a zero lies 1.3 standard deviations below the mean at 7, 2.1 to 2.3 at 19, 2.7 to 2.8 at 31 and 4.8 to 5.0 at 97.
+  - The nearest misses move away from 0 as p grows. The smallest nonzero D is 4 at 7, 13 and 19, and 4 again on one curve at 31, y² = x³ + 3x + 22. It is 8 to 12 at 37, 12 to 16 at 43, 16 to 24 at 61, 20 to 28 at 67, 24 to 28 at 73, 24 to 32 at 79 and 40 to 44 at 97.
+  - The zeros fade rather than stop. Every curve has them at 7 and 13, one of four at 19, and none of six at 31.
+  - Every residue of 7, 13 and 19 mod 4, 5, 8 and 9 recurs among the later primes, so no congruence of that kind singles them out.
+  - So the stop reads as a size effect. The family is fixed (at most 8 singular fibres, 27 lines, the group W(E₆)) while p grows. A proof would need a bound on the spread of D that holds at every prime.
 - **The lines do not say which curves have zeros.** At 19, y² = x³ + 2x + 3 and y² = x³ + 2x + 16 are quadratic twists of each other, with j = 7 and a_p = 0. The second has 18 zeros in each cube class and the first has none.
 - **The weighted model is only a little better.** Item 18 held, but for the supersingular states the weighted model is still 0.037 to 0.064 away, against 0.041 to 0.070 for the uniform one. So neither model describes the fibres closely.
 - **Only three qudits, and only p ≡ 1 mod 3**, for Theorems L and O. At p ≡ 2 mod 3, full lines exist (Part F), and b = 0 is always a zero of a supersingular state.
@@ -286,6 +297,7 @@ From this folder:
 
     python -I -B -X utf8 lines.py        (about 15 minutes; writes lines_out.txt)
     python -I -B -X utf8 lines.py E      (Part A and the parts named: B, C (with D), E, F or G)
+    python -I -B -X utf8 near_misses.py  (about 3 minutes; writes near_misses_out.txt)
 
 ## Sources
 
